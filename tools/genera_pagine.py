@@ -56,7 +56,7 @@ def payments(l):
     return (
      f'<section class="donation-section" id="dona"><div class="container"><div class="section-heading donation-heading"><p class="eyebrow dark">{e(t["pay_eyebrow"])}</p><h2>{e(t["pay_h"])}</h2><p>{e(t["pay_intro"])}</p></div></div></section>'
      f'<section class="bank-section" id="bonifico"><div class="container bank-grid"><div><p class="eyebrow dark">{e(t["bank_eyebrow"])}</p><h2>{e(t["bank_h"])}</h2><p>{e(t["bank_p"])}</p>'
-     f'<p><strong>{e(t["reason"])}:</strong> {e(t["reason_v"])}</p><p class="external-note ds-left">{e(t["bank_note"])}</p></div>'
+     f'<p><strong>{e(t["reason"])}:</strong> {e(t["reason_v"]).replace("[RIFERIMENTO]", '<span class="todo">[RIFERIMENTO]</span>')}</p><p class="external-note ds-left">{e(t["bank_note"])}</p></div>'
      f'<div class="iban-box ds-iban"><div><small>{e(t["holder"])}</small><strong>{HOLDER}</strong></div>'
      f'<div><small>{e(t["iban"])}</small><strong id="iban-val">{IBAN_SP}</strong></div>'
      f'<div><small>{e(t["cf"])}</small><strong>{CF}</strong></div>'

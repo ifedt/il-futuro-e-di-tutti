@@ -442,3 +442,9 @@ for _l in LANGS:
     t["sup_note"] = d["sup_note"]; t["bank_p"] = d["bank_p"]; t["bank_note"] = d["bank_note"]
     t["sumup_note"] = t["sumup_note"] + " " + d["sumup_nota"]
     t["free"] = d["free"]; t["dn_h"] = d["dn_h"]; t["dn_p"] = d["dn_p"]
+
+# ---- Causale del bonifico (ChatGPT, CAUSALE_bonifico_5lingue.md): senza accenti, codice [RIFERIMENTO] alfanumerico senza dati personali.
+_caus = {"it":"Erogazione liberale DonorScribe","en":"Voluntary donation DonorScribe","fr":"Don libre DonorScribe","de":"Freiwillige Spende DonorScribe","es":"Donacion voluntaria DonorScribe"}
+for _l in LANGS:
+    T[_l]["reason_v"] = _caus[_l] + " - [RIFERIMENTO]"
+    T[_l]["bank_note"] = T[_l]["bank_note"].replace("Donazione liberale", _caus[_l])
