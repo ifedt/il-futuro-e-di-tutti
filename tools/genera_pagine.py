@@ -76,6 +76,7 @@ def page_ds(l):
     t = T[l]
     subj = t["lic_mail_subj"].replace(" ", "%20")
     li = "".join(f"<li>{e(x)}</li>" for x in t["lic_li"])
+    send = "".join(f"<p>{e(x)}</p>" for x in t["send_p"])
     lt = "ol" if t.get("lic_ol") else "ul"
     extra = ""
     if t.get("what_items"):
@@ -89,7 +90,7 @@ def page_ds(l):
      f'<p class="ds-cta"><a class="button button-coral" href="#licenza">{e(t["cta_lic"])}</a> <a class="button button-secondary-dark" href="#dona">{e(t["cta_don"])}</a></p>{free_line}</div></div></section>'
      f'<section class="volunteer-section" id="cose"><div class="container volunteer-grid"><div><h2>{e(t["what_h"])}</h2></div><div>{what}{extra}</div></div></section>'
      f'<section class="bank-section" id="licenza"><div class="container volunteer-grid"><div><h2>{e(t["lic_h"])}</h2><{lt} class="ds-list">{li}</{lt}></div>'
-     f'<div><h3>{e(t["lic_how"])}</h3><p>{e(t["lic_how_p"])}</p>'
+     f'<div><h3>{e(t["lic_how"])}</h3><p>{e(t["lic_how_p"])}</p>{send}'
      f'<p><span class="button button-secondary-dark is-disabled" role="link" aria-disabled="true">{e(t["lic_form"])}</span></p>'
      f'<p>{e(t["lic_mail_note"])}<br/><a class="text-link" href="mailto:{MAIL}?subject={subj}">{MAIL}</a></p></div></div></section>'
      + payments(l) + impact(l) + f'<section class="volunteer-section"><div class="container"><p class="ds-free"><strong>{e(t["closing"])}</strong></p></div></section>' + footer(l))
@@ -100,11 +101,17 @@ def first(l):
     li = "".join(f"<li>{e(x)}</li>" for x in t["first_items"])
     return f'<section class="volunteer-section" id="primi-passi"><div class="container volunteer-grid"><div><h2>{e(t["first_h"])}</h2></div><div><ul class="ds-list">{li}</ul></div></div></section>'
 
+def why(l):
+    t = T[l]
+    ps = "".join(f"<p>{e(x)}</p>" for x in t["why_p"])
+    return (f'<section class="volunteer-section" id="perche-donare"><div class="container volunteer-grid"><div><h2>{e(t["why_h"])}</h2></div>'
+            f'<div>{ps}<p><strong>{e(t["why_amounts"])}</strong></p><p>{e(t["why_note"])}</p><p>{e(t["why_thanks"])}</p></div></div></section>')
+
 def page_dona(l):
     t = T[l]
     return (head(l, t["do_title"], t["do_desc"], "dona") + header(l, "dona") +
      f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">{e(t["do_eyebrow"])}</p><h1>{e(t["do_h1"])}</h1><p class="page-lead">{e(t["do_lead"])}</p></div></div></section>'
-     + payments(l) + impact(l) + first(l) +
+     + why(l) + payments(l) + impact(l) + first(l) +
      f'<section class="volunteer-section"><div class="container"><p><a class="text-link" href="{url(l,"ds")}">{e(t["more"])}</a></p><p class="external-note ds-left">{e(t["member_note"])}</p></div></section>' + footer(l))
 
 def write(path, content):

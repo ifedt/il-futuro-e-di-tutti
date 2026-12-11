@@ -1,0 +1,87 @@
+{
+ "it": {
+  "send_h": "La licenza è gratuita, anche senza donazione.",
+  "send_p": [
+   "Nell'ambito della nostra iniziativa di raccolta fondi abbiamo adottato due modalità di invio della licenza. Senza donazione, l'invio automatico è programmato al settimo giorno di calendario dalla richiesta completa. Se scegli di donare, l'invio avviene non appena la donazione è confermata e la richiesta è completa.",
+   "La licenza e tutte le funzionalità sono identiche in entrambi i casi."
+  ],
+  "why_h": "Perché donare?",
+  "why_p": [
+   "DonorScribe nasce da un lavoro di sviluppo svolto gratuitamente. Abbiamo scelto di offrirti uno strumento utile, senza abbonamenti né pubblicità commerciale.",
+   "Se apprezzi questa iniziativa, puoi aiutarci a mantenerla viva, a sviluppare altri strumenti gratuiti e a sostenere i progetti della nostra associazione.",
+   "Abbiamo già iniziato a costruire una rete di famiglie, a preparare materiali sul Progetto di Vita e a rendere accessibili le informazioni sulle nostre iniziative attraverso il sito dell'associazione.",
+   "Con il tuo sostegno possiamo fare di più."
+  ],
+  "why_amounts": "39 € — Donazione consigliata · 50/80/100 € — Sostenitore · Altro importo — Scegli liberamente",
+  "why_note": "Ogni contributo è prezioso. Gli importi sono indicativi e la qualifica di sostenitore è simbolica.",
+  "why_thanks": "Grazie per essere qui e per l'attenzione che dedichi ai nostri progetti."
+ },
+ "en": {
+  "send_h": "Your licence is free, even without a donation.",
+  "send_p": [
+   "As part of our fundraising initiative, we have adopted two licence delivery arrangements. Without a donation, your key is automatically scheduled to be sent on the seventh calendar day after your completed request. If you choose to donate, your key is sent as soon as your donation is confirmed and your request is complete.",
+   "The licence and all features are identical in both cases."
+  ],
+  "why_h": "Why donate?",
+  "why_p": [
+   "DonorScribe is the result of development work carried out without remuneration. We have chosen to offer you a useful tool, without subscriptions or commercial advertising.",
+   "If you value this initiative, you can help us sustain it, develop other free tools and support our association's projects.",
+   "We have already begun building a network of families, preparing resources on personalised life planning and making information about our initiatives accessible through our association's website.",
+   "With your support, we can do more."
+  ],
+  "why_amounts": "€39 — Suggested donation · €50/€80/€100 — Supporter · Other amount — Choose freely",
+  "why_note": "Every contribution matters. The amounts are suggestions, and supporter status is symbolic.",
+  "why_thanks": "Thank you for being here and taking an interest in our projects."
+ },
+ "fr": {
+  "send_h": "Votre licence est gratuite, même sans don.",
+  "send_p": [
+   "Dans le cadre de notre initiative de collecte de fonds, nous avons adopté deux modalités d'envoi de la licence. Sans don, l'envoi automatique est programmé au septième jour calendaire suivant votre demande complète. Si vous choisissez de faire un don, votre clé est envoyée dès que votre don est confirmé et votre demande complète.",
+   "La licence et toutes les fonctionnalités sont identiques dans les deux cas."
+  ],
+  "why_h": "Pourquoi faire un don ?",
+  "why_p": [
+   "DonorScribe est le fruit d'un travail de développement réalisé bénévolement. Nous avons choisi de vous offrir un outil utile, sans abonnement ni publicité commerciale.",
+   "Si vous appréciez cette initiative, vous pouvez nous aider à la faire vivre, à développer d'autres outils gratuits et à soutenir les projets de notre association.",
+   "Nous avons déjà commencé à créer un réseau de familles, à préparer des ressources sur le projet de vie personnalisé et à rendre les informations sur nos initiatives accessibles grâce au site de notre association.",
+   "Avec votre soutien, nous pouvons aller plus loin."
+  ],
+  "why_amounts": "39 € — Don conseillé · 50/80/100 € — Soutien · Autre montant — Choisissez librement",
+  "why_note": "Chaque contribution compte. Les montants sont indicatifs et la qualité de soutien est symbolique.",
+  "why_thanks": "Merci de votre présence et de l'intérêt que vous portez à nos projets."
+ },
+ "de": {
+  "send_h": "Ihre Lizenz ist kostenlos, auch ohne Spende.",
+  "send_p": [
+   "Im Rahmen unserer Spendeninitiative haben wir zwei Versandmodalitäten für die Lizenz eingeführt. Ohne Spende erfolgt der automatische Versand am siebten Kalendertag nach vollständiger Antragstellung. Wenn Sie sich für eine Spende entscheiden, wird Ihr Schlüssel versandt, sobald Ihre Spende bestätigt wurde und Ihr Antrag vollständig ist.",
+   "Die Lizenz und sämtliche Funktionen sind in beiden Fällen identisch."
+  ],
+  "why_h": "Warum spenden?",
+  "why_p": [
+   "DonorScribe ist das Ergebnis unentgeltlich geleisteter Entwicklungsarbeit. Wir möchten Ihnen ein nützliches Werkzeug ohne Abonnement und kommerzielle Werbung zur Verfügung stellen.",
+   "Wenn Sie diese Initiative schätzen, können Sie uns helfen, sie fortzuführen, weitere kostenlose Werkzeuge zu entwickeln und die Projekte unseres Vereins zu unterstützen.",
+   "Wir haben bereits begonnen, ein Netzwerk von Familien aufzubauen, Informationsmaterialien zur individuellen Lebensplanung zu erstellen und unsere Initiativen über die Vereinswebsite zugänglich zu machen.",
+   "Mit Ihrer Unterstützung können wir mehr erreichen."
+  ],
+  "why_amounts": "39 € — Empfohlene Spende · 50/80/100 € — Unterstützung · Anderer Betrag — Wählen Sie frei",
+  "why_note": "Jeder Beitrag zählt. Die Beträge dienen der Orientierung, die Bezeichnung als Unterstützer ist symbolisch.",
+  "why_thanks": "Vielen Dank für Ihr Interesse an unseren Projekten."
+ },
+ "es": {
+  "send_h": "Tu licencia es gratuita, incluso sin donación.",
+  "send_p": [
+   "En el marco de nuestra iniciativa de captación de fondos, hemos establecido dos modalidades de envío de la licencia. Sin donación, el envío automático está programado para el séptimo día natural desde que completes tu solicitud. Si decides donar, tu clave se enviará en cuanto se confirme tu donación y hayas completado tu solicitud.",
+   "La licencia y todas las funciones son idénticas en ambos casos."
+  ],
+  "why_h": "¿Por qué donar?",
+  "why_p": [
+   "DonorScribe nace de un trabajo de desarrollo realizado sin remuneración. Hemos decidido ofrecerte una herramienta útil, sin suscripciones ni publicidad comercial.",
+   "Si valoras esta iniciativa, puedes ayudarnos a mantenerla viva, desarrollar otras herramientas gratuitas y apoyar los proyectos de nuestra asociación.",
+   "Ya hemos comenzado a construir una red de familias, preparar materiales sobre el Proyecto de Vida personalizado y facilitar el acceso a la información sobre nuestras iniciativas a través de la web de la asociación.",
+   "Con tu apoyo podemos hacer más."
+  ],
+  "why_amounts": "39 € — Donación recomendada · 50/80/100 € — Colaborador · Otro importe — Elige libremente",
+  "why_note": "Cada contribución cuenta. Los importes son orientativos y la denominación de colaborador es simbólica.",
+  "why_thanks": "Gracias por estar aquí y por tu interés en nuestros proyectos."
+ }
+}

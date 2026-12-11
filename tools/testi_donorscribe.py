@@ -411,3 +411,14 @@ _v7 = {
 for _l,(_cl,_ch,_cp) in _v7.items():
     T[_l]["do_h1"] = _cl; T[_l]["closing"] = _cl
     T[_l]["content_h"] = _ch; T[_l]["content_p"] = "\n".join(_cp)
+
+# ---- v7c (ChatGPT, decisione Rosa): invio chiave in due tempi + blocco «Perché donare». Testi in testi_v7c.json (da TESTI_v7c_...md).
+import json as _json
+_v7c = _json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "testi_v7c.json"), encoding="utf-8")) if (os := __import__("os")) else None
+_cut = {"it":" Se non doni,","en":" If you choose not to donate","fr":" Si vous ne faites pas de don","de":" Wenn Sie nicht spenden","es":" Si no haces una donación"}
+for _l in LANGS:
+    d = _v7c[_l]
+    T[_l].update(d)
+    T[_l]["lic_how"] = d["send_h"]
+    T[_l]["lic_how_p"] = T[_l]["lic_how_p"].split(_cut[_l])[0]
+    T[_l]["free"] = " ".join([d["send_h"]] + d["send_p"])
