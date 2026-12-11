@@ -1,11 +1,17 @@
 /* Configurazione della pagina «Verifica il file».
-   MODALITÀ PROVA (attuale): elenco e chiave di prova, ospitati qui. NON usare in produzione.
-   Produzione: elenco, firma e chiave sul canale pubblico (raw.githubusercontent.com ha CORS aperto; gli asset delle release di github.com no):
-     manifestUrl: https://raw.githubusercontent.com/<utente>/<repo-pubblico>/main/<percorso>/manifest.json
-     sigUrl:      .../manifest.json.sig
-     publicKey:   z2nQIQ5iMdPe8ssT8SSRwJ3lI2Szz17RdYE0cJhczjo=   (chiave di rilascio, base64 raw Ed25519) */
-window.DS_VERIFICA = {
-  manifestUrl: '/software/donorscribe/verifica/prova/manifest.json',
-  sigUrl: '/software/donorscribe/verifica/prova/manifest.json.sig',
-  publicKey: 'BOlRFLuqmRuAaV62uRVcPYrul7zX+IDSEIMUH6GGA40='
-};
+   Produzione (provvisoria, il repo pubblico ifedt/donorscribe-rilasci va ancora creato con il sì di Rosa):
+   elenco, firma e chiave sul canale pubblico raw.githubusercontent.com (CORS aperto; gli asset delle release di github.com no).
+   La chiave pubblica è incorporata qui: un elenco sostituito non supera la firma.
+   Prova: aggiungere ?prova=1 all'indirizzo usa l'elenco e la chiave di PROVA ospitati qui (da togliere prima della pubblicazione). */
+(function () {
+  var prova = /[?&]prova=1/.test(location.search);
+  window.DS_VERIFICA = prova ? {
+    manifestUrl: '/software/donorscribe/verifica/prova/manifest.json',
+    sigUrl: '/software/donorscribe/verifica/prova/manifest.json.sig',
+    publicKey: 'BOlRFLuqmRuAaV62uRVcPYrul7zX+IDSEIMUH6GGA40='
+  } : {
+    manifestUrl: 'https://raw.githubusercontent.com/ifedt/donorscribe-rilasci/main/verifica/manifest.json',
+    sigUrl: 'https://raw.githubusercontent.com/ifedt/donorscribe-rilasci/main/verifica/manifest.json.sig',
+    publicKey: 'z2nQIQ5iMdPe8ssT8SSRwJ3lI2Szz17RdYE0cJhczjo='
+  };
+})();
