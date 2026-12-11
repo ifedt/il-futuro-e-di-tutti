@@ -122,7 +122,7 @@
         var d = document.createElement('p'); d.textContent = T.details_text; det.appendChild(d);
         var c = document.createElement('code'); c.textContent = r.hash || ''; det.appendChild(c);
         if (r.status === 'ok') show('v-ok', T.ok_title, T.ok_text.replace('{version}', r.version || ''), det);
-        else if (r.status === 'notsigned') show('v-ok', T.ok_title, T.notsigned_text.replace('{version}', r.version || ''), det);
+        else if (r.status === 'notsigned') show('v-warn', T.bad_title, T.notsigned_text, det); // «File corretto» solo se riescono entrambi i controlli
         else if (r.status === 'sigbad') show('v-bad', T.bad_title, T.sigbad_text, det);
         else if (r.status === 'neterror') show('v-warn', T.bad_title, T.neterror_text, det);
         else show('v-bad', T.bad_title, T.bad_text, det);
