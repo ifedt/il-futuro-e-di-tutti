@@ -41,7 +41,7 @@ def footer(l):
             '<div class="container footer-bottom"><p>© 2026 Il Futuro è di Tutti APS-ETS · {e(t["closing"])}</p></div></footer>'
             '</main><script src="/donorscribe.js" defer></script></body></html>')
 
-def payments(l):
+def payments(l, tax=False):
     # Il collegamento SumUp (checkout dal server licenze) è ancora da attivare: pulsanti disabilitati.
     # Non riusare i link SumUp della quota associativa.
     t = T[l]
@@ -63,7 +63,7 @@ def payments(l):
      f'<button type="button" data-copy="{IBAN}" data-done="{e(t["copied"])}">{e(t["copy"])}</button></div></div></section>'
      f'<section class="donation-section" id="carta"><div class="container"><div class="section-heading donation-heading"><h2>{e(t["card_h"])}</h2></div>'
      f'<div class="donation-grid ds-grid">{cards}</div>'
-     f'<p class="ds-free"><strong>{e(t["free"])}</strong></p><p class="external-note">{e(t["sup_note"])}</p><p class="external-note">{e(t["sumup_note"])}</p></div></section>')
+     f'<p class="ds-free"><strong>{e(t["free"])}</strong></p><p class="external-note">{e(t["sup_note"])}</p><p class="external-note">{e(t["sumup_note"])}</p></div></section>' + (f'<section class="donation-section"><div class="container"><p class="external-note" id="note-fiscali">{e(t["tax_note"])}</p></div></section>' if tax else ""))
 
 def impact(l):
     t = T[l]
@@ -116,7 +116,7 @@ def page_dona(l):
     t = T[l]
     return (head(l, t["do_title"], t["do_desc"], "dona") + header(l, "dona") +
      f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">{e(t["do_eyebrow"])}</p><h1>{e(t["do_h1"])}</h1><p class="page-lead">{e(t["do_lead"])}</p></div></div></section>'
-     + requested(l) + before(l) + payments(l) + impact(l) + first(l) +
+     + requested(l) + before(l) + payments(l, tax=True) + impact(l) + first(l) +
      f'<section class="volunteer-section"><div class="container"><p><a class="text-link" href="{url(l,"ds")}">{e(t["more"])}</a></p><p class="external-note ds-left">{e(t["member_note"])}</p></div></section>' + footer(l))
 
 def write(path, content):

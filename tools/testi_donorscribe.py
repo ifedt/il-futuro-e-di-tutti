@@ -448,3 +448,12 @@ _caus = {"it":"Erogazione liberale DonorScribe","en":"Voluntary donation DonorSc
 for _l in LANGS:
     T[_l]["reason_v"] = _caus[_l] + " - [RIFERIMENTO]"
     T[_l]["bank_note"] = T[_l]["bank_note"].replace("Donazione liberale", _caus[_l])
+
+# ---- Nota prudente sulle detrazioni (ChatGPT, DETRAZIONI_donazioni_Italia_estero_ChatGPT.md): sotto i metodi di pagamento.
+_tax = {
+"it":"In Italia, le erogazioni liberali agli enti del Terzo settore possono beneficiare di detrazioni o deduzioni alle condizioni di legge. Le agevolazioni negli altri Paesi dipendono dalla normativa locale e dalla tua situazione fiscale. Consulta il tuo consulente fiscale.",
+"en":"In Italy, donations to Third Sector organisations may qualify for tax relief under applicable law. Tax benefits in other countries depend on local legislation and your tax circumstances. Please consult your tax adviser.",
+"fr":"En Italie, les dons aux organismes du tiers secteur peuvent ouvrir droit à des avantages fiscaux sous certaines conditions. Dans les autres pays, ces avantages dépendent de la législation locale et de votre situation fiscale. Consultez votre conseiller fiscal.",
+"de":"In Italien können Spenden an gemeinnützige Organisationen unter gesetzlichen Voraussetzungen steuerlich begünstigt sein. In anderen Ländern hängen die Vorteile vom örtlichen Steuerrecht und Ihrer steuerlichen Situation ab. Bitte wenden Sie sich an Ihren Steuerberater.",
+"es":"En Italia, las donaciones a entidades del tercer sector pueden disfrutar de beneficios fiscales conforme a la legislación aplicable. En otros países, estos dependen de la normativa local y de tu situación fiscal. Consulta a tu asesor fiscal."}
+for _l in LANGS: T[_l]["tax_note"] = _tax[_l]
