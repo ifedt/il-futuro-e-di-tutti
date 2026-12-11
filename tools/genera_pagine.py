@@ -102,17 +102,21 @@ def first(l):
     li = "".join(f"<li>{e(x)}</li>" for x in t["first_items"])
     return f'<section class="volunteer-section" id="primi-passi"><div class="container volunteer-grid"><div><h2>{e(t["first_h"])}</h2></div><div><ul class="ds-list">{li}</ul></div></div></section>'
 
-def why(l):
+def before(l):
     t = T[l]
-    ps = "".join(f"<p>{e(x)}</p>" for x in t["why_p"])
-    return (f'<section class="volunteer-section" id="perche-donare"><div class="container volunteer-grid"><div><h2>{e(t["why_h"])}</h2></div>'
-            f'<div>{ps}<p><strong>{e(t["why_amounts"])}</strong></p><p>{e(t["why_note"])}</p><p>{e(t["why_thanks"])}</p></div></div></section>')
+    ps = "".join(f"<p>{e(x)}</p>" for x in t["before_p"])
+    return (f'<section class="volunteer-section" id="prima-di-iniziare"><div class="container volunteer-grid"><div><h2>{e(t["before_h"])}</h2></div><div>{ps}</div></div></section>')
+
+def requested(l):
+    t = T[l]
+    ps = "".join(f"<p>{e(x)}</p>" for x in t["dn_p"][:2])
+    return (f'<section class="bank-section" id="hai-richiesto"><div class="container volunteer-grid"><div><h2>{e(t["dn_h"])}</h2></div><div>{ps}</div></div></section>')
 
 def page_dona(l):
     t = T[l]
     return (head(l, t["do_title"], t["do_desc"], "dona") + header(l, "dona") +
      f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">{e(t["do_eyebrow"])}</p><h1>{e(t["do_h1"])}</h1><p class="page-lead">{e(t["do_lead"])}</p></div></div></section>'
-     + why(l) + payments(l) + impact(l) + first(l) +
+     + requested(l) + before(l) + payments(l) + impact(l) + first(l) +
      f'<section class="volunteer-section"><div class="container"><p><a class="text-link" href="{url(l,"ds")}">{e(t["more"])}</a></p><p class="external-note ds-left">{e(t["member_note"])}</p></div></section>' + footer(l))
 
 def write(path, content):

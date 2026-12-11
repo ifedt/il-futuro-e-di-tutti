@@ -412,16 +412,10 @@ for _l,(_cl,_ch,_cp) in _v7.items():
     T[_l]["do_h1"] = _cl; T[_l]["closing"] = _cl
     T[_l]["content_h"] = _ch; T[_l]["content_p"] = "\n".join(_cp)
 
-# ---- v7c (ChatGPT, decisione Rosa): invio chiave in due tempi + blocco «Perché donare». Testi in testi_v7c.json (da TESTI_v7c_...md).
-import json as _json
-_v7c = _json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "testi_v7c.json"), encoding="utf-8")) if (os := __import__("os")) else None
+# ---- v7c superata da v7e: resta solo il taglio delle frasi sui 7 giorni dal testo v6 (lic_how_p).
 _cut = {"it":" Se non doni,","en":" If you choose not to donate","fr":" Si vous ne faites pas de don","de":" Wenn Sie nicht spenden","es":" Si no haces una donación"}
 for _l in LANGS:
-    d = _v7c[_l]
-    T[_l].update(d)
-    T[_l]["lic_how"] = d["send_h"]
     T[_l]["lic_how_p"] = T[_l]["lic_how_p"].split(_cut[_l])[0]
-    T[_l]["free"] = " ".join([d["send_h"]] + d["send_p"])
 
 # ---- v7d (ChatGPT): passo 4 con «download», pulsante installer (disabilitato finché l'installer non è pubblicato).
 _v7d = {"it":("Scarica, installa e attiva DonorScribe.","Scarica DonorScribe","Per Windows [VERSIONI SUPPORTATE]."),
@@ -431,3 +425,19 @@ _v7d = {"it":("Scarica, installa e attiva DonorScribe.","Scarica DonorScribe","P
         "es":("Descarga, instala y activa DonorScribe.","Descargar DonorScribe","Para Windows [VERSIONI SUPPORTATE].")}
 for _l,(_s4,_btn,_micro) in _v7d.items():
     T[_l]["lic_li"][3] = _s4; T[_l]["dl_btn"] = _btn; T[_l]["dl_micro"] = _micro
+
+# ---- v7e (ChatGPT, decisione Rosa): licenza UGUALE PER TUTTI, chiave subito, donazione indipendente. Sostituisce v7c.
+# Testi in testi_v7e.json (sezioni 1-3 di TESTI_v7e_licenza_uguale_5lingue.md). Nessun riferimento a 7 giorni o anticipo.
+_v7e = _json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "testi_v7e.json"), encoding="utf-8"))
+for _l in LANGS:
+    d = _v7e[_l]; t = T[_l]
+    for k in ("send_h","why_h","why_p","why_amounts","why_note","why_thanks"): t.pop(k, None)
+    t["lic_how"] = d["how_h"]; t["lic_li"] = d["steps"]; t["send_p"] = d["send_p"]
+    t["before_h"] = d["before_h"]; t["before_p"] = d["before_p"]
+    t["pay_intro"] = d["pay_intro"]
+    cap = lambda x: x[0].upper() + x[1:]
+    t["cards"] = [(a, n, cap(d["card_txt"][i])) for i, (a, n, _x) in enumerate(t["cards"])]
+    t["other_t"] = cap(d["card_txt"][4])
+    t["sup_note"] = d["sup_note"]; t["bank_p"] = d["bank_p"]; t["bank_note"] = d["bank_note"]
+    t["sumup_note"] = t["sumup_note"] + " " + d["sumup_nota"]
+    t["free"] = d["free"]; t["dn_h"] = d["dn_h"]; t["dn_p"] = d["dn_p"]
