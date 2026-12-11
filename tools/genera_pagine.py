@@ -38,7 +38,7 @@ def footer(l):
             f'<div><p>{e(t["f_assoc"])}<br/>{e(t["f_seat"])}<br/>{e(t["f_cf"])} {CF}</p></div>'
             f'<div><p><a href="mailto:{MAIL}">{MAIL}</a></p></div></div>'
             f'<div class="container ds-legal"><span class="todo">{e(t["l_terms"])} [LINK — {e(t["todo"])}]</span> <span class="todo">{e(t["l_priv"])} [LINK — {e(t["todo"])}]</span> <span class="todo">{e(t["l_proj"])} [LINK — {e(t["todo"])}]</span></div>'
-            '<div class="container footer-bottom"><p>© 2026 Il Futuro è di Tutti APS-ETS</p></div></footer>'
+            '<div class="container footer-bottom"><p>© 2026 Il Futuro è di Tutti APS-ETS · {e(t["closing"])}</p></div></footer>'
             '</main><script src="/donorscribe.js" defer></script></body></html>')
 
 def payments(l):
@@ -81,7 +81,7 @@ def page_ds(l):
     if t.get("what_items"):
         items = "".join(f"<li><strong>{e(a)}</strong>: {e(b)}</li>" for a, b in t["what_items"])
         extra = (f'<ul class="ds-list">{items}</ul><h3>{e(t["who_h"])}</h3><p>{e(t["who_p"])}</p>'
-                 f'<h3>{e(t["content_h"])}</h3><p>{e(t["content_p"])}</p>')
+                 f'<h3>{e(t["content_h"])}</h3>' + "".join(f"<p>{e(x)}</p>" for x in t["content_p"].split("\n")))
     what = f'<p>{e(t["what_p1"])}</p>' if t.get("what_p1") else ""
     free_line = f'<p><strong>{e(t["lic_free_line"])}</strong></p>' if t.get("lic_free_line") else ""
     return (head(l, t["ds_title"], t["ds_desc"], "ds") + header(l, "ds") +
@@ -92,7 +92,7 @@ def page_ds(l):
      f'<div><h3>{e(t["lic_how"])}</h3><p>{e(t["lic_how_p"])}</p>'
      f'<p><span class="button button-secondary-dark is-disabled" role="link" aria-disabled="true">{e(t["lic_form"])}</span></p>'
      f'<p>{e(t["lic_mail_note"])}<br/><a class="text-link" href="mailto:{MAIL}?subject={subj}">{MAIL}</a></p></div></div></section>'
-     + payments(l) + impact(l) + footer(l))
+     + payments(l) + impact(l) + f'<section class="volunteer-section"><div class="container"><p class="ds-free"><strong>{e(t["closing"])}</strong></p></div></section>' + footer(l))
 
 def first(l):
     t = T[l]
