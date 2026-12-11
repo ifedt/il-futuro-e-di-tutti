@@ -1,0 +1,23 @@
+/* Stili aggiuntivi per /software/donorscribe e /dona (si appoggia al CSS esistente del sito) */
+.lang-bar{background:#0c2f2e;color:#fff;font-size:.85rem;position:relative;z-index:60}
+.lang-bar nav{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:flex-end;padding:8px 0}
+.lang-bar a{color:#cfe3df;text-decoration:none;font-weight:700}
+.lang-bar a.on{color:#fff;text-decoration:underline;text-underline-offset:4px}
+.lang-bar a:hover{color:#fff}
+.is-disabled{opacity:.55;cursor:not-allowed;text-align:center;pointer-events:none}
+.ds-list{padding-left:1.2rem;color:var(--muted)}.ds-list li{margin:.5rem 0}
+.ds-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.ds-grid{grid-template-columns:repeat(4,1fr)}
+@media(max-width:1000px){.ds-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.ds-grid{grid-template-columns:1fr}}
+.ds-free{text-align:center;max-width:760px;margin:30px auto 8px;color:var(--ink)}
+.ds-left{text-align:left}
+.ds-iban{flex-direction:column;align-items:stretch}
+.site-header{top:34px}
+.site-header .brand-name,.site-header .desktop-nav>a:not(.button){color:#fff}
+.mobile-menu summary{color:#fff;border-color:#ffffff80}
+.mobile-menu nav a{color:var(--ink-deep)}
+.donation-card.featured{padding-top:56px}
+.ds-grid{grid-template-columns:repeat(3,1fr)}
+@media(max-width:1000px){.ds-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.ds-grid{grid-template-columns:1fr}}
