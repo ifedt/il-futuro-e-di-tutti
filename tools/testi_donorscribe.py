@@ -422,3 +422,12 @@ for _l in LANGS:
     T[_l]["lic_how"] = d["send_h"]
     T[_l]["lic_how_p"] = T[_l]["lic_how_p"].split(_cut[_l])[0]
     T[_l]["free"] = " ".join([d["send_h"]] + d["send_p"])
+
+# ---- v7d (ChatGPT): passo 4 con «download», pulsante installer (disabilitato finché l'installer non è pubblicato).
+_v7d = {"it":("Scarica, installa e attiva DonorScribe.","Scarica DonorScribe","Per Windows [VERSIONI SUPPORTATE]."),
+        "en":("Download, install and activate DonorScribe.","Download DonorScribe","For Windows [VERSIONI SUPPORTATE]."),
+        "fr":("Téléchargez, installez et activez DonorScribe.","Télécharger DonorScribe","Pour Windows [VERSIONI SUPPORTATE]."),
+        "de":("Laden Sie DonorScribe herunter, installieren Sie es und aktivieren Sie es.","DonorScribe herunterladen","Für Windows [VERSIONI SUPPORTATE]."),
+        "es":("Descarga, instala y activa DonorScribe.","Descargar DonorScribe","Para Windows [VERSIONI SUPPORTATE].")}
+for _l,(_s4,_btn,_micro) in _v7d.items():
+    T[_l]["lic_li"][3] = _s4; T[_l]["dl_btn"] = _btn; T[_l]["dl_micro"] = _micro
