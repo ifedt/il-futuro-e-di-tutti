@@ -383,30 +383,15 @@ for _l in LANGS:
 # ---- v7 (revisione linguistica ChatGPT): formule di chiusura definitive e sezione contenuti rafforzata.
 _v7 = {
 "it": ("Prendiamoci cura degli altri, insieme.", "I tuoi contenuti restano tuoi", [
- "DonorScribe trascrive e traduce direttamente sul tuo computer, senza inviare all’associazione audio, video, testi o trascrizioni.",
- "Non monitora come utilizzi il programma, quali pagine apri o quali funzionalità utilizzi.",
- "I servizi esterni facoltativi possono ricevere i contenuti necessari soltanto se scegli consapevolmente di utilizzarli, dopo essere stato informato.",
- "L’unica comunicazione automatica con il server dell’associazione riguarda la verifica e la gestione della licenza: all’attivazione e poi circa una volta al giorno vengono inviati la chiave di licenza, un codice identificativo tecnico del computer (hash), il nome che hai assegnato al dispositivo, il sistema operativo e la versione del programma."]),
+ ]),
 "en": ("Let’s care for others, together.", "Your content stays yours", [
- "DonorScribe transcribes and translates directly on your computer, without sending your audio, video, text or transcripts to our association.",
- "It does not track how you use the software, which pages you open or which features you use.",
- "Optional external services may receive the necessary content only if you make an informed choice to use them.",
- "The only automatic communication with our association’s server is for licence verification and management: upon activation and approximately once a day thereafter, the software sends your licence key, a technical identifier for your computer (hash), your chosen device name, operating system and software version."]),
+ ]),
 "fr": ("Ensemble, prenons soin des autres.", "Vos contenus vous appartiennent", [
- "DonorScribe effectue la transcription et la traduction directement sur votre ordinateur, sans transmettre vos fichiers audio, vidéos, textes ou transcriptions à notre association.",
- "Le logiciel ne suit ni votre utilisation, ni les pages que vous ouvrez, ni les fonctionnalités que vous utilisez.",
- "Les services externes facultatifs ne peuvent recevoir les contenus nécessaires que si vous choisissez de les utiliser en connaissance de cause.",
- "Les seules communications automatiques avec le serveur de notre association concernent la vérification et la gestion de votre licence : lors de l’activation, puis environ une fois par jour, le logiciel transmet votre clé de licence, un identifiant technique de votre ordinateur (hash), le nom que vous avez attribué à votre appareil, votre système d’exploitation et la version du logiciel."]),
+ ]),
 "de": ("Gemeinsam für andere da sein.", "Ihre Inhalte bleiben Ihre Inhalte", [
- "DonorScribe transkribiert und übersetzt direkt auf Ihrem Computer, ohne Ihre Audio- und Videodateien, Texte oder Transkriptionen an unseren Verein zu übertragen.",
- "Die Software erfasst weder Ihr Nutzungsverhalten noch die Seiten, die Sie öffnen, oder die Funktionen, die Sie verwenden.",
- "Optionale externe Dienste erhalten die erforderlichen Inhalte nur, wenn Sie sich nach vorheriger Information bewusst für deren Nutzung entscheiden.",
- "Die einzige automatische Kommunikation mit dem Server unseres Vereins dient der Überprüfung und Verwaltung Ihrer Lizenz: Bei der Aktivierung und anschließend etwa einmal täglich werden Ihr Lizenzschlüssel, eine technische Kennung Ihres Computers (Hashwert), der von Ihnen gewählte Gerätename, das Betriebssystem und die Programmversion übermittelt."]),
+ ]),
 "es": ("Cuidemos juntos de los demás.", "Tus contenidos siguen siendo tuyos", [
- "DonorScribe transcribe y traduce directamente en tu ordenador, sin enviar tus archivos de audio, vídeos, textos ni transcripciones a nuestra asociación.",
- "El programa no monitoriza cómo lo utilizas, qué páginas abres ni qué funciones utilizas.",
- "Los servicios externos opcionales solo pueden recibir los contenidos necesarios si decides utilizarlos de manera informada.",
- "La única comunicación automática con el servidor de nuestra asociación tiene como finalidad verificar y gestionar tu licencia: durante la activación y después aproximadamente una vez al día, el programa envía tu clave de licencia, un identificador técnico de tu ordenador (hash), el nombre que has asignado al dispositivo, el sistema operativo y la versión del programa."]),
+ ]),
 }
 for _l,(_cl,_ch,_cp) in _v7.items():
     T[_l]["do_h1"] = _cl; T[_l]["closing"] = _cl
@@ -457,3 +442,12 @@ _tax = {
 "de":"In Italien können Spenden an gemeinnützige Organisationen unter gesetzlichen Voraussetzungen steuerlich begünstigt sein. In anderen Ländern hängen die Vorteile vom örtlichen Steuerrecht und Ihrer steuerlichen Situation ab. Bitte wenden Sie sich an Ihren Steuerberater.",
 "es":"En Italia, las donaciones a entidades del tercer sector pueden disfrutar de beneficios fiscales conforme a la legislación aplicable. En otros países, estos dependen de la normativa local y de tu situación fiscal. Consulta a tu asesor fiscal."}
 for _l in LANGS: T[_l]["tax_note"] = _tax[_l]
+
+# ---- Correzione di veridicità (coordinatore, 11/12): la verifica licenza invia anche nome dispositivo, segnale orologio e id avvisi letti.
+# IT: formula A di VALUTAZIONE_LEGALE_APDS_ChatGPT.md §4. Altre lingue: segnaposto giallo finché non arrivano i testi di ChatGPT.
+T["it"]["content_h"] = "I tuoi contenuti restano tuoi"
+T["it"]["content_p"] = ("I tuoi audio, video e le tue trascrizioni restano sul tuo computer. L’associazione non li riceve e non raccoglie informazioni sulle tue trascrizioni o sulle funzioni che utilizzi.\n"
+ "Il programma comunica con il nostro server per la gestione e la sicurezza della licenza, inviando alcune informazioni tecniche. Le eventuali segnalazioni sono sempre volontarie.\n"
+ "[LINK: Scopri quali dati vengono trasmessi]")
+for _l in ("en", "fr", "de", "es"):
+    T[_l]["content_p"] = "[TESTO DA INSERIRE: sezione «I tuoi contenuti» corretta, in arrivo da ChatGPT]"

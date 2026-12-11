@@ -82,7 +82,7 @@ def page_ds(l):
     if t.get("what_items"):
         items = "".join(f"<li><strong>{e(a)}</strong>: {e(b)}</li>" for a, b in t["what_items"])
         extra = (f'<ul class="ds-list">{items}</ul><h3>{e(t["who_h"])}</h3><p>{e(t["who_p"])}</p>'
-                 f'<h3>{e(t["content_h"])}</h3>' + "".join(f"<p>{e(x)}</p>" for x in t["content_p"].split("\n")))
+                 f'<h3>{e(t["content_h"])}</h3>' + "".join((f'<p><span class="todo">{e(x)}</span></p>' if x.startswith("[") else f"<p>{e(x)}</p>") for x in t["content_p"].split("\n")))
     what = f'<p>{e(t["what_p1"])}</p>' if t.get("what_p1") else ""
     free_line = f'<p><strong>{e(t["lic_free_line"])}</strong></p>' if t.get("lic_free_line") else ""
     return (head(l, t["ds_title"], t["ds_desc"], "ds") + header(l, "ds") +
