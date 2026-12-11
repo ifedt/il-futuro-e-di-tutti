@@ -23,3 +23,15 @@
 @media(max-width:640px){.ds-grid{grid-template-columns:1fr}}
 .ds-legal{display:flex;flex-wrap:wrap;gap:8px 16px;padding:0 0 18px;font-size:.85rem}
 .todo{background:#ffe29b;color:#3b2c00;border-radius:6px;padding:2px 8px;font-weight:700}
+/* Pagina «Verifica il file» */
+.v-steps{font-size:1.25rem;font-weight:700;padding-left:1.6rem;margin:0 0 24px}.v-steps li{margin:10px 0}
+.v-drop{display:flex;flex-direction:column;align-items:center;gap:18px;border:3px dashed var(--teal);border-radius:24px;background:#fff;padding:48px 20px;cursor:pointer;text-align:center;margin-top:28px}
+.v-drop.over,.v-drop:focus-within{background:var(--teal-light)}
+.v-big{font-size:1.5rem;font-weight:800;color:var(--ink)}
+.v-input{position:absolute;width:1px;height:1px;opacity:0}
+.v-out{border-radius:24px;padding:32px;margin-top:28px;font-size:1.15rem;border:3px solid}
+.v-out .v-title{font-size:2rem;font-weight:800;margin:0 0 8px}
+.v-ok{background:#e4f4e8;border-color:#2e7d4f;color:#14401f}
+.v-bad{background:#fdeaea;border-color:#b3261e;color:#5c0f0b}
+.v-warn,.v-work{background:#fff6dc;border-color:#b58105;color:#4a3500}
+.v-out details{margin:14px 0;font-size:.95rem}.v-out code{word-break:break-all;display:block;margin-top:6px}

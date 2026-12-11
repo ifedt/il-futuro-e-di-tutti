@@ -11,7 +11,7 @@ CSS = "/_next/static/chunks/1k6n_zkvp4ied.css"
 e = html.escape
 
 def prefix(l): return "" if l == "it" else "/" + l
-def url(l, page): return f"{prefix(l)}/{'software/donorscribe' if page=='ds' else 'dona'}/"
+def url(l, page): return f"{prefix(l)}/{ {'ds':'software/donorscribe','dona':'dona','ver':'software/donorscribe/verifica'}[page] }/"
 
 def head(l, title, desc, page):
     alts = "".join(f'<link rel="alternate" hreflang="{x}" href="https://www.ilfuturoeditutti.it{url(x,page)}"/>' for x in LANGS)
@@ -92,6 +92,7 @@ def page_ds(l):
      f'<section class="bank-section" id="licenza"><div class="container volunteer-grid"><div><h2>{e(t["lic_h"])}</h2><{lt} class="ds-list">{li}</{lt}></div>'
      f'<div><h3>{e(t["lic_how"])}</h3><p>{e(t["lic_how_p"])}</p>{send}'
      f'<p><span class="button button-secondary-dark is-disabled" role="link" aria-disabled="true">{e(t["lic_form"])}</span></p>'
+     f'<p><a class="text-link" href="{url(l,"ver")}">{e(VER[l]["link_label"])}</a></p>'
      f'<p><span class="button button-coral is-disabled" role="link" aria-disabled="true">{e(t["dl_btn"])}</span><br/><span class="todo">{e(t["dl_micro"])}</span></p>'
      f'<p>{e(t["lic_mail_note"])}<br/><a class="text-link" href="mailto:{MAIL}?subject={subj}">{MAIL}</a></p></div></div></section>'
      + payments(l) + impact(l) + f'<section class="volunteer-section"><div class="container"><p class="ds-free"><strong>{e(t["closing"])}</strong></p></div></section>' + footer(l))
@@ -119,11 +120,28 @@ def page_dona(l):
      + requested(l) + before(l) + payments(l, tax=True) + impact(l) + first(l) +
      f'<section class="volunteer-section"><div class="container"><p><a class="text-link" href="{url(l,"ds")}">{e(t["more"])}</a></p><p class="external-note ds-left">{e(t["member_note"])}</p></div></section>' + footer(l))
 
+import json
+VER = json.load(open(os.path.join(ROOT, "tools", "testi_verifica.json"), encoding="utf-8"))
+def vurl(l): return f"{prefix(l)}/software/donorscribe/verifica/"
+
+def page_verifica(l):
+    t = T[l]; v = VER[l]
+    steps = "".join(f"<li>{e(v[k])}</li>" for k in ("step1", "step2", "step3"))
+    return (head(l, v["title"], v["lead"], "ver") + header(l, "ver") +
+     f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">DonorScribe</p><h1>{e(v["title"])}</h1><p class="page-lead">{e(v["lead"])}</p></div></div></section>'
+     f'<section class="volunteer-section"><div class="container"><ol class="v-steps">{steps}</ol>'
+     f'<p><a class="button button-coral" href="{url(l,"ds")}#licenza">{e(v["step1"])}</a></p>'
+     f'<div id="verifica" data-testi="{e(json.dumps(v, ensure_ascii=False), quote=True)}">'
+     f'<label id="v-drop" class="v-drop" for="v-file"><span class="v-big">{e(v["drop_text"])}</span><span class="button button-secondary-dark">{e(v["drop_btn"])}</span>'
+     f'<input id="v-file" type="file" class="v-input"/></label>'
+     f'<div id="v-out" class="v-out" role="status" aria-live="polite" tabindex="-1" hidden></div></div>'
+     f'<p class="external-note ds-left">{e(v["privacy"])}</p></div></section>' + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/verifica-config.js"></script><script src="/donorscribe-verifica.js"></script>'))
+
 def write(path, content):
     full = os.path.join(ROOT, path.lstrip("/"), "index.html")
     os.makedirs(os.path.dirname(full), exist_ok=True)
     open(full, "w", encoding="utf-8").write(content)
 
 for l in LANGS:
-    write(url(l, "ds"), page_ds(l)); write(url(l, "dona"), page_dona(l))
-print("ok", len(LANGS) * 2, "pagine")
+    write(url(l, "ds"), page_ds(l)); write(url(l, "dona"), page_dona(l)); write(url(l, "ver"), page_verifica(l))
+print("ok", len(LANGS) * 3, "pagine")
