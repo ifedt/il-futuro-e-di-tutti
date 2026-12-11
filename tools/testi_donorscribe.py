@@ -428,7 +428,7 @@ for _l,(_s4,_btn,_micro) in _v7d.items():
 
 # ---- v7e (ChatGPT, decisione Rosa): licenza UGUALE PER TUTTI, chiave subito, donazione indipendente. Sostituisce v7c.
 # Testi in testi_v7e.json (sezioni 1-3 di TESTI_v7e_licenza_uguale_5lingue.md). Nessun riferimento a 7 giorni o anticipo.
-import json as _json
+import json as _json, os
 _v7e = _json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "testi_v7e.json"), encoding="utf-8"))
 for _l in LANGS:
     d = _v7e[_l]; t = T[_l]
