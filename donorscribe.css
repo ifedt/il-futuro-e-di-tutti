@@ -21,3 +21,5 @@
 .ds-grid{grid-template-columns:repeat(3,1fr)}
 @media(max-width:1000px){.ds-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:640px){.ds-grid{grid-template-columns:1fr}}
+.ds-legal{display:flex;flex-wrap:wrap;gap:8px 16px;padding:0 0 18px;font-size:.85rem}
+.todo{background:#ffe29b;color:#3b2c00;border-radius:6px;padding:2px 8px;font-weight:700}
