@@ -55,11 +55,13 @@
       .then(function (r) { return r.json().then(function (j) { return { s: r.status, j: j }; }); })
       .then(function (r) {
         out.innerHTML = '';
-        if (r.s >= 200 && r.s < 300 && r.j && /review|valutaz/i.test(String(r.j.status))) {   // paese non in lista bianca: richiesta valutata a mano (nome esatto dello stato da confermare nell'API)
-          out.className = 'v-out v-ok'; out.textContent = T.review; form.hidden = true; form.parentNode.appendChild(out);
-        } else if (r.s >= 200 && r.s < 300 && r.j) {
+        if (r.s >= 200 && r.s < 300 && r.j) {
           out.className = 'v-out v-ok';
-          var p = document.createElement('p'); p.textContent = T.almost + ' ' + T.sent + ' ' + (r.j.status === 'telegram_link' ? T.senttg : T.sentemail); out.appendChild(p);
+          var p = document.createElement('p');
+          // paese fuori lista bianca: review:"pending" + review_message del server (nella lingua scelta), la chiave non arriva subito
+          if (r.j.review === 'pending' && r.j.review_message) p.textContent = String(r.j.review_message);
+          else p.textContent = T.almost + ' ' + T.sent + ' ' + (r.j.status === 'telegram_link' ? T.senttg : T.sentemail);
+          out.appendChild(p);
           if (r.j.status === 'telegram_link' && /^https:\/\/t\.me\//.test(r.j.telegram_link || '')) {
             var a = document.createElement('a'); a.className = 'button button-coral'; a.href = r.j.telegram_link; a.rel = 'noreferrer'; a.textContent = T.tgbutton; out.appendChild(a);
           }
