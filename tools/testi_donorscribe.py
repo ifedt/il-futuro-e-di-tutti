@@ -460,3 +460,15 @@ T["it"]["content_p"] = ("DonorScribe elabora i tuoi file direttamente sul comput
  "[LINK: Informativa sulla privacy]")
 for _l in ("en", "fr", "de", "es"):
     T[_l]["content_p"] = "[TESTO DA INSERIRE: promessa «I tuoi contenuti restano tuoi» con telemetria facoltativa, in arrivo da ChatGPT]"
+
+# ---- Promessa pubblica 5 lingue (ChatGPT, PROMESSA_SITO_telemetria_5lingue_ChatGPT.md): sostituisce i segnaposto. FR/DE/ES da far rivedere a madrelingua.
+T["it"]["content_h"] = 'I tuoi contenuti restano tuoi'
+T["it"]["content_p"] = 'DonorScribe elabora i tuoi file direttamente sul computer, senza inviarli all’associazione. Oltre alle informazioni necessarie alla gestione della licenza, riceviamo rapporti sugli errori e statistiche tecniche soltanto se scegli di autorizzarli. Puoi cambiare idea quando vuoi, senza rinunciare ad alcuna funzione.' + "\n[LINK: Informativa sulla privacy]"
+T["en"]["content_h"] = 'Your content stays yours'
+T["en"]["content_p"] = 'DonorScribe processes your files directly on your computer, without sending them to our association. Apart from the information needed to manage your licence, we only receive error reports and technical statistics if you choose to authorise them. You can change your mind at any time without losing access to any features.' + "\n[LINK: Privacy notice]"
+T["fr"]["content_h"] = 'Vos contenus restent les vôtres'
+T["fr"]["content_p"] = 'DonorScribe traite vos fichiers directement sur votre ordinateur, sans les transmettre à notre association. En dehors des informations nécessaires à la gestion de votre licence, nous ne recevons des rapports d’erreur et des statistiques techniques que si vous choisissez de l’autoriser. Vous pouvez changer d’avis à tout moment, sans renoncer à aucune fonctionnalité.' + "\n[LINK: Politique de confidentialité]"
+T["de"]["content_h"] = 'Ihre Inhalte bleiben bei Ihnen'
+T["de"]["content_p"] = 'DonorScribe verarbeitet Ihre Dateien direkt auf Ihrem Computer, ohne sie an unseren Verein zu übermitteln. Neben den Informationen, die zur Verwaltung Ihrer Lizenz erforderlich sind, erhalten wir Fehlerberichte und technische Statistiken nur, wenn Sie dem ausdrücklich zustimmen. Sie können Ihre Entscheidung jederzeit ändern, ohne auf Funktionen verzichten zu müssen.' + "\n[LINK: Hinweise zum Datenschutz]"
+T["es"]["content_h"] = 'Tus contenidos siguen siendo tuyos'
+T["es"]["content_p"] = 'DonorScribe procesa tus archivos directamente en tu ordenador, sin enviarlos a nuestra asociación. Aparte de la información necesaria para gestionar tu licencia, solo recibimos informes de errores y estadísticas técnicas si decides autorizar su envío. Puedes cambiar de opinión en cualquier momento sin renunciar a ninguna función.' + "\n[LINK: Política de privacidad]"
