@@ -60,6 +60,7 @@
           var p = document.createElement('p');
           // paese fuori lista bianca: review:"pending" + review_message del server (nella lingua scelta), la chiave non arriva subito
           if (r.j.review === 'pending' && r.j.review_message) p.textContent = String(r.j.review_message);
+          else if (r.j.review === 'pending') p.textContent = T.review;
           else p.textContent = T.almost + ' ' + T.sent + ' ' + (r.j.status === 'telegram_link' ? T.senttg : T.sentemail);
           out.appendChild(p);
           if (r.j.status === 'telegram_link' && /^https:\/\/t\.me\//.test(r.j.telegram_link || '')) {

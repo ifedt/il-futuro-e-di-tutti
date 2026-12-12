@@ -16,6 +16,10 @@ def e(x, quote=True):
 def prefix(l): return "" if l == "it" else "/" + l
 def url(l, page): return f"{prefix(l)}/{ {'ds':'software/donorscribe','dona':'dona','ver':'software/donorscribe/verifica','mod':'software/donorscribe/richiedi'}[page] }/"
 
+def ml(x):
+    return ''.join(f'<p>{e(r)}</p>' for r in x.split('\n'))
+
+
 def head(l, title, desc, page):
     alts = "".join(f'<link rel="alternate" hreflang="{x}" href="https://www.ilfuturoeditutti.it{url(x,page)}"/>' for x in LANGS)
     return (f'<!DOCTYPE html><html lang="{l}"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>'
@@ -88,14 +92,14 @@ def page_ds(l):
                  f'<h3>{e(t["content_h"])}</h3>' + "".join((f'<p><span class="todo">{e(x)}</span></p>' if x.startswith("[") else f"<p>{e(x)}</p>") for x in t["content_p"].split("\n")))
     what = f'<p>{e(t["what_p1"])}</p>' if t.get("what_p1") else ""
     free_line = f'<p><strong>{e(t["lic_free_line"])}</strong></p>' if t.get("lic_free_line") else ""
-    free_line += f'<p class="ds-terr">{e(t["terr_notice"])}</p>'
+    free_line += f'<div class="ds-terr">{ml(t["terr_notice"])}</div>'
     return (head(l, t["ds_title"], t["ds_desc"], "ds") + header(l, "ds") +
      f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">{e(t["ds_eyebrow"])}</p><h1>{e(t["ds_h1"])}</h1><p class="page-lead">{e(t["ds_lead"])}</p>'
      f'<p class="ds-cta"><a class="button button-coral" href="#licenza">{e(t["cta_lic"])}</a> <a class="button button-secondary-dark" href="#dona">{e(t["cta_don"])}</a></p>{free_line}</div></div></section>'
      f'<section class="volunteer-section" id="cose"><div class="container volunteer-grid"><div><h2>{e(t["what_h"])}</h2></div><div>{what}{extra}</div></div></section>'
      f'<section class="bank-section" id="licenza"><div class="container volunteer-grid"><div><h2>{e(t["lic_h"])}</h2><{lt} class="ds-list">{li}</{lt}></div>'
      f'<div><h3>{e(t["lic_how"])}</h3><p>{e(t["lic_how_p"])}</p>{send}'
-     f'<p class="ds-terr-box">{e(t["terr_form"])}</p>'
+     f'<div class="ds-terr-box">{ml(t["terr_notice"])}</div>'
      f'<p><label class="ds-decl"><input type="checkbox" disabled/> {e(t["terr_decl"])}</label></p>'
      f'<p><a class="button button-coral" href="{url(l,"mod")}">{e(t["cta_lic"])}</a></p>'
      f'<p><a class="text-link" href="{url(l,"ver")}">{e(VER[l]["link_label"])}</a></p>'
@@ -158,12 +162,12 @@ def page_modulo(l):
     todo = lambda x: f'<span class="todo">{e(x)}</span>'
     body = (
      f'<p>{e(m["intro"])}</p><p class="external-note ds-left">{e(m["required"])}</p>'
-     f'<p class="ds-terr-box">{e(t["terr_form"])}</p>'
+     f'<div class="ds-terr-box">{ml(t["terr_notice"])}</div>'
      f'<form id="modulo" novalidate data-off="{_esc(OFF[l])}" data-testi="{_esc(json.dumps(dict(m, review=T[l]["review_text"]), ensure_ascii=False), quote=True)}">'
      + row("first", m["first"], inp("first", extra='maxlength="80" autocomplete="given-name"'))
      + row("last", m["last"], inp("last", extra='maxlength="80" autocomplete="family-name"'))
-     + row("country", m["country"], '<select class="f-in" id="country" name="country"><option value=""></option></select>', m["countryhelp"])
-     + f'<div id="terr-block" hidden><p class="f-err">{e(t["terr_notice"])}</p></div>'
+     + row("country", m["country"], '<select class="f-in" id="country" name="country"><option value=""></option></select>', t["terr_help"])
+     + f'<div id="terr-block" hidden class="f-err">{ml(t["terr_form"])}</div>'
      + f'<fieldset class="f-row" id="row-channel"><legend class="f-label">{e(m["channel"])}</legend><label class="f-chk"><input type="radio" name="channel" value="email"/> <span>{e(m["emailoption"])}</span></label>'
        f'<label class="f-chk"><input type="radio" name="channel" value="telegram"/> <span>{e(m["tgoption"])}</span></label><small class="f-help">{e(m["channelwhy"])}</small><p class="f-err" id="err-channel" role="alert" hidden></p></fieldset>'
      + row("email", m["email"], inp("email", "email", 'autocomplete="email"'), m["emailhelp"], " hidden")

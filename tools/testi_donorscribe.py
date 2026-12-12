@@ -499,3 +499,7 @@ for _l, _s in _IP.items():
     T[_l]["ip_note"] = _s
     _p = T[_l]["content_p"].split("\n")
     T[_l]["content_p"] = "\n".join(_p[:-1] + [_s] + _p[-1:])
+
+# giro 16 (ChatGPT, PAESI_TESTI_e_ESCLUSI_giro16): A=review_text, C=terr_form, D=terr_notice, dichiarazione e aiuto paese
+_g16 = _json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "testi_paesi_giro16.json"), encoding="utf-8"))
+for _l in LANGS: T[_l].update(_g16[_l])
