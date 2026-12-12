@@ -451,3 +451,12 @@ T["it"]["content_p"] = ("I tuoi audio, video e le tue trascrizioni restano sul t
  "[LINK: Scopri quali dati vengono trasmessi]")
 for _l in ("en", "fr", "de", "es"):
     T[_l]["content_p"] = "[TESTO DA INSERIRE: sezione «I tuoi contenuti» corretta, in arrivo da ChatGPT]"
+
+# ---- 12/12: telemetria tecnica FACOLTATIVA (decisione Rosa). Promessa pubblica IT da TESTI_CONSENSO_TELEMETRIA_IT_ChatGPT.md §4.
+# Sostituisce la formula A. Niente «anonimo», niente frasi assolute. Nessuna policy rimborsi. Altre lingue: segnaposto finché ChatGPT non fornisce la promessa.
+T["it"]["content_h"] = "I tuoi contenuti restano tuoi"
+T["it"]["content_p"] = ("DonorScribe elabora i tuoi file direttamente sul computer, senza inviarli all’associazione. Oltre alle informazioni necessarie alla gestione della licenza, riceviamo rapporti sugli errori e statistiche tecniche soltanto se scegli di autorizzarli.\n"
+ "Puoi cambiare idea quando vuoi, senza rinunciare ad alcuna funzionalità.\n"
+ "[LINK: Informativa sulla privacy]")
+for _l in ("en", "fr", "de", "es"):
+    T[_l]["content_p"] = "[TESTO DA INSERIRE: promessa «I tuoi contenuti restano tuoi» con telemetria facoltativa, in arrivo da ChatGPT]"
