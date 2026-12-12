@@ -11,7 +11,7 @@ CSS = "/_next/static/chunks/1k6n_zkvp4ied.css"
 e = html.escape
 
 def prefix(l): return "" if l == "it" else "/" + l
-def url(l, page): return f"{prefix(l)}/{ {'ds':'software/donorscribe','dona':'dona','ver':'software/donorscribe/verifica'}[page] }/"
+def url(l, page): return f"{prefix(l)}/{ {'ds':'software/donorscribe','dona':'dona','ver':'software/donorscribe/verifica','mod':'software/donorscribe/richiedi'}[page] }/"
 
 def head(l, title, desc, page):
     alts = "".join(f'<link rel="alternate" hreflang="{x}" href="https://www.ilfuturoeditutti.it{url(x,page)}"/>' for x in LANGS)
@@ -94,7 +94,7 @@ def page_ds(l):
      f'<div><h3>{e(t["lic_how"])}</h3><p>{e(t["lic_how_p"])}</p>{send}'
      f'<p class="ds-terr-box">{e(t["terr_form"])}</p>'
      f'<p><label class="ds-decl"><input type="checkbox" disabled/> {e(t["terr_decl"])}</label></p>'
-     f'<p><span class="button button-secondary-dark is-disabled" role="link" aria-disabled="true">{e(t["lic_form"])}</span></p>'
+     f'<p><a class="button button-coral" href="{url(l,"mod")}">{e(t["cta_lic"])}</a></p>'
      f'<p><a class="text-link" href="{url(l,"ver")}">{e(VER[l]["link_label"])}</a></p>'
      f'<p><span class="button button-coral is-disabled" role="link" aria-disabled="true">{e(t["dl_btn"])}</span><br/><span class="todo">{e(t["dl_micro"])}</span></p>'
      f'<p>{e(t["lic_mail_note"])}<br/><a class="text-link" href="mailto:{MAIL}?subject={subj}">{MAIL}</a></p></div></div></section>'
@@ -140,11 +140,59 @@ def page_verifica(l):
      f'<div id="v-out" class="v-out" role="status" aria-live="polite" tabindex="-1" hidden></div></div>'
      f'<p class="external-note ds-left">{e(v["privacy"])}</p></div></section>' + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/verifica-config.js"></script><script src="/donorscribe-verifica.js"></script>'))
 
+MOD = json.load(open(os.path.join(ROOT, "tools", "testi_modulo.json"), encoding="utf-8"))
+OFF = {"it": "Il modulo non è ancora attivo: la richiesta non è stata inviata.", "en": "The form is not active yet: your request has not been sent.", "fr": "Le formulaire n’est pas encore actif : votre demande n’a pas été envoyée.", "de": "Das Formular ist noch nicht aktiv: Ihre Anfrage wurde nicht gesendet.", "es": "El formulario aún no está activo: tu solicitud no se ha enviado."}
+
+def page_modulo(l):
+    m = MOD[l]; t = T[l]
+    def row(id, label, inner, help_="", extra=""):
+        h = f'<small class="f-help">{e(help_)}</small>' if help_ else ""
+        return f'<div class="f-row" id="row-{id}"{extra}><label class="f-label" for="{id}">{e(label)}</label>{inner}{h}<p class="f-err" id="err-{id}" role="alert" hidden></p></div>'
+    def inp(id, typ="text", extra=""): return f'<input class="f-in" id="{id}" name="{id}" type="{typ}" {extra}/>'
+    def chk(name, text, extra=""): return f'<label class="f-chk"><input type="checkbox" name="{name}" {extra}/> <span>{e(text)}</span></label>'
+    ageopts = "".join(f'<option>{e(x.strip())}</option>' for x in m["age_options"].split(";"))
+    uses = "".join(chk("use", m[f"use{i}"], f'value="{i}"') for i in range(1, 10))
+    todo = lambda x: f'<span class="todo">{e(x)}</span>'
+    body = (
+     f'<p>{e(m["intro"])}</p><p class="external-note ds-left">{e(m["required"])}</p>'
+     f'<p class="ds-terr-box">{e(t["terr_form"])}</p>'
+     f'<form id="modulo" novalidate data-off="{e(OFF[l])}" data-testi="{e(json.dumps(m, ensure_ascii=False), quote=True)}">'
+     + row("first", m["first"], inp("first", extra='maxlength="80" autocomplete="given-name"'))
+     + row("last", m["last"], inp("last", extra='maxlength="80" autocomplete="family-name"'))
+     + row("country", m["country"], '<select class="f-in" id="country" name="country"><option value=""></option></select>', m["countryhelp"])
+     + f'<div id="terr-block" hidden><p class="f-err">{e(t["terr_notice"])}</p></div>'
+     + f'<fieldset class="f-row" id="row-channel"><legend class="f-label">{e(m["channel"])}</legend><label class="f-chk"><input type="radio" name="channel" value="email"/> <span>{e(m["emailoption"])}</span></label>'
+       f'<label class="f-chk"><input type="radio" name="channel" value="telegram"/> <span>{e(m["tgoption"])}</span></label><small class="f-help">{e(m["channelwhy"])}</small><p class="f-err" id="err-channel" role="alert" hidden></p></fieldset>'
+     + row("email", m["email"], inp("email", "email", 'autocomplete="email"'), m["emailhelp"], " hidden")
+     + f'<div class="f-row" id="row-tg" hidden><p>{e(m["tghelp"])}</p><span class="button button-secondary-dark is-disabled" role="link" aria-disabled="true">{e(m["tgbutton"])}</span></div>'
+     + f'<p class="external-note ds-left">{e(m["nochannel"])}</p>'
+     + f'<details class="f-opt"><summary><strong>{e(m["optional_title"])}</strong></summary><p>{e(m["optionalintro"])}</p>'
+     + row("age", m["age"], f'<select class="f-in" id="age" name="age"><option value=""></option>{ageopts}</select>', m.get("agehelp", ""))
+     + row("region", m["region"], inp("region"), m["regionhelp"], " hidden")
+     + row("profession", m["profession"], inp("profession", extra='maxlength="80"'), m["professionhelp"])
+     + f'<p>{todo(m["profession_options"])} {todo(m["interest_options"])}</p>'
+     + f'<fieldset class="f-row"><legend class="f-label">{e(m["use"])}</legend><small class="f-help">{e(m["usehelp"])} {e(m["multi"])}</small>{uses}</fieldset>'
+     + row("needs", m["needs"], '<textarea class="f-in" id="needs" name="needs" rows="4" maxlength="400"></textarea>', m["needsprompt"] + " " + m["needswarning"])
+     + row("phone", m["phone"], inp("phone", "tel", 'autocomplete="tel"'), m["phonehelp"])
+     + chk("collab", m["collab"]) + chk("beta", m["beta"]) + '</details>'
+     + f'<fieldset class="f-row" id="row-decl"><legend class="f-label">{e(m["termslabel"])}</legend>'
+       + chk("age_declaration", m["age_declaration"]) + f'<small class="f-help">{e(m["minor_help"])}</small>'
+       + chk("terms", m["terms"]) + chk("privacy_ack", m["privacy_ack"]) + chk("territory_ok", t["terr_decl"])
+       + f'<p>{todo("[LINK " + t["l_terms"] + "] [LINK " + t["l_priv"] + "]")}</p><p class="f-err" id="err-decl" role="alert" hidden></p></fieldset>'
+     + f'<fieldset class="f-row"><legend class="f-label">{e(m["choices"])}</legend>'
+       + chk("product", m["product"]) + chk("improve", m["improve"]) + chk("collabconsent", m["collabconsent"]) + chk("fundraising", m["fundraising"])
+       + f'<small class="f-help">{e(m["revoke"])} {e(m["nopenalty"])}</small></fieldset>'
+     + f'<button class="button button-coral" type="submit">{e(m["submit"])}</button></form><div id="modulo-out" class="v-out" role="status" aria-live="polite" hidden></div>')
+    return (head(l, m["title"], m["intro"], "mod") + header(l, "mod") +
+     f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">DonorScribe</p><h1>{e(m["title"])}</h1></div></div></section>'
+     f'<section class="volunteer-section"><div class="container f-wrap">{body}</div></section>'
+     + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe-modulo.js"></script>'))
+
 def write(path, content):
     full = os.path.join(ROOT, path.lstrip("/"), "index.html")
     os.makedirs(os.path.dirname(full), exist_ok=True)
     open(full, "w", encoding="utf-8").write(content)
 
 for l in LANGS:
-    write(url(l, "ds"), page_ds(l)); write(url(l, "dona"), page_dona(l)); write(url(l, "ver"), page_verifica(l))
-print("ok", len(LANGS) * 3, "pagine")
+    write(url(l, "ds"), page_ds(l)); write(url(l, "dona"), page_dona(l)); write(url(l, "ver"), page_verifica(l)); write(url(l, "mod"), page_modulo(l))
+print("ok", len(LANGS) * 4, "pagine")
