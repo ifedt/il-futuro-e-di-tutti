@@ -37,7 +37,7 @@ def footer(l):
     return (f'<footer class="site-footer"><div class="container footer-top"><div class="footer-brand"><a class="footer-home" href="/">Il Futuro è di Tutti APS-ETS</a></div>'
             f'<div><p>{e(t["f_assoc"])}<br/>{e(t["f_seat"])}<br/>{e(t["f_cf"])} {CF}</p></div>'
             f'<div><p><a href="mailto:{MAIL}">{MAIL}</a></p></div></div>'
-            f'<div class="container ds-legal"><span class="todo">{e(t["l_terms"])} [LINK — {e(t["todo"])}]</span> <span class="todo">{e(t["l_priv"])} [LINK — {e(t["todo"])}]</span> <span class="todo">{e(t["l_proj"])} [LINK — {e(t["todo"])}]</span></div>'
+            f'<div class="container ds-legal"><span class="todo">{e(t["l_terms"])} [LINK — {e(t["todo"])}]</span> <span class="todo">{e(t["l_priv"])} [LINK — {e(t["todo"])}]</span> <span class="todo">{e(t["l_proj"])} [LINK — {e(t["todo"])}]</span> <span class="ds-credit"><a href="https://db-ip.com" target="_blank" rel="noreferrer">IP geolocation by DB-IP</a></span></div>'
             '<div class="container footer-bottom"><p>© 2026 Il Futuro è di Tutti APS-ETS · {e(t["closing"])}</p></div></footer>'
             '</main><script src="/donorscribe.js" defer></script></body></html>')
 
