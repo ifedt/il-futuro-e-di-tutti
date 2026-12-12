@@ -164,17 +164,8 @@ def page_modulo(l):
      + f'<fieldset class="f-row" id="row-channel"><legend class="f-label">{e(m["channel"])}</legend><label class="f-chk"><input type="radio" name="channel" value="email"/> <span>{e(m["emailoption"])}</span></label>'
        f'<label class="f-chk"><input type="radio" name="channel" value="telegram"/> <span>{e(m["tgoption"])}</span></label><small class="f-help">{e(m["channelwhy"])}</small><p class="f-err" id="err-channel" role="alert" hidden></p></fieldset>'
      + row("email", m["email"], inp("email", "email", 'autocomplete="email"'), m["emailhelp"], " hidden")
-     + f'<div class="f-row" id="row-tg" hidden><p>{e(m["tghelp"])}</p><span class="button button-secondary-dark is-disabled" role="link" aria-disabled="true">{e(m["tgbutton"])}</span></div>'
+     + f'<div class="f-row" id="row-tg" hidden><p>{e(m["tghelp"])}</p></div>'
      + f'<p class="external-note ds-left">{e(m["nochannel"])}</p>'
-     + f'<details class="f-opt"><summary><strong>{e(m["optional_title"])}</strong></summary><p>{e(m["optionalintro"])}</p>'
-     + row("age", m["age"], f'<select class="f-in" id="age" name="age"><option value=""></option>{ageopts}</select>', m.get("agehelp", ""))
-     + row("region", m["region"], inp("region"), m["regionhelp"], " hidden")
-     + row("profession", m["profession"], inp("profession", extra='maxlength="80"'), m["professionhelp"])
-     + f'<p>{todo(m["profession_options"])} {todo(m["interest_options"])}</p>'
-     + f'<fieldset class="f-row"><legend class="f-label">{e(m["use"])}</legend><small class="f-help">{e(m["usehelp"])} {e(m["multi"])}</small>{uses}</fieldset>'
-     + row("needs", m["needs"], '<textarea class="f-in" id="needs" name="needs" rows="4" maxlength="400"></textarea>', m["needsprompt"] + " " + m["needswarning"])
-     + row("phone", m["phone"], inp("phone", "tel", 'autocomplete="tel"'), m["phonehelp"])
-     + chk("collab", m["collab"]) + chk("beta", m["beta"]) + '</details>'
      + f'<fieldset class="f-row" id="row-decl"><legend class="f-label">{e(m["termslabel"])}</legend>'
        + chk("age_declaration", m["age_declaration"]) + f'<small class="f-help">{e(m["minor_help"])}</small>'
        + chk("terms", m["terms"]) + chk("privacy_ack", m["privacy_ack"]) + chk("territory_ok", t["terr_decl"])
@@ -182,6 +173,7 @@ def page_modulo(l):
      + f'<fieldset class="f-row"><legend class="f-label">{e(m["choices"])}</legend>'
        + chk("product", m["product"]) + chk("improve", m["improve"]) + chk("collabconsent", m["collabconsent"]) + chk("fundraising", m["fundraising"])
        + f'<small class="f-help">{e(m["revoke"])} {e(m["nopenalty"])}</small></fieldset>'
+     + f'<div class="f-trap" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"/></div>'
      + f'<button class="button button-coral" type="submit">{e(m["submit"])}</button></form><div id="modulo-out" class="v-out" role="status" aria-live="polite" hidden></div>')
     return (head(l, m["title"], m["intro"], "mod") + header(l, "mod") +
      f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">DonorScribe</p><h1>{e(m["title"])}</h1></div></div></section>'
