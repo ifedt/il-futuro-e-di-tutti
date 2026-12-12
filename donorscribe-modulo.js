@@ -24,10 +24,11 @@
   function validate() {
     var f = form.elements, ok = true, first = null;
     function bad(id, msg) { ok = false; err(id, msg); if (!first) first = document.getElementById('row-' + id) || document.getElementById(id); }
-    ['first', 'last', 'country', 'channel', 'email', 'tg', 'decl', 'minor'].forEach(function (k) { err(k, ''); });
+    ['first', 'last', 'country', 'usage', 'channel', 'email', 'tg', 'decl', 'minor'].forEach(function (k) { err(k, ''); });
     if (!f.first.value.trim()) bad('first', T.firsthelp); else if (f.first.value.length > 80) bad('first', T.max80);
     if (!f.last.value.trim()) bad('last', T.lasthelp); else if (f.last.value.length > 80) bad('last', T.max80);
     if (!f.country.value) bad('country', T.countryerror);
+    if (!f.usage_type.value) bad('usage', T.usage_err);
     var ch = f.channel.value;
     if (!ch) bad('channel', T.channelerror);
     else if (ch === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email.value.trim())) bad('email', T.emailerror);
@@ -43,6 +44,8 @@
       adult: !!f.age_declaration.checked, accept_terms: !!f.terms.checked, accept_privacy: !!f.privacy_ack.checked,
       news: !!f.product.checked, fundraising: !!f.fundraising.checked, data_use: !!f.improve.checked, collab: !!f.collabconsent.checked,
       website: f.website.value };
+    var C = CFG.conditions || {}, h = (C.sha256 || {})[lang] || '';
+    body.usage_type = f.usage_type.value; body.conditions_version = C.version || ''; body.conditions_sha256 = h;   // impronta del testo delle condizioni mostrato nella lingua scelta
     if (ch === 'email') body.email = f.email.value.trim();   // con Telegram non si invia l'email
     return body;
   }
@@ -50,6 +53,7 @@
     e.preventDefault();
     if (!validate()) return;
     var out = document.getElementById('modulo-out'); out.hidden = false;
+    if (CFG.enabled && !/^[0-9a-f]{64}$/.test(payload().conditions_sha256)) { out.textContent = T.errsend; out.className = 'v-out v-bad'; return; }   // senza impronta delle condizioni il server rifiuterebbe
     if (!CFG.enabled) { out.textContent = form.getAttribute('data-off'); out.className = 'v-out v-warn'; return; }
     fetch(CFG.apiBase + '/api/v1/public/license-requests', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload()) })
       .then(function (r) { return r.json().then(function (j) { return { s: r.status, j: j }; }); })

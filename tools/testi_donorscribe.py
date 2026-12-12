@@ -503,3 +503,8 @@ for _l, _s in _IP.items():
 # giro 16 (ChatGPT, PAESI_TESTI_e_ESCLUSI_giro16): A=review_text, C=terr_form, D=terr_notice, dichiarazione e aiuto paese
 _g16 = _json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "testi_paesi_giro16.json"), encoding="utf-8"))
 for _l in LANGS: T[_l].update(_g16[_l])
+
+# condizioni v6 (art. 12): tipo di uso obbligatorio. Testi in arrivo da ChatGPT (thread Pubblicare): segnaposto gialli.
+for _l in LANGS:
+    for _k in ("label", "personale", "professionale", "promiscuo", "err"):
+        T[_l]["usage_" + _k] = "[TESTO DA INSERIRE: tipo di uso (%s), in arrivo da ChatGPT]" % _k

@@ -163,10 +163,13 @@ def page_modulo(l):
     body = (
      f'<p>{e(m["intro"])}</p><p class="external-note ds-left">{e(m["required"])}</p>'
      f'<div class="ds-terr-box">{ml(t["terr_notice"])}</div>'
-     f'<form id="modulo" novalidate data-off="{_esc(OFF[l])}" data-testi="{_esc(json.dumps(dict(m, review=T[l]["review_text"]), ensure_ascii=False), quote=True)}">'
+     f'<form id="modulo" novalidate data-off="{_esc(OFF[l])}" data-testi="{_esc(json.dumps(dict(m, review=T[l]["review_text"], usage_err=T[l]["usage_err"]), ensure_ascii=False), quote=True)}">'
      + row("first", m["first"], inp("first", extra='maxlength="80" autocomplete="given-name"'))
      + row("last", m["last"], inp("last", extra='maxlength="80" autocomplete="family-name"'))
      + row("country", m["country"], '<select class="f-in" id="country" name="country"><option value=""></option></select>', t["terr_help"])
+     + f'<fieldset class="f-row" id="row-usage"><legend class="f-label">{e(t["usage_label"])}</legend>'
+       + "".join(f'<label class="f-chk"><input type="radio" name="usage_type" value="{v}"/> <span>{e(t["usage_"+v])}</span></label>' for v in ("personale","professionale","promiscuo"))
+       + '<p class="f-err" id="err-usage" role="alert" hidden></p></fieldset>'
      + f'<div id="terr-block" hidden class="f-err">{ml(t["terr_form"])}</div>'
      + f'<fieldset class="f-row" id="row-channel"><legend class="f-label">{e(m["channel"])}</legend><label class="f-chk"><input type="radio" name="channel" value="email"/> <span>{e(m["emailoption"])}</span></label>'
        f'<label class="f-chk"><input type="radio" name="channel" value="telegram"/> <span>{e(m["tgoption"])}</span></label><small class="f-help">{e(m["channelwhy"])}</small><p class="f-err" id="err-channel" role="alert" hidden></p></fieldset>'
