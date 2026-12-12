@@ -1,0 +1,17 @@
+{
+ "it": {
+  "terr_decl": "Dichiaro che il paese indicato corrisponde alla mia residenza abituale o al paese in cui è stabilita l'organizzazione che rappresento e che ho preso visione delle condizioni di disponibilità territoriale."
+ },
+ "en": {
+  "terr_decl": "I declare that the country indicated is my country of habitual residence or the country where the organisation I represent is established, and that I have read the territorial availability conditions."
+ },
+ "fr": {
+  "terr_decl": "Je déclare que le pays indiqué correspond à mon pays de résidence habituelle ou au pays d'établissement de l'organisation que je représente, et que j'ai pris connaissance des conditions de disponibilité territoriale."
+ },
+ "de": {
+  "terr_decl": "Ich erkläre, dass das angegebene Land meinem gewöhnlichen Aufenthalt oder dem Sitz der von mir vertretenen Organisation entspricht und dass ich die Bedingungen zur geografischen Verfügbarkeit zur Kenntnis genommen habe."
+ },
+ "es": {
+  "terr_decl": "Declaro que el país indicado corresponde a mi residencia habitual o al país donde está establecida la organización que represento, y que he leído las condiciones de disponibilidad territorial."
+ }
+}

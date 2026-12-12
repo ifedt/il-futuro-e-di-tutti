@@ -1,0 +1,187 @@
+{
+ "it": {
+  "how_h": "Come ottenere DonorScribe",
+  "steps": [
+   "Compila il modulo di richiesta della licenza gratuita.",
+   "Conferma il tuo recapito via e-mail o, se non hai un indirizzo e-mail, tramite Telegram.",
+   "Ricevi la tua chiave di attivazione.",
+   "Scarica, installa e attiva DonorScribe."
+  ],
+  "send_p": [
+   "La chiave viene inviata automaticamente non appena la richiesta è completa e il recapito è verificato, tramite il canale che hai confermato.",
+   "La licenza è gratuita e identica per tutti. Le donazioni e le autorizzazioni facoltative non influiscono sui tempi di invio né sulle funzionalità del programma."
+  ],
+  "before_h": "Uno strumento gratuito, un futuro da costruire insieme.",
+  "before_p": [
+   "DonorScribe nasce da mesi di lavoro volontario, svolto senza compenso. Abbiamo scelto di offrirti uno strumento utile, gratuito, senza abbonamenti né pubblicità.",
+   "Con Il Futuro è di Tutti APS-ETS vogliamo sostenere le famiglie e le persone con disabilità, promuovere l'accompagnamento e il supporto psicologico, l'autonomia, l'inclusione e costruire nuove prospettive per il Dopo di Noi, quando i familiari non potranno più prestare assistenza.",
+   "DonorScribe è un risultato concreto del nostro impegno volontario. Il tuo sostegno può aiutarci a portare avanti i progetti associativi, mantenere e migliorare DonorScribe e sviluppare altri strumenti gratuiti."
+  ],
+  "pay_intro": "Se desideri sostenerci, scegli liberamente il tuo contributo.",
+  "card_txt": [
+   "aiutaci a dare continuità agli strumenti gratuiti e ai progetti dell'associazione.",
+   "contribuisci a sostenere le iniziative per le famiglie.",
+   "aiutaci a promuovere l'autonomia e l'inclusione.",
+   "contribuisci a costruire nuove prospettive, anche per il Dopo di Noi.",
+   "scegli liberamente quanto donare."
+  ],
+  "sup_note": "Gli importi sono indicativi, senza vincoli di destinazione a singole attività. La denominazione «Sostenitore» è simbolica e non attribuisce la qualità di socio o servizi aggiuntivi.",
+  "bank_p": "La donazione arriva direttamente sul conto dell'associazione, senza commissioni di elaborazione SumUp. La tua banca o eventuali intermediari potrebbero applicare costi propri, soprattutto per trasferimenti internazionali o conversioni di valuta.",
+  "bank_note": "Se non hai un riferimento, indica «Donazione liberale». Non inserire dati personali nella causale.",
+  "sumup_nota": "Nota: SumUp potrebbe mostrare il nome «Il Futuro è di Tutti» senza la sigla APS-ETS. Si tratta della stessa associazione: Il Futuro è di Tutti APS-ETS.",
+  "free": "La tua licenza è gratuita, indipendentemente dalla tua scelta. Non devi donare né attendere la conferma di un pagamento per riceverla.",
+  "dn_h": "Hai richiesto DonorScribe?",
+  "dn_p": [
+   "La tua licenza è gratuita e viene inviata automaticamente secondo i tempi indicati nella pagina DonorScribe, indipendentemente da eventuali donazioni. Non occorre attendere la conferma di un pagamento o di un bonifico.",
+   "Se desideri sostenere Il Futuro è di Tutti APS-ETS, puoi contribuire liberamente ai progetti associativi, al mantenimento di DonorScribe e allo sviluppo di altri strumenti gratuiti. Ogni contributo è apprezzato, qualunque sia l'importo."
+  ]
+ },
+ "en": {
+  "how_h": "How to get DonorScribe",
+  "steps": [
+   "Complete the free licence request form.",
+   "Verify your contact details by email or, if you do not have an email address, via Telegram.",
+   "Receive your activation key.",
+   "Download, install and activate DonorScribe."
+  ],
+  "send_p": [
+   "Your key is sent automatically as soon as your request is complete and your contact details have been verified, via your verified contact channel.",
+   "The licence is free and identical for everyone. Donations and optional permissions do not affect when your key is sent or which features are available."
+  ],
+  "before_h": "A free tool, a future we can build together.",
+  "before_p": [
+   "DonorScribe is the result of months of unpaid voluntary work. We have chosen to offer you a useful, free tool with no subscriptions or advertising.",
+   "Through Il Futuro è di Tutti APS-ETS, we aim to support families and people with disabilities, provide guidance and psychological support, promote independent living and inclusion, and create new opportunities for life when family members can no longer provide care (our Dopo di Noi initiative).",
+   "DonorScribe is a tangible result of our voluntary work. Your support can help us take our association's projects forward, maintain and improve DonorScribe, and develop other free tools."
+  ],
+  "pay_intro": "If you would like to support us, choose any amount you wish to give.",
+  "card_txt": [
+   "help us sustain our free tools and the association's projects.",
+   "help support initiatives for families.",
+   "help us promote independent living and inclusion.",
+   "help create new opportunities, including for life beyond family care.",
+   "choose how much you would like to give."
+  ],
+  "sup_note": "The amounts are suggestions and are not earmarked for individual activities. The supporter designation is symbolic and does not confer membership or additional services.",
+  "bank_p": "Your donation goes directly to the association's bank account without SumUp processing fees. Your bank or any intermediaries may charge their own fees, particularly for international transfers or currency conversion.",
+  "bank_note": "If you do not have a reference, enter “Donazione liberale”. Do not include personal details in the payment reference.",
+  "sumup_nota": "Note: SumUp may display the name “Il Futuro è di Tutti” without the APS-ETS suffix. This is the same association: Il Futuro è di Tutti APS-ETS.",
+  "free": "Your licence is free, whatever you decide. You do not need to donate or wait for a payment to be confirmed to receive it.",
+  "dn_h": "Have you requested DonorScribe?",
+  "dn_p": [
+   "Your licence is free and is sent automatically within the timeframe stated on the DonorScribe page, regardless of whether you donate. There is no need to wait for a card payment or bank transfer to be confirmed.",
+   "If you would like to support Il Futuro è di Tutti APS-ETS, you can make a voluntary contribution to our association's projects, the maintenance of DonorScribe and the development of other free tools. Every contribution is appreciated, whatever the amount."
+  ]
+ },
+ "fr": {
+  "how_h": "Comment obtenir DonorScribe",
+  "steps": [
+   "Remplissez le formulaire de demande de licence gratuite.",
+   "Confirmez vos coordonnées par e-mail ou, si vous n'avez pas d'adresse e-mail, via Telegram.",
+   "Recevez votre clé d'activation.",
+   "Téléchargez, installez et activez DonorScribe."
+  ],
+  "send_p": [
+   "Votre clé est envoyée automatiquement dès que votre demande est complète et vos coordonnées confirmées, par le moyen de contact que vous avez validé.",
+   "La licence est gratuite et identique pour tous. Les dons et les autorisations facultatives n'ont aucune incidence sur le délai d'envoi ni sur les fonctionnalités du logiciel."
+  ],
+  "before_h": "Un outil gratuit, un avenir à construire ensemble.",
+  "before_p": [
+   "DonorScribe est le fruit de plusieurs mois de travail bénévole, sans rémunération. Nous avons choisi de vous offrir un outil utile et gratuit, sans abonnement ni publicité.",
+   "Avec Il Futuro è di Tutti APS-ETS, nous souhaitons soutenir les familles et les personnes en situation de handicap, favoriser l'accompagnement et le soutien psychologique, promouvoir l'autonomie et l'inclusion, et ouvrir de nouvelles perspectives lorsque les proches ne pourront plus assurer l'accompagnement (notre projet Dopo di Noi).",
+   "DonorScribe est un résultat concret de notre engagement bénévole. Votre soutien peut nous aider à poursuivre les projets de notre association, à maintenir et à améliorer DonorScribe et à développer d'autres outils gratuits."
+  ],
+  "pay_intro": "Si vous souhaitez nous soutenir, choisissez librement le montant de votre don.",
+  "card_txt": [
+   "aidez-nous à pérenniser nos outils gratuits et les projets de l'association.",
+   "contribuez aux initiatives en faveur des familles.",
+   "aidez-nous à promouvoir l'autonomie et l'inclusion.",
+   "contribuez à ouvrir de nouvelles perspectives, notamment lorsque les proches ne pourront plus assurer l'accompagnement.",
+   "choisissez librement le montant de votre don."
+  ],
+  "sup_note": "Les montants sont indicatifs et ne sont pas affectés à des activités particulières. La désignation « Soutien » est symbolique et ne confère ni la qualité de membre ni des services supplémentaires.",
+  "bank_p": "Votre don est versé directement sur le compte de l'association, sans frais de traitement SumUp. Votre banque ou d'éventuels intermédiaires peuvent appliquer leurs propres frais, notamment pour les virements internationaux ou les conversions de devises.",
+  "bank_note": "Si vous n'avez pas de référence, indiquez « Donazione liberale ». N'inscrivez aucune donnée personnelle dans le motif du virement.",
+  "sumup_nota": "Remarque : SumUp peut afficher le nom « Il Futuro è di Tutti » sans la mention APS-ETS. Il s'agit bien de la même association : Il Futuro è di Tutti APS-ETS.",
+  "free": "Votre licence est gratuite, quel que soit votre choix. Vous n'avez pas besoin de faire un don ni d'attendre la confirmation d'un paiement pour la recevoir.",
+  "dn_h": "Vous avez demandé DonorScribe ?",
+  "dn_p": [
+   "Votre licence est gratuite et envoyée automatiquement dans le délai indiqué sur la page DonorScribe, que vous fassiez un don ou non. Il n'est pas nécessaire d'attendre la confirmation d'un paiement par carte ou d'un virement.",
+   "Si vous souhaitez soutenir Il Futuro è di Tutti APS-ETS, vous pouvez contribuer librement aux projets de l'association, à la maintenance de DonorScribe et au développement d'autres outils gratuits. Chaque contribution est appréciée, quel qu'en soit le montant."
+  ]
+ },
+ "de": {
+  "how_h": "So erhalten Sie DonorScribe",
+  "steps": [
+   "Füllen Sie das Formular für die kostenlose Lizenz aus.",
+   "Bestätigen Sie Ihre Kontaktdaten per E-Mail oder, wenn Sie keine E-Mail-Adresse haben, über Telegram.",
+   "Erhalten Sie Ihren Aktivierungsschlüssel.",
+   "Laden Sie DonorScribe herunter, installieren Sie es und aktivieren Sie es."
+  ],
+  "send_p": [
+   "Ihr Schlüssel wird automatisch versandt, sobald Ihre Anfrage vollständig ist und Ihre Kontaktdaten bestätigt sind. Der Versand erfolgt über den von Ihnen bestätigten Kontaktweg.",
+   "Die Lizenz ist für alle kostenlos und identisch. Spenden und freiwillige Einwilligungen haben keinen Einfluss auf den Versandzeitpunkt oder die Programmfunktionen."
+  ],
+  "before_h": "Ein kostenloses Werkzeug, eine Zukunft, die wir gemeinsam gestalten.",
+  "before_p": [
+   "DonorScribe ist aus monatelanger ehrenamtlicher, unentgeltlicher Arbeit entstanden. Wir möchten Ihnen ein nützliches, kostenloses Werkzeug ohne Abonnement und Werbung zur Verfügung stellen.",
+   "Mit Il Futuro è di Tutti APS-ETS möchten wir Familien und Menschen mit Behinderungen unterstützen, Begleitung und psychologische Unterstützung fördern, Selbstbestimmung und Inklusion stärken und neue Perspektiven für die Zeit schaffen, in der Angehörige keine Betreuung mehr leisten können (unser Projekt Dopo di Noi).",
+   "DonorScribe ist ein konkretes Ergebnis unseres ehrenamtlichen Engagements. Ihre Unterstützung kann uns helfen, unsere Vereinsprojekte voranzubringen, DonorScribe zu pflegen und zu verbessern und weitere kostenlose Werkzeuge zu entwickeln."
+  ],
+  "pay_intro": "Wenn Sie uns unterstützen möchten, wählen Sie Ihren Spendenbetrag frei.",
+  "card_txt": [
+   "helfen Sie uns, unsere kostenlosen Werkzeuge und Vereinsprojekte fortzuführen.",
+   "tragen Sie zur Förderung von Initiativen für Familien bei.",
+   "helfen Sie uns, Selbstbestimmung und Inklusion zu fördern.",
+   "tragen Sie dazu bei, neue Perspektiven zu schaffen, auch für die Zeit nach der Betreuung durch Angehörige.",
+   "wählen Sie Ihren Spendenbetrag frei."
+  ],
+  "sup_note": "Die Beträge dienen der Orientierung und sind nicht an einzelne Aktivitäten gebunden. Die Bezeichnung als Unterstützerin oder Unterstützer ist symbolisch und begründet weder eine Vereinsmitgliedschaft noch zusätzliche Leistungen.",
+  "bank_p": "Ihre Spende geht direkt auf das Vereinskonto, ohne Bearbeitungsgebühren von SumUp. Ihre Bank oder zwischengeschaltete Institute können eigene Gebühren erheben, insbesondere bei internationalen Überweisungen oder Währungsumrechnungen.",
+  "bank_note": "Wenn Sie keine Referenz haben, geben Sie „Donazione liberale“ an. Geben Sie im Verwendungszweck keine personenbezogenen Daten an.",
+  "sumup_nota": "Hinweis: SumUp zeigt möglicherweise den Namen „Il Futuro è di Tutti“ ohne den Zusatz APS-ETS an. Es handelt sich um denselben Verein: Il Futuro è di Tutti APS-ETS.",
+  "free": "Ihre Lizenz ist kostenlos, unabhängig von Ihrer Entscheidung. Sie müssen weder spenden noch auf die Bestätigung einer Zahlung warten, um Ihre Lizenz zu erhalten.",
+  "dn_h": "Haben Sie DonorScribe angefordert?",
+  "dn_p": [
+   "Ihre Lizenz ist kostenlos und wird automatisch innerhalb des auf der DonorScribe-Seite angegebenen Zeitraums versandt, unabhängig davon, ob Sie spenden. Sie müssen nicht auf die Bestätigung einer Kartenzahlung oder Überweisung warten.",
+   "Wenn Sie Il Futuro è di Tutti APS-ETS unterstützen möchten, können Sie freiwillig zu unseren Vereinsprojekten, zur Pflege von DonorScribe und zur Entwicklung weiterer kostenloser Werkzeuge beitragen. Jeder Beitrag ist willkommen, unabhängig von seiner Höhe."
+  ]
+ },
+ "es": {
+  "how_h": "Cómo obtener DonorScribe",
+  "steps": [
+   "Rellena el formulario de solicitud de la licencia gratuita.",
+   "Verifica tus datos de contacto por correo electrónico o, si no tienes correo electrónico, mediante Telegram.",
+   "Recibe tu clave de activación.",
+   "Descarga, instala y activa DonorScribe."
+  ],
+  "send_p": [
+   "Tu clave se envía automáticamente en cuanto hayas completado tu solicitud y verificado tus datos de contacto, a través del medio de contacto que hayas confirmado.",
+   "La licencia es gratuita e idéntica para todos. Las donaciones y las autorizaciones opcionales no influyen en el plazo de envío ni en las funciones del programa."
+  ],
+  "before_h": "Una herramienta gratuita, un futuro que podemos construir juntos.",
+  "before_p": [
+   "DonorScribe nace de meses de trabajo voluntario, realizado sin remuneración. Hemos decidido ofrecerte una herramienta útil y gratuita, sin suscripciones ni publicidad.",
+   "Con Il Futuro è di Tutti APS-ETS queremos apoyar a las familias y a las personas con discapacidad, promover el acompañamiento y el apoyo psicológico, la autonomía y la inclusión, y abrir nuevas perspectivas para cuando los familiares ya no puedan prestar cuidados (nuestro proyecto Dopo di Noi).",
+   "DonorScribe es un resultado concreto de nuestro compromiso voluntario. Tu apoyo puede ayudarnos a impulsar los proyectos de la asociación, mantener y mejorar DonorScribe y desarrollar otras herramientas gratuitas."
+  ],
+  "pay_intro": "Si deseas apoyarnos, elige libremente tu aportación.",
+  "card_txt": [
+   "ayúdanos a dar continuidad a nuestras herramientas gratuitas y a los proyectos de la asociación.",
+   "contribuye a apoyar las iniciativas para las familias.",
+   "ayúdanos a promover la autonomía y la inclusión.",
+   "contribuye a abrir nuevas perspectivas, también para cuando los familiares ya no puedan prestar cuidados.",
+   "elige libremente cuánto deseas donar."
+  ],
+  "sup_note": "Los importes son orientativos y no están destinados a actividades concretas. La denominación de colaborador es simbólica y no otorga la condición de socio ni servicios adicionales.",
+  "bank_p": "Tu donación llega directamente a la cuenta de la asociación, sin comisiones de procesamiento de SumUp. Tu banco o los posibles intermediarios pueden aplicar sus propias comisiones, especialmente en transferencias internacionales o conversiones de divisas.",
+  "bank_note": "Si no tienes una referencia, indica «Donazione liberale». No incluyas datos personales en el concepto de la transferencia.",
+  "sumup_nota": "Nota: SumUp puede mostrar el nombre «Il Futuro è di Tutti» sin las siglas APS-ETS. Se trata de la misma asociación: Il Futuro è di Tutti APS-ETS.",
+  "free": "Tu licencia es gratuita, decidas lo que decidas. No tienes que donar ni esperar la confirmación de un pago para recibirla.",
+  "dn_h": "¿Has solicitado DonorScribe?",
+  "dn_p": [
+   "Tu licencia es gratuita y se envía automáticamente en el plazo indicado en la página de DonorScribe, independientemente de si donas o no. No tienes que esperar la confirmación de un pago con tarjeta o de una transferencia bancaria.",
+   "Si deseas apoyar a Il Futuro è di Tutti APS-ETS, puedes contribuir libremente a los proyectos de la asociación, al mantenimiento de DonorScribe y al desarrollo de otras herramientas gratuitas. Agradecemos cada aportación, sea cual sea su importe."
+  ]
+ }
+}
