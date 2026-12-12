@@ -1,27 +1,17 @@
 {
  "it": {
-  "terr_form": "Non rilasciamo licenze a residenti o organizzazioni stabilite nei paesi esclusi (attualmente: Stati Uniti). Installazione e uso in tali paesi non sono consentiti, salvo soggiorni temporanei di utenti autorizzati residenti o stabiliti in paesi ammessi.",
-  "terr_notice": "DonorScribe non è attualmente destinato agli Stati Uniti: le nostre risorse limitate non consentono di gestire le esigenze legali, assicurative e di conformità di ogni mercato.",
   "terr_decl": "Dichiaro che il paese indicato corrisponde alla mia residenza abituale o al paese in cui è stabilita l'organizzazione che rappresento e che ho preso visione delle condizioni di disponibilità territoriale."
  },
  "en": {
-  "terr_form": "We do not issue licences to residents or organisations established in excluded countries (currently the United States). Installation and use there are prohibited, except during temporary stays by authorised users resident or established in eligible countries.",
-  "terr_notice": "DonorScribe is not currently intended for the United States: our limited resources prevent us from meeting the legal, insurance and compliance requirements of every market.",
   "terr_decl": "I declare that the country indicated is my country of habitual residence or the country where the organisation I represent is established, and that I have read the territorial availability conditions."
  },
  "fr": {
-  "terr_form": "Aucune licence n'est délivrée aux résidents ou organisations établies dans les pays exclus (actuellement les États-Unis). L'installation et l'utilisation y sont interdites, sauf lors de séjours temporaires d'utilisateurs autorisés résidant ou établis dans des pays admissibles.",
-  "terr_notice": "DonorScribe n'est actuellement pas destiné aux États-Unis : nos ressources limitées ne permettent pas de répondre aux exigences juridiques, assurantielles et de conformité de chaque marché.",
   "terr_decl": "Je déclare que le pays indiqué correspond à mon pays de résidence habituelle ou au pays d'établissement de l'organisation que je représente, et que j'ai pris connaissance des conditions de disponibilité territoriale."
  },
  "de": {
-  "terr_form": "Wir erteilen keine Lizenzen an Personen oder Organisationen mit gewöhnlichem Aufenthalt beziehungsweise Sitz in ausgeschlossenen Ländern (derzeit die USA). Installation und Nutzung sind dort untersagt, außer bei vorübergehenden Aufenthalten berechtigter Nutzer aus zugelassenen Ländern.",
-  "terr_notice": "DonorScribe ist derzeit nicht für die USA bestimmt: Unsere begrenzten Ressourcen erlauben es uns nicht, die rechtlichen, versicherungsbezogenen und regulatorischen Anforderungen jedes Marktes zu erfüllen.",
   "terr_decl": "Ich erkläre, dass das angegebene Land meinem gewöhnlichen Aufenthalt oder dem Sitz der von mir vertretenen Organisation entspricht und dass ich die Bedingungen zur geografischen Verfügbarkeit zur Kenntnis genommen habe."
  },
  "es": {
-  "terr_form": "No concedemos licencias a residentes u organizaciones establecidas en países excluidos (actualmente Estados Unidos). La instalación y el uso allí están prohibidos, salvo durante estancias temporales de usuarios autorizados residentes o establecidos en países admitidos.",
-  "terr_notice": "DonorScribe no está destinado actualmente a Estados Unidos: nuestros recursos limitados no permiten atender los requisitos legales, de seguros y de cumplimiento normativo de cada mercado.",
   "terr_decl": "Declaro que el país indicado corresponde a mi residencia habitual o al país donde está establecida la organización que represento, y que he leído las condiciones de disponibilidad territorial."
  }
 }
