@@ -472,3 +472,9 @@ T["de"]["content_h"] = 'Ihre Inhalte bleiben bei Ihnen'
 T["de"]["content_p"] = 'DonorScribe verarbeitet Ihre Dateien direkt auf Ihrem Computer, ohne sie an unseren Verein zu übermitteln. Neben den Informationen, die zur Verwaltung Ihrer Lizenz erforderlich sind, erhalten wir Fehlerberichte und technische Statistiken nur, wenn Sie dem ausdrücklich zustimmen. Sie können Ihre Entscheidung jederzeit ändern, ohne auf Funktionen verzichten zu müssen.' + "\n[LINK: Hinweise zum Datenschutz]"
 T["es"]["content_h"] = 'Tus contenidos siguen siendo tuyos'
 T["es"]["content_p"] = 'DonorScribe procesa tus archivos directamente en tu ordenador, sin enviarlos a nuestra asociación. Aparte de la información necesaria para gestionar tu licencia, solo recibimos informes de errores y estadísticas técnicas si decides autorizar su envío. Puedes cambiar de opinión en cualquier momento sin renunciar a ninguna función.' + "\n[LINK: Política de privacidad]"
+
+# ---- Disponibilità territoriale (ChatGPT giro 12, TERRITORIALITA_5lingue_giro12_ChatGPT.md): USA esclusi (decisione Rosa 12/12).
+# Qui: avviso (punto 3), testo per modulo/schermata (punto 2), dichiarazione di paese (punto 4). Il testo integrale (punto 1) va nelle condizioni d'uso.
+import json as _json2
+_terr = _json2.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "testi_territorialita.json"), encoding="utf-8"))
+for _l in LANGS: T[_l].update(_terr[_l])
