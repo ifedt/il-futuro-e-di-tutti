@@ -6,7 +6,7 @@
   var CFG = window.DS_MODULO || {}, form = document.getElementById('modulo'); if (!form) return;
   var T = JSON.parse(form.getAttribute('data-testi')), lang = document.documentElement.lang || 'it';
   var CODES = 'AD AE AF AG AI AL AM AO AQ AR AS AT AU AW AX AZ BA BB BD BE BF BG BH BI BJ BL BM BN BO BQ BR BS BT BV BW BY BZ CA CC CD CF CG CH CI CK CL CM CN CO CR CU CV CW CX CY CZ DE DJ DK DM DO DZ EC EE EG EH ER ES ET FI FJ FK FM FO FR GA GB GD GE GF GG GH GI GL GM GN GP GQ GR GS GT GU GW GY HK HM HN HR HT HU ID IE IL IM IN IO IQ IR IS IT JE JM JO JP KE KG KH KI KM KN KP KR KW KY KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MF MG MH MK ML MM MN MO MP MQ MR MS MT MU MV MW MX MY MZ NA NC NE NF NG NI NL NO NP NR NU NZ OM PA PE PF PG PH PK PL PM PN PR PS PT PW PY QA RE RO RS RU RW SA SB SC SD SE SG SH SI SJ SK SL SM SN SO SR SS ST SV SX SY SZ TC TD TF TG TH TJ TK TL TM TN TO TR TT TV TW TZ UA UG UM US UY UZ VA VC VE VG VI VN VU WF WS YE YT ZA ZM ZW'.split(' ');
-  var excluded = (CFG.excluded || ['US']).slice();
+  var excluded = (CFG.excluded || ['US', 'CN']).slice();
   var sel = form.elements.country, names;
   try { names = new Intl.DisplayNames([lang], { type: 'region' }); } catch (e) { names = { of: function (c) { return c; } }; }
   var opts = CODES.map(function (c) { return [c, names.of(c) || c]; }).sort(function (a, b) { return a[1].localeCompare(b[1], lang); });
@@ -55,7 +55,9 @@
       .then(function (r) { return r.json().then(function (j) { return { s: r.status, j: j }; }); })
       .then(function (r) {
         out.innerHTML = '';
-        if (r.s >= 200 && r.s < 300 && r.j) {
+        if (r.s >= 200 && r.s < 300 && r.j && /review|valutaz/i.test(String(r.j.status))) {   // paese non in lista bianca: richiesta valutata a mano (nome esatto dello stato da confermare nell'API)
+          out.className = 'v-out v-ok'; out.textContent = T.review; form.hidden = true; form.parentNode.appendChild(out);
+        } else if (r.s >= 200 && r.s < 300 && r.j) {
           out.className = 'v-out v-ok';
           var p = document.createElement('p'); p.textContent = T.almost + ' ' + T.sent + ' ' + (r.j.status === 'telegram_link' ? T.senttg : T.sentemail); out.appendChild(p);
           if (r.j.status === 'telegram_link' && /^https:\/\/t\.me\//.test(r.j.telegram_link || '')) {

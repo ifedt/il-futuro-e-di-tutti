@@ -478,3 +478,11 @@ T["es"]["content_p"] = 'DonorScribe procesa tus archivos directamente en tu orde
 import json as _json2
 _terr = _json2.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "testi_territorialita.json"), encoding="utf-8"))
 for _l in LANGS: T[_l].update(_terr[_l])
+
+# ---- 12/12 decisione Rosa: lista bianca di 32 paesi (UE27 + NO, CH, UK, IS, LI); altri paesi su richiesta con valutazione manuale; USA, Cina e paesi sanzionati esclusi.
+# Testo breve IT da LISTA_BIANCA_PAESI_e_IP_giro15_ChatGPT.md §6 (sostituisce l'avviso «non destinato agli Stati Uniti»). Altre lingue: segnaposto finché ChatGPT non le fornisce.
+_ph = "[TESTO DA INSERIRE: avviso paesi (lista bianca), in arrivo da ChatGPT]"
+_terr_it = "DonorScribe è gratuito e attualmente disponibile in alcuni paesi. Come piccola associazione di volontariato, estendiamo gradualmente la distribuzione nel rispetto delle nostre risorse e degli obblighi locali. Se il tuo paese non è incluso, puoi contattarci."
+for _l in LANGS:
+    T[_l]["terr_notice"] = T[_l]["terr_form"] = (_terr_it if _l == "it" else _ph)
+    T[_l]["review_text"] = "[TESTO DA INSERIRE: richiesta in valutazione, in arrivo da ChatGPT]"

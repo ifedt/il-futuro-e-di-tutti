@@ -8,7 +8,10 @@ from testi_donorscribe import *
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CSS = "/_next/static/chunks/1k6n_zkvp4ied.css"
-e = html.escape
+_esc = html.escape
+def e(x, quote=True):
+    x = _esc(x, quote)
+    return f'<span class="todo">{x}</span>' if x.startswith('[TESTO DA INSERIRE') else x
 
 def prefix(l): return "" if l == "it" else "/" + l
 def url(l, page): return f"{prefix(l)}/{ {'ds':'software/donorscribe','dona':'dona','ver':'software/donorscribe/verifica','mod':'software/donorscribe/richiedi'}[page] }/"
@@ -134,7 +137,7 @@ def page_verifica(l):
      f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">DonorScribe</p><h1>{e(v["title"])}</h1><p class="page-lead">{e(v["lead"])}</p></div></div></section>'
      f'<section class="volunteer-section"><div class="container"><ol class="v-steps">{steps}</ol>'
      f'<p><a class="button button-coral" href="{url(l,"ds")}#licenza">{e(v["step1"])}</a></p>'
-     f'<div id="verifica" data-testi="{e(json.dumps(v, ensure_ascii=False), quote=True)}">'
+     f'<div id="verifica" data-testi="{_esc(json.dumps(v, ensure_ascii=False), quote=True)}">'
      f'<label id="v-drop" class="v-drop" for="v-file"><span class="v-big">{e(v["drop_text"])}</span><span class="button button-secondary-dark">{e(v["drop_btn"])}</span>'
      f'<input id="v-file" type="file" class="v-input"/></label>'
      f'<div id="v-out" class="v-out" role="status" aria-live="polite" tabindex="-1" hidden></div></div>'
@@ -156,7 +159,7 @@ def page_modulo(l):
     body = (
      f'<p>{e(m["intro"])}</p><p class="external-note ds-left">{e(m["required"])}</p>'
      f'<p class="ds-terr-box">{e(t["terr_form"])}</p>'
-     f'<form id="modulo" novalidate data-off="{e(OFF[l])}" data-testi="{e(json.dumps(m, ensure_ascii=False), quote=True)}">'
+     f'<form id="modulo" novalidate data-off="{_esc(OFF[l])}" data-testi="{_esc(json.dumps(dict(m, review=T[l]["review_text"]), ensure_ascii=False), quote=True)}">'
      + row("first", m["first"], inp("first", extra='maxlength="80" autocomplete="given-name"'))
      + row("last", m["last"], inp("last", extra='maxlength="80" autocomplete="family-name"'))
      + row("country", m["country"], '<select class="f-in" id="country" name="country"><option value=""></option></select>', m["countryhelp"])
