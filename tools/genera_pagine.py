@@ -172,7 +172,7 @@ def page_modulo(l):
      + f'<fieldset class="f-row" id="row-decl"><legend class="f-label">{e(m["termslabel"])}</legend>'
        + chk("age_declaration", m["age_declaration"]) + f'<small class="f-help">{e(m["minor_help"])}</small>'
        + chk("terms", m["terms"]) + chk("privacy_ack", m["privacy_ack"]) + chk("territory_ok", t["terr_decl"])
-       + f'<p>{todo("[LINK " + t["l_terms"] + "] [LINK " + t["l_priv"] + "]")}</p><p class="f-err" id="err-decl" role="alert" hidden></p></fieldset>'
+       + f'<p class="ds-terr-box">{e(t["ip_note"])}</p><p>{todo("[LINK " + t["l_terms"] + "] [LINK " + t["l_priv"] + "]")}</p><p class="f-err" id="err-decl" role="alert" hidden></p></fieldset>'
      + f'<fieldset class="f-row"><legend class="f-label">{e(m["choices"])}</legend>'
        + chk("product", m["product"]) + chk("improve", m["improve"]) + chk("collabconsent", m["collabconsent"]) + chk("fundraising", m["fundraising"])
        + f'<small class="f-help">{e(m["revoke"])} {e(m["nopenalty"])}</small></fieldset>'

@@ -486,3 +486,16 @@ _terr_it = "DonorScribe è gratuito e attualmente disponibile in alcuni paesi. C
 for _l in LANGS:
     T[_l]["terr_notice"] = T[_l]["terr_form"] = (_terr_it if _l == "it" else _ph)
     T[_l]["review_text"] = "[TESTO DA INSERIRE: richiesta in valutazione, in arrivo da ChatGPT]"
+
+# giro 15 §1 (approvato da Rosa): frase sull'IP, 5 lingue
+_IP = {
+ "it": "Non conserviamo l’indirizzo IP nei nostri registri applicativi né nel database. Railway, il nostro fornitore di hosting, lo registra nei propri log tecnici. Per i dettagli, consulta l’informativa sulla privacy.",
+ "en": "We do not retain your IP address in our application logs or database. Railway, our hosting provider, records it in its technical logs. See our privacy notice for details.",
+ "fr": "Nous ne conservons pas votre adresse IP dans nos journaux applicatifs ni dans notre base de données. Railway, notre hébergeur, l’enregistre dans ses journaux techniques. Consultez notre politique de confidentialité pour en savoir plus.",
+ "de": "Wir speichern Ihre IP-Adresse weder in unseren Anwendungsprotokollen noch in unserer Datenbank. Railway, unser Hosting-Anbieter, erfasst sie in seinen technischen Protokollen. Weitere Informationen finden Sie in unserer Datenschutzerklärung.",
+ "es": "No conservamos tu dirección IP en nuestros registros de aplicación ni en nuestra base de datos. Railway, nuestro proveedor de alojamiento, la registra en sus registros técnicos. Consulta nuestra política de privacidad para más información.",
+}
+for _l, _s in _IP.items():
+    T[_l]["ip_note"] = _s
+    _p = T[_l]["content_p"].split("\n")
+    T[_l]["content_p"] = "\n".join(_p[:-1] + [_s] + _p[-1:])
