@@ -38,11 +38,13 @@
   // Corpo della richiesta come da API pubblica del server licenze (SERVER_LICENZE_API_PUBBLICA.md).
   function payload() {
     var f = form.elements, ch = f.channel.value;
-    return { contact_type: ch, contact: ch === 'email' ? f.email.value.trim() : '', name: (f.first.value.trim() + ' ' + f.last.value.trim()).trim(), lang: lang,
+    var body = { first_name: f.first.value.trim(), last_name: f.last.value.trim(), country: f.country.value, channel: ch,
+      territory_ok: !!f.territory_ok.checked, lang: lang,
       adult: !!f.age_declaration.checked, accept_terms: !!f.terms.checked, accept_privacy: !!f.privacy_ack.checked,
-      country: f.country.value, territory_ok: !!f.territory_ok.checked,
       news: !!f.product.checked, fundraising: !!f.fundraising.checked, data_use: !!f.improve.checked, collab: !!f.collabconsent.checked,
       website: f.website.value };
+    if (ch === 'email') body.email = f.email.value.trim();   // con Telegram non si invia l'email
+    return body;
   }
   form.addEventListener('submit', function (e) {
     e.preventDefault();
