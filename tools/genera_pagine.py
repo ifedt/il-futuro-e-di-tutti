@@ -7,7 +7,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from testi_donorscribe import *
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CSS = "/_next/static/chunks/1k6n_zkvp4ied.css"
+CSS = "/donorscribe-base.css"  # copia del foglio di stile del sito, indipendente dal nome (con hash) che cambia a ogni esportazione di ChatGPT Sites
 _esc = html.escape
 def e(x, quote=True):
     x = _esc(x, quote)
