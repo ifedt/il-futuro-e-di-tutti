@@ -1,10 +1,10 @@
 # -*- coding: utf-8 -*-
-"""Genera le pagine statiche /software/donorscribe e /dona in 5 lingue.
-Uso: python3 tools/genera_pagine.py   (dalla radice del repository)
-Non tocca CNAME, .nojekyll, _next/ né le pagine esistenti."""
+"""Genera le pagine statiche del sito in cinque lingue."""
 import os, sys, html, json, re
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from testi_donorscribe import *
+from testi_sito import SITE
+from testi_revisione_donorscribe import REV
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CSS = "/donorscribe-base.css"  # copia del foglio di stile del sito, indipendente dal nome (con hash) che cambia a ogni esportazione di ChatGPT Sites
@@ -13,8 +13,25 @@ def e(x, quote=True):
     x = _esc(x, quote)
     return f'<span class="todo">{x}</span>' if x.startswith('[TESTO DA INSERIRE') else x
 
-def prefix(l): return "" if l == "it" else "/" + l
-def url(l, page): return f"{prefix(l)}/{ {'ds':'software/donorscribe','dona':'dona','ver':'software/donorscribe/verifica','mod':'software/donorscribe/richiedi','cond':'legale/condizioni','dl':'software/donorscribe/scarica','sw':'software','priv':'legale/privacy','aup':'legale/aup','don':'legale/donatori'}[page] }/"
+ROUTES = {
+    "home": "", "work": "cosa-facciamo", "accanto": "accanto", "about": "chi-siamo",
+    "support": "sostienici", "tax": "sostienici/benefici-fiscali",
+    "ds": "software/donorscribe", "dona": "dona", "ver": "software/donorscribe/verifica",
+    "mod": "software/donorscribe/richiedi", "cond": "legale/condizioni",
+    "dl": "software/donorscribe/scarica", "sw": "software", "priv": "legale/privacy",
+    "aup": "legale/aup", "don": "legale/donatori", "missing": "404",
+}
+ORIGIN = "https://ilfuturoeditutti.it"
+
+
+def prefix(l):
+    return "" if l == "it" else "/" + l
+
+
+def url(l, page):
+    path = ROUTES[page]
+    return prefix(l) + "/" + (path + "/" if path else "")
+
 
 def ml(x):
     return ''.join(f'<p>{e(r)}</p>' for r in x.split('\n'))
@@ -32,35 +49,60 @@ def doc_label(key, l):
     return doc_title(key, l).split(" — ")[1].strip()
 
 def head(l, title, desc, page):
-    alts = "".join(f'<link rel="alternate" hreflang="{x}" href="https://www.ilfuturoeditutti.it{url(x,page)}"/>' for x in LANGS)
-    return (f'<!DOCTYPE html><html lang="{l}"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>'
-            f'<title>{e(title)}</title><meta name="description" content="{e(desc)}"/><link rel="stylesheet" href="{CSS}"/><link rel="stylesheet" href="/donorscribe.css"/>{alts}'
+    alts = "".join(f'<link rel="alternate" hreflang="{x}" href="{ORIGIN}{url(x,page)}"/>' for x in LANGS)
+    alts += f'<link rel="alternate" hreflang="x-default" href="{ORIGIN}{url("it",page)}"/>'
+    robots = '<meta name="robots" content="noindex"/>' if page == "missing" else ""
+    return (f'<!DOCTYPE html>\n<html lang="{l}"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>'
+            f'<title>{e(title)}</title><meta name="description" content="{e(desc)}"/><link rel="stylesheet" href="{CSS}"/><link rel="stylesheet" href="/donorscribe.css"/>'
+            f'<link rel="stylesheet" href="/sito.css"/><link rel="canonical" href="{ORIGIN}{url(l,page)}"/>{alts}{robots}'
             f'<meta property="og:title" content="{e(title)}"/><meta property="og:description" content="{e(desc)}"/><meta property="og:locale" content="{LOCALE[l]}"/>'
-            f'<meta property="og:image" content="https://www.ilfuturoeditutti.it/hero-community.jpg"/><meta property="og:type" content="website"/>'
-            '</head><body>')
+            f'<meta property="og:image" content="{ORIGIN}/hero-community.jpg"/><meta property="og:type" content="website"/>'
+            '</head><body>\n')
 
-SWT = json.load(open(os.path.join(ROOT, 'tools', 'testi_software_sites.json'), encoding='utf-8'))
 
-def header(l, page):
+def header(l, page, home=False):
     t = T[l]
-    swn = e(SWT[l]['nav'])
+    n = SITE[l]["nav"]
+    label, menu, *_ = SITE[l]["ui"]
     sw = "".join(f'<a href="{url(x,page)}" hreflang="{x}" lang="{x}"' + (' aria-current="true" class="on"' if x == l else '') + f'>{NAMES[x]}</a>' for x in LANGS)
-    return (f'<main class="inner-page support-page"><a class="skip-link" href="#contenuto">{e(t["skip"])}</a>'
-            f'<div class="lang-bar"><div class="container"><nav aria-label="{e(t["lang_label"])}">{sw}</nav></div></div>'
-            '<header class="site-header inner-header"><div class="container header-inner">'
-            '<a class="brand" href="/" aria-label="Il Futuro è di Tutti APS-ETS, home"><img class="brand-logo" src="/logo-il-futuro.jpg" alt="" aria-hidden="true"/><span class="brand-name">Il Futuro è di Tutti APS-ETS</span></a>'
-            f'<nav class="desktop-nav ds-nav"><a href="{url(l,"sw")}">{swn}</a><a href="{url(l,"ds")}">{e(t["nav_ds"])}</a><a class="button button-small" href="{url(l,"dona")}">{e(t["nav_donate"])}</a></nav>'
-            f'<details class="mobile-menu"><summary>Menu</summary><nav><a href="{url(l,"sw")}">{swn}</a><a href="{url(l,"ds")}">{e(t["nav_ds"])}</a><a href="{url(l,"dona")}">{e(t["nav_donate"])}</a><a href="/sostienici/">{e(t["nav_support"])}</a></nav></details>'
-            '</div></header>')
+    links = (
+        ("work", n[1]), ("accanto", n[2]), ("about", n[3]),
+        ("support", n[4]), ("sw", n[6]), ("dona", n[5]),
+    )
+    def item(target, text, desktop=False):
+        current = ' aria-current="page"' if page == target else ""
+        classes = ' class="button button-small button-coral"' if target == "dona" and desktop else ""
+        return f'<a href="{url(l,target)}"{classes}{current}>{e(text)}</a>'
 
-def footer(l):
+    desktop_links = "".join(item(*link, desktop=True) for link in links)
+    mobile_links = item("home", n[0]) + "".join(item(*link) for link in links)
+    return (f'<main class="site-page{" home-page" if home else " inner-page support-page"}"><a class="skip-link" href="#contenuto">{e(t["skip"])}</a>'
+            f'<div class="lang-bar"><div class="container"><nav aria-label="{e(t["lang_label"])}">{sw}</nav></div></div>\n'
+            '<header class="site-header inner-header"><div class="container header-inner">'
+            f'<a class="brand" href="{url(l,"home")}"><img class="brand-logo" src="/logo-il-futuro.jpg" alt="" width="58" height="58"/><span class="brand-name">{HOLDER}</span></a>'
+            f'<nav class="desktop-nav ds-nav" aria-label="{e(label)}">{desktop_links}</nav>'
+            f'<details class="mobile-menu"><summary>{e(menu)}</summary><nav aria-label="{e(label)}">{mobile_links}</nav></details>'
+            '</div></header>\n')
+
+
+def footer(l, software=True):
     t = T[l]
-    return (f'<footer class="site-footer"><div class="container footer-top"><div class="footer-brand"><a class="footer-home" href="/">Il Futuro è di Tutti APS-ETS</a></div>'
-            f'<div><p>{e(t["f_assoc"])}<br/>{e(t["f_seat"])}<br/>{e(t["f_cf"])} {CF}</p></div>'
-            f'<div><p><a href="mailto:{MAIL}">{MAIL}</a></p></div></div>'
-            f'<div class="container ds-legal"><a href="{url(l,"cond")}">{e(t["l_terms"])}</a> <a href="{url(l,"priv")}">{e(t["l_priv"])}</a> <a href="{url(l,"aup")}">{e(doc_label("aup", l))}</a> <a href="{url(l,"don")}">{e(doc_label("don", l))}</a> <a href="/cosa-facciamo/">{e(t["l_proj"])}</a> <span class="ds-credit"><a href="https://db-ip.com" target="_blank" rel="noreferrer">IP Geolocation by DB-IP</a></span></div>'
-            f'<div class="container footer-bottom"><p>© 2026 Il Futuro è di Tutti APS-ETS · {e(t["closing"])}</p></div></footer>'
-            '</main><script src="/donorscribe.js" defer></script></body></html>')
+    sub, seat, cf, contact = SITE[l]["footer"]
+    legal = (f'<a href="{url(l,"cond")}">{e(t["l_terms"])}</a> <a href="{url(l,"priv")}">{e(t["l_priv"])}</a>'
+             f' <a href="{url(l,"aup")}">{e(doc_label("aup", l))}</a>'
+             f' <a href="{url(l,"don")}">{e(doc_label("don", l))}</a>'
+             f' <a href="{url(l,"work")}">{e(t["l_proj"])}</a>'
+             ' <span class="ds-credit"><a href="https://db-ip.com" target="_blank" rel="noreferrer">IP Geolocation by DB-IP</a></span>') if software else (
+             f'<a href="{url(l,"don")}">{e(doc_label("don", l))}</a> <a href="{url(l,"work")}">{e(t["l_proj"])}</a>'
+             ' <a href="https://www.facebook.com/1216656081533587" target="_blank" rel="noreferrer">Facebook</a>')
+    mail = MAIL if software else "info@ilfuturoeditutti.it"
+    return (f'<footer class="site-footer"><div class="container footer-top"><div class="footer-brand"><a class="footer-home" href="{url(l,"home")}">{HOLDER}</a><p>{e(sub)}</p></div>'
+            f'<div><p>{e(t["f_assoc"])}<br/>{e(seat)} · Pinarolo Po (PV)<br/>{e(cf)} {CF}</p></div>'
+            f'<div><p><a href="mailto:{mail}">{mail}</a></p></div></div>'
+            f'<div class="container ds-legal">{legal}</div>'
+            f'<div class="container footer-bottom"><p>© 2026 {HOLDER}</p><p>{e(contact)}</p></div></footer>'
+            '</main><script src="/donorscribe.js" defer></script></body></html>\n')
+
 
 def payments(l, tax=False):
     # Il collegamento SumUp (checkout dal server licenze) è ancora da attivare: pulsanti disabilitati.
@@ -97,12 +139,16 @@ def impact(l):
 
 AVV = json.load(open(os.path.join(ROOT, "tools", "testi_download_avviso.json"), encoding="utf-8"))
 
+
 def avviso(l):
     a = AVV[l]; m = AVV["_meta"]
     return (f'<div class="ds-warn"><h3>{e(a["h"])}</h3><p>{e(a["p1"])}</p><p>{e(a["p2"])}</p>'
             f'<p><a class="text-link" href="{m["vt"]}" target="_blank" rel="noreferrer">{e(a["vt"])}</a></p>'
             f'<details class="ds-sha"><summary>{e(a["sha"])}</summary><code>{m["sha256"]}</code></details>'
             f'<p>{e(a["steps"])}</p></div>')
+
+PAY_SCRIPTS = '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script>'
+
 
 def page_ds(l):
     t = T[l]
@@ -149,6 +195,8 @@ def requested(l):
     ps = "".join(f"<p>{e(x)}</p>" for x in t["dn_p"][:2])
     return (f'<section class="bank-section" id="hai-richiesto"><div class="container volunteer-grid"><div><h2>{e(t["dn_h"])}</h2></div><div>{ps}</div></div></section>')
 
+def vurl(l): return f"{prefix(l)}/software/donorscribe/verifica/"
+
 def page_dona(l):
     t = T[l]
     return (head(l, t["do_title"], t["do_desc"], "dona") + header(l, "dona") +
@@ -156,9 +204,11 @@ def page_dona(l):
      + requested(l) + before(l) + payments(l, tax=True) + impact(l) + first(l) +
      f'<section class="volunteer-section"><div class="container"><p><a class="text-link" href="{url(l,"ds")}">{e(t["more"])}</a></p><p class="external-note ds-left">{e(t["member_note"])}</p></div></section>' + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script>'))
 
-import json
 VER = json.load(open(os.path.join(ROOT, "tools", "testi_verifica.json"), encoding="utf-8"))
-def vurl(l): return f"{prefix(l)}/software/donorscribe/verifica/"
+
+
+VERIFY_SCRIPTS = '<script src="/verifica-config.js"></script><script src="/donorscribe-verifica.js" defer></script>'
+
 
 def page_verifica(l):
     t = T[l]; v = VER[l]
@@ -217,49 +267,6 @@ def page_modulo(l):
      + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe-modulo.js"></script>'))
 
 
-def _inl(x):
-    parts = re.split(r"(\*\*[^*]+\*\*)", x)
-    return "".join(f"<strong>{e(q[2:-2])}</strong>" if q.startswith("**") and q.endswith("**") and len(q) > 4 else e(q) for q in parts if q)
-
-def md_html(src):
-    """Markdown semplice (titoli, elenchi, tabelle, grassetto, righe) -> HTML già pronto nella pagina: non serve JavaScript."""
-    L = src.replace("\r", "").split("\n"); i = 0; out = []; first = True
-    while i < len(L):
-        ln = L[i]
-        if not ln.strip(): i += 1; continue
-        m = re.match(r"^(#{1,4})\s+(.*)$", ln)
-        if m:
-            if not (first and len(m.group(1)) == 1):
-                n = min(max(len(m.group(1)) + 1, 2), 4); out.append(f"<h{n}>{_inl(m.group(2))}</h{n}>")
-            first = False; i += 1; continue
-        first = False
-        if re.match(r"^\s*[-*]\s+", ln):
-            items = []
-            while i < len(L) and re.match(r"^\s*[-*]\s+", L[i]): items.append("<li>" + _inl(re.sub(r"^\s*[-*]\s+", "", L[i])) + "</li>"); i += 1
-            out.append("<ul>" + "".join(items) + "</ul>"); continue
-        if re.match(r"^\s*\|", ln):
-            rows = []
-            while i < len(L) and re.match(r"^\s*\|", L[i]): rows.append(L[i]); i += 1
-            tr = []
-            for ri, r in enumerate(rows):
-                if re.match(r"^\s*\|[\s:|-]+\|?\s*$", r): continue
-                cells = re.sub(r"^\||\|$", "", r.strip()).split("|"); tag = "th" if ri == 0 else "td"
-                tr.append("<tr>" + "".join(f"<{tag}>{_inl(c.strip())}</{tag}>" for c in cells) + "</tr>")
-            out.append('<table class="ds-doc-table">' + "".join(tr) + "</table>"); continue
-        para = []
-        while i < len(L) and L[i].strip() and not re.match(r"^(#{1,4}\s|\s*[-*]\s+|\s*\|)", L[i]): para.append(_inl(L[i])); i += 1
-        out.append("<p>" + "<br/>".join(para) + "</p>")
-    return "".join(out)
-
-def page_doc(l, key):
-    f = f"/legale/{DOCS[key]}-{l}.txt"; title = doc_title(key, l)
-    body = md_html(open(os.path.join(ROOT, "legale", f"{DOCS[key]}-{l}.txt"), encoding="utf-8").read())
-    return (head(l, title, title, key) + header(l, key) +
-     f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">DonorScribe</p><h1>{e(title)}</h1></div></div></section>'
-     f'<section class="volunteer-section"><div class="container"><article id="doc-text" class="ds-doc">{body}</article>'
-     f'<p><a class="text-link" href="{f}">.txt</a></p></div></section>'
-     + footer(l))
-
 SCA = json.load(open(os.path.join(ROOT, "tools", "testi_scarica.json"), encoding="utf-8"))
 
 def page_scarica(l):
@@ -273,19 +280,178 @@ def page_scarica(l):
      + payments(l) + avviso(l)
      + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script><script src="/donorscribe-scarica.js" defer></script>'))
 
+SWT = json.load(open(os.path.join(ROOT, "tools", "testi_software_sites.json"), encoding="utf-8"))
+
+
 def page_software(l):
-    x = SWT[l]
-    return (head(l, x["title"], x["desc"], "sw") + header(l, "sw") +
-     f'<section class="page-hero support-page-hero" id="contenuto" aria-labelledby="software-title"><div class="container support-hero-grid"><div><h1 id="software-title">{e(x["h1"])}</h1><p class="page-lead">{e(x["lead"])}</p></div>'
-     f'<article class="support-trust-card" aria-labelledby="donorscribe-title"><h2 id="donorscribe-title">DonorScribe</h2><p>{e(x["p1"])}</p><p>{e(x["p2"])}</p>'
-     f'<div class="ds-cta"><a class="button" href="{url(l,"ds")}">{e(x["b1"])}</a><a class="button button-secondary-dark" href="{url(l,"dona")}">{e(x["b2"])}</a></div></article></div></section>'
-     + footer(l))
+    x, r = SWT[l], REV[l]
+    return (head(l, x["title"], x["desc"], "sw") + header(l, "sw")
+        + f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><h1>{e(x["h1"])}</h1><p class="page-lead">{e(x["lead"])}</p></div>'
+          f'<article class="support-trust-card"><h2>DonorScribe</h2><p>{e(r["tool"])}</p><p class="donor-emphasis">{e(r["gift"])}</p>'
+          f'<div class="ds-cta"><a class="button button-coral" href="{url(l,"dona")}">{e(T[l]["cta_don"])}</a><a class="plain-cta" href="{url(l,"ds")}">{e(x["b1"])}</a></div></article></div></section>\n'
+        + footer(l))
+
+
+def with_editable_content(page, route):
+    fragment = "/contenuti/" + EMBEDS[route] + ".html"
+    return page.replace('<main class=', f'<main data-editable-content="{fragment}" class=', 1).replace(
+        '</body>', '<script src="/contenuti.js" defer></script></body>')
+
 
 def write(path, content):
     full = os.path.join(ROOT, path.lstrip("/"), "index.html")
     os.makedirs(os.path.dirname(full), exist_ok=True)
     open(full, "w", encoding="utf-8").write(content)
 
-for l in LANGS:
-    write(url(l, "sw"), page_software(l)); write(url(l, "ds"), page_ds(l)); write(url(l, "dona"), page_dona(l)); write(url(l, "ver"), page_verifica(l)); write(url(l, "mod"), page_modulo(l)); [write(url(l, k), page_doc(l, k)) for k in DOCS]; write(url(l, "dl"), page_scarica(l))
-print("ok", len(LANGS) * 10, "pagine")
+
+TAX_SOURCE = (
+    "https://def.giustiziatributaria.gov.it/DocTribFrontend/executePrintArticolo.do?"
+    "articolo=Articolo+83&codiceOrdinamento=0000000000000830000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    "&id=%7B11E8A11F-F215-4B21-9EAA-60707A2C6864%7D"
+)
+FIVE_PER_MILLE = {
+    "it": ("5 per mille", "Stiamo predisponendo gli adempimenti per permetterti di destinare il 5 per mille all’associazione. Aggiorneremo questa pagina quando la procedura sarà attiva."),
+    "en": ("Italy’s 5 per mille scheme", "We are preparing the paperwork to take part in Italy’s 5 per mille tax allocation scheme. We will update this page when it becomes available."),
+    "fr": ("Le 5 pour mille en Italie", "Nous préparons les démarches pour participer au dispositif fiscal italien du 5 pour mille. Nous actualiserons cette page dès qu’il sera disponible."),
+    "de": ("5 Promille in Italien", "Wir bereiten die Formalitäten für die Teilnahme am italienischen Steuerprogramm „5 Promille“ vor. Sobald das Verfahren verfügbar ist, aktualisieren wir diese Seite."),
+    "es": ("El 5 por mil en Italia", "Estamos preparando los trámites para participar en el programa fiscal italiano del 5 por mil. Actualizaremos esta página cuando el procedimiento esté disponible."),
+}
+INFO = "mailto:info@ilfuturoeditutti.it"
+PHONE = "tel:+393457782713"
+
+
+def institutional(l, page, title, lead, content, hero_extra=""):
+    return (head(l, f"{title} | {HOLDER}", lead, page) + header(l, page)
+            + f'<section class="page-hero support-page-hero" id="contenuto"><div class="container"><div class="page-copy">'
+              f'<h1>{e(title)}</h1><p class="page-lead">{e(lead)}</p>{hero_extra}</div></div></section>\n'
+            + content + footer(l, software=False))
+
+
+def text_section(title, paragraphs, section_id="", links=""):
+    anchor = f' id="{section_id}"' if section_id else ""
+    body = "".join(f"<p>{e(line)}</p>" for line in paragraphs)
+    return (f'<section class="section text-section"{anchor}><div class="container volunteer-grid">'
+            f'<h2>{e(title)}</h2><div>{body}{links}</div></div></section>\n')
+
+
+def link(href, label, emphasis=False, text=False):
+    style = "plain-cta" if text else "button button-coral" if emphasis else "button button-secondary-dark"
+    return f'<a class="{style}" href="{_esc(href)}">{e(label)}</a>'
+
+
+def actions(*links):
+    return '<div class="ds-cta">' + "".join(links) + '</div>'
+
+
+def contacts(l, label=None, mailbox=INFO):
+    _, _, email, phone, *_ = SITE[l]["ui"]
+    return actions(link(mailbox, label or email, True), link(PHONE, f"{phone} · 345 778 2713", text=True))
+
+
+def home_page(l):
+    s = SITE[l]
+    area, title, lead, alt, who_h, who_p, who_link = s["home"]
+    _, _, _, _, ask, _, _ = s["ui"]
+    n = s["nav"]
+    about = text_section(who_h, [who_p], "chi-siamo", actions(link(url(l, "about"), who_link, text=True)))
+    a_title, a_text, *_ = s["accanto"]
+    accanto = text_section(a_title, [a_text], "accanto", actions(link(url(l, "accanto"), n[2], text=True)))
+    support = text_section(s["support"][0], [s["support"][1]], "sostienici",
+                           actions(link(url(l, "dona"), n[5], True), link(url(l, "support"), n[4], text=True)))
+    return (head(l, f"{HOLDER} | {title}", lead, "home") + header(l, "home", home=True)
+            + f'<section class="hero" id="inizio"><img class="hero-image" src="/hero-community.jpg" fetchpriority="high" width="1674" height="940" alt="{e(alt)}"/>'
+              f'<div class="hero-shade"></div><div class="container hero-inner" id="contenuto"><div class="hero-copy">'
+              f'<p class="eyebrow">{e(area)}</p><h1>{e(title)}</h1><p class="hero-lead">{e(lead)}</p>'
+            + actions(link(url(l, "dona"), n[5], True), link(url(l, "sw"), n[6]), link(url(l, "work") + "#orientamento", ask, text=True))
+            + '</div></div></section>\n'
+            + impact(l) + accanto + about + support + text_section(s["ui"][2], [], "contatti", contacts(l, "info@ilfuturoeditutti.it"))
+            + footer(l, software=False))
+
+
+def work_page(l):
+    heading, lead, how, details = SITE[l]["work"]
+    body = text_section(how, [details], "orientamento", contacts(l))
+    body += impact(l) + first(l)
+    return institutional(l, "work", heading, lead, body,
+                         actions(link("#orientamento", SITE[l]["ui"][4], True), link(url(l, "dona"), SITE[l]["nav"][5], text=True)))
+
+
+def accanto_page(l):
+    heading, lead, listen, listen_p, guide, guide_p, connect, connect_p, contact = SITE[l]["accanto"]
+    cards = "".join(f'<article class="feature-card"><h2>{e(title)}</h2><p>{e(body)}</p></article>'
+                    for title, body in [(listen, listen_p), (guide, guide_p), (connect, connect_p)])
+    body = f'<section class="section pale-section"><div class="container feature-grid">{cards}</div></section>\n'
+    body += text_section(contact, [], "contatti", contacts(l, mailbox=INFO + "?subject=ACCANTO"))
+    return institutional(l, "accanto", heading, lead, body,
+                         actions(link("#contatti", contact, True), link(url(l, "dona"), SITE[l]["nav"][5], text=True)))
+
+
+def about_page(l):
+    heading, lead, mission, method, identity = SITE[l]["about"]
+    body = (text_section(mission, [method], "missione") + first(l)
+            + text_section(SITE[l]["nav"][3], [identity], "associazione", contacts(l)))
+    return institutional(l, "about", heading, lead, body,
+                         actions(link(url(l, "work"), SITE[l]["nav"][1], True), link(url(l, "dona"), SITE[l]["nav"][5], text=True)))
+
+
+def support_page(l):
+    (heading, lead, donate, donate_p, member, member_p, apply, fee, volunteer, volunteer_p,
+     volunteer_cta, suggest, tax) = SITE[l]["support"]
+    body = text_section(donate, [donate_p], "donazione", actions(link(url(l, "dona"), donate, True)))
+    body += '<div id="come-usiamo-i-contributi">' + impact(l) + '</div>'
+    body += text_section(tax, [], "benefici-fiscali", actions(link(url(l, "tax"), REV[l]["tax"], text=True)))
+    body += text_section(member, [member_p], "socio", actions(
+        link(INFO + "?subject=Richiesta%20adesione", apply, True),
+        link("https://pay.sumup.com/b2c/QKWM8775", fee, text=True)))
+    body += text_section(volunteer, [volunteer_p], "volontariato", actions(
+        link(INFO + "?subject=Proposta%20di%20collaborazione", volunteer_cta, True),
+        link(INFO + "?subject=Segnalazione%20contatto", suggest, text=True)))
+    five_title, five_notice = FIVE_PER_MILLE[l]
+    body += text_section(five_title, [five_notice], "cinque-per-mille")
+    return institutional(l, "support", heading, lead, body, actions(link(url(l, "dona"), donate, True), link("#socio", member, text=True)))
+
+
+def tax_page(l):
+    heading, rules, receipt, international, request, article = SITE[l]["tax"]
+    return institutional(l, "tax", heading, international, text_section(
+        heading, [rules, receipt], "ricevuta",
+        actions(link(INFO + "?subject=Attestazione%20donazione", request, True), link(TAX_SOURCE, article, text=True))))
+
+
+def missing_page(l):
+    title, lead = SITE[l]["not_found"]
+    return institutional(l, "missing", title, lead, "", actions(link(url(l, "home"), SITE[l]["nav"][0], True)))
+
+
+PAGES = {
+    "home": home_page, "work": work_page, "accanto": accanto_page, "about": about_page, "support": support_page,
+    "tax": tax_page, "missing": missing_page, "sw": page_software, "ds": page_ds, "dona": page_dona,
+    "ver": page_verifica, "mod": page_modulo, "dl": page_scarica,
+}
+EMBEDS = {"home": "home", "work": "cosa-facciamo", "accanto": "accanto", "about": "chi-siamo", "support": "sostienici"}
+
+
+def generate():
+    for l in LANGS:
+        for route, render in PAGES.items():
+            page = render(l)
+            write(url(l, route), with_editable_content(page, route) if l == "it" and route in EMBEDS else page)
+    for route, filename in EMBEDS.items():
+        page = PAGES[route]("it")
+        with open(os.path.join(ROOT, "contenuti", f"{filename}.html"), "w", encoding="utf-8") as file:
+            file.write("<!-- Contenuto italiano modificabile. Per rigenerarlo, aggiorna tools/testi_sito.py. -->\n"
+                       + page[page.index("<main"):page.index("</main>") + len("</main>")] + "\n")
+    with open(os.path.join(ROOT, "404.html"), "w", encoding="utf-8") as file:
+        file.write(missing_page("it"))
+    with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as file:
+        file.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
+        for l in LANGS:
+            for route in (*PAGES, *DOCS):
+                if route != "missing":
+                    file.write(f"  <url><loc>{ORIGIN}{url(l, route)}</loc></url>\n")
+        file.write("</urlset>\n")
+    print("ok", len(LANGS) * len(PAGES), "pagine generate in 5 lingue")
+
+
+if __name__ == "__main__":
+    generate()

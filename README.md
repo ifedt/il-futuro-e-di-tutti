@@ -1,12 +1,14 @@
-# Il Futuro è di Tutti
+# Il Futuro è di Tutti APS-ETS
 
-Sito statico dell'associazione, predisposto per GitHub Pages.
+Il sito statico è servito da GitHub Pages sul dominio `ilfuturoeditutti.it`, a partire dalla radice di `main`.
 
-## Pubblicazione
+## Aggiornamenti
 
-1. Crea su GitHub il repository pubblico `il-futuro-e-di-tutti` nell'account `ifedt`.
-2. Carica il contenuto di questa cartella nella radice del repository.
-3. In **Settings → Pages**, seleziona **Deploy from a branch**, branch `main`, cartella `/(root)`, quindi **Save**.
-4. Il sito sarà disponibile a `https://ifedt.github.io/il-futuro-e-di-tutti/`.
+- I testi delle pagine istituzionali sono in `tools/testi_sito.py`. I testi dei percorsi DonorScribe e delle donazioni sono in `tools/testi_donorscribe.py`, `tools/testi_revisione_donorscribe.py` e nei file JSON di `tools/`.
+- Rigenera le pagine con `python3 tools/genera_pagine.py`. I frammenti italiani in `contenuti/` vengono rigenerati insieme alle relative pagine.
+- Dopo una modifica intenzionale ai percorsi protetti, aggiorna il manifesto con `python3 tools/percorsi_protetti.py snapshot` e controlla con `python3 tools/percorsi_protetti.py check`.
+- I file legali `.txt` conservano le versioni associate alle accettazioni. Prima di pubblicare nuove versioni delle condizioni, coordina i file, le impronte del modulo e il servizio licenze.
 
-Per usare il dominio `ilfuturoeditutti.it`, aggiungi in seguito il file `CNAME` con tale dominio e configura i DNS secondo le istruzioni mostrate da GitHub Pages.
+## Verifiche locali
+
+Avvia `python3 -m http.server 8765` dalla radice del repository. I tre script `*-e2e.js` in `tools/test/` usano Playwright e risposte simulate per licenze, download e pagamenti. I test unitari del verificatore si eseguono con `node --test tools/test/*.test.js`.
