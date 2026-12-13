@@ -2,7 +2,7 @@
 """Genera le pagine statiche /software/donorscribe e /dona in 5 lingue.
 Uso: python3 tools/genera_pagine.py   (dalla radice del repository)
 Non tocca CNAME, .nojekyll, _next/ né le pagine esistenti."""
-import os, sys, html
+import os, sys, html, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from testi_donorscribe import *
 
@@ -81,6 +81,15 @@ def impact(l):
             f'<div><ul class="ds-list">{li}</ul><p>{e(t["imp_note"])}</p>'
             f'<p><strong>{e(t["fiscal"])}:</strong> <a class="text-link" href="/sostienici/#benefici-fiscali">{e(t["fiscal_link"])}</a></p></div></div></section>')
 
+AVV = json.load(open(os.path.join(ROOT, "tools", "testi_download_avviso.json"), encoding="utf-8"))
+
+def avviso(l):
+    a = AVV[l]; m = AVV["_meta"]
+    return (f'<div class="ds-warn"><h3>{e(a["h"])}</h3><p>{e(a["p1"])}</p><p>{e(a["p2"])}</p>'
+            f'<p><a class="text-link" href="{m["vt"]}" target="_blank" rel="noreferrer">{e(a["vt"])}</a></p>'
+            f'<details class="ds-sha"><summary>{e(a["sha"])}</summary><code>{m["sha256"]}</code></details>'
+            f'<p>{e(a["steps"])}</p></div>')
+
 def page_ds(l):
     t = T[l]
     subj = t["lic_mail_subj"].replace(" ", "%20")
@@ -105,7 +114,8 @@ def page_ds(l):
      f'<p><label class="ds-decl"><input type="checkbox" disabled/> {e(t["terr_decl"])}</label></p>'
      f'<p><a class="button button-coral" href="{url(l,"mod")}">{e(t["cta_lic"])}</a></p>'
      f'<p><a class="text-link" href="{url(l,"ver")}">{e(VER[l]["link_label"])}</a></p>'
-     f'<p><span class="button button-coral is-disabled" role="link" aria-disabled="true">{e(t["dl_btn"])}</span><br/><span class="todo">{e(t["dl_micro"])}</span></p>'
+     f'<p><span class="button button-coral is-disabled" role="link" aria-disabled="true">{e(t["dl_btn"])}</span><br/>{e(t["dl_micro"])}</p>'
+     + avviso(l) +
      f'<p>{e(t["lic_mail_note"])}<br/><a class="text-link" href="mailto:{MAIL}?subject={subj}">{MAIL}</a></p></div></div></section>'
      + payments(l) + impact(l) + f'<section class="volunteer-section"><div class="container"><p class="ds-free"><strong>{e(t["closing"])}</strong></p></div></section>' + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script>'))
 

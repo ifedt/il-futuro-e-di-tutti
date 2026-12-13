@@ -1,0 +1,48 @@
+{
+ "it": {
+  "h": "Perché Windows può mostrare un avviso",
+  "p1": "SmartScreen può mostrare un avviso perché l'installer non ha una firma digitale, il cui costo ricorrente è significativo per una piccola associazione. Questo non significa che il file sia pericoloso.",
+  "p2": "Per ulteriore cautela, abbiamo analizzato l'installer di questa versione con VirusTotal il 13 dicembre 2026: nessuna minaccia rilevata da 67 antivirus (0/67). Se vuoi, puoi anche confrontare l'impronta SHA-256.",
+  "vt": "Vedi il rapporto",
+  "sha": "Vedi l'impronta SHA-256",
+  "steps": "Passaggi: «Ulteriori informazioni» → «Esegui comunque»"
+ },
+ "en": {
+  "h": "Why Windows may display a warning",
+  "p1": "SmartScreen may display a warning because the installer lacks a digital signature, whose recurring cost is significant for a small association. This does not mean the file is dangerous.",
+  "p2": "As an extra precaution, we checked this version's installer using VirusTotal on 13 December 2026: no threats detected by 67 antivirus engines (0/67). You can also compare the SHA-256 fingerprint if you wish.",
+  "vt": "View the report",
+  "sha": "View the SHA-256 fingerprint",
+  "steps": "Steps: “More info” → “Run anyway”"
+ },
+ "fr": {
+  "h": "Pourquoi Windows peut afficher un avertissement",
+  "p1": "SmartScreen peut afficher un avertissement car le fichier d'installation ne possède pas de signature numérique, dont le coût récurrent est important pour une petite association. Cela ne signifie pas que le fichier est dangereux.",
+  "p2": "Par précaution, nous avons analysé cette version avec VirusTotal le 13 décembre 2026 : aucune menace détectée par 67 antivirus (0/67). Si vous le souhaitez, comparez également l'empreinte SHA-256.",
+  "vt": "Voir le rapport",
+  "sha": "Voir l'empreinte SHA-256",
+  "steps": "Étapes : « Informations complémentaires » → « Exécuter quand même »"
+ },
+ "de": {
+  "h": "Warum Windows einen Warnhinweis anzeigen kann",
+  "p1": "SmartScreen kann einen Warnhinweis anzeigen, weil die Installationsdatei keine digitale Signatur besitzt, deren laufende Kosten für einen kleinen Verein erheblich sind. Das bedeutet nicht, dass die Datei gefährlich ist.",
+  "p2": "Vorsorglich haben wir die Installationsdatei dieser Version am 13. Dezember 2026 mit VirusTotal überprüft: 67 Antivirenprogramme erkannten keine Bedrohung (0/67). Auf Wunsch können Sie auch den SHA-256-Prüfwert vergleichen.",
+  "vt": "Bericht ansehen",
+  "sha": "SHA-256-Prüfwert ansehen",
+  "steps": "Schritte: „Weitere Informationen“ → „Trotzdem ausführen“"
+ },
+ "es": {
+  "h": "Por qué Windows puede mostrar un aviso",
+  "p1": "SmartScreen puede mostrar un aviso porque el instalador no tiene firma digital, cuyo coste recurrente es considerable para una pequeña asociación. Esto no significa que el archivo sea peligroso.",
+  "p2": "Como precaución adicional, hemos analizado el instalador de esta versión con VirusTotal el 13 de diciembre de 2026: ninguna amenaza detectada por 67 antivirus (0/67). Si quieres, también puedes comparar la huella SHA-256.",
+  "vt": "Ver el informe",
+  "sha": "Ver la huella SHA-256",
+  "steps": "Pasos: «Más información» → «Ejecutar de todas formas»"
+ },
+ "_meta": {
+  "sha256": "a5d852f351eb76a8a04b2a0327260fffe7f7a61f5a60ac4aa32eeae5e6ee4709",
+  "vt": "https://www.virustotal.com/gui/file/a5d852f351eb76a8a04b2a0327260fffe7f7a61f5a60ac4aa32eeae5e6ee4709",
+  "data_scansione": "2026-12-13",
+  "nota": "Riferito all'installer DonorScribe_Setup.exe di questa versione: se cambia, rifare scansione e aggiornare impronta, link, numero e data."
+ }
+}
