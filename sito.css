@@ -1,0 +1,172 @@
+/* Revisione del tema condiviso, caricato dopo gli stili storici. */
+:root {
+  --donation-red: #ab382c;
+  --donation-red-hover: #88291f;
+}
+
+body { font-size: clamp(1.0625rem, 0.99rem + 0.3vw, 1.1875rem); }
+[hidden] { display: none !important; }
+.site-page :focus-visible { outline: 3px solid #197a71; outline-offset: 4px; }
+.site-page .site-header,
+.site-page .page-hero { position: relative; top: auto; }
+.site-page .site-header { background: var(--ink-deep); }
+.site-page .header-inner { min-height: 84px; gap: 20px; }
+.site-page .brand { min-width: 0; gap: 12px; }
+.site-page .brand-logo { width: 52px; height: 52px; flex: none; }
+.site-page .brand-name { font-size: 1.22rem; max-width: 270px; }
+.site-page .desktop-nav { gap: clamp(10px, 1.4vw, 22px); }
+.site-page .desktop-nav a { font-size: .99rem; white-space: normal; }
+.site-page .desktop-nav a[aria-current="page"]:not(.button) { text-decoration: underline; text-underline-offset: .3em; }
+.site-page .site-header .mobile-menu nav { min-width: 205px; max-width: calc(100vw - 28px); }
+.site-page .lang-bar { font-size: .95rem; }
+.site-page .lang-bar nav { gap: 0 16px; }
+.site-page .lang-bar a { display: inline-flex; min-height: 36px; align-items: center; }
+.site-page [id] { scroll-margin-block-start: 20px; }
+.site-page .button { min-height: 46px; }
+.site-page .button-coral {
+  border-color: var(--donation-red);
+  background: var(--donation-red);
+  color: #fff;
+}
+.site-page .button-coral:hover {
+  border-color: var(--donation-red-hover);
+  background: var(--donation-red-hover);
+}
+.site-page .ds-cta { align-items: center; gap: .75rem 1.25rem; }
+.site-page .plain-cta {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: inherit;
+  font-size: 1rem;
+  font-weight: 720;
+  line-height: 1.35;
+  text-underline-offset: .2em;
+}
+.site-page .support-page-hero .plain-cta,
+.site-page .support-page-hero .support-trust-card .plain-cta { color: #fff; }
+.site-page .plain-cta:hover { text-decoration-thickness: .14em; }
+.site-page .support-page-hero :focus-visible,
+.site-page .site-header :focus-visible,
+.site-page .lang-bar :focus-visible { outline-color: #f8dca8; }
+.site-page .page-hero { padding: clamp(3rem, 7vw, 6.5rem) 0; }
+.site-page .page-copy { max-width: 850px; }
+.site-page .page-hero h1 { font-size: clamp(2.35rem, 5vw, 4.65rem); overflow-wrap: anywhere; }
+.site-page .page-lead, .site-page .hero-lead { font-size: clamp(1.14rem, 1rem + .55vw, 1.4rem); }
+.site-page .hero { min-height: 0; }
+.site-page .hero-inner { min-height: clamp(550px, 61vw, 710px); padding: 3.2rem 0; }
+.site-page .hero-copy { max-width: min(57%, 640px); }
+.site-page .hero-copy h1 { font-size: clamp(2.55rem, 5.2vw, 5rem); }
+.site-page .hero-copy .eyebrow { font-size: 1.05rem; }
+.site-page .hero-shade { background: linear-gradient(90deg, #fffaf1 0%, #fffaf1f5 33%, #fffaf1b0 52%, #fffaf108 77%); }
+.site-page .hero-image { object-position: center right; }
+.site-page .hero-copy .button-secondary-dark { background: var(--cream); }
+
+.site-page .section,
+.site-page .bank-section,
+.site-page .volunteer-section,
+.site-page .donation-section { padding-block: clamp(2.75rem, 5.5vw, 5.25rem); }
+.site-page h2 { font-size: clamp(1.75rem, 1.22rem + 1.8vw, 2.85rem); }
+.site-page .feature-card h2,
+.site-page .support-trust-card h2 { font-size: clamp(1.35rem, 1.18rem + 1vw, 2rem); }
+.site-page .text-section:nth-of-type(even) { background: #f2f7f5; }
+.site-page .project-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-block: 1.5rem; }
+.site-page .project-cards .feature-card { transform: none; }
+.site-page .accountability { max-width: 75ch; }
+.site-page .donor-emphasis { font-size: 1.15em; font-weight: 750; line-height: 1.46; max-width: 55ch; }
+.site-page .ds-features { font-size: clamp(1.12rem, 1.02rem + .38vw, 1.26rem); }
+.site-page .ds-features li p { margin: .2rem 0 1rem; }
+.site-page .support-trust-card,
+.site-page .support-trust-card p,
+.site-page .support-trust-card h2 { color: #fff; }
+.site-page .ds-legal, .site-page .ds-credit a, .site-page .footer-bottom,
+.site-page .payment-note, .site-page .external-note { font-size: .975rem; line-height: 1.5; }
+.site-page .f-row, .site-page .f-wrap { min-inline-size: 0; }
+.site-page .f-chk { min-block-size: 44px; cursor: pointer; }
+.site-page .f-chk input { accent-color: var(--teal); margin: .25rem .25rem 0 0; }
+.site-page .f-help { font-size: .975rem; }
+.site-page .f-row legend { max-width: 100%; }
+.site-page .ds-doc { overflow-wrap: anywhere; }
+.site-page .ds-doc-table { display: block; overflow-x: auto; }
+.site-page .footer-top { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.site-page .footer-top a, .site-page a[href^="mailto:"] { overflow-wrap: anywhere; }
+.site-page .ds-legal a { max-width: 100%; }
+.site-page .bank-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.site-page .ds-iban strong { overflow-wrap: anywhere; }
+.site-page .donation-grid { margin-top: 1.25rem; }
+.site-page .donation-card { min-width: 0; padding: 1.35rem; gap: .5rem; }
+.site-page .donation-card .donation-amount { margin: .3rem 0; font-size: clamp(2rem, 1.4rem + 2.15vw, 3.2rem); }
+.site-page .donation-custom {
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr);
+  align-items: center;
+  gap: .4rem;
+  margin-block: .35rem;
+}
+.site-page .donation-custom span { font-size: 1.4rem; font-weight: 700; }
+.site-page .donation-custom input { min-width: 0; min-height: 52px; font-size: 1.15rem; }
+.site-page .payment-note { color: var(--muted); margin: 1rem 0; }
+.site-page .payment-note a { color: var(--ink-deep); }
+.site-page #ds-pay { max-width: 660px; margin: 1.65rem auto; }
+.site-page .sumup-checkout {
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  background: #fff;
+  padding: clamp(1rem, 4vw, 1.75rem);
+  box-shadow: var(--shadow);
+}
+.site-page .sumup-heading {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr);
+  gap: .25rem .9rem;
+  align-items: center;
+  padding-bottom: .85rem;
+  margin-bottom: .9rem;
+  border-bottom: 1px solid var(--border);
+}
+.site-page .sumup-heading img { width: 48px; height: 48px; object-fit: cover; border-radius: 8px; }
+.site-page .sumup-heading h3,
+.site-page .sumup-heading p { margin: 0; }
+.site-page .sumup-heading p { font-size: .97rem; }
+.site-page .sumup-checkout #sumup-card { min-width: 0; }
+.site-page .sumup-checkout [data-sumup-id="widget__container"] { color: var(--ink-deep); font-family: inherit; }
+.site-page .checkout-change {
+  min-height: 42px;
+  margin-top: .5rem;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 700;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.site-page .download-verify { margin-top: 2.5rem; }
+.site-page .ds-warn summary { font-weight: 720; cursor: pointer; }
+.site-page .v-drop { margin-top: 1rem; }
+.site-page .v-out { overflow-wrap: anywhere; }
+
+@media (max-width: 1040px) {
+  .site-page .desktop-nav { display: none; }
+  .site-page .mobile-menu { display: block; }
+}
+
+@media (max-width: 760px) {
+  .site-page .hero { display: flex; flex-direction: column; }
+  .site-page .hero-inner { order: -1; min-height: 0; align-items: flex-start; padding: 2.3rem 0; }
+  .site-page .hero-shade { display: none; }
+  .site-page .hero-image { position: static; inset: auto; width: 100%; height: auto; aspect-ratio: 1.9; object-position: right center; }
+  .site-page .hero-copy { max-width: 100%; }
+  .site-page .bank-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 540px) {
+  .site-page .brand-logo { width: 44px; height: 44px; }
+  .site-page .brand-name { max-width: 185px; font-size: 1.05rem; }
+  .site-page .header-inner { gap: 8px; min-height: 68px; }
+  .site-page .lang-bar nav { justify-content: flex-start; column-gap: 12px; }
+  .site-page .project-cards, .site-page .footer-top { grid-template-columns: 1fr; }
+  .site-page .footer-top { gap: 1rem; }
+  .site-page .hero-copy .ds-cta .plain-cta { flex-basis: 100%; }
+}
