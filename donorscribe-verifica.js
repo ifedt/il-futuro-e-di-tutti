@@ -105,7 +105,8 @@
   document.addEventListener('DOMContentLoaded', function () {
     var box = document.getElementById('verifica'); if (!box) return;
     var cfg = root.DS_VERIFICA, T = JSON.parse(box.getAttribute('data-testi'));
-    var drop = document.getElementById('v-drop'), input = document.getElementById('v-file'), out = document.getElementById('v-out'), bar = document.getElementById('v-bar');
+    var drop = document.getElementById('v-drop'), input = document.getElementById('v-file'), out = document.getElementById('v-out');
+    var checking = false;
     function show(cls, title, text, extra) {
       out.className = 'v-out ' + cls; out.hidden = false;
       out.innerHTML = '';
@@ -117,7 +118,8 @@
       out.focus();
     }
     function run(file) {
-      if (!file) return;
+      if (!file || checking) return;
+      checking = true;
       drop.hidden = true; out.className = 'v-out v-work'; out.hidden = false; out.textContent = T.working + ' 0%';
       check(file, cfg, function (p) { out.textContent = T.working + ' ' + Math.round(p * 100) + '%'; }).then(function (r) {
         var det = document.createElement('details'), s = document.createElement('summary'); s.textContent = T.details_title; det.appendChild(s);
@@ -128,6 +130,10 @@
         else if (r.status === 'sigbad') show('v-bad', T.bad_title, T.sigbad_text, det);
         else if (r.status === 'neterror') show('v-warn', T.bad_title, T.neterror_text, det);
         else show('v-bad', T.bad_title, T.bad_text, det);
+      }).catch(function () {
+        show('v-warn', T.bad_title, T.neterror_text);
+      }).finally(function () {
+        checking = false;
       });
     }
     input.addEventListener('change', function () { run(input.files[0]); });

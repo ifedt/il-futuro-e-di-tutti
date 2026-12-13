@@ -55,3 +55,30 @@
 .donation-sugg{margin:-.5rem 0 .5rem}
 .ds-warn{max-width:70ch;margin:1.5rem 0}.ds-sha{display:inline-block;vertical-align:top}.ds-sha code{display:block;word-break:break-all;font-size:.85rem;margin-top:.4rem}
 .ds-doc{max-width:75ch;line-height:1.65}.ds-doc h2,.ds-doc h3,.ds-doc h4{margin:1.6rem 0 .6rem}.ds-doc-table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.95rem}.ds-doc-table th,.ds-doc-table td{border:1px solid #d5dcd8;padding:.5rem;text-align:left;vertical-align:top}
+
+/* Le pagine legali archiviate caricano già questo foglio di stile. */
+.support-page:has(.ds-doc) {
+  font-size: clamp(1.0625rem, 0.99rem + 0.3vw, 1.1875rem);
+}
+.support-page:has(.ds-doc) .lang-bar a {
+  display: inline-flex;
+  min-height: 36px;
+  align-items: center;
+}
+.support-page:has(.ds-doc) .ds-legal {
+  font-size: .975rem;
+}
+.support-page:has(.ds-doc) .ds-doc {
+  overflow-wrap: anywhere;
+}
+.support-page:has(.ds-doc) .ds-doc-table {
+  display: block;
+  overflow-x: auto;
+}
+.support-page:has(.ds-doc) .support-hero-grid {
+  grid-template-columns: minmax(0, 1fr);
+}
+.support-page:has(.ds-doc) .page-hero h1 {
+  font-size: clamp(2.35rem, 5vw, 4.65rem);
+  overflow-wrap: anywhere;
+}

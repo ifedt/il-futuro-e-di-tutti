@@ -1,6 +1,5 @@
 /* DonorScribe — modulo di richiesta licenza (lato browser). Codice aperto, nessuna libreria.
-   Controlla i campi, il paese (paesi esclusi) e prepara la richiesta. L'invio al server licenze resta SPENTO
-   finché DS_MODULO.enabled è false (server non ancora online). I nomi dei campi inviati vanno allineati con docs/SERVER_LICENZE_API_PUBBLICA.md. */
+   Convalida il modulo e usa il canale e-mail del server licenze. */
 (function () {
   'use strict';
   var CFG = window.DS_MODULO || {}, form = document.getElementById('modulo'); if (!form) return;
@@ -14,68 +13,112 @@
   // paesi esclusi: elenco ufficiale dal server, se raggiungibile (altrimenti quello di configurazione)
   if (CFG.enabled && CFG.apiBase) fetch(CFG.apiBase + '/api/v1/public/config').then(function (r) { return r.json(); }).then(function (c) { if (c && c.allowed_countries && c.allowed_countries.length) allowed = c.allowed_countries; syncCountry(); }).catch(function () {});
 
-  var channelEl = form.elements.channel, emailRow = document.getElementById('row-email'), tgRow = document.getElementById('row-tg');
-  function syncChannel() { var v = form.elements.channel.value; emailRow.hidden = v !== 'email'; tgRow.hidden = v !== 'telegram'; }
-  Array.prototype.forEach.call(form.elements.channel, function (r) { r.addEventListener('change', syncChannel); }); syncChannel();
   function syncCountry() { document.getElementById('terr-block').hidden = !sel.value || allowed.indexOf(sel.value) >= 0; }
-  sel.addEventListener('change', syncCountry); syncCountry();
+  var residence = form.elements.territory_ok;
+  sel.addEventListener('change', function () {
+    residence.checked = false;
+    syncCountry();
+  });
+  syncCountry();
 
-  function err(id, msg) { var el = document.getElementById('err-' + id); if (el) { el.textContent = msg || ''; el.hidden = !msg; } return !msg; }
+  var submit = form.querySelector('button[type="submit"]');
+  var output = document.getElementById('modulo-out');
+  var pending = false;
+  function show(message, style) {
+    output.textContent = message;
+    output.className = 'v-out ' + style;
+    output.hidden = false;
+  }
+  function err(id, message) {
+    var el = document.getElementById('err-' + id);
+    el.textContent = message || '';
+    el.hidden = !message;
+  }
   function validate() {
-    var f = form.elements, ok = true, first = null;
-    function bad(id, msg) { ok = false; err(id, msg); if (!first) first = document.getElementById('row-' + id) || document.getElementById(id); }
-    ['first', 'last', 'country', 'usage', 'channel', 'email', 'tg', 'decl', 'minor'].forEach(function (k) { err(k, ''); });
-    if (!f.first.value.trim()) bad('first', T.firsthelp); else if (f.first.value.length > 80) bad('first', T.max80);
-    if (!f.last.value.trim()) bad('last', T.lasthelp); else if (f.last.value.length > 80) bad('last', T.max80);
-    if (!f.country.value) bad('country', T.countryerror);
-    if (!f.usage_type.value) bad('usage', T.usage_err);
-    var ch = f.channel.value;
-    if (!ch) bad('channel', T.channelerror);
-    else if (ch === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email.value.trim())) bad('email', T.emailerror);
-    if (!(f.age_declaration.checked && f.terms.checked && f.privacy_ack.checked && f.territory_ok.checked)) bad('decl', T.errterms);
-    if (first && first.scrollIntoView) first.scrollIntoView({ block: 'center' });
-    return ok;
+    var f = form.elements, first = null;
+    function bad(id, control, message) {
+      err(id, message);
+      control.setAttribute('aria-invalid', 'true');
+      if (!first) first = control;
+    }
+    ['first', 'last', 'country', 'usage', 'email', 'territory', 'decl'].forEach(function (id) {
+      err(id, '');
+    });
+    form.querySelectorAll('[aria-invalid]').forEach(function (element) {
+      element.removeAttribute('aria-invalid');
+    });
+
+    if (!f.first.value.trim()) bad('first', f.first, T.firsthelp);
+    else if (f.first.value.length > 80) bad('first', f.first, T.max80);
+    if (!f.last.value.trim()) bad('last', f.last, T.lasthelp);
+    else if (f.last.value.length > 80) bad('last', f.last, T.max80);
+    if (!sel.value) bad('country', sel, T.countryerror);
+    if (!residence.checked) bad('territory', residence, T.residence_err);
+    if (!f.usage_type.value) bad('usage', f.usage_type[0], T.usage_err);
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email.value.trim())) bad('email', f.email, T.emailerror);
+    var requiredDeclarations = [f.age_declaration, f.terms, f.privacy_ack];
+    var missingDeclaration = requiredDeclarations.find(function (field) { return !field.checked; });
+    if (missingDeclaration) bad('decl', missingDeclaration, T.errterms);
+    if (first) first.focus();
+    return !first;
   }
-  // Corpo della richiesta come da API pubblica del server licenze (SERVER_LICENZE_API_PUBBLICA.md).
   function payload() {
-    var f = form.elements, ch = f.channel.value;
-    var body = { first_name: f.first.value.trim(), last_name: f.last.value.trim(), country: f.country.value, channel: ch,
-      territory_ok: !!f.territory_ok.checked, lang: lang,
-      adult: !!f.age_declaration.checked, accept_terms: !!f.terms.checked, accept_privacy: !!f.privacy_ack.checked,
-      news: !!f.product.checked, fundraising: !!f.fundraising.checked, data_use: !!f.improve.checked, collab: !!f.collabconsent.checked,
-      website: f.website.value };
-    var C = CFG.conditions || {}, h = (C.sha256 || {})[lang] || '';
-    body.usage_type = f.usage_type.value; body.conditions_version = C.version || ''; body.conditions_sha256 = h;   // impronta del testo delle condizioni mostrato nella lingua scelta
-    if (ch === 'email') body.email = f.email.value.trim();   // con Telegram non si invia l'email
-    return body;
+    var f = form.elements;
+    var conditions = CFG.conditions || {};
+    return {
+      first_name: f.first.value.trim(), last_name: f.last.value.trim(), country: sel.value,
+      channel: 'email', email: f.email.value.trim(), lang: lang,
+      territory_ok: residence.checked, usage_type: f.usage_type.value,
+      adult: f.age_declaration.checked, accept_terms: f.terms.checked, accept_privacy: f.privacy_ack.checked,
+      news: f.product.checked, fundraising: f.fundraising.checked, data_use: f.improve.checked,
+      collab: f.collabconsent.checked, website: f.website.value,
+      conditions_version: conditions.version || '', conditions_sha256: (conditions.sha256 || {})[lang] || ''
+    };
   }
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+    if (pending) return;
+    output.hidden = true;
     if (!validate()) return;
-    var out = document.getElementById('modulo-out'); out.hidden = false;
-    if (CFG.enabled && !/^[0-9a-f]{64}$/.test(payload().conditions_sha256)) { out.textContent = T.errsend; out.className = 'v-out v-bad'; return; }   // senza impronta delle condizioni il server rifiuterebbe
-    if (!CFG.enabled) { out.textContent = form.getAttribute('data-off'); out.className = 'v-out v-warn'; return; }
-    fetch(CFG.apiBase + '/api/v1/public/license-requests', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload()) })
-      .then(function (r) { return r.json().then(function (j) { return { s: r.status, j: j }; }); })
-      .then(function (r) {
-        out.innerHTML = '';
-        if (r.s >= 200 && r.s < 300 && r.j) {
-          out.className = 'v-out v-ok';
-          var p = document.createElement('p');
-          // paese fuori lista bianca: review:"pending" + review_message del server (nella lingua scelta), la chiave non arriva subito
-          if (r.j.review === 'pending' && r.j.review_message) p.textContent = String(r.j.review_message);
-          else if (r.j.review === 'pending') p.textContent = T.review;
-          else p.textContent = T.almost + ' ' + T.sent + ' ' + (r.j.status === 'telegram_link' ? T.senttg : T.sentemail);
-          out.appendChild(p);
-          if (r.j.status === 'telegram_link' && /^https:\/\/t\.me\//.test(r.j.telegram_link || '')) {
-            var a = document.createElement('a'); a.className = 'button button-coral'; a.href = r.j.telegram_link; a.rel = 'noreferrer'; a.textContent = T.tgbutton; out.appendChild(a);
-          }
-          form.hidden = true; form.parentNode.appendChild(out);
-        } else {
-          out.className = 'v-out v-bad';
-          var d = r.j && r.j.detail; out.textContent = (d && d.message) || T.errsend;   // 403 territory_excluded: messaggio nella lingua scelta
-        }
-      }).catch(function () { out.className = 'v-out v-bad'; out.textContent = T.errnetwork; });
+    if (!CFG.enabled || !CFG.apiBase) {
+      show(form.getAttribute('data-off'), 'v-warn');
+      return;
+    }
+    var body = payload();
+    if (!/^[0-9a-f]{64}$/.test(body.conditions_sha256)) {
+      show(T.errsend, 'v-bad');
+      return;
+    }
+
+    pending = true;
+    submit.disabled = true;
+    form.setAttribute('aria-busy', 'true');
+    fetch(CFG.apiBase + '/api/v1/public/license-requests', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(body)
+    }).then(function (response) {
+      return response.json().then(function (result) { return { ok: response.ok, result: result }; });
+    }).then(function (response) {
+      var result = response.result || {};
+      if (!response.ok || result.status === 'telegram_link') {
+        show((result.detail && result.detail.message) || T.errsend, 'v-bad');
+        return;
+      }
+      var message = result.review === 'pending'
+        ? result.review_message || T.review
+        : [T.almost, T.sent, T.sentemail].join(' ');
+      show(message, 'v-ok');
+      form.hidden = true;
+      output.tabIndex = -1;
+      output.focus();
+    }).catch(function () {
+      show(T.errnetwork, 'v-bad');
+    }).finally(function () {
+      form.removeAttribute('aria-busy');
+      pending = false;
+      submit.disabled = false;
+    });
   });
   window.DSModulo = { validate: validate, payload: payload };
 })();
