@@ -89,8 +89,10 @@
         if (sig === 'bad') return { status: 'sigbad', hash: hash };
         var data = JSON.parse(new TextDecoder().decode(man)), found = null;
         (data.files || []).forEach(function (f) { if (String(f.sha256).toLowerCase() === hash) found = f; });
+        // formato dell'elenco firmato dal PC: un solo file con sha256 al livello principale
+        if (!found && data.sha256 && String(data.sha256).toLowerCase() === hash) found = { name: data.file, sha256: data.sha256, size: data.dimensione_byte };
         if (!found) return { status: 'bad', hash: hash };
-        return { status: sig === 'ok' ? 'ok' : 'notsigned', version: data.version, name: found.name, hash: hash };
+        return { status: sig === 'ok' ? 'ok' : 'notsigned', version: data.version || data.versione, name: found.name, hash: hash };
       });
     }, function () { return hashP.then(function (h) { return { status: 'neterror', hash: h }; }); });
   }
