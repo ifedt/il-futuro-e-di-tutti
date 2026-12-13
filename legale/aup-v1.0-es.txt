@@ -1,0 +1,164 @@
+# DonorScribe — Normas de uso responsable (AUP) — v1.0
+
+Entidad promotora: Il Futuro è di Tutti APS-ETS
+
+Versión: 1.0
+
+Fecha de entrada en vigor: 20/12/2026
+
+### Artículo 1 — Finalidad
+
+DonorScribe es un programa gratuito, fruto de meses de trabajo voluntario de Il Futuro è di Tutti APS-ETS.
+
+Deseamos poner a disposición de todos una herramienta útil, respetando la libertad de las personas, la confidencialidad de sus contenidos, la seguridad informática y los derechos de los demás.
+
+Estas normas tienen como finalidad fomentar un uso responsable del programa y preservar su correcto funcionamiento.
+
+### Artículo 2 — Ámbito de aplicación y relación con la licencia
+
+DonorScribe está reservado a personas mayores de edad.
+
+Las presentes normas complementan el contrato de licencia de usuario final (EULA) y se aplican a todos los usuarios.
+
+La licencia es gratuita, igual para todos y se concede independientemente de cualquier donación.
+
+Las Normas de uso responsable y el contrato de licencia deben leerse conjuntamente, respetando los derechos reconocidos por la normativa aplicable.
+
+### Artículo 3 — Usos permitidos
+
+Puedes utilizar DonorScribe con fines personales, profesionales, formativos, educativos, científicos, culturales, asociativos y para cualquier otra actividad lícita, respetando las condiciones de la licencia.
+
+Puedes procesar, organizar y exportar tus propios contenidos y aquellos que estés legitimado para utilizar.
+
+DonorScribe no impone restricciones basadas en la naturaleza de tus opiniones, convicciones o actividades, siempre que sean lícitas.
+
+### Artículo 4 — Derechos sobre los contenidos y uso de servicios externos
+
+Utiliza DonorScribe respetando los derechos de autor, la protección de los datos personales, la confidencialidad y los demás derechos de las personas.
+
+Cuando utilices funciones que interactúan con servicios externos, debes respetar las condiciones legítimamente aplicables a dichos servicios.
+
+La posibilidad técnica de capturar o procesar un contenido no constituye, por sí sola, una autorización para utilizarlo, reproducirlo o distribuirlo.
+
+Se reconocen plenamente las excepciones, limitaciones y usos permitidos por la ley, incluidos los previstos para el estudio, la investigación, la enseñanza y la accesibilidad.
+
+### Artículo 5 — Conductas no permitidas
+
+No está permitido utilizar DonorScribe para:
+- acceder ilícitamente a sistemas, cuentas, información o contenidos restringidos;
+- eludir ilícitamente medidas de seguridad o restricciones de acceso;
+- sobrecargar intencionadamente servicios informáticos o comprometer su funcionamiento;
+- dañar el programa, el sistema de licencias u otros sistemas informáticos;
+- utilizar fraudulentamente las claves de licencia;
+- vulnerar los derechos de las personas o realizar otras actividades ilícitas.
+
+Estas disposiciones no limitan las actividades lícitas de investigación, verificación de la seguridad, interoperabilidad o ejercicio de los derechos reconocidos por la ley y por las licencias de los componentes utilizados.
+
+### Artículo 6 — Medidas de protección técnicas locales
+
+DonorScribe dispone de medidas de protección técnicas que regulan automáticamente el ritmo de las solicitudes dirigidas a servicios externos.
+
+Cuando sea necesario, el programa puede ralentizar o poner temporalmente en pausa la captura de contenidos externos.
+
+Estas medidas funcionan directamente en tu ordenador y tienen como finalidad evitar solicitudes excesivas y preservar el correcto funcionamiento de los servicios implicados.
+
+No constituyen sanciones ni limitan el procesamiento local.
+
+### Artículo 7 — Medidas individuales y proporcionalidad
+
+Cuando existan indicios concretos de una posible infracción de las presentes normas, Il Futuro è di Tutti APS-ETS podrá valorar la adopción de medidas individuales.
+
+Cada medida debe ser proporcional a la naturaleza, la gravedad y la posible reiteración de la conducta, teniendo en cuenta las circunstancias y las explicaciones del usuario.
+
+Las suspensiones prolongadas de las funciones de captura de contenidos externos y la eventual revocación de la licencia solo podrán acordarse mediante una decisión humana efectiva y motivada.
+
+La persona encargada de la evaluación debe poder examinar los elementos disponibles, considerar las circunstancias del caso y decidir de forma autónoma si adopta, modifica o descarta una medida.
+
+Una anomalía técnica no constituye, por sí sola, una prueba de infracción.
+
+No se aplican sanciones individuales por problemas atribuibles a defectos del programa.
+
+La revocación de la licencia constituye una medida excepcional, que deberá valorarse cuando la gravedad de las circunstancias la justifique y las medidas menos restrictivas resulten insuficientes.
+
+### Artículo 8 — Impugnación y revisión
+
+Si se adopta una medida individual contra ti, tienes derecho a conocer sus motivos, aportar explicaciones y solicitar su revisión.
+
+Puedes impugnar la decisión escribiendo a: donorscribe.licenza@ilfuturoeditutti.it
+
+Tu solicitud será examinada por una persona designada, que tendrá en cuenta los elementos disponibles y las observaciones que hayas aportado.
+
+Si la medida resulta injustificada o desproporcionada, será modificada o anulada.
+
+Se te comunicará el resultado de la revisión.
+
+La posibilidad de impugnar una decisión no limita las demás vías de protección jurídica previstas por la ley.
+
+### Artículo 9 — Protección de datos personales
+
+Tus contenidos siguen siendo tuyos.
+
+DonorScribe procesa archivos de audio y vídeo y transcripciones directamente en tu ordenador. Il Futuro è di Tutti APS-ETS no recibe estos contenidos durante el funcionamiento normal del programa.
+
+Durante la verificación de la licencia se transmite al servidor de la Asociación la siguiente información:
+- clave de licencia;
+- huella técnica del ordenador (hash);
+- sistema operativo;
+- versión de DonorScribe;
+- señal relativa a un posible retraso del reloj del ordenador.
+
+Con tu consentimiento, DonorScribe puede enviar automáticamente informes de errores y estadísticas técnicas diarias, exclusivamente para identificar fallos de funcionamiento y mejorar la fiabilidad del programa.
+
+Esta información se transmite por separado de la verificación de la licencia y no incluye tus contenidos.
+
+Puedes denegar o retirar tu consentimiento en cualquier momento, sin ninguna limitación de las funciones del programa.
+
+Las notificaciones manuales siguen siendo voluntarias.
+
+Para conocer las finalidades del tratamiento, las bases jurídicas, los plazos de conservación y tus derechos, consulta el Aviso de privacidad de DonorScribe.
+
+La aceptación de las presentes normas no constituye consentimiento para tratamientos opcionales de datos personales.
+
+### Artículo 10 — Notificaciones, problemas técnicos y vulnerabilidades
+
+La colaboración de los usuarios es importante para mejorar DonorScribe.
+
+Si encuentras un problema técnico, puedes comunicarlo escribiendo a: donorscribe.licenza@ilfuturoeditutti.it
+
+Si detectas una posible vulnerabilidad o un problema de seguridad, puedes comunicarlo a través de la dirección de correo electrónico específica: donorscribe.sicurezza@ilfuturoeditutti.it
+
+Te invitamos a describir el problema evitando transmitir contraseñas, claves de licencia, contenidos confidenciales o datos personales innecesarios.
+
+En caso de vulnerabilidad, te animamos a colaborar con la Asociación para facilitar su verificación y corrección, evitando exponer innecesariamente a otras personas a riesgos.
+
+Las notificaciones manuales son siempre voluntarias. Los informes automáticos de errores y las estadísticas técnicas se envían únicamente con tu consentimiento.
+
+### Artículo 11 — Independencia respecto de las donaciones
+
+DonorScribe es un regalo gratuito de Il Futuro è di Tutti APS-ETS.
+
+Las posibles donaciones son una expresión de solidaridad voluntaria y apoyan el trabajo y los proyectos de la Asociación.
+
+Donar o no donar no modifica las funciones del programa, las condiciones de la licencia, los plazos de su concesión, el acceso a la asistencia ni la evaluación de las notificaciones.
+
+Las presentes normas se aplican del mismo modo a todos los usuarios.
+
+### Artículo 12 — Versiones, modificaciones y derechos irrenunciables
+
+Las presentes normas se identifican mediante un número de versión y una fecha de entrada en vigor.
+
+Las versiones anteriores se conservan para permitir conocer las condiciones aplicables en cada momento.
+
+Las posibles modificaciones sustanciales se comunicarán antes de su aplicación y se someterán a una nueva aceptación cuando sea necesario.
+
+Las modificaciones no pueden justificar retroactivamente sanciones por conductas anteriormente permitidas.
+
+La eventual introducción de nuevos tratamientos de datos personales requerirá una evaluación específica de conformidad, la actualización del Aviso de privacidad y, cuando lo exija la ley, la obtención del consentimiento.
+
+Ninguna disposición de las presentes normas podrá interpretarse como una renuncia o limitación de los derechos irrenunciables reconocidos por la normativa aplicable.
+
+Il Futuro è di Tutti APS-ETS
+
+www.ilfuturoeditutti.it
+
+Cuidemos de los demás, juntos.

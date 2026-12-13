@@ -1,0 +1,49 @@
+# Il Futuro è di Tutti APS-ETS — Notice d'information sur la vie privée destinée aux donateurs
+
+Conformément à l'article 13 du règlement (UE) 2016/679 (RGPD). Version 1.0 (projet), 13/12/2026.
+
+## 1. Responsable du traitement
+
+Il Futuro è di Tutti APS-ETS, Via Natale Riccardi 73, 27040 Pinarolo Po (PV), numéro d'identification fiscale italien 93018390182.
+Contact pour la vie privée : info@ilfuturoeditutti.it.
+
+## 2. Liberté de faire un don
+
+Chaque don est libre et volontaire. Il n'est pas nécessaire de faire un don pour obtenir ou utiliser DonorScribe : la licence est gratuite et identique pour tous.
+
+## 3. Données traitées, finalités et bases juridiques
+
+| Données et finalités | Base juridique |
+|---|---|
+| Nom, adresse électronique, montant, date, mode de paiement, référence ou libellé du paiement : gestion du don et communications associées | Exécution de la relation contractuelle (art. 6.1.b RGPD) |
+| Données comptables, reçus et quittances numérotés, éventuelle déclaration concernant une déduction ou réduction fiscale à l'étranger : obligations administratives, comptables et fiscales | Obligation légale, le cas échéant (art. 6.1.c) ; exécution de la relation contractuelle pour les documents demandés |
+| Vérification des paiements, prévention des fraudes et protection des droits de l'Association | Intérêt légitime (art. 6.1.f) |
+| Communications relatives aux initiatives et à la collecte de fonds | Consentement (art. 6.1.a) |
+
+Les données nécessaires à la gestion de votre don et au respect des obligations légales sont demandées exclusivement à ces fins. Le consentement aux communications relatives à la collecte de fonds est facultatif.
+
+## 4. Paiements et destinataires des données
+
+Vous pouvez faire un don par carte, via SumUp, ou par virement bancaire. Lors du paiement, le nom de l'Association peut apparaître sans la mention « APS-ETS ».
+Les données complètes de votre carte sont gérées par SumUp et ne sont pas reçues par l'Association.
+Nous utilisons Google Workspace (Gmail) pour les courriels et Telegram uniquement si vous choisissez d'utiliser notre bot.
+Les données peuvent être communiquées aux établissements bancaires, prestataires de services, conseillers comptables et autorités compétentes, lorsque cela est nécessaire.
+SumUp agit en tant que responsable du traitement indépendant pour les traitements liés à ses propres services de paiement, conformément à sa notice d'information sur la vie privée.
+Les données sont traitées principalement au sein de l'Espace économique européen (EEE). Certains prestataires (SumUp, Google, Telegram et Railway) peuvent également traiter des données en dehors de l'EEE. Dans ce cas, les transferts reposent, le cas échéant, sur l'EU-US Data Privacy Framework ou sur les clauses contractuelles types de la Commission européenne. Vous pouvez demander une copie des garanties applicables au contact pour la vie privée.
+Nous ne vendons pas vos données.
+
+## 5. Conservation
+
+Documents comptables et quittances : 10 ans, conformément à l'article 2220 du Code civil italien, sous réserve d'autres obligations légales.
+Autres données relatives aux dons : 10 ans, comme pour les documents comptables.
+Données utilisées pour les communications relatives à la collecte de fonds : jusqu'au retrait du consentement et, en tout état de cause, pendant une durée maximale de 24 mois à compter de la dernière interaction.
+
+## 6. Communications relatives à la collecte de fonds
+
+Vous recevrez des informations sur nos initiatives et campagnes uniquement avec votre consentement distinct. Vous pouvez le retirer à tout moment en écrivant au contact pour la vie privée, sans conséquence sur votre don ou votre licence DonorScribe.
+Le retrait ne porte pas atteinte à la licéité des traitements antérieurs.
+
+## 7. Vos droits
+
+Vous pouvez exercer vos droits d'accès, de rectification, d'effacement, de limitation, de portabilité et d'opposition, dans les cas prévus par le RGPD, en écrivant à info@ilfuturoeditutti.it.
+Vous pouvez introduire une réclamation auprès de l'autorité italienne de protection des données à caractère personnel (www.garanteprivacy.it) ou d'une autre autorité de contrôle compétente.

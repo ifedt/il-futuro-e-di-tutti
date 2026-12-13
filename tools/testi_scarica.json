@@ -1,0 +1,42 @@
+{
+ "it": {
+  "t1h": "Benvenuto in DonorScribe!",
+  "t1p": "Registrati gratuitamente: basta un minuto. Riceverai la tua chiave di licenza gratuita e il collegamento per scaricare DonorScribe.",
+  "t1b": "Registrati gratis",
+  "t2h": "Collegamento di download scaduto",
+  "t2p": "Nessun problema! Per la tua sicurezza, i collegamenti di download hanno una validità limitata. Puoi richiederne uno nuovo.",
+  "t2b": "Richiedi nuovo collegamento"
+ },
+ "en": {
+  "t1h": "Welcome to DonorScribe!",
+  "t1p": "Register for free — it only takes a minute. You'll receive your free licence key and a link to download DonorScribe.",
+  "t1b": "Register for free",
+  "t2h": "Your download link has expired",
+  "t2p": "No worries! For your security, download links are only valid for a limited time. You can request a new one.",
+  "t2b": "Request a new link"
+ },
+ "fr": {
+  "t1h": "Bienvenue sur DonorScribe !",
+  "t1p": "Inscrivez-vous gratuitement : une minute suffit. Vous recevrez votre clé de licence gratuite et un lien pour télécharger DonorScribe.",
+  "t1b": "Inscrivez-vous gratuitement",
+  "t2h": "Lien de téléchargement expiré",
+  "t2p": "Aucun souci ! Pour votre sécurité, les liens de téléchargement ont une durée de validité limitée. Vous pouvez en demander un nouveau.",
+  "t2b": "Demander un nouveau lien"
+ },
+ "de": {
+  "t1h": "Willkommen bei DonorScribe!",
+  "t1p": "Registrieren Sie sich kostenlos – es dauert nur eine Minute. Sie erhalten Ihren kostenlosen Lizenzschlüssel und einen Link zum Download von DonorScribe.",
+  "t1b": "Kostenlos registrieren",
+  "t2h": "Ihr Download-Link ist abgelaufen",
+  "t2p": "Kein Problem! Zu Ihrer Sicherheit sind Download-Links nur begrenzte Zeit gültig. Sie können einen neuen Link anfordern.",
+  "t2b": "Neuen Link anfordern"
+ },
+ "es": {
+  "t1h": "¡Te damos la bienvenida a DonorScribe!",
+  "t1p": "Regístrate gratis: solo te llevará un minuto. Recibirás tu clave de licencia gratuita y un enlace para descargar DonorScribe.",
+  "t1b": "Regístrate gratis",
+  "t2h": "Enlace de descarga caducado",
+  "t2p": "¡No te preocupes! Por tu seguridad, los enlaces de descarga tienen una validez limitada. Puedes solicitar uno nuevo.",
+  "t2b": "Solicitar un nuevo enlace"
+ }
+}

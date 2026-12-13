@@ -1,0 +1,49 @@
+# Il Futuro è di Tutti APS-ETS — Aviso de privacidad para donantes
+
+De conformidad con el artículo 13 del Reglamento (UE) 2016/679 (RGPD). Versión 1.0 (borrador), 13/12/2026.
+
+## 1. Responsable del tratamiento
+
+Il Futuro è di Tutti APS-ETS, Via Natale Riccardi 73, 27040 Pinarolo Po (PV), número de identificación fiscal italiano 93018390182.
+Contacto de privacidad: info@ilfuturoeditutti.it.
+
+## 2. Libertad de donar
+
+Cada donación es libre y voluntaria. No es necesario donar para obtener o utilizar DonorScribe: la licencia es gratuita e igual para todos.
+
+## 3. Datos tratados, finalidades y bases jurídicas
+
+| Datos y finalidades | Base jurídica |
+|---|---|
+| Nombre, correo electrónico, importe, fecha, método de pago, referencia o concepto del pago: gestión de la donación y comunicaciones relacionadas | Ejecución de la relación contractual (art. 6.1.b RGPD) |
+| Datos contables, recibos y justificantes numerados, eventual declaración relativa a deducciones o desgravaciones fiscales en el extranjero: obligaciones administrativas, contables y fiscales | Obligación legal, cuando proceda (art. 6.1.c); ejecución de la relación contractual para los documentos solicitados |
+| Verificación de pagos, prevención del fraude y protección de los derechos de la Asociación | Interés legítimo (art. 6.1.f) |
+| Comunicaciones sobre iniciativas y captación de fondos | Consentimiento (art. 6.1.a) |
+
+Los datos necesarios para gestionar tu donación y cumplir las obligaciones legales se solicitan exclusivamente para estas finalidades. El consentimiento para recibir comunicaciones de captación de fondos es opcional.
+
+## 4. Pagos y destinatarios de los datos
+
+Puedes donar mediante tarjeta, utilizando SumUp, o mediante transferencia bancaria. Durante el pago, el nombre de la Asociación puede aparecer sin la denominación «APS-ETS».
+Los datos completos de tu tarjeta son gestionados por SumUp y no los recibe la Asociación.
+Utilizamos Google Workspace (Gmail) para los correos electrónicos y Telegram únicamente si eliges utilizar nuestro bot.
+Los datos pueden comunicarse a entidades bancarias, proveedores de servicios, asesores contables y autoridades competentes cuando sea necesario.
+SumUp actúa como responsable independiente del tratamiento para los tratamientos relacionados con sus propios servicios de pago, de conformidad con su Aviso de privacidad.
+Los datos se tratan principalmente dentro del Espacio Económico Europeo (EEE). Algunos proveedores de servicios (SumUp, Google, Telegram y Railway) también pueden tratar datos fuera del EEE. En estos casos, las transferencias se basan, cuando proceda, en el EU-US Data Privacy Framework o en las cláusulas contractuales tipo de la Comisión Europea. Puedes solicitar una copia de las garantías aplicables al contacto de privacidad.
+No vendemos tus datos.
+
+## 5. Conservación
+
+Documentos contables y justificantes: 10 años, de conformidad con el artículo 2220 del Código Civil italiano, sin perjuicio de otras obligaciones legales.
+Otros datos relacionados con las donaciones: 10 años, al igual que los documentos contables.
+Datos para comunicaciones de captación de fondos: hasta la retirada del consentimiento y, en cualquier caso, durante un máximo de 24 meses desde la última interacción.
+
+## 6. Comunicaciones de captación de fondos
+
+Recibirás información sobre nuestras iniciativas y campañas únicamente con tu consentimiento separado. Puedes retirarlo en cualquier momento escribiendo al contacto de privacidad, sin consecuencias para tu donación o tu licencia DonorScribe.
+La retirada no afecta a la licitud de los tratamientos anteriores.
+
+## 7. Tus derechos
+
+Puedes ejercer tus derechos de acceso, rectificación, supresión, limitación del tratamiento, portabilidad y oposición, en los casos previstos por el RGPD, escribiendo a info@ilfuturoeditutti.it.
+Puedes presentar una reclamación ante la autoridad italiana de protección de datos personales (www.garanteprivacy.it) u otra autoridad de control competente.

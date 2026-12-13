@@ -1,0 +1,164 @@
+# DonorScribe — Regeln zur verantwortungsvollen Nutzung (AUP) — v1.0
+
+Trägerorganisation: Il Futuro è di Tutti APS-ETS
+
+Version: 1.0
+
+Gültig ab: 20.12.2026
+
+### Artikel 1 — Zweck
+
+DonorScribe ist eine kostenlose Software, die aus monatelanger ehrenamtlicher Arbeit von Il Futuro è di Tutti APS-ETS entstanden ist.
+
+Wir möchten allen ein nützliches Werkzeug zur Verfügung stellen und dabei die Freiheit der Menschen, die Vertraulichkeit ihrer Inhalte, die IT-Sicherheit und die Rechte anderer respektieren.
+
+Diese Regeln sollen eine verantwortungsvolle Nutzung der Software fördern und deren ordnungsgemäße Funktion gewährleisten.
+
+### Artikel 2 — Anwendungsbereich und Verhältnis zur Lizenz
+
+DonorScribe ist ausschließlich volljährigen Personen vorbehalten.
+
+Diese Regeln ergänzen den Endbenutzer-Lizenzvertrag (EULA) und gelten für alle Nutzer.
+
+Die Lizenz ist kostenlos, für alle gleich und wird unabhängig von etwaigen Spenden erteilt.
+
+Die Regeln zur verantwortungsvollen Nutzung und der Lizenzvertrag sind gemeinsam unter Beachtung der durch die geltenden Rechtsvorschriften anerkannten Rechte zu lesen.
+
+### Artikel 3 — Zulässige Nutzungen
+
+Sie dürfen DonorScribe für persönliche, berufliche, ausbildungsbezogene, pädagogische, wissenschaftliche, kulturelle und vereinsbezogene Zwecke sowie für jede andere rechtmäßige Tätigkeit unter Einhaltung der Lizenzbedingungen nutzen.
+
+Sie dürfen Ihre eigenen Inhalte sowie diejenigen Inhalte verarbeiten, organisieren und exportieren, zu deren Nutzung Sie berechtigt sind.
+
+DonorScribe schränkt die Nutzung nicht aufgrund der Art Ihrer Meinungen, Überzeugungen oder Tätigkeiten ein, sofern diese rechtmäßig sind.
+
+### Artikel 4 — Rechte an Inhalten und Nutzung externer Dienste
+
+Nutzen Sie DonorScribe unter Beachtung des Urheberrechts, des Schutzes personenbezogener Daten, der Vertraulichkeit und der sonstigen Rechte anderer Personen.
+
+Wenn Sie Funktionen nutzen, die mit externen Diensten interagieren, sind Sie verpflichtet, die für diese Dienste rechtmäßig geltenden Bedingungen einzuhalten.
+
+Die technische Möglichkeit, Inhalte zu erfassen oder zu verarbeiten, stellt für sich allein keine Berechtigung dar, diese zu nutzen, zu vervielfältigen oder zu verbreiten.
+
+Die gesetzlich vorgesehenen Ausnahmen, Beschränkungen und zulässigen Nutzungen bleiben uneingeschränkt anerkannt, einschließlich derjenigen für Studium, Forschung, Lehre und Barrierefreiheit.
+
+### Artikel 5 — Unzulässiges Verhalten
+
+DonorScribe darf nicht für folgende Zwecke genutzt werden:
+- rechtswidriger Zugriff auf Systeme, Konten, Informationen oder zugangsbeschränkte Inhalte;
+- rechtswidrige Umgehung von Sicherheitsmaßnahmen oder Zugangsbeschränkungen;
+- vorsätzliche Überlastung von IT-Diensten oder Beeinträchtigung ihrer Funktionsfähigkeit;
+- Beschädigung der Software, des Lizenzsystems oder anderer IT-Systeme;
+- betrügerische Verwendung von Lizenzschlüsseln;
+- Verletzung der Rechte anderer Personen oder Ausübung sonstiger rechtswidriger Tätigkeiten.
+
+Diese Bestimmungen beschränken weder rechtmäßige Forschungs-, Sicherheitsprüfungs- oder Interoperabilitätstätigkeiten noch die Ausübung der gesetzlich und durch die Lizenzen der verwendeten Komponenten anerkannten Rechte.
+
+### Artikel 6 — Lokale technische Schutzmaßnahmen
+
+DonorScribe verfügt über technische Schutzmaßnahmen, die die Häufigkeit der an externe Dienste gerichteten Anfragen automatisch regulieren.
+
+Bei Bedarf kann die Software die Erfassung externer Inhalte verlangsamen oder vorübergehend unterbrechen.
+
+Diese Maßnahmen werden direkt auf Ihrem Computer ausgeführt und dienen dazu, übermäßige Anfragen zu vermeiden und die ordnungsgemäße Funktion der beteiligten Dienste zu gewährleisten.
+
+Sie stellen keine Sanktionen dar und schränken die lokale Verarbeitung nicht ein.
+
+### Artikel 7 — Individuelle Maßnahmen und Verhältnismäßigkeit
+
+Wenn konkrete Anhaltspunkte auf einen möglichen Verstoß gegen diese Regeln hindeuten, kann Il Futuro è di Tutti APS-ETS die Ergreifung individueller Maßnahmen prüfen.
+
+Jede Maßnahme muss in einem angemessenen Verhältnis zur Art, zur Schwere und zur etwaigen Wiederholung des Verhaltens stehen, wobei die Umstände und die Erklärungen des Nutzers zu berücksichtigen sind.
+
+Längerfristige Aussetzungen der Funktionen zur Erfassung externer Inhalte und ein etwaiger Widerruf der Lizenz dürfen ausschließlich aufgrund einer tatsächlichen und begründeten menschlichen Entscheidung angeordnet werden.
+
+Die mit der Prüfung beauftragte Person muss die verfügbaren Anhaltspunkte prüfen, die Umstände des Einzelfalls berücksichtigen und eigenständig entscheiden können, ob eine Maßnahme ergriffen, geändert oder ausgeschlossen wird.
+
+Eine technische Auffälligkeit stellt für sich allein keinen Nachweis eines Verstoßes dar.
+
+Bei Problemen, die auf Fehler der Software zurückzuführen sind, werden keine individuellen Sanktionen verhängt.
+
+Der Widerruf der Lizenz stellt eine außergewöhnliche Maßnahme dar, die in Betracht gezogen werden kann, wenn die Schwere der Umstände dies rechtfertigt und weniger einschneidende Maßnahmen nicht ausreichen.
+
+### Artikel 8 — Anfechtung und Überprüfung
+
+Wenn eine individuelle Maßnahme gegen Sie ergriffen wird, haben Sie das Recht, deren Gründe zu erfahren, Erklärungen abzugeben und eine Überprüfung zu beantragen.
+
+Sie können die Entscheidung anfechten, indem Sie an folgende Adresse schreiben: donorscribe.licenza@ilfuturoeditutti.it
+
+Ihr Antrag wird von einer beauftragten Person geprüft, die die verfügbaren Anhaltspunkte und die von Ihnen vorgebrachten Stellungnahmen berücksichtigt.
+
+Erweist sich die Maßnahme als ungerechtfertigt oder unverhältnismäßig, wird sie geändert oder aufgehoben.
+
+Das Ergebnis der Überprüfung wird Ihnen mitgeteilt.
+
+Die Möglichkeit, eine Entscheidung anzufechten, schränkt die sonstigen gesetzlich vorgesehenen Rechtsbehelfe nicht ein.
+
+### Artikel 9 — Schutz personenbezogener Daten
+
+Ihre Inhalte bleiben Ihre Inhalte.
+
+DonorScribe verarbeitet Audio- und Videodateien sowie Transkriptionen direkt auf Ihrem Computer. Il Futuro è di Tutti APS-ETS erhält diese Inhalte im Rahmen des normalen Betriebs der Software nicht.
+
+Bei der Lizenzüberprüfung werden folgende Informationen an den Server des Vereins übermittelt:
+- Lizenzschlüssel;
+- technischer Fingerabdruck des Computers (Hash);
+- Betriebssystem;
+- Version von DonorScribe;
+- Signal, das auf ein mögliches Zurückstellen der Computeruhr hinweist.
+
+Mit Ihrer Einwilligung kann DonorScribe automatisch Fehlerberichte und tägliche technische Statistiken übermitteln, ausschließlich um Funktionsstörungen zu erkennen und die Zuverlässigkeit der Software zu verbessern.
+
+Diese Informationen werden getrennt von der Lizenzüberprüfung übermittelt und enthalten keine Ihrer Inhalte.
+
+Sie können Ihre Einwilligung jederzeit verweigern oder widerrufen, ohne dass dadurch die Funktionen der Software eingeschränkt werden.
+
+Manuelle Meldungen bleiben freiwillig.
+
+Informationen zu den Verarbeitungszwecken, Rechtsgrundlagen, Speicherfristen und Ihren Rechten finden Sie in der Datenschutzerklärung von DonorScribe.
+
+Die Annahme dieser Regeln stellt keine Einwilligung in die freiwillige Verarbeitung personenbezogener Daten dar.
+
+### Artikel 10 — Meldungen, technische Probleme und Schwachstellen
+
+Die Zusammenarbeit mit den Nutzern ist wichtig, um DonorScribe zu verbessern.
+
+Wenn Sie auf ein technisches Problem stoßen, können Sie dieses unter folgender Adresse melden: donorscribe.licenza@ilfuturoeditutti.it
+
+Wenn Sie eine mögliche Schwachstelle oder ein Sicherheitsproblem feststellen, können Sie dies über die dafür vorgesehene E-Mail-Adresse melden: donorscribe.sicurezza@ilfuturoeditutti.it
+
+Wir bitten Sie, das Problem zu beschreiben, ohne Passwörter, Lizenzschlüssel, vertrauliche Inhalte oder nicht erforderliche personenbezogene Daten zu übermitteln.
+
+Im Falle einer Schwachstelle ermutigen wir Sie, mit dem Verein zusammenzuarbeiten, um deren Überprüfung und Behebung zu erleichtern, ohne andere Personen unnötigen Risiken auszusetzen.
+
+Manuelle Meldungen sind stets freiwillig. Automatische Fehlerberichte und technische Statistiken werden ausschließlich mit Ihrer Einwilligung übermittelt.
+
+### Artikel 11 — Unabhängigkeit von Spenden
+
+DonorScribe ist ein kostenloses Geschenk von Il Futuro è di Tutti APS-ETS.
+
+Etwaige Spenden sind Ausdruck freiwilliger Solidarität und unterstützen die Arbeit und die Projekte des Vereins.
+
+Ob Sie spenden oder nicht, hat keinen Einfluss auf die Funktionen der Software, die Lizenzbedingungen, die Dauer der Lizenzerteilung, den Zugang zum Support oder die Bewertung von Meldungen.
+
+Diese Regeln gelten gleichermaßen für alle Nutzer.
+
+### Artikel 12 — Versionen, Änderungen und unabdingbare Rechte
+
+Diese Regeln sind durch eine Versionsnummer und ein Gültigkeitsdatum gekennzeichnet.
+
+Frühere Versionen werden aufbewahrt, damit die jeweils geltenden Bedingungen nachvollzogen werden können.
+
+Etwaige wesentliche Änderungen werden vor ihrer Anwendung mitgeteilt und, sofern erforderlich, zur erneuten Annahme vorgelegt.
+
+Änderungen können nicht rückwirkend Sanktionen für zuvor zulässiges Verhalten rechtfertigen.
+
+Die etwaige Einführung neuer Verarbeitungsvorgänge personenbezogener Daten erfordert eine gesonderte Prüfung der Rechtskonformität, eine Aktualisierung der Datenschutzerklärung und, sofern gesetzlich vorgeschrieben, die Einholung einer Einwilligung.
+
+Keine Bestimmung dieser Regeln darf als Verzicht auf oder Einschränkung von unabdingbaren Rechten ausgelegt werden, die durch die geltenden Rechtsvorschriften anerkannt werden.
+
+Il Futuro è di Tutti APS-ETS
+
+www.ilfuturoeditutti.it
+
+Kümmern wir uns gemeinsam um andere.

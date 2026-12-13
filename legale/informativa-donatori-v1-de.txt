@@ -1,0 +1,49 @@
+# Il Futuro è di Tutti APS-ETS — Datenschutzerklärung für Spender
+
+Gemäß Artikel 13 der Verordnung (EU) 2016/679 (DSGVO). Version 1.0 (Entwurf), 13.12.2026.
+
+## 1. Verantwortlicher
+
+Il Futuro è di Tutti APS-ETS, Via Natale Riccardi 73, 27040 Pinarolo Po (PV), italienische Steuernummer 93018390182.
+Datenschutzkontakt: info@ilfuturoeditutti.it.
+
+## 2. Freiwilligkeit der Spende
+
+Jede Spende erfolgt freiwillig und aus freiem Entschluss. Eine Spende ist nicht erforderlich, um DonorScribe zu erhalten oder zu nutzen: Die Lizenz ist kostenlos und für alle gleich.
+
+## 3. Verarbeitete Daten, Zwecke und Rechtsgrundlagen
+
+| Daten und Zwecke | Rechtsgrundlage |
+|---|---|
+| Name, E-Mail-Adresse, Betrag, Datum, Zahlungsmethode, Zahlungsreferenz oder Verwendungszweck: Verwaltung der Spende und damit verbundene Mitteilungen | Erfüllung des Vertragsverhältnisses (Art. 6 Abs. 1 Buchst. b DSGVO) |
+| Buchhaltungsdaten, nummerierte Belege und Quittungen, gegebenenfalls Erklärung zur steuerlichen Absetzbarkeit oder Steuerermäßigung im Ausland: administrative, buchhalterische und steuerliche Pflichten | Rechtliche Verpflichtung, soweit zutreffend (Art. 6 Abs. 1 Buchst. c); Erfüllung des Vertragsverhältnisses für angeforderte Dokumente |
+| Überprüfung von Zahlungen, Betrugsprävention und Wahrung der Rechte des Vereins | Berechtigtes Interesse (Art. 6 Abs. 1 Buchst. f) |
+| Mitteilungen über Initiativen und Spendengewinnung | Einwilligung (Art. 6 Abs. 1 Buchst. a) |
+
+Die zur Verwaltung Ihrer Spende und zur Erfüllung gesetzlicher Verpflichtungen erforderlichen Daten werden ausschließlich zu diesen Zwecken erhoben. Die Einwilligung in Mitteilungen zur Spendengewinnung ist freiwillig.
+
+## 4. Zahlungen und Datenempfänger
+
+Sie können per Karte über SumUp oder per Banküberweisung spenden. Bei der Zahlung kann der Name des Vereins ohne den Zusatz „APS-ETS“ angezeigt werden.
+Die vollständigen Kartendaten werden von SumUp verarbeitet und nicht an den Verein übermittelt.
+Wir nutzen Google Workspace (Gmail) für E-Mails und Telegram nur, wenn Sie sich für die Nutzung unseres Bots entscheiden.
+Daten können bei Bedarf an Banken, Dienstleister, Buchhaltungsberater und zuständige Behörden weitergegeben werden.
+SumUp handelt bei der Verarbeitung im Zusammenhang mit seinen eigenen Zahlungsdiensten als eigenständiger Verantwortlicher gemäß seiner Datenschutzerklärung.
+Die Daten werden überwiegend innerhalb des Europäischen Wirtschaftsraums (EWR) verarbeitet. Einige Dienstleister (SumUp, Google, Telegram und Railway) können Daten auch außerhalb des EWR verarbeiten. In diesen Fällen erfolgen die Datenübermittlungen, soweit anwendbar, auf Grundlage des EU-US Data Privacy Framework oder der Standardvertragsklauseln der Europäischen Kommission. Eine Kopie der geltenden Garantien können Sie beim Datenschutzkontakt anfordern.
+Wir verkaufen Ihre Daten nicht.
+
+## 5. Speicherdauer
+
+Buchhaltungsunterlagen und Quittungen: 10 Jahre gemäß Artikel 2220 des italienischen Zivilgesetzbuchs, vorbehaltlich weiterer gesetzlicher Verpflichtungen.
+Sonstige spendebezogene Daten: 10 Jahre, wie bei Buchhaltungsunterlagen.
+Daten für Mitteilungen zur Spendengewinnung: bis zum Widerruf der Einwilligung, jedoch höchstens 24 Monate ab der letzten Interaktion.
+
+## 6. Mitteilungen zur Spendengewinnung
+
+Sie erhalten Informationen über unsere Initiativen und Kampagnen nur mit Ihrer gesonderten Einwilligung. Diese können Sie jederzeit durch eine Nachricht an den Datenschutzkontakt widerrufen, ohne Auswirkungen auf Ihre Spende oder Ihre DonorScribe-Lizenz.
+Die Rechtmäßigkeit der vorherigen Verarbeitung bleibt vom Widerruf unberührt.
+
+## 7. Ihre Rechte
+
+Sie können Ihre Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch in den von der DSGVO vorgesehenen Fällen ausüben, indem Sie an info@ilfuturoeditutti.it schreiben.
+Sie können bei der italienischen Datenschutzaufsichtsbehörde (www.garanteprivacy.it) oder einer anderen zuständigen Aufsichtsbehörde Beschwerde einlegen.

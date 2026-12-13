@@ -1,0 +1,4 @@
+/* Configurazione del modulo licenza. Invio ACCESO (server online dal 12/12). Senza impronta delle condizioni (sha256 qui sotto) il modulo non spedisce. */
+window.DS_MODULO = { enabled: true, apiBase: 'https://licenze.ilfuturoeditutti.it',
+  // condizioni d'uso v6: impronta SHA-256 (esadecimale minuscolo) del testo mostrato in ciascuna lingua. Condizioni v6.2 (13/12/2026), impronte dei file approvati: se il testo pubblicato cambia, vanno ricalcolate.
+  conditions: { version: 'v6.2', sha256: { it: 'fcd197147e30ee9fa8647a399b23c3ba98b9889efb4f8e37c3b145d4ba0597ac', en: 'd0cd8a1d7b6bb6b83ce9d6a53cc4cce8181c6e9e076ba9ea8ec77601aa179386', fr: '0c2ee806df4528e9e0f0435a2292dcd4590d86966290be0d6458b265292e3a8c', de: '035b6ab179cc5d6212ff9cb46a05f31dea4ea6ce008449ef1edf82e420097323', es: 'a34dec6f1cc4cd9477e9cd59c9c46b5e26d1f50b6ae98885898c49b1f6415005' } } };
