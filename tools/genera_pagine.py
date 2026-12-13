@@ -56,7 +56,7 @@ def footer(l):
             f'<div><p>{e(t["f_assoc"])}<br/>{e(t["f_seat"])}<br/>{e(t["f_cf"])} {CF}</p></div>'
             f'<div><p><a href="mailto:{MAIL}">{MAIL}</a></p></div></div>'
             f'<div class="container ds-legal"><a href="{url(l,"cond")}">{e(t["l_terms"])}</a> <a href="{url(l,"priv")}">{e(t["l_priv"])}</a> <a href="{url(l,"aup")}">{e(doc_label("aup", l))}</a> <a href="{url(l,"don")}">{e(doc_label("don", l))}</a> <a href="/cosa-facciamo/">{e(t["l_proj"])}</a> <span class="ds-credit"><a href="https://db-ip.com" target="_blank" rel="noreferrer">IP Geolocation by DB-IP</a></span></div>'
-            '<div class="container footer-bottom"><p>© 2026 Il Futuro è di Tutti APS-ETS · {e(t["closing"])}</p></div></footer>'
+            f'<div class="container footer-bottom"><p>© 2026 Il Futuro è di Tutti APS-ETS · {e(t["closing"])}</p></div></footer>'
             '</main><script src="/donorscribe.js" defer></script></body></html>')
 
 def payments(l, tax=False):
@@ -68,10 +68,10 @@ def payments(l, tax=False):
         feat = i == 0
         cards += (f'<article class="donation-card{" featured" if feat else ""}">' + (f'<span class="recommended">{e(t["rec"])}</span>' if feat else "") +
                   f'<p class="donation-name">{e(name)}</p><p class="donation-amount"><span>€</span>{amt}</p>' + (f'<p class="donation-sugg"><small>{e(t["pay_sugg"])}</small></p>' if feat else '') + f'<p>{e(text)}</p>'
-                  f'<span class="button {"button-coral" if feat else "button-secondary-dark"} is-disabled" role="link" aria-disabled="true" data-pay="{amt}" data-on="{e(t["pay_btn"].replace("{importo}", amt + " €"))}">{e(t["sumup_off"])}</span></article>')
-    cards += (f'<article class="donation-card"><p class="donation-name">{e(t["other"])}</p><p class="donation-amount"><span>€</span><input class="f-in ds-other" id="pay-other" type="number" inputmode="numeric" min="5" max="10000" step="1" placeholder="{e(t["other_ph"])}" aria-label="{e(t["other"])}" data-err="{e(t["other_err"])}" disabled/></p><p>{e(t["other_t"])}</p>'
+                  f'<span class="button {"button-coral" if feat else "button-secondary-dark"}" role="button" tabindex="0" data-pay="{amt}" data-on="{e(t["pay_btn"].replace("{importo}", amt + " €"))}">{e(t["pay_btn"].replace("{importo}", amt + " €"))}</span></article>')
+    cards += (f'<article class="donation-card"><p class="donation-name">{e(t["other"])}</p><p class="donation-amount"><span>€</span><input class="f-in ds-other" id="pay-other" type="number" inputmode="numeric" min="5" max="10000" step="1" placeholder="{e(t["other_ph"])}" aria-label="{e(t["other"])}" data-err="{e(t["other_err"])}"/></p><p>{e(t["other_t"])}</p>'
               f'<p class="f-err" id="pay-other-err" role="alert" hidden></p>'
-              f'<span class="button button-secondary-dark is-disabled" role="link" aria-disabled="true" data-pay-other data-on="{e(t["pay_btn"])}">{e(t["sumup_off"])}</span></article>')
+              f'<span class="button button-secondary-dark" role="button" tabindex="0" data-pay-other data-on="{e(t["pay_btn"])}">{e(t["pay_btn"].replace("{importo}", "… €"))}</span></article>')
     return (
      f'<div id="ds-pay" data-lang="{l}" data-err="{_esc(t["pay_err"])}" hidden></div>'
      f'<section class="donation-section" id="dona"><div class="container"><div class="section-heading donation-heading"><p class="eyebrow dark">{e(t["pay_eyebrow"])}</p><h2>{e(t["pay_h"])}</h2><p>{e(t["pay_intro"])}</p></div></div></section>'
@@ -213,13 +213,49 @@ def page_modulo(l):
      f'<section class="volunteer-section"><div class="container f-wrap">{body}</div></section>'
      + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe-modulo.js"></script>'))
 
+
+def _inl(x):
+    parts = re.split(r"(\*\*[^*]+\*\*)", x)
+    return "".join(f"<strong>{e(q[2:-2])}</strong>" if q.startswith("**") and q.endswith("**") and len(q) > 4 else e(q) for q in parts if q)
+
+def md_html(src):
+    """Markdown semplice (titoli, elenchi, tabelle, grassetto, righe) -> HTML già pronto nella pagina: non serve JavaScript."""
+    L = src.replace("\r", "").split("\n"); i = 0; out = []; first = True
+    while i < len(L):
+        ln = L[i]
+        if not ln.strip(): i += 1; continue
+        m = re.match(r"^(#{1,4})\s+(.*)$", ln)
+        if m:
+            if not (first and len(m.group(1)) == 1):
+                n = min(max(len(m.group(1)) + 1, 2), 4); out.append(f"<h{n}>{_inl(m.group(2))}</h{n}>")
+            first = False; i += 1; continue
+        first = False
+        if re.match(r"^\s*[-*]\s+", ln):
+            items = []
+            while i < len(L) and re.match(r"^\s*[-*]\s+", L[i]): items.append("<li>" + _inl(re.sub(r"^\s*[-*]\s+", "", L[i])) + "</li>"); i += 1
+            out.append("<ul>" + "".join(items) + "</ul>"); continue
+        if re.match(r"^\s*\|", ln):
+            rows = []
+            while i < len(L) and re.match(r"^\s*\|", L[i]): rows.append(L[i]); i += 1
+            tr = []
+            for ri, r in enumerate(rows):
+                if re.match(r"^\s*\|[\s:|-]+\|?\s*$", r): continue
+                cells = re.sub(r"^\||\|$", "", r.strip()).split("|"); tag = "th" if ri == 0 else "td"
+                tr.append("<tr>" + "".join(f"<{tag}>{_inl(c.strip())}</{tag}>" for c in cells) + "</tr>")
+            out.append('<table class="ds-doc-table">' + "".join(tr) + "</table>"); continue
+        para = []
+        while i < len(L) and L[i].strip() and not re.match(r"^(#{1,4}\s|\s*[-*]\s+|\s*\|)", L[i]): para.append(_inl(L[i])); i += 1
+        out.append("<p>" + "<br/>".join(para) + "</p>")
+    return "".join(out)
+
 def page_doc(l, key):
     f = f"/legale/{DOCS[key]}-{l}.txt"; title = doc_title(key, l)
+    body = md_html(open(os.path.join(ROOT, "legale", f"{DOCS[key]}-{l}.txt"), encoding="utf-8").read())
     return (head(l, title, title, key) + header(l, key) +
      f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">DonorScribe</p><h1>{e(title)}</h1></div></div></section>'
-     f'<section class="volunteer-section"><div class="container"><article id="doc-text" class="ds-doc" data-src="{f}"></article><noscript><p><a href="{f}">{f}</a></p></noscript>'
+     f'<section class="volunteer-section"><div class="container"><article id="doc-text" class="ds-doc">{body}</article>'
      f'<p><a class="text-link" href="{f}">.txt</a></p></div></section>'
-     + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/donorscribe-condizioni.js" defer></script>'))
+     + footer(l))
 
 SCA = json.load(open(os.path.join(ROOT, "tools", "testi_scarica.json"), encoding="utf-8"))
 
