@@ -29,14 +29,14 @@ Los datos completos de tu tarjeta son gestionados por SumUp y no los recibe la A
 Utilizamos Google Workspace (Gmail) para los correos electrónicos y Telegram únicamente si eliges utilizar nuestro bot.
 Los datos pueden comunicarse a entidades bancarias, proveedores de servicios, asesores contables y autoridades competentes cuando sea necesario.
 SumUp actúa como responsable independiente del tratamiento para los tratamientos relacionados con sus propios servicios de pago, de conformidad con su Aviso de privacidad.
-Las posibles transferencias de datos fuera del Espacio Económico Europeo se realizan respetando las garantías previstas por el RGPD, incluidas las decisiones de adecuación y las cláusulas contractuales tipo, cuando proceda [transferencias efectivas y garantías de cada proveedor: por verificar]. Puedes solicitar información y una copia de las garantías al contacto de privacidad.
+Los datos se tratan principalmente dentro del Espacio Económico Europeo (EEE). Algunos proveedores de servicios (SumUp, Google, Telegram y Railway) también pueden tratar datos fuera del EEE. En estos casos, las transferencias se basan, cuando proceda, en el EU-US Data Privacy Framework o en las cláusulas contractuales tipo de la Comisión Europea. Puedes solicitar una copia de las garantías aplicables al contacto de privacidad.
 No vendemos tus datos.
 
 ## 5. Conservación
 
 Documentos contables y justificantes: 10 años, de conformidad con el artículo 2220 del Código Civil italiano, sin perjuicio de otras obligaciones legales.
-Otros datos relacionados con las donaciones: [por verificar].
-Datos para comunicaciones de captación de fondos: hasta la retirada del consentimiento y, en cualquier caso, durante un máximo de [por verificar].
+Otros datos relacionados con las donaciones: 10 años, al igual que los documentos contables.
+Datos para comunicaciones de captación de fondos: hasta la retirada del consentimiento y, en cualquier caso, durante un máximo de 24 meses desde la última interacción.
 
 ## 6. Comunicaciones de captación de fondos
 

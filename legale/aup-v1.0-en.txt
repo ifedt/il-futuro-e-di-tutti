@@ -102,7 +102,7 @@ DonorScribe processes audio, video and transcriptions directly on your computer.
 
 During licence verification, the following information is transmitted to the Association's server:
 - licence key;
-- technical computer identifier (hash);
+- technical fingerprint of the computer (hash);
 - operating system;
 - DonorScribe version;
 - signal indicating whether the computer's clock has been set back.

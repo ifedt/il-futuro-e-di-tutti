@@ -14,7 +14,7 @@ def e(x, quote=True):
     return f'<span class="todo">{x}</span>' if x.startswith('[TESTO DA INSERIRE') else x
 
 def prefix(l): return "" if l == "it" else "/" + l
-def url(l, page): return f"{prefix(l)}/{ {'ds':'software/donorscribe','dona':'dona','ver':'software/donorscribe/verifica','mod':'software/donorscribe/richiedi','cond':'legale/condizioni','priv':'legale/privacy','aup':'legale/aup','don':'legale/donatori'}[page] }/"
+def url(l, page): return f"{prefix(l)}/{ {'ds':'software/donorscribe','dona':'dona','ver':'software/donorscribe/verifica','mod':'software/donorscribe/richiedi','cond':'legale/condizioni','dl':'software/donorscribe/scarica','priv':'legale/privacy','aup':'legale/aup','don':'legale/donatori'}[page] }/"
 
 def ml(x):
     return ''.join(f'<p>{e(r)}</p>' for r in x.split('\n'))
@@ -125,7 +125,7 @@ def page_ds(l):
      f'<p><label class="ds-decl"><input type="checkbox" disabled/> {e(t["terr_decl"])}</label></p>'
      f'<p><a class="button button-coral" href="{url(l,"mod")}">{e(t["cta_lic"])}</a></p>'
      f'<p><a class="text-link" href="{url(l,"ver")}">{e(VER[l]["link_label"])}</a></p>'
-     f'<p><span class="button button-coral is-disabled" role="link" aria-disabled="true">{e(t["dl_btn"])}</span><br/>{e(t["dl_micro"])}</p>'
+     f'<p>{e(t["dl_micro"])}</p>'
      + avviso(l) +
      f'<p>{e(t["lic_mail_note"])}<br/><a class="text-link" href="mailto:{MAIL}?subject={subj}">{MAIL}</a></p></div></div></section>'
      + payments(l) + impact(l) + f'<section class="volunteer-section"><div class="container"><p class="ds-free"><strong>{e(t["closing"])}</strong></p></div></section>' + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script>'))
@@ -221,11 +221,25 @@ def page_doc(l, key):
      f'<p><a class="text-link" href="{f}">.txt</a></p></div></section>'
      + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/donorscribe-condizioni.js" defer></script>'))
 
+NOREG = "[TESTO DA INSERIRE: scarica solo dopo la registrazione / errore link scaduto, in arrivo da ChatGPT]"
+def todo_txt(x): return f'<span class="todo">{e(x)}</span>'
+
+def page_scarica(l):
+    t = T[l]
+    return (head(l, t["dl_btn"], t["dl_btn"], "dl") + header(l, "dl") +
+     f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">DonorScribe</p><h1>{e(t["dl_btn"])}</h1></div></div></section>'
+     f'<section class="volunteer-section"><div class="container"><div id="dl-box" data-lang="{l}" data-noreg="{_esc(NOREG)}" data-err="{_esc(NOREG)}">'
+     f'<p id="dl-need" class="v-out v-warn" hidden>{todo_txt(NOREG)} <a class="text-link" href="{url(l,"mod")}">{e(t["cta_lic"])}</a></p>'
+     f'<p id="dl-ready" hidden><button type="button" class="button button-coral" id="dl-btn">{e(t["dl_btn"])}</button><br/>{e(t["dl_micro"])}</p>'
+     f'<p id="dl-err" class="v-out v-bad" role="alert" hidden>{todo_txt(NOREG)}</p></div></div></section>'
+     + payments(l) + avviso(l)
+     + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script><script src="/donorscribe-scarica.js" defer></script>'))
+
 def write(path, content):
     full = os.path.join(ROOT, path.lstrip("/"), "index.html")
     os.makedirs(os.path.dirname(full), exist_ok=True)
     open(full, "w", encoding="utf-8").write(content)
 
 for l in LANGS:
-    write(url(l, "ds"), page_ds(l)); write(url(l, "dona"), page_dona(l)); write(url(l, "ver"), page_verifica(l)); write(url(l, "mod"), page_modulo(l)); [write(url(l, k), page_doc(l, k)) for k in DOCS]
-print("ok", len(LANGS) * 8, "pagine")
+    write(url(l, "ds"), page_ds(l)); write(url(l, "dona"), page_dona(l)); write(url(l, "ver"), page_verifica(l)); write(url(l, "mod"), page_modulo(l)); [write(url(l, k), page_doc(l, k)) for k in DOCS]; write(url(l, "dl"), page_scarica(l))
+print("ok", len(LANGS) * 9, "pagine")

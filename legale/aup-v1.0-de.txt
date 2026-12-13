@@ -102,7 +102,7 @@ DonorScribe verarbeitet Audio- und Videodateien sowie Transkriptionen direkt auf
 
 Bei der Lizenzüberprüfung werden folgende Informationen an den Server des Vereins übermittelt:
 - Lizenzschlüssel;
-- technische Kennung des Computers (Hash);
+- technischer Fingerabdruck des Computers (Hash);
 - Betriebssystem;
 - Version von DonorScribe;
 - Signal, das auf ein mögliches Zurückstellen der Computeruhr hinweist.

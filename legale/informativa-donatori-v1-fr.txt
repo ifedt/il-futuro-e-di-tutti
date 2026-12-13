@@ -29,14 +29,14 @@ Les données complètes de votre carte sont gérées par SumUp et ne sont pas re
 Nous utilisons Google Workspace (Gmail) pour les courriels et Telegram uniquement si vous choisissez d'utiliser notre bot.
 Les données peuvent être communiquées aux établissements bancaires, prestataires de services, conseillers comptables et autorités compétentes, lorsque cela est nécessaire.
 SumUp agit en tant que responsable du traitement indépendant pour les traitements liés à ses propres services de paiement, conformément à sa notice d'information sur la vie privée.
-Les éventuels transferts de données en dehors de l'Espace économique européen respectent les garanties prévues par le RGPD, notamment les décisions d'adéquation et les clauses contractuelles types, le cas échéant [transferts effectifs et garanties de chaque prestataire : à vérifier]. Vous pouvez demander des informations et une copie de ces garanties au contact pour la vie privée.
+Les données sont traitées principalement au sein de l'Espace économique européen (EEE). Certains prestataires (SumUp, Google, Telegram et Railway) peuvent également traiter des données en dehors de l'EEE. Dans ce cas, les transferts reposent, le cas échéant, sur l'EU-US Data Privacy Framework ou sur les clauses contractuelles types de la Commission européenne. Vous pouvez demander une copie des garanties applicables au contact pour la vie privée.
 Nous ne vendons pas vos données.
 
 ## 5. Conservation
 
 Documents comptables et quittances : 10 ans, conformément à l'article 2220 du Code civil italien, sous réserve d'autres obligations légales.
-Autres données relatives aux dons : [à vérifier].
-Données utilisées pour les communications relatives à la collecte de fonds : jusqu'au retrait du consentement et, en tout état de cause, pendant une durée maximale de [à vérifier].
+Autres données relatives aux dons : 10 ans, comme pour les documents comptables.
+Données utilisées pour les communications relatives à la collecte de fonds : jusqu'au retrait du consentement et, en tout état de cause, pendant une durée maximale de 24 mois à compter de la dernière interaction.
 
 ## 6. Communications relatives à la collecte de fonds
 

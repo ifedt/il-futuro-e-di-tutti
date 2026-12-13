@@ -45,4 +45,4 @@ Les fonctionnalités facultatives, telles que la traduction ou l'intelligence ar
 Accès, rectification, effacement, limitation, portabilité, opposition et retrait des consentements, en écrivant au contact pour la vie privée ; droit d'introduire une réclamation auprès de l'autorité italienne de protection des données à caractère personnel (Garante per la protezione dei dati personali).
 
 ## 7. Sécurité
-Les réponses du serveur sont signées et les communications de l'Association vers le logiciel sont exclusivement signées et entrantes. Aucun système n'est sécurisé à 100 %.
+Les réponses du serveur sont signées numériquement. Le logiciel n'accepte que les messages provenant du serveur de l'Association dont la signature numérique est valide et ne transmet à ce serveur que les données nécessaires aux vérifications et aux transmissions facultatives décrites dans la présente notice. Aucun système n'est sécurisé à 100 %.

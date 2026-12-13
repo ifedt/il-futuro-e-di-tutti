@@ -24,13 +24,13 @@ I dati completi della carta sono gestiti da SumUp e non vengono ricevuti dall'As
 Utilizziamo Google Workspace (Gmail) per le email e Telegram soltanto se scegli di utilizzare il nostro bot.
 I dati possono essere comunicati agli istituti bancari, ai fornitori di servizi, ai consulenti contabili e alle autorità competenti, quando necessario.
 SumUp opera come titolare autonomo per i trattamenti connessi ai propri servizi di pagamento, secondo la propria informativa sulla privacy.
-Eventuali trasferimenti di dati fuori dallo Spazio economico europeo avvengono nel rispetto delle garanzie previste dal GDPR, comprese le decisioni di adeguatezza e le clausole contrattuali standard, ove applicabili [trasferimenti effettivi e garanzie dei singoli fornitori: da verificare]. Puoi richiedere informazioni e copia delle garanzie al contatto privacy.
+I dati sono trattati prevalentemente nello Spazio economico europeo (SEE). Alcuni fornitori (SumUp, Google, Telegram e Railway) possono trattare dati anche fuori dal SEE. In tali casi i trasferimenti si basano, ove applicabili, sul Data Privacy Framework UE-USA o sulle clausole contrattuali tipo della Commissione europea. Puoi chiedere copia delle garanzie applicabili al contatto privacy.
 Non vendiamo i tuoi dati.
 
 ## 5. Conservazione
 Documenti contabili e quietanze: 10 anni, ai sensi dell'art. 2220 del Codice civile italiano, salvo ulteriori obblighi di legge.
-Altri dati relativi alle donazioni: [da verificare].
-Dati per comunicazioni di raccolta fondi: fino alla revoca del consenso e comunque non oltre [da verificare].
+Altri dati relativi alle donazioni: 10 anni, come i documenti contabili.
+Dati per comunicazioni di raccolta fondi: fino alla revoca del consenso e comunque non oltre 24 mesi dall'ultima interazione.
 
 ## 6. Comunicazioni di raccolta fondi
 Riceverai aggiornamenti sulle nostre iniziative e campagne soltanto con il tuo consenso separato. Puoi revocarlo in qualsiasi momento scrivendo al contatto privacy, senza conseguenze sulla donazione o sulla licenza DonorScribe.

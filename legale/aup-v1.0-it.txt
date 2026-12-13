@@ -90,7 +90,7 @@ DonorScribe elabora audio, video e trascrizioni direttamente sul tuo computer. I
 
 Durante la verifica della licenza vengono trasmesse al server dell'associazione le seguenti informazioni:
 - chiave di licenza;
-- identificativo tecnico del computer (hash);
+- impronta tecnica del computer (hash);
 - sistema operativo;
 - versione di DonorScribe;
 - segnale relativo all'eventuale arretramento dell'orologio del computer.

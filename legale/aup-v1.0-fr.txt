@@ -102,7 +102,7 @@ DonorScribe traite les fichiers audio et vidéo ainsi que les transcriptions dir
 
 Lors de la vérification de la licence, les informations suivantes sont transmises au serveur de l'Association :
 - clé de licence ;
-- identifiant technique de l'ordinateur (hash) ;
+- empreinte technique de l'ordinateur (hash) ;
 - système d'exploitation ;
 - version de DonorScribe ;
 - signal indiquant un éventuel recul de l'horloge de l'ordinateur.
