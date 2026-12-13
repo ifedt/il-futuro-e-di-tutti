@@ -14,7 +14,7 @@ def e(x, quote=True):
     return f'<span class="todo">{x}</span>' if x.startswith('[TESTO DA INSERIRE') else x
 
 def prefix(l): return "" if l == "it" else "/" + l
-def url(l, page): return f"{prefix(l)}/{ {'ds':'software/donorscribe','dona':'dona','ver':'software/donorscribe/verifica','mod':'software/donorscribe/richiedi','cond':'legale/condizioni','dl':'software/donorscribe/scarica','priv':'legale/privacy','aup':'legale/aup','don':'legale/donatori'}[page] }/"
+def url(l, page): return f"{prefix(l)}/{ {'ds':'software/donorscribe','dona':'dona','ver':'software/donorscribe/verifica','mod':'software/donorscribe/richiedi','cond':'legale/condizioni','dl':'software/donorscribe/scarica','sw':'software','priv':'legale/privacy','aup':'legale/aup','don':'legale/donatori'}[page] }/"
 
 def ml(x):
     return ''.join(f'<p>{e(r)}</p>' for r in x.split('\n'))
@@ -39,15 +39,18 @@ def head(l, title, desc, page):
             f'<meta property="og:image" content="https://www.ilfuturoeditutti.it/hero-community.jpg"/><meta property="og:type" content="website"/>'
             '</head><body>')
 
+SWT = json.load(open(os.path.join(ROOT, 'tools', 'testi_software_sites.json'), encoding='utf-8'))
+
 def header(l, page):
     t = T[l]
+    swn = e(SWT[l]['nav'])
     sw = "".join(f'<a href="{url(x,page)}" hreflang="{x}" lang="{x}"' + (' aria-current="true" class="on"' if x == l else '') + f'>{NAMES[x]}</a>' for x in LANGS)
     return (f'<main class="inner-page support-page"><a class="skip-link" href="#contenuto">{e(t["skip"])}</a>'
             f'<div class="lang-bar"><div class="container"><nav aria-label="{e(t["lang_label"])}">{sw}</nav></div></div>'
             '<header class="site-header inner-header"><div class="container header-inner">'
             '<a class="brand" href="/" aria-label="Il Futuro è di Tutti APS-ETS, home"><img class="brand-logo" src="/logo-il-futuro.jpg" alt="" aria-hidden="true"/><span class="brand-name">Il Futuro è di Tutti APS-ETS</span></a>'
-            f'<nav class="desktop-nav ds-nav"><a href="{url(l,"ds")}">{e(t["nav_ds"])}</a><a class="button button-small" href="{url(l,"dona")}">{e(t["nav_donate"])}</a></nav>'
-            f'<details class="mobile-menu"><summary>Menu</summary><nav><a href="{url(l,"ds")}">{e(t["nav_ds"])}</a><a href="{url(l,"dona")}">{e(t["nav_donate"])}</a><a href="/sostienici/">{e(t["nav_support"])}</a></nav></details>'
+            f'<nav class="desktop-nav ds-nav"><a href="{url(l,"sw")}">{swn}</a><a href="{url(l,"ds")}">{e(t["nav_ds"])}</a><a class="button button-small" href="{url(l,"dona")}">{e(t["nav_donate"])}</a></nav>'
+            f'<details class="mobile-menu"><summary>Menu</summary><nav><a href="{url(l,"sw")}">{swn}</a><a href="{url(l,"ds")}">{e(t["nav_ds"])}</a><a href="{url(l,"dona")}">{e(t["nav_donate"])}</a><a href="/sostienici/">{e(t["nav_support"])}</a></nav></details>'
             '</div></header>')
 
 def footer(l):
@@ -270,11 +273,19 @@ def page_scarica(l):
      + payments(l) + avviso(l)
      + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script><script src="/donorscribe-scarica.js" defer></script>'))
 
+def page_software(l):
+    x = SWT[l]
+    return (head(l, x["title"], x["desc"], "sw") + header(l, "sw") +
+     f'<section class="page-hero support-page-hero" id="contenuto" aria-labelledby="software-title"><div class="container support-hero-grid"><div><h1 id="software-title">{e(x["h1"])}</h1><p class="page-lead">{e(x["lead"])}</p></div>'
+     f'<article class="support-trust-card" aria-labelledby="donorscribe-title"><h2 id="donorscribe-title">DonorScribe</h2><p>{e(x["p1"])}</p><p>{e(x["p2"])}</p>'
+     f'<div class="ds-cta"><a class="button" href="{url(l,"ds")}">{e(x["b1"])}</a><a class="button button-secondary-dark" href="{url(l,"dona")}">{e(x["b2"])}</a></div></article></div></section>'
+     + footer(l))
+
 def write(path, content):
     full = os.path.join(ROOT, path.lstrip("/"), "index.html")
     os.makedirs(os.path.dirname(full), exist_ok=True)
     open(full, "w", encoding="utf-8").write(content)
 
 for l in LANGS:
-    write(url(l, "ds"), page_ds(l)); write(url(l, "dona"), page_dona(l)); write(url(l, "ver"), page_verifica(l)); write(url(l, "mod"), page_modulo(l)); [write(url(l, k), page_doc(l, k)) for k in DOCS]; write(url(l, "dl"), page_scarica(l))
-print("ok", len(LANGS) * 9, "pagine")
+    write(url(l, "sw"), page_software(l)); write(url(l, "ds"), page_ds(l)); write(url(l, "dona"), page_dona(l)); write(url(l, "ver"), page_verifica(l)); write(url(l, "mod"), page_modulo(l)); [write(url(l, k), page_doc(l, k)) for k in DOCS]; write(url(l, "dl"), page_scarica(l))
+print("ok", len(LANGS) * 10, "pagine")
