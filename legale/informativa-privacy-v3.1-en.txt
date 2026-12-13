@@ -1,5 +1,5 @@
 # DonorScribe — Privacy Notice (restricted preliminary distribution)
-Version 3.1 (draft for approval) · Effective date: 20/12/2026
+Version 3.1 · Effective date: 20/12/2026
 **Data Controller:** Il Futuro è di Tutti APS-ETS, Via Natale Riccardi 73, 27040 Pinarolo Po (PV), Italian tax identification number 93018390182. Privacy contact: info@ilfuturoeditutti.it.
 This Privacy Notice covers only the processing activities currently active in the distributed version.
 
