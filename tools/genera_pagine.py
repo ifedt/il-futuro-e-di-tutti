@@ -37,7 +37,7 @@ def head(l, title, desc, page):
             f'<title>{e(title)}</title><meta name="description" content="{e(desc)}"/><link rel="stylesheet" href="{CSS}"/><link rel="stylesheet" href="/donorscribe.css"/>{alts}'
             f'<meta property="og:title" content="{e(title)}"/><meta property="og:description" content="{e(desc)}"/><meta property="og:locale" content="{LOCALE[l]}"/>'
             f'<meta property="og:image" content="https://www.ilfuturoeditutti.it/hero-community.jpg"/><meta property="og:type" content="website"/>'
-            '<meta name="robots" content="noindex"/></head><body>')  # noindex finché non approvato
+            '</head><body>')
 
 def header(l, page):
     t = T[l]
@@ -76,7 +76,7 @@ def payments(l, tax=False):
      f'<div id="ds-pay" data-lang="{l}" data-err="{_esc(t["pay_err"])}" hidden></div>'
      f'<section class="donation-section" id="dona"><div class="container"><div class="section-heading donation-heading"><p class="eyebrow dark">{e(t["pay_eyebrow"])}</p><h2>{e(t["pay_h"])}</h2><p>{e(t["pay_intro"])}</p></div></div></section>'
      f'<section class="bank-section" id="bonifico"><div class="container bank-grid"><div><p class="eyebrow dark">{e(t["bank_eyebrow"])}</p><h2>{e(t["bank_h"])}</h2><p>{e(t["bank_p"])}</p>'
-     f'<p><strong>{e(t["reason"])}:</strong> {e(t["reason_v"]).replace("[RIFERIMENTO]", '<span class="todo">[RIFERIMENTO]</span>')}</p><p class="external-note ds-left">{e(t["bank_note"])}</p></div>'
+     f'<p><strong>{e(t["reason"])}:</strong> {e(t["reason_v"]).replace(" - [RIFERIMENTO]", "")}</p><p class="external-note ds-left">{e(t["bank_note"])}</p></div>'
      f'<div class="iban-box ds-iban"><div><small>{e(t["holder"])}</small><strong>{HOLDER}</strong></div>'
      f'<div><small>{e(t["iban"])}</small><strong id="iban-val">{IBAN_SP}</strong></div>'
      f'<div><small>{e(t["cf"])}</small><strong>{CF}</strong></div>'
@@ -111,7 +111,7 @@ def page_ds(l):
     if t.get("what_items"):
         items = "".join(f"<li><strong>{e(a)}</strong>: {e(b)}</li>" for a, b in t["what_items"])
         extra = (f'<ul class="ds-list">{items}</ul><h3>{e(t["who_h"])}</h3><p>{e(t["who_p"])}</p>'
-                 f'<h3>{e(t["content_h"])}</h3>' + "".join((f'<p><span class="todo">{e(x)}</span></p>' if x.startswith("[") else f"<p>{e(x)}</p>") for x in t["content_p"].split("\n")))
+                 f'<h3>{e(t["content_h"])}</h3>' + "".join((f'<p><a class="text-link" href="{url(l,"priv")}">{e(x[7:-1])}</a></p>' if x.startswith("[LINK: ") else f'<p><span class="todo">{e(x)}</span></p>' if x.startswith("[") else f"<p>{e(x)}</p>") for x in t["content_p"].split("\n")))
     what = f'<p>{e(t["what_p1"])}</p>' if t.get("what_p1") else ""
     free_line = f'<p><strong>{e(t["lic_free_line"])}</strong></p>' if t.get("lic_free_line") else ""
     free_line += f'<div class="ds-terr">{ml(t["terr_notice"])}</div>'
