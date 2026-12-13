@@ -2,7 +2,7 @@
 """Genera le pagine statiche /software/donorscribe e /dona in 5 lingue.
 Uso: python3 tools/genera_pagine.py   (dalla radice del repository)
 Non tocca CNAME, .nojekyll, _next/ né le pagine esistenti."""
-import os, sys, html, json
+import os, sys, html, json, re
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from testi_donorscribe import *
 
@@ -14,11 +14,22 @@ def e(x, quote=True):
     return f'<span class="todo">{x}</span>' if x.startswith('[TESTO DA INSERIRE') else x
 
 def prefix(l): return "" if l == "it" else "/" + l
-def url(l, page): return f"{prefix(l)}/{ {'ds':'software/donorscribe','dona':'dona','ver':'software/donorscribe/verifica','mod':'software/donorscribe/richiedi','cond':'legale/condizioni'}[page] }/"
+def url(l, page): return f"{prefix(l)}/{ {'ds':'software/donorscribe','dona':'dona','ver':'software/donorscribe/verifica','mod':'software/donorscribe/richiedi','cond':'legale/condizioni','priv':'legale/privacy','aup':'legale/aup','don':'legale/donatori'}[page] }/"
 
 def ml(x):
     return ''.join(f'<p>{e(r)}</p>' for r in x.split('\n'))
 
+
+
+DOCS = {"cond": "condizioni-v6.2", "priv": "informativa-privacy-v3.1", "aup": "aup-v1.0", "don": "informativa-donatori-v1"}
+
+def doc_title(key, l):
+    first = open(os.path.join(ROOT, "legale", f"{DOCS[key]}-{l}.txt"), encoding="utf-8").readline().lstrip("# ").strip()
+    return first
+
+def doc_label(key, l):
+    # etichetta breve = parte centrale del titolo del documento (nessun testo scritto da noi)
+    return doc_title(key, l).split(" — ")[1].strip()
 
 def head(l, title, desc, page):
     alts = "".join(f'<link rel="alternate" hreflang="{x}" href="https://www.ilfuturoeditutti.it{url(x,page)}"/>' for x in LANGS)
@@ -44,7 +55,7 @@ def footer(l):
     return (f'<footer class="site-footer"><div class="container footer-top"><div class="footer-brand"><a class="footer-home" href="/">Il Futuro è di Tutti APS-ETS</a></div>'
             f'<div><p>{e(t["f_assoc"])}<br/>{e(t["f_seat"])}<br/>{e(t["f_cf"])} {CF}</p></div>'
             f'<div><p><a href="mailto:{MAIL}">{MAIL}</a></p></div></div>'
-            f'<div class="container ds-legal"><a href="{url(l,"cond")}">{e(t["l_terms"])}</a> <span class="todo">{e(t["l_priv"])} [LINK — {e(t["todo"])}]</span> <a href="/cosa-facciamo/">{e(t["l_proj"])}</a> <span class="ds-credit"><a href="https://db-ip.com" target="_blank" rel="noreferrer">IP Geolocation by DB-IP</a></span></div>'
+            f'<div class="container ds-legal"><a href="{url(l,"cond")}">{e(t["l_terms"])}</a> <a href="{url(l,"priv")}">{e(t["l_priv"])}</a> <a href="{url(l,"aup")}">{e(doc_label("aup", l))}</a> <a href="{url(l,"don")}">{e(doc_label("don", l))}</a> <a href="/cosa-facciamo/">{e(t["l_proj"])}</a> <span class="ds-credit"><a href="https://db-ip.com" target="_blank" rel="noreferrer">IP Geolocation by DB-IP</a></span></div>'
             '<div class="container footer-bottom"><p>© 2026 Il Futuro è di Tutti APS-ETS · {e(t["closing"])}</p></div></footer>'
             '</main><script src="/donorscribe.js" defer></script></body></html>')
 
@@ -191,7 +202,7 @@ def page_modulo(l):
      + f'<fieldset class="f-row" id="row-decl"><legend class="f-label">{e(m["termslabel"])}</legend>'
        + chk("age_declaration", m["age_declaration"]) + f'<small class="f-help">{e(m["minor_help"])}</small>'
        + chk("terms", m["terms"]) + chk("privacy_ack", m["privacy_ack"]) + chk("territory_ok", t["terr_decl"])
-       + f'<p class="ds-terr-box">{e(t["ip_note"])}</p><p><a href="{url(l,"cond")}">{e(t["l_terms"])}</a> {todo("[LINK " + t["l_priv"] + "]")}</p><p class="f-err" id="err-decl" role="alert" hidden></p></fieldset>'
+       + f'<p class="ds-terr-box">{e(t["ip_note"])}</p><p><a href="{url(l,"cond")}">{e(t["l_terms"])}</a> <a href="{url(l,"priv")}">{e(t["l_priv"])}</a></p><p class="f-err" id="err-decl" role="alert" hidden></p></fieldset>'
      + f'<fieldset class="f-row"><legend class="f-label">{e(m["choices"])}</legend>'
        + chk("product", m["product"]) + chk("improve", m["improve"]) + chk("collabconsent", m["collabconsent"]) + chk("fundraising", m["fundraising"])
        + f'<small class="f-help">{e(m["revoke"])} {e(m["nopenalty"])}</small></fieldset>'
@@ -202,12 +213,12 @@ def page_modulo(l):
      f'<section class="volunteer-section"><div class="container f-wrap">{body}</div></section>'
      + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe-modulo.js"></script>'))
 
-def page_cond(l):
-    t = T[l]; f = f"/legale/condizioni-v6.2-{l}.txt"
-    return (head(l, t["l_terms"], t["l_terms"], "cond") + header(l, "cond") +
-     f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">DonorScribe</p><h1>{e(t["l_terms"])}</h1></div></div></section>'
-     f'<section class="volunteer-section"><div class="container"><p><a href="{f}">{e(t["l_terms"])} (v6.2, .txt)</a></p>'
-     f'<pre id="cond-text" class="ds-cond" data-src="{f}"></pre><noscript><p><a href="{f}">{f}</a></p></noscript></div></section>'
+def page_doc(l, key):
+    f = f"/legale/{DOCS[key]}-{l}.txt"; title = doc_title(key, l)
+    return (head(l, title, title, key) + header(l, key) +
+     f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">DonorScribe</p><h1>{e(title)}</h1></div></div></section>'
+     f'<section class="volunteer-section"><div class="container"><article id="doc-text" class="ds-doc" data-src="{f}"></article><noscript><p><a href="{f}">{f}</a></p></noscript>'
+     f'<p><a class="text-link" href="{f}">.txt</a></p></div></section>'
      + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/donorscribe-condizioni.js" defer></script>'))
 
 def write(path, content):
@@ -216,5 +227,5 @@ def write(path, content):
     open(full, "w", encoding="utf-8").write(content)
 
 for l in LANGS:
-    write(url(l, "ds"), page_ds(l)); write(url(l, "dona"), page_dona(l)); write(url(l, "ver"), page_verifica(l)); write(url(l, "mod"), page_modulo(l)); write(url(l, "cond"), page_cond(l))
-print("ok", len(LANGS) * 5, "pagine")
+    write(url(l, "ds"), page_ds(l)); write(url(l, "dona"), page_dona(l)); write(url(l, "ver"), page_verifica(l)); write(url(l, "mod"), page_modulo(l)); [write(url(l, k), page_doc(l, k)) for k in DOCS]
+print("ok", len(LANGS) * 8, "pagine")

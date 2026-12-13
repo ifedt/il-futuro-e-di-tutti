@@ -1,0 +1,41 @@
+# Il Futuro è di Tutti APS-ETS — Informativa sulla privacy per i donatori
+Ai sensi dell'art. 13 del Regolamento (UE) 2016/679 (GDPR). Versione 1.0 (bozza), 13/12/2026.
+
+## 1. Titolare del trattamento
+Il Futuro è di Tutti APS-ETS, Via Natale Riccardi 73, 27040 Pinarolo Po (PV), codice fiscale 93018390182.
+Contatto privacy: info@ilfuturoeditutti.it.
+
+## 2. Libertà della donazione
+Ogni donazione è libera e volontaria. Donare non è necessario per ottenere o utilizzare DonorScribe: la licenza è gratuita e uguale per tutti.
+
+## 3. Dati trattati, finalità e basi giuridiche
+| Dati e finalità | Base giuridica |
+|---|---|
+| Nome, email, importo, data, metodo di pagamento, riferimento o causale: gestione della donazione e comunicazioni correlate | Esecuzione del rapporto (art. 6.1.b GDPR) |
+| Dati contabili, ricevute e quietanze numerate, eventuale dichiarazione relativa alla deduzione o detrazione fiscale all'estero: adempimenti amministrativi, contabili e fiscali | Obbligo legale, ove previsto (art. 6.1.c); esecuzione del rapporto per i documenti richiesti |
+| Verifica dei pagamenti, prevenzione delle frodi e tutela dei diritti dell'Associazione | Legittimo interesse (art. 6.1.f) |
+| Comunicazioni sulle iniziative e sulla raccolta fondi | Consenso (art. 6.1.a) |
+
+I dati necessari alla gestione della donazione e agli adempimenti di legge sono richiesti esclusivamente per tali finalità. Il consenso alle comunicazioni di raccolta fondi è facoltativo.
+
+## 4. Pagamenti e destinatari dei dati
+Puoi donare tramite carta, utilizzando SumUp, oppure mediante bonifico bancario. Durante il pagamento, il nome dell'Associazione potrebbe comparire senza la dicitura «APS-ETS».
+I dati completi della carta sono gestiti da SumUp e non vengono ricevuti dall'Associazione.
+Utilizziamo Google Workspace (Gmail) per le email e Telegram soltanto se scegli di utilizzare il nostro bot.
+I dati possono essere comunicati agli istituti bancari, ai fornitori di servizi, ai consulenti contabili e alle autorità competenti, quando necessario.
+SumUp opera come titolare autonomo per i trattamenti connessi ai propri servizi di pagamento, secondo la propria informativa sulla privacy.
+Eventuali trasferimenti di dati fuori dallo Spazio economico europeo avvengono nel rispetto delle garanzie previste dal GDPR, comprese le decisioni di adeguatezza e le clausole contrattuali standard, ove applicabili [trasferimenti effettivi e garanzie dei singoli fornitori: da verificare]. Puoi richiedere informazioni e copia delle garanzie al contatto privacy.
+Non vendiamo i tuoi dati.
+
+## 5. Conservazione
+Documenti contabili e quietanze: 10 anni, ai sensi dell'art. 2220 del Codice civile italiano, salvo ulteriori obblighi di legge.
+Altri dati relativi alle donazioni: [da verificare].
+Dati per comunicazioni di raccolta fondi: fino alla revoca del consenso e comunque non oltre [da verificare].
+
+## 6. Comunicazioni di raccolta fondi
+Riceverai aggiornamenti sulle nostre iniziative e campagne soltanto con il tuo consenso separato. Puoi revocarlo in qualsiasi momento scrivendo al contatto privacy, senza conseguenze sulla donazione o sulla licenza DonorScribe.
+La revoca non pregiudica la liceità dei trattamenti precedenti.
+
+## 7. I tuoi diritti
+Puoi esercitare i diritti di accesso, rettifica, cancellazione, limitazione, portabilità e opposizione, nei casi previsti dal GDPR, scrivendo a info@ilfuturoeditutti.it.
+Puoi presentare un reclamo al Garante per la protezione dei dati personali (www.garanteprivacy.it) o a un'altra autorità di controllo competente.

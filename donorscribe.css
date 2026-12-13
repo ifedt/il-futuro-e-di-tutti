@@ -54,3 +54,4 @@
 .donation-amount .ds-other{font-size:1.1rem;font-weight:500;width:100%;max-width:12rem;margin-left:.4rem;padding:.6rem .8rem;line-height:1.2}
 .donation-sugg{margin:-.5rem 0 .5rem}
 .ds-warn{max-width:70ch;margin:1.5rem 0}.ds-sha{display:inline-block;vertical-align:top}.ds-sha code{display:block;word-break:break-all;font-size:.85rem;margin-top:.4rem}
+.ds-doc{max-width:75ch;line-height:1.65}.ds-doc h2,.ds-doc h3,.ds-doc h4{margin:1.6rem 0 .6rem}.ds-doc-table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.95rem}.ds-doc-table th,.ds-doc-table td{border:1px solid #d5dcd8;padding:.5rem;text-align:left;vertical-align:top}
