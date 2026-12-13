@@ -1,4 +1,4 @@
-DonorScribe — Terms of Use for the restricted preliminary distribution (v6.2)
+DonorScribe — Terms of Use (v6.2)
 Version 6.2 · Effective date: 20/12/2026
 **Who provides the software:** Il Futuro è di Tutti APS-ETS (the “Association”), Italian tax identification number (codice fiscale) 93018390182, registered office at Via Natale Riccardi 73, 27040 Pinarolo Po (PV), registered in the Italian National Single Register of the Third Sector (RUNTS) under No. 180659, Section B (Social Promotion Associations); legal representative: Gianluca Valle, President. Certified email (PEC): futuroditutti@pec.it · Email: info@ilfuturoeditutti.it. Support and disputes: donorscribe.licenza@ilfuturoeditutti.it. Security and vulnerabilities: donorscribe.sicurezza@ilfuturoeditutti.it. Privacy: info@ilfuturoeditutti.it.
 
@@ -20,7 +20,7 @@ You are responsible for the content you process: use the software only with mate
 
 During ordinary use of the software, audio, video, documents and text remain on your computer and **are not automatically transmitted to the Association**. Features that use an external service (such as online translation or artificial intelligence) transmit the necessary data to that service only after you have selected those features and been informed accordingly.
 
-In the version intended for this distribution, audio and video files retrieved from internet links are used as intermediate materials for the intended processing operations. The software does not provide dedicated features for exporting or independently playing these files. Ordinary file deletion does not constitute irreversible deletion. Files you save yourself are not affected by the software.
+In the version intended for this distribution, audio and video files retrieved from internet links are used as intermediate materials for the intended processing operations. The software does not provide dedicated features for exporting or independently playing these files. These files are intended to be automatically deleted after completion of the operations requiring their use. Ordinary file deletion does not constitute irreversible deletion. Files you save yourself are not affected by the software.
 
 ## 5. Donations
 

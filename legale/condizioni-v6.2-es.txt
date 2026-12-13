@@ -1,4 +1,4 @@
-DonorScribe — Condiciones de uso para la distribución preliminar restringida (v6.2)
+DonorScribe — Condiciones de uso (v6.2)
 Versión 6.2 · Fecha de entrada en vigor: 20/12/2026
 **Quién proporciona el programa:** Il Futuro è di Tutti APS-ETS (la «Asociación»), número de identificación fiscal italiano (codice fiscale) 93018390182, con domicilio social en Via Natale Riccardi 73, 27040 Pinarolo Po (PV), inscrita en el Registro Único Nacional del Tercer Sector italiano (RUNTS) con el n.º 180659, sección B (Asociaciones de Promoción Social); representante legal: Gianluca Valle, Presidente. Correo electrónico certificado (PEC): futuroditutti@pec.it · Correo electrónico: info@ilfuturoeditutti.it. Asistencia y reclamaciones: donorscribe.licenza@ilfuturoeditutti.it. Seguridad y vulnerabilidades: donorscribe.sicurezza@ilfuturoeditutti.it. Privacidad: info@ilfuturoeditutti.it.
 
@@ -20,7 +20,7 @@ Tú eres responsable del contenido que procesas: utiliza el programa únicamente
 
 Durante el uso habitual del programa, los archivos de audio y vídeo, los documentos y los textos permanecen en tu ordenador y **no se transmiten automáticamente a la Asociación**. Las funciones que utilizan un servicio externo (por ejemplo, traducción o inteligencia artificial en línea) transmiten los datos necesarios a dicho servicio únicamente después de que hayas elegido esas funciones y hayas sido informado al respecto.
 
-En la versión destinada a esta distribución, los archivos de audio y vídeo obtenidos a partir de enlaces de Internet se utilizan como material intermedio para los procesos previstos. El programa no ofrece funciones específicas para su exportación o reproducción independiente. La eliminación ordinaria de un archivo no constituye una eliminación irreversible. Los archivos que guardas tú no se ven afectados por el programa.
+En la versión destinada a esta distribución, los archivos de audio y vídeo obtenidos a partir de enlaces de Internet se utilizan como material intermedio para los procesos previstos. El programa no ofrece funciones específicas para su exportación o reproducción independiente. Está previsto que estos archivos se eliminen automáticamente una vez finalizadas las operaciones que requieren su utilización. La eliminación ordinaria de un archivo no constituye una eliminación irreversible. Los archivos que guardas tú no se ven afectados por el programa.
 
 ## 5. Donaciones
 

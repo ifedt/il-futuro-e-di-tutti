@@ -1,4 +1,4 @@
-# DonorScribe — Condizioni d'uso per la distribuzione preliminare riservata (v6.2)
+# DonorScribe — Condizioni d'uso (v6.2)
 Versione 6.2 · Data di efficacia: 20/12/2026
 
 **Chi offre il programma:** Il Futuro è di Tutti APS-ETS (l'«Associazione»), codice fiscale 93018390182, sede in Via Natale Riccardi 73, 27040 Pinarolo Po (PV), iscritta al Registro unico nazionale del Terzo settore (RUNTS) al n. 180659, Sezione B (Associazioni di promozione sociale); legale rappresentante: Gianluca Valle, Presidente. PEC: futuroditutti@pec.it · Email: info@ilfuturoeditutti.it. Assistenza e contestazioni: donorscribe.licenza@ilfuturoeditutti.it. Sicurezza e vulnerabilità: donorscribe.sicurezza@ilfuturoeditutti.it. Privacy: info@ilfuturoeditutti.it.
@@ -15,7 +15,7 @@ Sei tu responsabile del contenuto che elabori: usa il programma solo su material
 
 ## 4. I tuoi contenuti
 Nell'uso ordinario del programma, audio, video, documenti e testi restano sul tuo computer e **non vengono trasmessi automaticamente all'Associazione**. Le funzioni che usano un servizio esterno (per esempio traduzione o intelligenza artificiale in rete) trasmettono i dati necessari a quel servizio solo dopo che le hai scelte e ne sei stato informato.
-Nella versione destinata a questa distribuzione, i file audio e video prelevati da collegamenti internet sono usati come materiale intermedio per le elaborazioni previste. Il programma non mette a disposizione funzioni dedicate alla loro esportazione o riproduzione autonoma. La normale cancellazione di un file non è una cancellazione irreversibile. I file che salvi tu non sono toccati dal programma.
+Nella versione destinata a questa distribuzione, i file audio e video prelevati da collegamenti internet sono usati come materiale intermedio per le elaborazioni previste. Il programma non mette a disposizione funzioni dedicate alla loro esportazione o riproduzione autonoma. Questi file sono destinati alla cancellazione automatica dopo il completamento delle operazioni che ne richiedono l'uso. La normale cancellazione di un file non è una cancellazione irreversibile. I file che salvi tu non sono toccati dal programma.
 
 ## 5. Donazioni
 Il programma è gratuito. Le donazioni all'Associazione sono **volontarie**, sostengono le sue finalità istituzionali (compreso il mantenimento di strumenti digitali gratuiti) e non sono una controprestazione: non servono per usare il programma, non sbloccano funzioni e non sono richieste per ottenere la licenza.

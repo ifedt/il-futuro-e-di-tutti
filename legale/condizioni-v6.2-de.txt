@@ -1,4 +1,4 @@
-DonorScribe — Nutzungsbedingungen für die eingeschränkte vorläufige Verbreitung (v6.2)
+DonorScribe — Nutzungsbedingungen (v6.2)
 Version 6.2 · Gültig ab: 20.12.2026
 **Wer die Software bereitstellt:** Il Futuro è di Tutti APS-ETS (der „Verein“), italienische Steuernummer (codice fiscale) 93018390182, Sitz in Via Natale Riccardi 73, 27040 Pinarolo Po (PV), eingetragen im italienischen nationalen Einheitsregister des Dritten Sektors (RUNTS) unter Nr. 180659, Abschnitt B (Vereine zur sozialen Förderung); gesetzlicher Vertreter: Gianluca Valle, Vorsitzender. Zertifizierte E-Mail (PEC): futuroditutti@pec.it · E-Mail: info@ilfuturoeditutti.it. Support und Beanstandungen: donorscribe.licenza@ilfuturoeditutti.it. Sicherheit und Schwachstellen: donorscribe.sicurezza@ilfuturoeditutti.it. Datenschutz: info@ilfuturoeditutti.it.
 
@@ -20,7 +20,7 @@ Sie sind für die von Ihnen verarbeiteten Inhalte verantwortlich: Verwenden Sie 
 
 Bei der gewöhnlichen Nutzung der Software verbleiben Audio- und Videodateien, Dokumente und Texte auf Ihrem Computer und **werden nicht automatisch an den Verein übermittelt**. Funktionen, die einen externen Dienst nutzen (beispielsweise Online-Übersetzung oder künstliche Intelligenz über das Internet), übermitteln die erforderlichen Daten erst dann an diesen Dienst, wenn Sie die entsprechenden Funktionen ausgewählt haben und darüber informiert wurden.
 
-In der für diese Verbreitung vorgesehenen Version werden über Internetlinks abgerufene Audio- und Videodateien als Zwischenmaterial für die vorgesehenen Verarbeitungsvorgänge verwendet. Die Software stellt keine speziellen Funktionen für deren Export oder eigenständige Wiedergabe bereit. Das gewöhnliche Löschen einer Datei stellt keine unwiderrufliche Löschung dar. Dateien, die Sie selbst speichern, bleiben von der Software unberührt.
+In der für diese Verbreitung vorgesehenen Version werden über Internetlinks abgerufene Audio- und Videodateien als Zwischenmaterial für die vorgesehenen Verarbeitungsvorgänge verwendet. Die Software stellt keine speziellen Funktionen für deren Export oder eigenständige Wiedergabe bereit. Diese Dateien sollen nach Abschluss der Vorgänge, für die sie benötigt werden, automatisch gelöscht werden. Das gewöhnliche Löschen einer Datei stellt keine unwiderrufliche Löschung dar. Dateien, die Sie selbst speichern, bleiben von der Software unberührt.
 
 ## 5. Spenden
 

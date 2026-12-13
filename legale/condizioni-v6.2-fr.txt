@@ -1,4 +1,4 @@
-DonorScribe — Conditions d'utilisation pour la distribution préliminaire restreinte (v6.2)
+DonorScribe — Conditions d'utilisation (v6.2)
 Version 6.2 · Date d'entrée en vigueur : 20/12/2026
 **Qui fournit le logiciel :** Il Futuro è di Tutti APS-ETS (l'« Association »), numéro d'identification fiscale italien (codice fiscale) 93018390182, siège social situé Via Natale Riccardi 73, 27040 Pinarolo Po (PV), inscrite au Registre national unique du tiers secteur italien (RUNTS) sous le n° 180659, section B (Associations de promotion sociale) ; représentant légal : Gianluca Valle, Président. Courrier électronique certifié (PEC) : futuroditutti@pec.it · Email : info@ilfuturoeditutti.it. Assistance et contestations : donorscribe.licenza@ilfuturoeditutti.it. Sécurité et vulnérabilités : donorscribe.sicurezza@ilfuturoeditutti.it. Vie privée : info@ilfuturoeditutti.it.
 
@@ -20,7 +20,7 @@ Vous êtes responsable des contenus que vous traitez : utilisez le logiciel uniq
 
 Dans le cadre de l'utilisation normale du logiciel, les fichiers audio, vidéo, les documents et les textes restent sur votre ordinateur et **ne sont pas automatiquement transmis à l'Association**. Les fonctionnalités qui utilisent un service externe (par exemple, la traduction ou l'intelligence artificielle en ligne) ne transmettent les données nécessaires à ce service qu'après que vous avez choisi ces fonctionnalités et que vous en avez été informé.
 
-Dans la version destinée à cette distribution, les fichiers audio et vidéo récupérés à partir de liens Internet sont utilisés comme éléments intermédiaires pour les traitements prévus. Le logiciel ne propose pas de fonctionnalités dédiées à leur exportation ou à leur lecture indépendante. La suppression ordinaire d'un fichier ne constitue pas une suppression irréversible. Les fichiers que vous enregistrez vous-même ne sont pas affectés par le logiciel.
+Dans la version destinée à cette distribution, les fichiers audio et vidéo récupérés à partir de liens Internet sont utilisés comme éléments intermédiaires pour les traitements prévus. Le logiciel ne propose pas de fonctionnalités dédiées à leur exportation ou à leur lecture indépendante. Ces fichiers sont destinés à être automatiquement supprimés après l'achèvement des opérations nécessitant leur utilisation. La suppression ordinaire d'un fichier ne constitue pas une suppression irréversible. Les fichiers que vous enregistrez vous-même ne sont pas affectés par le logiciel.
 
 ## 5. Dons
 
