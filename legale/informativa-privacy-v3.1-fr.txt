@@ -1,5 +1,5 @@
-# DonorScribe — Notice d'information sur la vie privée (distribution préliminaire restreinte)
-Version 3.1 (projet soumis à approbation) · Date d'entrée en vigueur : 20/12/2026
+# DonorScribe — Notice d'information sur la vie privée
+Version 3.1 · Date d'entrée en vigueur : 20/12/2026
 **Responsable du traitement :** Il Futuro è di Tutti APS-ETS, Via Natale Riccardi 73, 27040 Pinarolo Po (PV), numéro d'identification fiscale italien 93018390182. Contact pour la vie privée : info@ilfuturoeditutti.it.
 La présente notice concerne uniquement les traitements actuellement actifs dans la version distribuée.
 

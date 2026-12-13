@@ -1,5 +1,5 @@
-DonorScribe — Condiciones de uso para la distribución preliminar restringida (v6.2)
-
+DonorScribe — Condiciones de uso (v6.2)
+Versión 6.2 · Fecha de entrada en vigor: 20/12/2026
 **Quién proporciona el programa:** Il Futuro è di Tutti APS-ETS (la «Asociación»), número de identificación fiscal italiano (codice fiscale) 93018390182, con domicilio social en Via Natale Riccardi 73, 27040 Pinarolo Po (PV), inscrita en el Registro Único Nacional del Tercer Sector italiano (RUNTS) con el n.º 180659, sección B (Asociaciones de Promoción Social); representante legal: Gianluca Valle, Presidente. Correo electrónico certificado (PEC): futuroditutti@pec.it · Correo electrónico: info@ilfuturoeditutti.it. Asistencia y reclamaciones: donorscribe.licenza@ilfuturoeditutti.it. Seguridad y vulnerabilidades: donorscribe.sicurezza@ilfuturoeditutti.it. Privacidad: info@ilfuturoeditutti.it.
 
 ## 1. Qué es DonorScribe
@@ -20,7 +20,7 @@ Tú eres responsable del contenido que procesas: utiliza el programa únicamente
 
 Durante el uso habitual del programa, los archivos de audio y vídeo, los documentos y los textos permanecen en tu ordenador y **no se transmiten automáticamente a la Asociación**. Las funciones que utilizan un servicio externo (por ejemplo, traducción o inteligencia artificial en línea) transmiten los datos necesarios a dicho servicio únicamente después de que hayas elegido esas funciones y hayas sido informado al respecto.
 
-En la versión destinada a esta distribución, los archivos de audio y vídeo obtenidos a partir de enlaces de Internet se utilizan como material intermedio para los procesos previstos. El programa no ofrece funciones específicas para su exportación o reproducción independiente. [Está previsto que estos archivos se eliminen automáticamente una vez finalizadas las operaciones que requieren su utilización: pendiente de confirmación tras las pruebas de cancelación, error, cierre forzado y reinicio.] La eliminación ordinaria de un archivo no constituye una eliminación irreversible. Los archivos que guardas tú no se ven afectados por el programa.
+En la versión destinada a esta distribución, los archivos de audio y vídeo obtenidos a partir de enlaces de Internet se utilizan como material intermedio para los procesos previstos. El programa no ofrece funciones específicas para su exportación o reproducción independiente. Está previsto que estos archivos se eliminen automáticamente una vez finalizadas las operaciones que requieren su utilización. La eliminación ordinaria de un archivo no constituye una eliminación irreversible. Los archivos que guardas tú no se ven afectados por el programa.
 
 ## 5. Donaciones
 
@@ -72,11 +72,11 @@ Un «Consumidor» es una persona física que utiliza DonorScribe con fines ajeno
 
 La Asociación puede modificar, limitar, suspender o hacer que determinadas funciones dejen de estar disponibles cuando así lo exijan disposiciones legales, resoluciones de las autoridades, controversias jurídicas u otras circunstancias que hagan necesarias dichas medidas para proteger a la Asociación, a los usuarios o los derechos de terceros, manteniendo las demás funciones en la medida en que sea razonablemente posible e informando a los usuarios de los cambios relevantes. En caso de abuso comprobado de la licencia, manipulación de los mecanismos de verificación o incumplimiento grave de las condiciones de uso, la Asociación puede suspender temporalmente o revocar la licencia de manera proporcionada. Toda decisión es adoptada por una persona, motivada y comunicada al usuario, también mediante un documento firmado por la Asociación que puede utilizarse sin conexión al servidor. Salvo en situaciones de urgencia relacionadas con la seguridad, la medida va precedida de un preaviso. Puedes solicitar una revisión e impugnar la decisión (Normas de uso responsable, art. 8) escribiendo a donorscribe.licenza@ilfuturoeditutti.it. Tus contenidos siguen siendo tuyos: estas medidas no acceden a tus archivos, no los modifican ni los eliminan.
 
-Si el servicio de gestión de licencias cesara, el programa solo podría seguir funcionando si la Asociación publicara un documento específico de continuidad debidamente firmado: esto no está garantizado. [Texto pendiente de revisión.]
+Si el servicio de gestión de licencias cesara, el programa solo podría seguir funcionando si la Asociación publicara un documento específico de continuidad debidamente firmado: esto no está garantizado.
 
 ## 9. Componentes de terceros
 
-DonorScribe utiliza componentes de terceros sujetos a sus respectivas licencias, enumeradas en el archivo LICENZE_TERZE.txt distribuido con el programa. En particular, el programa incluye FFmpeg (versión GPL v3), utilizado como programa independiente: las licencias correspondientes y la información relativa al código fuente se proporcionan con el paquete (LICENZE_TERZE.txt), y el código fuente de FFmpeg correspondiente a la versión distribuida está disponible en la sección «Releases» del repositorio GitHub del proyecto. Ninguna disposición de estas condiciones limita los derechos que te reconoce la licencia de FFmpeg. [Obligaciones derivadas de la GPLv3 y licencias de las demás dependencias: verificar antes de la distribución.]
+DonorScribe utiliza componentes de terceros sujetos a sus respectivas licencias, enumeradas en el archivo LICENZE_TERZE.txt distribuido con el programa. En particular, el programa incluye FFmpeg (versión GPL v3), utilizado como programa independiente: las licencias correspondientes y la información relativa al código fuente se proporcionan con el paquete (LICENZE_TERZE.txt), y el código fuente de FFmpeg correspondiente a la versión distribuida está disponible en la sección «Releases» del repositorio GitHub del proyecto. Ninguna disposición de estas condiciones limita los derechos que te reconoce la licencia de FFmpeg.
 
 ## 10. Legislación aplicable, jurisdicción, idiomas, privacidad y modificaciones
 

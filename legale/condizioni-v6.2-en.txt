@@ -1,5 +1,5 @@
-DonorScribe — Terms of Use for the restricted preliminary distribution (v6.2)
-
+DonorScribe — Terms of Use (v6.2)
+Version 6.2 · Effective date: 20/12/2026
 **Who provides the software:** Il Futuro è di Tutti APS-ETS (the “Association”), Italian tax identification number (codice fiscale) 93018390182, registered office at Via Natale Riccardi 73, 27040 Pinarolo Po (PV), registered in the Italian National Single Register of the Third Sector (RUNTS) under No. 180659, Section B (Social Promotion Associations); legal representative: Gianluca Valle, President. Certified email (PEC): futuroditutti@pec.it · Email: info@ilfuturoeditutti.it. Support and disputes: donorscribe.licenza@ilfuturoeditutti.it. Security and vulnerabilities: donorscribe.sicurezza@ilfuturoeditutti.it. Privacy: info@ilfuturoeditutti.it.
 
 ## 1. What DonorScribe is
@@ -20,7 +20,7 @@ You are responsible for the content you process: use the software only with mate
 
 During ordinary use of the software, audio, video, documents and text remain on your computer and **are not automatically transmitted to the Association**. Features that use an external service (such as online translation or artificial intelligence) transmit the necessary data to that service only after you have selected those features and been informed accordingly.
 
-In the version intended for this distribution, audio and video files retrieved from internet links are used as intermediate materials for the intended processing operations. The software does not provide dedicated features for exporting or independently playing these files. [These files are intended to be automatically deleted after completion of the operations requiring their use: to be confirmed after testing cancellation, errors, forced closure and restart.] Ordinary file deletion does not constitute irreversible deletion. Files you save yourself are not affected by the software.
+In the version intended for this distribution, audio and video files retrieved from internet links are used as intermediate materials for the intended processing operations. The software does not provide dedicated features for exporting or independently playing these files. These files are intended to be automatically deleted after completion of the operations requiring their use. Ordinary file deletion does not constitute irreversible deletion. Files you save yourself are not affected by the software.
 
 ## 5. Donations
 
@@ -72,11 +72,11 @@ A “consumer” is a natural person who uses DonorScribe for purposes outside t
 
 The Association may modify, restrict, suspend or make individual features unavailable where required by legislation, measures taken by authorities, legal disputes or other circumstances in which such action is necessary to protect the Association, users or third-party rights, preserving other features where reasonably possible and informing users of significant changes. In the event of confirmed licence abuse, tampering with verification mechanisms or a serious breach of the Terms of Use, the Association may temporarily suspend or revoke the licence in a proportionate manner. Every decision is made by a human, supported by reasons and communicated to the user, including by means of a document signed by the Association that can be used without connecting to the server. Except in urgent security situations, the measure is preceded by advance notice. You may request a review and challenge the decision (Responsible Use Rules, art. 8) by writing to donorscribe.licenza@ilfuturoeditutti.it. Your content remains yours: these measures do not access, modify or delete your files.
 
-If the licensing service ceases to operate, the software may continue to function only if the Association publishes a dedicated, signed continuity document: this is not guaranteed. [Text to be reviewed.]
+If the licensing service ceases to operate, the software may continue to function only if the Association publishes a dedicated, signed continuity document: this is not guaranteed.
 
 ## 9. Third-party components
 
-DonorScribe uses third-party components under their respective licences, listed in LICENZE_TERZE.txt, which is distributed with the software. In particular, the software includes FFmpeg (GPL v3 version), used as a separate program. The relevant licences and source code information are provided with the package (LICENZE_TERZE.txt), and the FFmpeg source code corresponding to the distributed version is available in the “Releases” section of the project's GitHub repository. Nothing in these Terms restricts the rights granted to you under the FFmpeg licence. [GPLv3 obligations and licences of other dependencies: verify before distribution.]
+DonorScribe uses third-party components under their respective licences, listed in LICENZE_TERZE.txt, which is distributed with the software. In particular, the software includes FFmpeg (GPL v3 version), used as a separate program. The relevant licences and source code information are provided with the package (LICENZE_TERZE.txt), and the FFmpeg source code corresponding to the distributed version is available in the “Releases” section of the project's GitHub repository. Nothing in these Terms restricts the rights granted to you under the FFmpeg licence.
 
 ## 10. Applicable law, jurisdiction, languages, privacy and amendments
 

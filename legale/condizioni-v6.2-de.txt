@@ -1,5 +1,5 @@
-DonorScribe — Nutzungsbedingungen für die eingeschränkte vorläufige Verbreitung (v6.2)
-
+DonorScribe — Nutzungsbedingungen (v6.2)
+Version 6.2 · Gültig ab: 20.12.2026
 **Wer die Software bereitstellt:** Il Futuro è di Tutti APS-ETS (der „Verein“), italienische Steuernummer (codice fiscale) 93018390182, Sitz in Via Natale Riccardi 73, 27040 Pinarolo Po (PV), eingetragen im italienischen nationalen Einheitsregister des Dritten Sektors (RUNTS) unter Nr. 180659, Abschnitt B (Vereine zur sozialen Förderung); gesetzlicher Vertreter: Gianluca Valle, Vorsitzender. Zertifizierte E-Mail (PEC): futuroditutti@pec.it · E-Mail: info@ilfuturoeditutti.it. Support und Beanstandungen: donorscribe.licenza@ilfuturoeditutti.it. Sicherheit und Schwachstellen: donorscribe.sicurezza@ilfuturoeditutti.it. Datenschutz: info@ilfuturoeditutti.it.
 
 ## 1. Was ist DonorScribe?
@@ -20,7 +20,7 @@ Sie sind für die von Ihnen verarbeiteten Inhalte verantwortlich: Verwenden Sie 
 
 Bei der gewöhnlichen Nutzung der Software verbleiben Audio- und Videodateien, Dokumente und Texte auf Ihrem Computer und **werden nicht automatisch an den Verein übermittelt**. Funktionen, die einen externen Dienst nutzen (beispielsweise Online-Übersetzung oder künstliche Intelligenz über das Internet), übermitteln die erforderlichen Daten erst dann an diesen Dienst, wenn Sie die entsprechenden Funktionen ausgewählt haben und darüber informiert wurden.
 
-In der für diese Verbreitung vorgesehenen Version werden über Internetlinks abgerufene Audio- und Videodateien als Zwischenmaterial für die vorgesehenen Verarbeitungsvorgänge verwendet. Die Software stellt keine speziellen Funktionen für deren Export oder eigenständige Wiedergabe bereit. [Diese Dateien sollen nach Abschluss der Vorgänge, für die sie benötigt werden, automatisch gelöscht werden: nach Tests zu Abbruch, Fehlern, erzwungenem Schließen und Neustart zu bestätigen.] Das gewöhnliche Löschen einer Datei stellt keine unwiderrufliche Löschung dar. Dateien, die Sie selbst speichern, bleiben von der Software unberührt.
+In der für diese Verbreitung vorgesehenen Version werden über Internetlinks abgerufene Audio- und Videodateien als Zwischenmaterial für die vorgesehenen Verarbeitungsvorgänge verwendet. Die Software stellt keine speziellen Funktionen für deren Export oder eigenständige Wiedergabe bereit. Diese Dateien sollen nach Abschluss der Vorgänge, für die sie benötigt werden, automatisch gelöscht werden. Das gewöhnliche Löschen einer Datei stellt keine unwiderrufliche Löschung dar. Dateien, die Sie selbst speichern, bleiben von der Software unberührt.
 
 ## 5. Spenden
 
@@ -72,11 +72,11 @@ Ein „Verbraucher“ ist eine natürliche Person, die DonorScribe zu Zwecken nu
 
 Der Verein kann einzelne Funktionen ändern, beschränken, aussetzen oder nicht mehr verfügbar machen, wenn Rechtsvorschriften, behördliche Maßnahmen, rechtliche Beanstandungen oder andere Umstände dies zum Schutz des Vereins, der Nutzer oder der Rechte Dritter erforderlich machen. Dabei werden die übrigen Funktionen soweit wie vernünftigerweise möglich aufrechterhalten und die Nutzer über wesentliche Änderungen informiert. Bei nachgewiesenem Missbrauch der Lizenz, Manipulation der Überprüfungsmechanismen oder einem schwerwiegenden Verstoß gegen die Nutzungsbedingungen kann der Verein die Lizenz unter Wahrung der Verhältnismäßigkeit vorübergehend aussetzen oder widerrufen. Jede Entscheidung wird von einem Menschen getroffen, begründet und dem Nutzer mitgeteilt, auch mittels eines vom Verein unterzeichneten Dokuments, das ohne Verbindung zum Server verwendet werden kann. Außer in dringenden Sicherheitsfällen erfolgt die Maßnahme nach vorheriger Ankündigung. Sie können eine erneute Prüfung beantragen und die Entscheidung anfechten (Regeln zur verantwortungsvollen Nutzung, Art. 8), indem Sie an donorscribe.licenza@ilfuturoeditutti.it schreiben. Ihre Inhalte bleiben Ihre Inhalte: Diese Maßnahmen greifen weder auf Ihre Dateien zu noch verändern oder löschen sie diese.
 
-Sollte der Lizenzdienst eingestellt werden, kann die Software nur dann weiter funktionieren, wenn der Verein ein entsprechendes unterzeichnetes Dokument zur Sicherstellung des Weiterbetriebs veröffentlicht: Dies wird nicht garantiert. [Text zur Überprüfung.]
+Sollte der Lizenzdienst eingestellt werden, kann die Software nur dann weiter funktionieren, wenn der Verein ein entsprechendes unterzeichnetes Dokument zur Sicherstellung des Weiterbetriebs veröffentlicht: Dies wird nicht garantiert.
 
 ## 9. Drittanbieterkomponenten
 
-DonorScribe verwendet Drittanbieterkomponenten unter deren jeweiligen Lizenzen, die in der mit der Software bereitgestellten Datei LICENZE_TERZE.txt aufgeführt sind. Insbesondere enthält die Software FFmpeg (Version GPL v3), das als eigenständiges Programm verwendet wird. Die entsprechenden Lizenzen und Informationen zum Quellcode werden mit dem Softwarepaket bereitgestellt (LICENZE_TERZE.txt). Der Quellcode von FFmpeg, der der verbreiteten Version entspricht, ist im Bereich „Releases“ des GitHub-Repositorys des Projekts verfügbar. Keine Bestimmung dieser Nutzungsbedingungen schränkt die Rechte ein, die Ihnen durch die FFmpeg-Lizenz gewährt werden. [Verpflichtungen aus der GPLv3 und Lizenzen der übrigen Abhängigkeiten: vor der Verbreitung überprüfen.]
+DonorScribe verwendet Drittanbieterkomponenten unter deren jeweiligen Lizenzen, die in der mit der Software bereitgestellten Datei LICENZE_TERZE.txt aufgeführt sind. Insbesondere enthält die Software FFmpeg (Version GPL v3), das als eigenständiges Programm verwendet wird. Die entsprechenden Lizenzen und Informationen zum Quellcode werden mit dem Softwarepaket bereitgestellt (LICENZE_TERZE.txt). Der Quellcode von FFmpeg, der der verbreiteten Version entspricht, ist im Bereich „Releases“ des GitHub-Repositorys des Projekts verfügbar. Keine Bestimmung dieser Nutzungsbedingungen schränkt die Rechte ein, die Ihnen durch die FFmpeg-Lizenz gewährt werden.
 
 ## 10. Anwendbares Recht, Gerichtsstand, Sprachen, Datenschutz und Änderungen
 
