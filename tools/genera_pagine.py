@@ -44,7 +44,7 @@ def footer(l):
     return (f'<footer class="site-footer"><div class="container footer-top"><div class="footer-brand"><a class="footer-home" href="/">Il Futuro è di Tutti APS-ETS</a></div>'
             f'<div><p>{e(t["f_assoc"])}<br/>{e(t["f_seat"])}<br/>{e(t["f_cf"])} {CF}</p></div>'
             f'<div><p><a href="mailto:{MAIL}">{MAIL}</a></p></div></div>'
-            f'<div class="container ds-legal"><a href="{url(l,"cond")}">{e(t["l_terms"])}</a> <span class="todo">{e(t["l_priv"])} [LINK — {e(t["todo"])}]</span> <span class="todo">{e(t["l_proj"])} [LINK — {e(t["todo"])}]</span> <span class="ds-credit"><a href="https://db-ip.com" target="_blank" rel="noreferrer">IP Geolocation by DB-IP</a></span></div>'
+            f'<div class="container ds-legal"><a href="{url(l,"cond")}">{e(t["l_terms"])}</a> <span class="todo">{e(t["l_priv"])} [LINK — {e(t["todo"])}]</span> <a href="/cosa-facciamo/">{e(t["l_proj"])}</a> <span class="ds-credit"><a href="https://db-ip.com" target="_blank" rel="noreferrer">IP Geolocation by DB-IP</a></span></div>'
             '<div class="container footer-bottom"><p>© 2026 Il Futuro è di Tutti APS-ETS · {e(t["closing"])}</p></div></footer>'
             '</main><script src="/donorscribe.js" defer></script></body></html>')
 
@@ -57,10 +57,11 @@ def payments(l, tax=False):
         feat = i == 0
         cards += (f'<article class="donation-card{" featured" if feat else ""}">' + (f'<span class="recommended">{e(t["rec"])}</span>' if feat else "") +
                   f'<p class="donation-name">{e(name)}</p><p class="donation-amount"><span>€</span>{amt}</p><p>{e(text)}</p>'
-                  f'<span class="button {"button-coral" if feat else "button-secondary-dark"} is-disabled" role="link" aria-disabled="true">{e(t["sumup_off"])}</span></article>')
+                  f'<span class="button {"button-coral" if feat else "button-secondary-dark"} is-disabled" role="link" aria-disabled="true" data-pay="{amt}" data-on="{amt} €">{e(t["sumup_off"])}</span></article>')
     cards += (f'<article class="donation-card"><p class="donation-name">{e(t["other"])}</p><p class="donation-amount"><span>€</span>…</p><p>{e(t["other_t"])}</p>'
               f'<span class="button button-secondary-dark is-disabled" role="link" aria-disabled="true">{e(t["sumup_off"])}</span></article>')
     return (
+     f'<div id="ds-pay" data-lang="{l}" data-err="{_esc(t["pay_err"])}" hidden></div>'
      f'<section class="donation-section" id="dona"><div class="container"><div class="section-heading donation-heading"><p class="eyebrow dark">{e(t["pay_eyebrow"])}</p><h2>{e(t["pay_h"])}</h2><p>{e(t["pay_intro"])}</p></div></div></section>'
      f'<section class="bank-section" id="bonifico"><div class="container bank-grid"><div><p class="eyebrow dark">{e(t["bank_eyebrow"])}</p><h2>{e(t["bank_h"])}</h2><p>{e(t["bank_p"])}</p>'
      f'<p><strong>{e(t["reason"])}:</strong> {e(t["reason_v"]).replace("[RIFERIMENTO]", '<span class="todo">[RIFERIMENTO]</span>')}</p><p class="external-note ds-left">{e(t["bank_note"])}</p></div>'
@@ -105,7 +106,7 @@ def page_ds(l):
      f'<p><a class="text-link" href="{url(l,"ver")}">{e(VER[l]["link_label"])}</a></p>'
      f'<p><span class="button button-coral is-disabled" role="link" aria-disabled="true">{e(t["dl_btn"])}</span><br/><span class="todo">{e(t["dl_micro"])}</span></p>'
      f'<p>{e(t["lic_mail_note"])}<br/><a class="text-link" href="mailto:{MAIL}?subject={subj}">{MAIL}</a></p></div></div></section>'
-     + payments(l) + impact(l) + f'<section class="volunteer-section"><div class="container"><p class="ds-free"><strong>{e(t["closing"])}</strong></p></div></section>' + footer(l))
+     + payments(l) + impact(l) + f'<section class="volunteer-section"><div class="container"><p class="ds-free"><strong>{e(t["closing"])}</strong></p></div></section>' + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script>'))
 
 def first(l):
     t = T[l]
@@ -128,7 +129,7 @@ def page_dona(l):
     return (head(l, t["do_title"], t["do_desc"], "dona") + header(l, "dona") +
      f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">{e(t["do_eyebrow"])}</p><h1>{e(t["do_h1"])}</h1><p class="page-lead">{e(t["do_lead"])}</p></div></div></section>'
      + requested(l) + before(l) + payments(l, tax=True) + impact(l) + first(l) +
-     f'<section class="volunteer-section"><div class="container"><p><a class="text-link" href="{url(l,"ds")}">{e(t["more"])}</a></p><p class="external-note ds-left">{e(t["member_note"])}</p></div></section>' + footer(l))
+     f'<section class="volunteer-section"><div class="container"><p><a class="text-link" href="{url(l,"ds")}">{e(t["more"])}</a></p><p class="external-note ds-left">{e(t["member_note"])}</p></div></section>' + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script>'))
 
 import json
 VER = json.load(open(os.path.join(ROOT, "tools", "testi_verifica.json"), encoding="utf-8"))

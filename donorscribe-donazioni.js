@@ -1,0 +1,37 @@
+/* DonorScribe — donazione con carta (SumUp) tramite il server licenze. Si attiva solo se il server risponde card_donations_enabled.
+   Flusso: POST /api/v1/public/donations {amount, lang} -> checkout_id; SumUp Card Widget; poi stato su /donations/<reference>/status. */
+(function () {
+  'use strict';
+  var box = document.getElementById('ds-pay'), CFG = window.DS_MODULO || {}; if (!box || !CFG.enabled || !CFG.apiBase) return;
+  var lang = box.getAttribute('data-lang'), BASE = CFG.apiBase, LOC = { it: 'it-IT', en: 'en-GB', fr: 'fr-FR', de: 'de-DE', es: 'es-ES' }[lang] || 'en-GB';
+  var btns = Array.prototype.slice.call(document.querySelectorAll('[data-pay]'));
+  function show(node) { box.hidden = false; box.innerHTML = ''; box.appendChild(node); box.scrollIntoView({ block: 'center' }); }
+  function fail() { var p = document.createElement('p'); p.className = 'v-out v-bad'; p.setAttribute('role', 'alert'); p.innerHTML = box.getAttribute('data-err').indexOf('[TESTO') === 0 ? '<span class="todo"></span>' : ''; (p.firstChild || p).textContent = box.getAttribute('data-err'); box.hidden = false; box.innerHTML = ''; box.appendChild(p); }
+  function thanks(ref, n) {
+    fetch(BASE + '/api/v1/public/donations/' + encodeURIComponent(ref) + '/status?lang=' + lang).then(function (r) { return r.json(); }).then(function (j) {
+      if (j.status === 'pending' && n < 15) return setTimeout(function () { thanks(ref, n + 1); }, 2000);
+      if (j.status === 'paid' && j.thanks) { var d = document.createElement('div'); d.className = 'v-out v-ok'; var h = document.createElement('h3'); h.textContent = j.thanks.title; var p = document.createElement('p'); p.textContent = j.thanks.text; d.appendChild(h); d.appendChild(p); show(d); }
+      else fail();
+    }).catch(fail);
+  }
+  function mountWidget(co) {
+    var s = document.createElement('script'); s.src = 'https://gateway.sumup.com/gateway/ecom/card/v2/sdk.js';
+    s.onload = function () {
+      var holder = document.createElement('div'); holder.id = 'sumup-card'; show(holder);
+      window.SumUpCard.mount({ id: 'sumup-card', checkoutId: co.checkout_id, locale: LOC, onResponse: function (type) { if (type === 'success') thanks(co.reference, 0); else if (type === 'error' || type === 'fail') fail(); } });
+    };
+    s.onerror = fail; document.head.appendChild(s);
+  }
+  function start(amount) {
+    fetch(BASE + '/api/v1/public/donations', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ amount: String(amount), lang: lang }) })
+      .then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (co) { if (!co.checkout_id) throw 0; mountWidget(co); }).catch(fail);
+  }
+  fetch(BASE + '/api/v1/public/config').then(function (r) { return r.json(); }).then(function (c) {
+    if (!c || !c.card_donations_enabled) return;
+    btns.forEach(function (b) {
+      b.classList.remove('is-disabled'); b.removeAttribute('aria-disabled'); b.setAttribute('role', 'button'); b.setAttribute('tabindex', '0'); b.textContent = b.getAttribute('data-on');
+      function go() { start(b.getAttribute('data-pay')); }
+      b.addEventListener('click', go); b.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
+    });
+  }).catch(function () {});
+})();
