@@ -100,7 +100,7 @@ def footer(l, software=True):
             f'<div><p>{e(t["f_assoc"])}<br/>{e(seat)} · Pinarolo Po (PV)<br/>{e(cf)} {CF}</p></div>'
             f'<div><p><a href="mailto:{mail}">{mail}</a></p></div></div>'
             f'<div class="container ds-legal">{legal}</div>'
-            f'<div class="container footer-bottom"><p>© 2026 {HOLDER}</p><p>{e(contact)}</p></div></footer>'
+            f'<div class="container footer-bottom"><p>© 2026 {HOLDER} · {e(t["closing"])}</p><p>{e(contact)}</p></div></footer>'
             '</main><script src="/donorscribe.js" defer></script></body></html>\n')
 
 
