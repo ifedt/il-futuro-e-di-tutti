@@ -221,17 +221,16 @@ def page_doc(l, key):
      f'<p><a class="text-link" href="{f}">.txt</a></p></div></section>'
      + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/donorscribe-condizioni.js" defer></script>'))
 
-NOREG = "[TESTO DA INSERIRE: scarica solo dopo la registrazione / errore link scaduto, in arrivo da ChatGPT]"
-def todo_txt(x): return f'<span class="todo">{e(x)}</span>'
+SCA = json.load(open(os.path.join(ROOT, "tools", "testi_scarica.json"), encoding="utf-8"))
 
 def page_scarica(l):
     t = T[l]
     return (head(l, t["dl_btn"], t["dl_btn"], "dl") + header(l, "dl") +
      f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">DonorScribe</p><h1>{e(t["dl_btn"])}</h1></div></div></section>'
-     f'<section class="volunteer-section"><div class="container"><div id="dl-box" data-lang="{l}" data-noreg="{_esc(NOREG)}" data-err="{_esc(NOREG)}">'
-     f'<p id="dl-need" class="v-out v-warn" hidden>{todo_txt(NOREG)} <a class="text-link" href="{url(l,"mod")}">{e(t["cta_lic"])}</a></p>'
+     f'<section class="volunteer-section"><div class="container"><div id="dl-box" data-lang="{l}">'
+     f'<div id="dl-need" class="ds-terr-box" hidden><h2>{e(SCA[l]["t1h"])}</h2><p>{e(SCA[l]["t1p"])}</p><p><a class="button button-coral" href="{url(l,"mod")}">{e(SCA[l]["t1b"])}</a></p></div>'
      f'<p id="dl-ready" hidden><button type="button" class="button button-coral" id="dl-btn">{e(t["dl_btn"])}</button><br/>{e(t["dl_micro"])}</p>'
-     f'<p id="dl-err" class="v-out v-bad" role="alert" hidden>{todo_txt(NOREG)}</p></div></div></section>'
+     f'<div id="dl-err" class="v-out v-bad" role="alert" hidden><h2>{e(SCA[l]["t2h"])}</h2><p>{e(SCA[l]["t2p"])}</p><p><a class="button button-coral" href="{url(l,"mod")}">{e(SCA[l]["t2b"])}</a></p></div></div></div></section>'
      + payments(l) + avviso(l)
      + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script><script src="/donorscribe-scarica.js" defer></script>'))
 
