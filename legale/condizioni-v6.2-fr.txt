@@ -1,0 +1,105 @@
+DonorScribe — Conditions d'utilisation pour la distribution préliminaire restreinte (v6.2)
+
+**Qui fournit le logiciel :** Il Futuro è di Tutti APS-ETS (l'« Association »), numéro d'identification fiscale italien (codice fiscale) 93018390182, siège social situé Via Natale Riccardi 73, 27040 Pinarolo Po (PV), inscrite au Registre national unique du tiers secteur italien (RUNTS) sous le n° 180659, section B (Associations de promotion sociale) ; représentant légal : Gianluca Valle, Président. Courrier électronique certifié (PEC) : futuroditutti@pec.it · Email : info@ilfuturoeditutti.it. Assistance et contestations : donorscribe.licenza@ilfuturoeditutti.it. Sécurité et vulnérabilités : donorscribe.sicurezza@ilfuturoeditutti.it. Vie privée : info@ilfuturoeditutti.it.
+
+## 1. Qu'est-ce que DonorScribe ?
+
+DonorScribe est un logiciel distribué gratuitement par l'Association, principalement destiné à la transcription et au traitement de contenus audio, vidéo et textuels, selon les fonctionnalités disponibles dans la version installée.
+
+## 2. Licence et transfert
+
+Chaque licence autorise **une seule installation active à la fois**. La licence peut être transférée **gratuitement** vers un autre ordinateur, au moyen des procédures de désactivation et de réactivation disponibles ou avec l'aide de l'Association. Après son activation, le logiciel vérifie périodiquement la licence en ligne. S'il ne parvient pas à se connecter, il continue de fonctionner pendant une période de tolérance de 14 jours, puis se bloque jusqu'à ce qu'il soit de nouveau connecté à Internet.
+
+## 3. Ce qui n'est pas autorisé
+
+Il est interdit de reproduire, de distribuer, de commercialiser ou de modifier sans autorisation les composants propriétaires de DonorScribe, ainsi que de contourner les systèmes de licence, sous réserve des droits reconnus par la loi et par les licences des composants tiers. Ces restrictions ne s'appliquent pas aux composants tiers (tels que FFmpeg), qui restent régis par leurs licences respectives, notamment celles qui permettent de les étudier, de les modifier et de les redistribuer.
+
+Vous êtes responsable des contenus que vous traitez : utilisez le logiciel uniquement avec des contenus que vous avez le droit d'utiliser, dans le respect de la vie privée des personnes, des droits d'auteur et des conditions des services en ligne dont ils proviennent.
+
+## 4. Vos contenus
+
+Dans le cadre de l'utilisation normale du logiciel, les fichiers audio, vidéo, les documents et les textes restent sur votre ordinateur et **ne sont pas automatiquement transmis à l'Association**. Les fonctionnalités qui utilisent un service externe (par exemple, la traduction ou l'intelligence artificielle en ligne) ne transmettent les données nécessaires à ce service qu'après que vous avez choisi ces fonctionnalités et que vous en avez été informé.
+
+Dans la version destinée à cette distribution, les fichiers audio et vidéo récupérés à partir de liens Internet sont utilisés comme éléments intermédiaires pour les traitements prévus. Le logiciel ne propose pas de fonctionnalités dédiées à leur exportation ou à leur lecture indépendante. [Ces fichiers sont destinés à être automatiquement supprimés après l'achèvement des opérations nécessitant leur utilisation : à confirmer après les tests d'annulation, d'erreur, de fermeture forcée et de redémarrage.] La suppression ordinaire d'un fichier ne constitue pas une suppression irréversible. Les fichiers que vous enregistrez vous-même ne sont pas affectés par le logiciel.
+
+## 5. Dons
+
+Le logiciel est gratuit. Les dons à l'Association sont **volontaires**, soutiennent ses objectifs statutaires (y compris le maintien d'outils numériques gratuits) et ne constituent pas une contrepartie : ils ne sont pas nécessaires pour utiliser le logiciel, ne débloquent aucune fonctionnalité et ne sont pas exigés pour obtenir la licence.
+
+## 6. Communications
+
+Nous vous contactons pour des raisons liées au service (clé de licence, mises à jour, problèmes). Les communications relatives à la collecte de fonds sont distinctes et vous ne les recevez que si vous avez choisi de les recevoir. Vous pouvez changer d'avis à tout moment, sans conséquence sur votre utilisation du logiciel.
+
+## 6-bis. Définitions et qualité de l'utilisateur
+
+Un « Consommateur » est une personne physique qui utilise DonorScribe à des fins étrangères à son activité commerciale, entrepreneuriale, artisanale ou professionnelle ; un « Utilisateur professionnel » est toute personne qui l'utilise, même en partie, à de telles fins ou pour le compte d'une organisation. Dans le formulaire de demande de licence, vous déclarez si vous utilisez le logiciel à des fins personnelles, professionnelles ou mixtes. Les fonctionnalités du logiciel sont identiques pour tous les utilisateurs.
+
+## 7. Résultats et responsabilité
+
+**7.1 Nature et garanties.** DonorScribe est mis gratuitement à disposition par Il Futuro è di Tutti APS-ETS et est fourni dans l'état où il se trouve (« en l'état »). Il est fourni sans garanties contractuelles supplémentaires par rapport à celles expressément prévues dans les présentes conditions. L'absence d'erreurs, la compatibilité avec toutes les configurations et la disponibilité ininterrompue de toutes les fonctionnalités ne sont pas garanties.
+
+**7.2 Vérification et données.** Les traitements automatisés peuvent comporter des erreurs, des omissions ou des interprétations inexactes. Avant d'utiliser, de partager ou de publier les résultats, vous êtes tenu de vérifier systématiquement leur exactitude et leur adéquation par rapport à la source originale. Vous vous engagez à conserver les fichiers originaux et des copies de sauvegarde des données importantes, en prenant des précautions raisonnables et proportionnées à leur valeur.
+
+**7.3 Nature d'outil d'assistance.** DonorScribe est un outil d'assistance : ses transcriptions et traductions ne constituent ni des conseils, ni des certifications, ni des attestations formelles, ni des traductions assermentées, ni des procès-verbaux officiels, ni des validations cliniques ou juridiques. Elles ne remplacent ni le jugement professionnel ni les systèmes de sécurité.
+
+**7.4 Utilisation du logiciel, services externes et contribution au dommage.** L'utilisation que vous faites de DonorScribe et de ses résultats, ainsi que le respect des droits relatifs aux contenus, relèvent de votre responsabilité. L'Association n'est pas responsable des conséquences exclusivement imputables à des utilisations non conformes aux présentes conditions, à des modifications non autorisées ou à des services externes indépendants que vous avez choisis. Si vous avez contribué à causer le dommage, notamment en omettant de vérifier les résultats ou d'effectuer des sauvegardes, l'indemnisation est réduite conformément à l'art. 1227 c.c. (Code civil italien).
+
+**7.5 Limitations.** L'Association n'est pas responsable des dommages qui ne lui sont pas juridiquement imputables, ni de ceux qui auraient pu être évités en faisant preuve de la diligence ordinaire, dans les limites prévues par la loi. À l'égard des Utilisateurs professionnels, dans toute la mesure permise par la loi : (a) le manque à gagner, la perte d'opportunités, l'interruption d'activité, les dommages indirects ainsi que la perte ou la corruption de données utilisées à des fins professionnelles sont exclus ; (b) pour tout autre dommage, la responsabilité totale est limitée à 1 000 € par relation contractuelle.
+
+**7.6 Modification, suspension et interruption du service.** Certaines fonctionnalités dépendent de services et de réseaux. Le service de gestion des licences et les différentes fonctionnalités peuvent être modifiés, suspendus ou interrompus, y compris définitivement, pour des motifs techniques, organisationnels, économiques, de sécurité ou juridiques justifiés, notamment ceux liés à la viabilité du projet, moyennant un préavis raisonnable, sauf nécessité d'intervention immédiate. Les suspensions sont limitées à la durée raisonnablement nécessaire. Compte tenu de la gratuité du logiciel, une interruption légitimement décidée n'ouvre pas, en elle-même, de droit à un remboursement, à une indemnité ou à des dommages-intérêts. Les éventuels dons sont volontaires, ne constituent pas une contrepartie de la licence et ne confèrent aucun droit à la continuité du service. Les droits impératifs prévus par la loi restent préservés. Les mesures individuelles sont prévues dans les Règles d'utilisation responsable.
+
+**7.7 Garantie d'indemnisation (Utilisateurs professionnels uniquement).** Vous garantissez l'Association contre les réclamations de tiers et les frais de défense raisonnables et dûment justifiés, uniquement pour les conséquences directement imputables à une utilisation de votre part non conforme aux présentes conditions ou à la loi. Cette garantie d'indemnisation ne couvre pas ce qui est imputable à l'Association.
+
+**7.8 Limites légales.** Les exclusions et limitations prévues par les présentes conditions et les Règles d'utilisation responsable s'appliquent dans toute la mesure permise par la loi. Les droits et responsabilités que la loi ne permet pas d'exclure ou de limiter restent préservés. La présente disposition prévaut sur toute disposition contraire des présentes conditions et des Règles d'utilisation responsable.
+
+**7.9 Composants et modèles tiers.** DonorScribe intègre des composants et des modèles développés par des tiers, notamment Whisper d'OpenAI. Leur intégration n'implique aucune affiliation, aucun parrainage ni aucune représentation, et n'établit pas en elle-même de relations contractuelles directes entre vous et ces tiers, dont les licences restent applicables. L'Association ne garantit pas l'exactitude des composants tiers. Elle n'est pas responsable des défauts de ces composants dans la mesure où ils ne lui sont pas juridiquement imputables, sans préjudice des responsabilités prévues par la loi (notamment au titre de l'art. 1228 c.c. du Code civil italien) concernant la sélection, l'intégration et la mise à jour des composants dans le logiciel.
+
+**7.10 Utilisations à haut risque.** DonorScribe n'est pas destiné à la prise de décisions cliniques, judiciaires, juridiques ou relatives à la sécurité. N'utilisez pas les résultats comme unique fondement de telles décisions : comparez-les aux sources originales et faites-les vérifier par une personne qualifiée avant toute utilisation susceptible d'entraîner des conséquences importantes.
+
+**7.11 Enregistrements et droits des tiers.** Vous êtes responsable de la licéité des enregistrements, ainsi que des informations à fournir, des consentements et des autorisations éventuellement nécessaires. Toute interception non autorisée de conversations auxquelles vous ne participez pas et tout traitement dépourvu de base juridique appropriée sont interdits. Pour les dommages résultant d'enregistrements non conformes à la loi, l'art. 7.7 s'applique également aux Utilisateurs professionnels.
+
+**7.12 Divisibilité et non-renonciation.** L'inefficacité juridique d'une disposition n'affecte pas les autres dispositions, dès lors que le contrat peut subsister de manière autonome (art. 1419 c.c. du Code civil italien). Le fait de ne pas exercer un droit ne constitue pas une renonciation à ce droit.
+
+**7.13 Avertissement permanent.** L'avertissement suivant apparaît dans l'interface (y compris avant le premier traitement) et dans les fichiers exportés, lorsque leur format le permet : « Transcription automatique potentiellement inexacte ou incomplète : vérifiez toujours le contenu par rapport à la source originale avant toute utilisation. »
+
+**7.14 Administrateurs, collaborateurs et bénévoles.** Conformément à l'art. 1411 c.c. du Code civil italien, les administrateurs, collaborateurs et bénévoles de l'Association peuvent se prévaloir des limitations valablement opposables à l'utilisateur, exclusivement dans les limites permises par la loi.
+
+**7.15 Conformité, mises à jour et cessation.** L'Association fournit les mises à jour exigées par la réglementation applicable ainsi que les mises à jour supplémentaires qu'elle juge appropriées. Elle ne s'engage ni à assurer une maintenance perpétuelle ni à fournir de nouvelles fonctionnalités. Vous pouvez renoncer à votre licence à tout moment en désinstallant le logiciel.
+
+**7.16 Réclamations.** Signalez rapidement tout problème à donorscribe.licenza@ilfuturoeditutti.it.
+
+## 8. Modifications, suspension et blocage
+
+L'Association peut modifier, limiter, suspendre ou rendre indisponibles certaines fonctionnalités lorsque des dispositions légales, des décisions des autorités, des contestations juridiques ou d'autres circonstances rendent ces mesures nécessaires pour protéger l'Association, les utilisateurs ou les droits des tiers, en préservant les autres fonctionnalités dans la mesure du raisonnablement possible et en informant les utilisateurs des changements importants. En cas d'abus avéré de la licence, d'altération des mécanismes de vérification ou de violation grave des conditions d'utilisation, l'Association peut suspendre temporairement ou révoquer la licence de manière proportionnée. Toute décision est prise par une personne, motivée et communiquée à l'utilisateur, notamment au moyen d'un document signé par l'Association, utilisable sans connexion au serveur. Sauf en cas d'urgence liée à la sécurité, la mesure fait l'objet d'un préavis. Vous pouvez demander un réexamen et contester la décision (Règles d'utilisation responsable, art. 8) en écrivant à donorscribe.licenza@ilfuturoeditutti.it. Vos contenus restent les vôtres : ces mesures n'accèdent pas à vos fichiers, ne les modifient pas et ne les suppriment pas.
+
+Si le service de gestion des licences venait à cesser, le logiciel ne pourrait continuer à fonctionner que si l'Association publiait un document de continuité spécifique et signé : cela n'est pas garanti. [Texte à faire vérifier.]
+
+## 9. Composants tiers
+
+DonorScribe utilise des composants tiers soumis à leurs licences respectives, répertoriées dans le fichier LICENZE_TERZE.txt distribué avec le logiciel. En particulier, le logiciel comprend FFmpeg (version GPL v3), utilisé comme programme distinct : les licences correspondantes et les informations relatives au code source sont fournies avec le logiciel (LICENZE_TERZE.txt), et le code source de FFmpeg correspondant à la version distribuée est disponible dans la section « Releases » du dépôt GitHub du projet. Aucune disposition des présentes conditions ne limite les droits que vous confère la licence de FFmpeg. [Obligations liées à la GPLv3 et licences des autres dépendances : à vérifier avant la distribution.]
+
+## 10. Droit applicable, juridiction compétente, langues, vie privée et modifications
+
+Le droit italien s'applique, sans préjudice des dispositions impératives applicables dans le pays de résidence habituelle de l'utilisateur conformément à l'art. 6 du règlement (UE) 593/2008. Pour les litiges avec les Utilisateurs professionnels, il est convenu que les juridictions de Pavie sont exclusivement compétentes. Les dispositions impératives en matière de compétence juridictionnelle applicables à l'utilisateur restent préservées. Le texte italien constitue la version de référence ; les traductions ne peuvent porter préjudice à l'interprétation la plus favorable au consommateur. En cas de contradiction, prévalent, dans l'ordre suivant : les dispositions impératives, les présentes conditions, puis les Règles d'utilisation responsable. La Notice d'information sur la vie privée remplit une fonction autonome et ne constitue pas un consentement général. Vous ne pouvez céder la licence ou le contrat à des tiers sans autorisation ; le transfert gratuit de l'installation entre vos propres appareils est toujours autorisé. Si les présentes conditions sont modifiées, nous vous en informerons par des moyens appropriés et, en cas de modifications substantielles, nous vous demanderons de les accepter à nouveau.
+
+Aucune disposition des présentes conditions ne limite les droits que la loi ne permet pas de limiter.
+
+## 11. Disponibilité territoriale
+
+DonorScribe est gratuit et actuellement disponible dans certains pays : les 27 États membres de l'Union européenne, la Norvège, l'Islande, le Liechtenstein, la Suisse et le Royaume-Uni (liste actualisée sur le site Internet). Il Futuro è di Tutti APS-ETS est une petite association qui fonctionne grâce au travail bénévole et étend progressivement la distribution en fonction de ses ressources et des obligations locales. Toute personne résidant habituellement ou établie dans un autre pays peut demander un examen de sa situation à donorscribe.licenza@ilfuturoeditutti.it, sans obligation de faire un don. La licence est délivrée aux personnes résidant habituellement ou établies dans un pays autorisé ou dans un pays pour lequel leur demande a été approuvée. L'installation et l'utilisation dans d'autres pays ne sont pas autorisées, sauf lors de séjours temporaires d'utilisateurs dûment autorisés. Il est interdit de contourner ces règles au moyen de déclarations inexactes, d'intermédiaires ou d'outils de dissimulation de la localisation. Les modifications de la liste sont communiquées à l'avance, dans le respect des droits acquis. L'art. 7.7 s'applique aux Utilisateurs professionnels.
+
+Le pays retenu est celui que vous avez déclaré dans le formulaire. L'adresse IP est utilisée uniquement à des fins de vérification lors de la délivrance de la licence (voir la Notice d'information sur la vie privée : nous ne la conservons ni dans nos journaux applicatifs ni dans notre base de données, tandis que Railway, notre prestataire d'hébergement, l'enregistre dans ses propres journaux techniques).
+
+## 12. Majorité, acceptation et approbation spécifique
+
+Vous déclarez avoir au moins 18 ans et disposer de la capacité juridique nécessaire pour conclure le contrat. Toute personne agissant pour le compte d'une organisation déclare disposer des pouvoirs nécessaires à cet effet.
+
+Première case à cocher (non précochée) : « Je déclare avoir lu et accepter les conditions de licence et les Règles d'utilisation responsable de DonorScribe. »
+
+Deuxième case à cocher, distincte, avec signature électronique simple au moyen d'un code à usage unique envoyé aux coordonnées indiquées. En saisissant le code, l'utilisateur signe spécifiquement les clauses identifiées individuellement par leur numéro, leur objet et leur contenu. La formule affichée est la suivante : « Conformément aux art. 1341 et 1342 du Code civil italien, j'approuve spécifiquement, dans la mesure où elles me sont applicables, les clauses suivantes : art. 7.1 (limitation des garanties) ; 7.4 (utilisation du logiciel et services externes) ; 7.5 (exclusions et limitations de responsabilité) ; 7.6 (suspension des services) ; 7.7 (garantie d'indemnisation) ; 7.9 (composants tiers) ; 7.11 (enregistrements et droits des tiers) ; 7.14 (au bénéfice des administrateurs et des bénévoles) ; art. 8 (modification, suspension et blocage) ; art. 10 (droit applicable, compétence juridictionnelle exclusive pour les Utilisateurs professionnels, cession) ; art. 11 (disponibilité territoriale et garantie d'indemnisation) ; art. 7 des Règles d'utilisation responsable (mesures individuelles et révocation). »
+
+Déclaration de la qualité de l'utilisateur dans le formulaire : ☐ usage personnel ☐ usage professionnel ☐ usage mixte. Déclaration relative au pays : ☐ « Je déclare que le pays indiqué correspond à mon pays de résidence habituelle ou au pays dans lequel l'organisation que je représente est établie, et que j'ai pris connaissance des conditions de disponibilité territoriale. »
+
+La version et l'empreinte numérique du document, la langue, la date et l'heure, la référence de la licence et la preuve de la confirmation par code à usage unique sont enregistrées (identité déclarée et adresse électronique vérifiée, identifiant de la transaction, émission et validation du code avec date et heure, texte signé, manifestation de volonté), dans un registre protégé contre les altérations, avec envoi d'un récépissé à l'utilisateur. Le code n'est pas conservé en clair. L'adresse IP n'est pas systématiquement conservée. L'acceptation ne constitue pas un consentement facultatif à l'envoi de rapports techniques.
+
+**Écran d'acceptation, version courte :** DonorScribe est gratuit et fourni « en l'état ». Les traitements automatisés peuvent comporter des erreurs. Vérifiez toujours les résultats et conservez des copies des fichiers importants. Utilisez le logiciel de manière responsable et dans le respect de la loi. Les limitations de responsabilité ne portent pas atteinte à vos droits impératifs.

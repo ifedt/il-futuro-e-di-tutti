@@ -14,7 +14,7 @@ def e(x, quote=True):
     return f'<span class="todo">{x}</span>' if x.startswith('[TESTO DA INSERIRE') else x
 
 def prefix(l): return "" if l == "it" else "/" + l
-def url(l, page): return f"{prefix(l)}/{ {'ds':'software/donorscribe','dona':'dona','ver':'software/donorscribe/verifica','mod':'software/donorscribe/richiedi'}[page] }/"
+def url(l, page): return f"{prefix(l)}/{ {'ds':'software/donorscribe','dona':'dona','ver':'software/donorscribe/verifica','mod':'software/donorscribe/richiedi','cond':'legale/condizioni'}[page] }/"
 
 def ml(x):
     return ''.join(f'<p>{e(r)}</p>' for r in x.split('\n'))
@@ -44,7 +44,7 @@ def footer(l):
     return (f'<footer class="site-footer"><div class="container footer-top"><div class="footer-brand"><a class="footer-home" href="/">Il Futuro è di Tutti APS-ETS</a></div>'
             f'<div><p>{e(t["f_assoc"])}<br/>{e(t["f_seat"])}<br/>{e(t["f_cf"])} {CF}</p></div>'
             f'<div><p><a href="mailto:{MAIL}">{MAIL}</a></p></div></div>'
-            f'<div class="container ds-legal"><span class="todo">{e(t["l_terms"])} [LINK — {e(t["todo"])}]</span> <span class="todo">{e(t["l_priv"])} [LINK — {e(t["todo"])}]</span> <span class="todo">{e(t["l_proj"])} [LINK — {e(t["todo"])}]</span> <span class="ds-credit"><a href="https://db-ip.com" target="_blank" rel="noreferrer">IP Geolocation by DB-IP</a></span></div>'
+            f'<div class="container ds-legal"><a href="{url(l,"cond")}">{e(t["l_terms"])}</a> <span class="todo">{e(t["l_priv"])} [LINK — {e(t["todo"])}]</span> <span class="todo">{e(t["l_proj"])} [LINK — {e(t["todo"])}]</span> <span class="ds-credit"><a href="https://db-ip.com" target="_blank" rel="noreferrer">IP Geolocation by DB-IP</a></span></div>'
             '<div class="container footer-bottom"><p>© 2026 Il Futuro è di Tutti APS-ETS · {e(t["closing"])}</p></div></footer>'
             '</main><script src="/donorscribe.js" defer></script></body></html>')
 
@@ -179,7 +179,7 @@ def page_modulo(l):
      + f'<fieldset class="f-row" id="row-decl"><legend class="f-label">{e(m["termslabel"])}</legend>'
        + chk("age_declaration", m["age_declaration"]) + f'<small class="f-help">{e(m["minor_help"])}</small>'
        + chk("terms", m["terms"]) + chk("privacy_ack", m["privacy_ack"]) + chk("territory_ok", t["terr_decl"])
-       + f'<p class="ds-terr-box">{e(t["ip_note"])}</p><p>{todo("[LINK " + t["l_terms"] + "] [LINK " + t["l_priv"] + "]")}</p><p class="f-err" id="err-decl" role="alert" hidden></p></fieldset>'
+       + f'<p class="ds-terr-box">{e(t["ip_note"])}</p><p><a href="{url(l,"cond")}">{e(t["l_terms"])}</a> {todo("[LINK " + t["l_priv"] + "]")}</p><p class="f-err" id="err-decl" role="alert" hidden></p></fieldset>'
      + f'<fieldset class="f-row"><legend class="f-label">{e(m["choices"])}</legend>'
        + chk("product", m["product"]) + chk("improve", m["improve"]) + chk("collabconsent", m["collabconsent"]) + chk("fundraising", m["fundraising"])
        + f'<small class="f-help">{e(m["revoke"])} {e(m["nopenalty"])}</small></fieldset>'
@@ -190,11 +190,19 @@ def page_modulo(l):
      f'<section class="volunteer-section"><div class="container f-wrap">{body}</div></section>'
      + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe-modulo.js"></script>'))
 
+def page_cond(l):
+    t = T[l]; f = f"/legale/condizioni-v6.2-{l}.txt"
+    return (head(l, t["l_terms"], t["l_terms"], "cond") + header(l, "cond") +
+     f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">DonorScribe</p><h1>{e(t["l_terms"])}</h1></div></div></section>'
+     f'<section class="volunteer-section"><div class="container"><p><a href="{f}">{e(t["l_terms"])} (v6.2, .txt)</a></p>'
+     f'<pre id="cond-text" class="ds-cond" data-src="{f}"></pre><noscript><p><a href="{f}">{f}</a></p></noscript></div></section>'
+     + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/donorscribe-condizioni.js" defer></script>'))
+
 def write(path, content):
     full = os.path.join(ROOT, path.lstrip("/"), "index.html")
     os.makedirs(os.path.dirname(full), exist_ok=True)
     open(full, "w", encoding="utf-8").write(content)
 
 for l in LANGS:
-    write(url(l, "ds"), page_ds(l)); write(url(l, "dona"), page_dona(l)); write(url(l, "ver"), page_verifica(l)); write(url(l, "mod"), page_modulo(l))
-print("ok", len(LANGS) * 4, "pagine")
+    write(url(l, "ds"), page_ds(l)); write(url(l, "dona"), page_dona(l)); write(url(l, "ver"), page_verifica(l)); write(url(l, "mod"), page_modulo(l)); write(url(l, "cond"), page_cond(l))
+print("ok", len(LANGS) * 5, "pagine")
