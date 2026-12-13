@@ -28,6 +28,14 @@
   }
   fetch(BASE + '/api/v1/public/config').then(function (r) { return r.json(); }).then(function (c) {
     if (!c || !c.card_donations_enabled) return;
+    var oi = document.getElementById('pay-other'), oe = document.getElementById('pay-other-err'), ob = document.querySelector('[data-pay-other]');
+    if (oi && ob) {
+      oi.disabled = false; ob.classList.remove('is-disabled'); ob.removeAttribute('aria-disabled'); ob.setAttribute('role', 'button'); ob.setAttribute('tabindex', '0');
+      ob.textContent = ob.getAttribute('data-on').replace('{importo}', '… €');
+      var goOther = function () { var v = oi.value.trim(), n = Number(v); if (!/^\d{1,5}$/.test(v) || n < 5 || n > 10000) { oe.textContent = oi.getAttribute('data-err'); oe.hidden = false; return; } oe.hidden = true; ob.textContent = ob.getAttribute('data-on').replace('{importo}', n + ' €'); start(n); };
+      ob.addEventListener('click', goOther); ob.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); goOther(); } });
+      oi.addEventListener('input', function () { ob.textContent = ob.getAttribute('data-on').replace('{importo}', (oi.value.trim() || '…') + ' €'); });
+    }
     btns.forEach(function (b) {
       b.classList.remove('is-disabled'); b.removeAttribute('aria-disabled'); b.setAttribute('role', 'button'); b.setAttribute('tabindex', '0'); b.textContent = b.getAttribute('data-on');
       function go() { start(b.getAttribute('data-pay')); }

@@ -10,5 +10,8 @@ await p.route('https://gateway.sumup.com/**',r=>r.fulfill({contentType:'text/jav
 await p.goto('http://127.0.0.1:8765/de/dona/');await p.waitForTimeout(400);
 const first=p.locator('[data-pay]').first();console.log('enabled',enabled,'fail',fail,'| bottone attivo:',!(await first.getAttribute('class')).includes('is-disabled'),(await first.textContent()));
 if(enabled){await first.click();await p.waitForTimeout(1500);console.log(' posted',JSON.stringify(posted),'| box:',(await p.innerText('#ds-pay')).replace(/\n/g,' / ').slice(0,100),'| widget locale:',await p.evaluate(()=>window.__m&&window.__m.locale))}
+if(enabled&&!fail){await p.goto('http://127.0.0.1:8765/fr/dona/');await p.waitForTimeout(400);posted=null;
+ await p.fill('#pay-other','3');await p.click('[data-pay-other]');console.log(' altro 3 €: errore',await p.isVisible('#pay-other-err'),(await p.innerText('#pay-other-err')),'posted',posted);
+ await p.fill('#pay-other','25');await p.click('[data-pay-other]');await p.waitForTimeout(1200);console.log(' altro 25 €: posted',JSON.stringify(posted),'| btn:',await p.textContent('[data-pay-other]'))}
 console.log(' errori pagina',errs);await p.close()}
 await run(false,false);await run(true,false);await run(true,true);await b.close()})()

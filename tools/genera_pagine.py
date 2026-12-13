@@ -56,10 +56,11 @@ def payments(l, tax=False):
     for i, (amt, name, text) in enumerate(t["cards"]):
         feat = i == 0
         cards += (f'<article class="donation-card{" featured" if feat else ""}">' + (f'<span class="recommended">{e(t["rec"])}</span>' if feat else "") +
-                  f'<p class="donation-name">{e(name)}</p><p class="donation-amount"><span>€</span>{amt}</p><p>{e(text)}</p>'
-                  f'<span class="button {"button-coral" if feat else "button-secondary-dark"} is-disabled" role="link" aria-disabled="true" data-pay="{amt}" data-on="{amt} €">{e(t["sumup_off"])}</span></article>')
-    cards += (f'<article class="donation-card"><p class="donation-name">{e(t["other"])}</p><p class="donation-amount"><span>€</span>…</p><p>{e(t["other_t"])}</p>'
-              f'<span class="button button-secondary-dark is-disabled" role="link" aria-disabled="true">{e(t["sumup_off"])}</span></article>')
+                  f'<p class="donation-name">{e(name)}</p><p class="donation-amount"><span>€</span>{amt}</p>' + (f'<p class="donation-sugg"><small>{e(t["pay_sugg"])}</small></p>' if feat else '') + f'<p>{e(text)}</p>'
+                  f'<span class="button {"button-coral" if feat else "button-secondary-dark"} is-disabled" role="link" aria-disabled="true" data-pay="{amt}" data-on="{e(t["pay_btn"].replace("{importo}", amt + " €"))}">{e(t["sumup_off"])}</span></article>')
+    cards += (f'<article class="donation-card"><p class="donation-name">{e(t["other"])}</p><p class="donation-amount"><span>€</span><input class="f-in ds-other" id="pay-other" type="number" inputmode="numeric" min="5" max="10000" step="1" placeholder="{e(t["other_ph"])}" aria-label="{e(t["other"])}" data-err="{e(t["other_err"])}" disabled/></p><p>{e(t["other_t"])}</p>'
+              f'<p class="f-err" id="pay-other-err" role="alert" hidden></p>'
+              f'<span class="button button-secondary-dark is-disabled" role="link" aria-disabled="true" data-pay-other data-on="{e(t["pay_btn"])}">{e(t["sumup_off"])}</span></article>')
     return (
      f'<div id="ds-pay" data-lang="{l}" data-err="{_esc(t["pay_err"])}" hidden></div>'
      f'<section class="donation-section" id="dona"><div class="container"><div class="section-heading donation-heading"><p class="eyebrow dark">{e(t["pay_eyebrow"])}</p><h2>{e(t["pay_h"])}</h2><p>{e(t["pay_intro"])}</p></div></div></section>'
