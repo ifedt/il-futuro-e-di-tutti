@@ -38,7 +38,8 @@ def ml(x):
 
 
 
-DOCS = {"cond": "condizioni-v6.2", "priv": "informativa-privacy-v3.1", "aup": "aup-v1.0", "don": "informativa-donatori-v1"}
+COND_VERSION = open(os.path.join(ROOT, "tools", "versione_condizioni.txt")).read().strip()   # v6.2 (pubblicata) o v6.3: si cambia solo con tools/imposta_condizioni.py
+DOCS = {"cond": "condizioni-" + COND_VERSION, "priv": "informativa-privacy-v3.1", "aup": "aup-v1.0", "don": "informativa-donatori-v1"}
 
 def doc_title(key, l):
     first = open(os.path.join(ROOT, "legale", f"{DOCS[key]}-{l}.txt"), encoding="utf-8").readline().lstrip("# ").strip()
@@ -254,7 +255,7 @@ def page_modulo(l):
     body = (
      f'<p>{e(m["intro"])}</p><p class="external-note ds-left">{e(m["required"])}</p>'
      f'<div class="ds-terr-box">{ml(t["terr_notice"])}</div>'
-     f'<form id="modulo" novalidate data-off="{_esc(OFF[l])}" data-errspecific="{_esc(V63[l]["heading"])}" data-testi="{_esc(json.dumps(dict(m, review=T[l]["review_text"], usage_err=T[l]["usage_err"]), ensure_ascii=False), quote=True)}">'
+     f'<form id="modulo" novalidate data-off="{_esc(OFF[l])}" data-errspecific="{_esc(V63[l]["err"])}" data-codenote="{_esc(V63[l]["codenote"])}" data-testi="{_esc(json.dumps(dict(m, review=T[l]["review_text"], usage_err=T[l]["usage_err"]), ensure_ascii=False), quote=True)}">'
      + row("first", m["first"], inp("first", extra='maxlength="80" autocomplete="given-name"'))
      + row("last", m["last"], inp("last", extra='maxlength="80" autocomplete="family-name"'))
      + row("country", m["country"], '<select class="f-in" id="country" name="country"><option value=""></option></select>', t["terr_help"])

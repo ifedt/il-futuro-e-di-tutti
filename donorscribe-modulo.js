@@ -67,6 +67,7 @@
           else if (r.j.review === 'pending') p.textContent = T.review;
           else p.textContent = T.almost + ' ' + T.sent + ' ' + T.sentemail;
           out.appendChild(p);
+          if (specificOn() && r.j.review !== 'pending') { var q = document.createElement('p'); q.textContent = form.getAttribute('data-codenote'); out.appendChild(q); }   // v6.3: avviso del codice monouso (email separata)
           form.hidden = true; form.parentNode.appendChild(out);
         } else {
           out.className = 'v-out v-bad';

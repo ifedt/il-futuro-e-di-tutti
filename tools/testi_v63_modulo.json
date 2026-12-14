@@ -51,7 +51,9 @@
     "art": "Art. 7 delle Regole d’uso responsabile",
     "text": "Misure individuali, sospensione e revoca."
    }
-  ]
+  ],
+  "err": "Spunta la seconda casella per approvare le clausole indicate.",
+  "codenote": "Dopo aver confermato il tuo indirizzo email, riceverai allo stesso indirizzo un’altra email con un codice di 6 cifre, valido per 30 minuti, per completare l’approvazione specifica."
  },
  "en": {
   "heading": "Specific approval",
@@ -105,7 +107,9 @@
     "art": "Art. 7 of the Responsible Use Rules",
     "text": "Individual measures, suspension and revocation."
    }
-  ]
+  ],
+  "err": "Tick the second box to approve the listed clauses.",
+  "codenote": "Once you confirm your email address, you’ll receive another email at the same address with a 6-digit code valid for 30 minutes to complete your specific approval."
  },
  "fr": {
   "heading": "Approbation spécifique",
@@ -159,7 +163,9 @@
     "art": "Art. 7 des Règles d’utilisation responsable",
     "text": "Mesures individuelles, suspension et révocation."
    }
-  ]
+  ],
+  "err": "Coche la deuxième case pour approuver les clauses indiquées.",
+  "codenote": "Une fois ton adresse e-mail confirmée, tu recevras à cette même adresse un autre e-mail avec un code à 6 chiffres, valable 30 minutes, pour finaliser l’approbation spécifique."
  },
  "de": {
   "heading": "Gesonderte Genehmigung",
@@ -213,7 +219,9 @@
     "art": "Art. 7 der Regeln zur verantwortungsvollen Nutzung",
     "text": "Individuelle Maßnahmen, Aussetzung und Widerruf."
    }
-  ]
+  ],
+  "err": "Setze das Häkchen im zweiten Kästchen, um die aufgeführten Klauseln zu genehmigen.",
+  "codenote": "Sobald du deine E-Mail-Adresse bestätigt hast, erhältst du an dieselbe Adresse eine weitere E-Mail mit einem 6-stelligen Code, der 30 Minuten gültig ist und mit dem du die gesonderte Genehmigung abschließen kannst."
  },
  "es": {
   "heading": "Aprobación específica",
@@ -267,6 +275,8 @@
     "art": "Art. 7 de las Normas de uso responsable",
     "text": "Medidas individuales, suspensión y revocación."
    }
-  ]
+  ],
+  "err": "Marca la segunda casilla para aprobar las cláusulas indicadas.",
+  "codenote": "Después de confirmar tu dirección de correo electrónico, recibirás en esa misma dirección otro correo con un código de 6 dígitos, válido durante 30 minutos, para completar la aprobación específica."
  }
 }
