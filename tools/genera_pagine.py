@@ -226,6 +226,21 @@ def page_verifica(l):
 MOD = json.load(open(os.path.join(ROOT, "tools", "testi_modulo.json"), encoding="utf-8"))
 OFF = {"it": "Il modulo non è ancora attivo: la richiesta non è stata inviata.", "en": "The form is not active yet: your request has not been sent.", "fr": "Le formulaire n’est pas encore actif : votre demande n’a pas été envoyée.", "de": "Das Formular ist noch nicht aktiv: Ihre Anfrage wurde nicht gesendet.", "es": "El formulario aún no está activo: tu solicitud no se ha enviado."}
 
+V63 = json.load(open(os.path.join(ROOT, "tools", "testi_v63_modulo.json"), encoding="utf-8"))
+
+def specific_block(l):
+    """Condizioni v6.3, art. 12: seconda casella (approvazione specifica ex artt. 1341-1342 c.c.). Nascosta finché modulo-config.js non porta conditions.version a v6.3
+    (il server la richiede solo con v6.3). Formula e 12 clausole: testi delle Condizioni v6.3 (IT di riferimento; EN/FR/DE/ES tradotti da ChatGPT). Il codice monouso lo gestisce il server."""
+    v = V63[l]; items = []
+    for i, c in enumerate(v["clauses"]):
+        num = re.search(r"(\d+(?:\.\d+)?)", c["art"]).group(1)
+        href = f'{url(l, "aup")}#art-7' if i == len(v["clauses"]) - 1 else f'{url(l, "cond")}#art-{num.replace(".", "-")}'
+        items.append(f'<li><a href="{href}"><strong>{e(c["art"])}</strong></a> — {e(c["text"])}</li>')
+    return (f'<fieldset class="f-row" id="row-specific" hidden><legend class="f-label">{e(v["heading"])}</legend>'
+            f'<p>{e(v["formula"])}</p><ul>{"".join(items)}</ul>'
+            f'<label class="f-chk"><input type="checkbox" name="accept_specific"/> <span>{e(v["formula"])}</span></label>'
+            f'<p class="f-err" id="err-specific" role="alert" hidden></p></fieldset>')
+
 def page_modulo(l):
     m = MOD[l]; t = T[l]
     def row(id, label, inner, help_="", extra=""):
@@ -239,7 +254,7 @@ def page_modulo(l):
     body = (
      f'<p>{e(m["intro"])}</p><p class="external-note ds-left">{e(m["required"])}</p>'
      f'<div class="ds-terr-box">{ml(t["terr_notice"])}</div>'
-     f'<form id="modulo" novalidate data-off="{_esc(OFF[l])}" data-testi="{_esc(json.dumps(dict(m, review=T[l]["review_text"], usage_err=T[l]["usage_err"]), ensure_ascii=False), quote=True)}">'
+     f'<form id="modulo" novalidate data-off="{_esc(OFF[l])}" data-errspecific="{_esc(V63[l]["heading"])}" data-testi="{_esc(json.dumps(dict(m, review=T[l]["review_text"], usage_err=T[l]["usage_err"]), ensure_ascii=False), quote=True)}">'
      + row("first", m["first"], inp("first", extra='maxlength="80" autocomplete="given-name"'))
      + row("last", m["last"], inp("last", extra='maxlength="80" autocomplete="family-name"'))
      + row("country", m["country"], '<select class="f-in" id="country" name="country"><option value=""></option></select>', t["terr_help"])
@@ -253,6 +268,7 @@ def page_modulo(l):
        + chk("age_declaration", m["age_declaration"]) + f'<small class="f-help">{e(m["minor_help"])}</small>'
        + chk("terms", m["terms"]) + chk("privacy_ack", m["privacy_ack"]) + chk("territory_ok", t["terr_decl"])
        + f'<p class="ds-terr-box">{e(t["ip_note"])}</p><p><a href="{url(l,"cond")}">{e(t["l_terms"])}</a> <a href="{url(l,"priv")}">{e(t["l_priv"])}</a></p><p class="f-err" id="err-decl" role="alert" hidden></p></fieldset>'
+     + specific_block(l)
      + f'<fieldset class="f-row"><legend class="f-label">{e(m["choices"])}</legend>'
        + chk("product", m["product"]) + chk("improve", m["improve"]) + chk("collabconsent", m["collabconsent"]) + chk("fundraising", m["fundraising"])
        + f'<small class="f-help">{e(m["revoke"])} {e(m["nopenalty"])}</small></fieldset>'
