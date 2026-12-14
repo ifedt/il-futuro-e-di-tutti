@@ -190,8 +190,8 @@ def page_ds(l):
 def first(l, page=None):
     t = T[l]
     if not t.get("first_items"): return ""
-    if page == "about" and t.get("first_about"):   # scheda M05
-        li = "".join(f"<li><strong>{e(a)}</strong> {e(b)}</li>" for a, b in t["first_about"])
+    if t.get("first_" + str(page)):   # schede M05 (Chi siamo) e M04 (Cosa facciamo)
+        li = "".join(f"<li><strong>{e(a)}</strong> {e(b)}</li>" for a, b in t["first_" + page])
     else:
         li = "".join(f"<li>{e(x)}</li>" for x in t["first_items"])
     return f'<section class="volunteer-section" id="primi-passi"><div class="container volunteer-grid"><div><h2>{e(t["first_h"])}</h2></div><div><ul class="ds-list">{li}</ul></div></div></section>'
@@ -379,7 +379,7 @@ def home_page(l):
 def work_page(l):
     heading, lead, how, details = SITE[l]["work"]
     body = text_section(how, [details], "orientamento", contacts(l))
-    body += impact(l, "site") + first(l)
+    body += impact(l, "site") + first(l, "work")
     return institutional(l, "work", heading, lead, body,
                          actions(link("#orientamento", SITE[l]["ui"][4], True), link(url(l, "dona"), SITE[l]["nav"][5], text=True)))
 
