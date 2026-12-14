@@ -424,7 +424,7 @@ def _inl(x):
     parts = re.split(r"(\*\*[^*]+\*\*)", x)
     return "".join(f"<strong>{e(q[2:-2])}</strong>" if q.startswith("**") and q.endswith("**") and len(q) > 4 else e(q) for q in parts if q)
 
-def md_html(src):
+def md_html(src, anchors=False):
     """Markdown semplice (titoli, elenchi, tabelle, grassetto, righe) -> HTML già pronto nella pagina: non serve JavaScript."""
     L = src.replace("\r", "").split("\n"); i = 0; out = []; first = True
     while i < len(L):
@@ -433,7 +433,10 @@ def md_html(src):
         m = re.match(r"^(#{1,4})\s+(.*)$", ln)
         if m:
             if not (first and len(m.group(1)) == 1):
-                n = min(max(len(m.group(1)) + 1, 2), 4); out.append(f"<h{n}>{_inl(m.group(2))}</h{n}>")
+                n = min(max(len(m.group(1)) + 1, 2), 4)
+                am = re.match(r"^(?:[^\W\d_]+\.?\s+)?(\d+(?:-bis)?(?:\.\d+)?)(?![\d])", m.group(2)) if anchors else None   # ancora stabile per articolo: art-7-5, art-12, art-6-bis (stessa in ogni lingua)
+                aid = f' id="art-{am.group(1).replace(".", "-")}"' if am else ""
+                out.append(f"<h{n}{aid}>{_inl(m.group(2))}</h{n}>")
             first = False; i += 1; continue
         first = False
         if re.match(r"^\s*[-*]\s+", ln):
@@ -456,7 +459,7 @@ def md_html(src):
 
 def page_doc(l, key):
     f = f"/legale/{DOCS[key]}-{l}.txt"; title = doc_title(key, l)
-    body = md_html(open(os.path.join(ROOT, "legale", f"{DOCS[key]}-{l}.txt"), encoding="utf-8").read())
+    body = md_html(open(os.path.join(ROOT, "legale", f"{DOCS[key]}-{l}.txt"), encoding="utf-8").read(), anchors=key in ("cond", "aup"))
     body = body.replace('<h3>2bis.', '<h3 id="rapporti-tecnici">2bis.', 1) if key == "priv" else body   # ancora usata dal link del programma
     return (head(l, title, title, key) + header(l, key) +
      f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">DonorScribe</p><h1>{e(title)}</h1></div></div></section>'
