@@ -574,3 +574,30 @@ _it["first_about"] = [
     ("Comunicazione e accessibilità:", "abbiamo realizzato il sito istituzionale dell’associazione per far conoscere le nostre finalità, presentare il progetto ACCANTO e offrire alle famiglie un punto di riferimento facilmente accessibile."),
     ("Innovazione e raccolta fondi:", "abbiamo avviato lo sviluppo di software gratuiti con l’obiettivo di offrire strumenti concretamente utili alla collettività e promuovere una raccolta fondi basata sulle donazioni volontarie."),
 ]
+
+# Schede DA CONFERMARE decise da Rosa (14/12/2026, sera): solo italiano.
+# M17: la chiave arriva al recapito verificato (non c'è più un «canale» da scegliere)
+assert _it["send_p"][0].endswith(", tramite il canale che hai confermato.")
+_it["send_p"] = [_it["send_p"][0].replace(", tramite il canale che hai confermato.", "."), *_it["send_p"][1:]]
+# M13: funzioni (opzioni da usare anche con strumenti esterni o previste in futuro, decisione Rosa)
+_it["what_items"] = [
+    ("Trascrivere", "Trasforma singolarmente o in blocco sequenziale registrazioni audio, video e fonti web in testi, che potrai eventualmente rielaborare e riassumere con l’intelligenza artificiale. Puoi anche utilizzare i sottotitoli già pronti dei siti web."),
+    ("Dettare e organizzare", "Detta al microfono, acquisisci l’audio del PC, lavora con i tuoi contenuti testuali."),
+    ("Convertire", "Converti i formati audio e video."),
+]
+# M14
+_a = "Verifica sempre i risultati automatici"
+assert _a in _it["who_p"]
+_it["who_p"] = _it["who_p"].replace(_a, "Come avviene anche per i prodotti commerciali, verifica sempre i risultati automatici")
+# M15: «I tuoi contenuti restano tuoi» (resta la scelta facoltativa; senza Railway)
+_cp = _it["content_p"].split("\n")
+assert _cp[0].startswith("DonorScribe elabora i tuoi file") and "Railway" in _cp[1] and _cp[2].startswith("[LINK")
+_cp[0] = "DonorScribe elabora i tuoi file direttamente sul computer, senza inviarli all’associazione. Oltre alle informazioni necessarie alla gestione della licenza, è tuo interesse inviare automaticamente rapporti sugli errori e statistiche tecniche che ci permettono di aggiornare e migliorare il programma: ma soltanto se scegli di autorizzarli. Puoi cambiare idea quando vuoi, senza rinunciare ad alcuna funzione."
+_cp[1] = "Non conserviamo l’indirizzo IP nei nostri registri applicativi né nel database. Per i dettagli, consulta l’informativa sulla privacy."
+_it["content_p"] = "\n".join(_cp)
+# M27: stessa frase nel modulo (la terr/IP è nel testo del riquadro: vedi sotto)
+# M30: conferma della richiesta, solo e-mail
+_it["review_text"] = "Grazie! Abbiamo ricevuto la tua richiesta. Per ricevere la chiave di licenza via e-mail, conferma il tuo indirizzo seguendo le istruzioni nel messaggio che ti abbiamo inviato.\nDonare è facoltativo e non accelera né condiziona la consegna della chiave.\nContatti: donorscribe.licenza@ilfuturoeditutti.it"
+# M04: «I primi passi» in Cosa facciamo (le voci di Chi siamo, senza la costituzione dell'associazione)
+_it["first_work"] = [x for x in _it["first_about"] if not x[0].startswith("Costituzione")]
+_it["ip_note"] = "Non conserviamo l’indirizzo IP nei nostri registri applicativi né nel database. Per i dettagli, consulta l’informativa sulla privacy."   # M27

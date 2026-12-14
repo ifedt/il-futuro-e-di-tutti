@@ -4,12 +4,12 @@ REV = {
     "it": {
         "donation_head": "Il tuo dono dà alle famiglie un punto da cui partire.",
         "donation_lead": "Aiutaci a preparare incontri di orientamento, percorsi di autonomia e strumenti gratuiti. Grazie per dare tempo e risorse al lavoro dei volontari.",
-        "gift": "Il tuo contributo conta: aiuta i volontari a migliorare gli strumenti gratuiti e a portare avanti i progetti per le famiglie.",
+        "gift": "Il tuo contributo conta (tanto!): aiuta i volontari a migliorare gli strumenti gratuiti e a portare avanti i progetti per le famiglie.",
         "requested": (
             "Per offrirti DonorScribe sono serviti mesi di lavoro volontario. Anche un piccolo contributo ci aiuta a crescere, avviare nuovi progetti e rendicontare con chiarezza risorse e risultati. Grazie per il sostegno che sceglierai di darci.",
             "La licenza e il download sono disponibili anche senza donazione.",
         ),
-        "tool": "Uno strumento gratuito per trasformare audio e video in testi utili per lo studio, il lavoro e l’accessibilità. Lo mettiamo a disposizione senza abbonamento.",
+        "tool": "Un software gratuito per trasformare audio e video in testi utili per lo studio, il lavoro e l’accessibilità. Lo mettiamo a disposizione senza abbonamento.",
         "functions": (
             ("Trascrivere", "Trasforma registrazioni audio e video in testi da rielaborare. La qualità del risultato dipende anche dalla chiarezza dell’audio di partenza."),
             ("Dettare e organizzare", "Detta il testo al microfono e organizza il materiale per lo studio o il lavoro."),
