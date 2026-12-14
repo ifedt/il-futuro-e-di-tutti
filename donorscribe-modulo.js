@@ -14,9 +14,6 @@
   // paesi esclusi: elenco ufficiale dal server, se raggiungibile (altrimenti quello di configurazione)
   if (CFG.enabled && CFG.apiBase) fetch(CFG.apiBase + '/api/v1/public/config').then(function (r) { return r.json(); }).then(function (c) { if (c && c.allowed_countries && c.allowed_countries.length) allowed = c.allowed_countries; syncCountry(); }).catch(function () {});
 
-  var channelEl = form.elements.channel, emailRow = document.getElementById('row-email'), tgRow = document.getElementById('row-tg');
-  function syncChannel() { var v = form.elements.channel.value; emailRow.hidden = v !== 'email'; tgRow.hidden = v !== 'telegram'; }
-  Array.prototype.forEach.call(form.elements.channel, function (r) { r.addEventListener('change', syncChannel); }); syncChannel();
   function syncCountry() { document.getElementById('terr-block').hidden = !sel.value || allowed.indexOf(sel.value) >= 0; }
   sel.addEventListener('change', syncCountry); syncCountry();
 
@@ -24,29 +21,27 @@
   function validate() {
     var f = form.elements, ok = true, first = null;
     function bad(id, msg) { ok = false; err(id, msg); if (!first) first = document.getElementById('row-' + id) || document.getElementById(id); }
-    ['first', 'last', 'country', 'usage', 'channel', 'email', 'tg', 'decl', 'minor'].forEach(function (k) { err(k, ''); });
+    ['first', 'last', 'country', 'usage', 'email', 'decl', 'minor'].forEach(function (k) { err(k, ''); });
     if (!f.first.value.trim()) bad('first', T.firsthelp); else if (f.first.value.length > 80) bad('first', T.max80);
     if (!f.last.value.trim()) bad('last', T.lasthelp); else if (f.last.value.length > 80) bad('last', T.max80);
     if (!f.country.value) bad('country', T.countryerror);
     if (!f.usage_type.value) bad('usage', T.usage_err);
-    var ch = f.channel.value;
-    if (!ch) bad('channel', T.channelerror);
-    else if (ch === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email.value.trim())) bad('email', T.emailerror);
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email.value.trim())) bad('email', T.emailerror);
     if (!(f.age_declaration.checked && f.terms.checked && f.privacy_ack.checked && f.territory_ok.checked)) bad('decl', T.errterms);
     if (first && first.scrollIntoView) first.scrollIntoView({ block: 'center' });
     return ok;
   }
   // Corpo della richiesta come da API pubblica del server licenze (SERVER_LICENZE_API_PUBBLICA.md).
   function payload() {
-    var f = form.elements, ch = f.channel.value;
-    var body = { first_name: f.first.value.trim(), last_name: f.last.value.trim(), country: f.country.value, channel: ch,
+    var f = form.elements;
+    var body = { first_name: f.first.value.trim(), last_name: f.last.value.trim(), country: f.country.value, channel: 'email',
       territory_ok: !!f.territory_ok.checked, lang: lang,
       adult: !!f.age_declaration.checked, accept_terms: !!f.terms.checked, accept_privacy: !!f.privacy_ack.checked,
       news: !!f.product.checked, fundraising: !!f.fundraising.checked, data_use: !!f.improve.checked, collab: !!f.collabconsent.checked,
       website: f.website.value };
     var C = CFG.conditions || {}, h = (C.sha256 || {})[lang] || '';
     body.usage_type = f.usage_type.value; body.conditions_version = C.version || ''; body.conditions_sha256 = h;   // impronta del testo delle condizioni mostrato nella lingua scelta
-    if (ch === 'email') body.email = f.email.value.trim();   // con Telegram non si invia l'email
+    body.email = f.email.value.trim();   // il canale di conferma è solo l'email
     return body;
   }
   form.addEventListener('submit', function (e) {
@@ -65,11 +60,8 @@
           // paese fuori lista bianca: review:"pending" + review_message del server (nella lingua scelta), la chiave non arriva subito
           if (r.j.review === 'pending' && r.j.review_message) p.textContent = String(r.j.review_message);
           else if (r.j.review === 'pending') p.textContent = T.review;
-          else p.textContent = T.almost + ' ' + T.sent + ' ' + (r.j.status === 'telegram_link' ? T.senttg : T.sentemail);
+          else p.textContent = T.almost + ' ' + T.sent + ' ' + T.sentemail;
           out.appendChild(p);
-          if (r.j.status === 'telegram_link' && /^https:\/\/t\.me\//.test(r.j.telegram_link || '')) {
-            var a = document.createElement('a'); a.className = 'button button-coral'; a.href = r.j.telegram_link; a.rel = 'noreferrer'; a.textContent = T.tgbutton; out.appendChild(a);
-          }
           form.hidden = true; form.parentNode.appendChild(out);
         } else {
           out.className = 'v-out v-bad';
