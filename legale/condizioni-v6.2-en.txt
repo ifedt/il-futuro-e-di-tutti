@@ -90,16 +90,11 @@ DonorScribe is free of charge and is currently available in certain countries: t
 
 Your country is the one you declare in the application form. Your IP address is used only for verification when the licence is issued (see the Privacy Notice: we do not retain it in our application logs or database, while Railway, our hosting provider, records it in its own technical logs).
 
-## 12. Minimum age, acceptance and specific approval
-
+## 12. Minimum age, acceptance and email verification
 You declare that you are at least 18 years old and have the legal capacity to enter into the contract. Anyone acting on behalf of an organisation declares that they have the authority to do so.
-
-First checkbox (not pre-ticked): “I declare that I have read and accept the DonorScribe licence terms and Responsible Use Rules.”
-
-Second, separate checkbox, with a simple electronic signature using a one-time code sent to the contact details provided. By entering the code, the user specifically signs the clauses individually identified by number, subject matter and content. The wording displayed is: “Pursuant to arts. 1341 and 1342 of the Italian Civil Code, I specifically approve, to the extent that they apply to me: art. 7.1 (limitation of warranties); 7.4 (use of the software and external services); 7.5 (exclusions and limitations of liability); 7.6 (suspension of services); 7.7 (indemnity); 7.9 (third-party components); 7.11 (recordings and third-party rights); 7.14 (for the benefit of officers and volunteers); art. 8 (modification, suspension and blocking); art. 10 (applicable law, exclusive jurisdiction for Professional Users, assignment); art. 11 (territorial availability and indemnity); art. 7 of the Responsible Use Rules (individual measures and revocation).”
-
-Declaration of user status in the application form: ☐ personal ☐ professional ☐ mixed. Country declaration: ☐ “I declare that the country indicated corresponds to my country of habitual residence or the country in which the organisation I represent is established, and that I have read the territorial availability conditions.”
-
-The document version and hash, language, date and time, licence reference and evidence of confirmation using the one-time code are recorded (declared identity and verified email address, transaction identifier, issuance and validation of the code with date and time, signed text and expression of intent), in a tamper-protected record, with a receipt sent to the user. The code is not stored in plain text. The IP address is not systematically retained. Acceptance does not constitute optional consent to technical reporting.
-
+The form has a single acceptance checkbox, which is not pre-ticked: “I confirm that I have read and accept the DonorScribe licence terms and Responsible Use Rules.”
+Clauses that require specific written approval under arts. 1341 and 1342 of the Italian Civil Code take effect only if that approval is obtained.
+Declaration of user status in the application form: personal, professional or mixed use. You declare that the country indicated is your country of habitual residence or the country in which the organisation you represent is established, and that you have read the territorial availability conditions.
+You verify your email address by following the instructions in the verification email. The licence is sent to the verified address.
+We record the version and SHA-256 hash of the Terms of Use displayed, the language, the date and time of the request, the declarations made in the form (minimum age, acceptance of the licence terms and Responsible Use Rules, acknowledgement of the Privacy Notice, residence or country, and type of use), the verified email address and the licence reference. Consent to technical reporting is separate and optional.
 **Acceptance screen, short version:** DonorScribe is free of charge and is provided “as is”. Automated processing may contain errors. Always verify the results and keep copies of important files. Use the software responsibly and in compliance with the law. Limitations of liability do not affect your mandatory statutory rights.

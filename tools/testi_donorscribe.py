@@ -522,3 +522,19 @@ for _l in LANGS:
 _D = {'it': ('Dona {importo}', 'Consigliata', 'Altro importo', "Inserisci l'importo", 'Inserisci un importo valido di almeno 5 €.', 'Il pagamento non è andato a buon fine. Controlla il tuo conto prima di riprovare. Puoi anche donare tramite bonifico bancario, senza commissioni da parte nostra.', 'Windows 10 e 11 a 64 bit'), 'en': ('Donate {importo}', 'Suggested', 'Other amount', 'Enter amount', 'Please enter a valid amount of at least €5.', 'Your payment was unsuccessful. Please check your account before trying again. You can also donate by bank transfer, with no fees from us.', 'Windows 10 and 11 (64-bit)'), 'fr': ('Faire un don de {importo}', 'Suggéré', 'Autre montant', 'Saisissez le montant', "Saisissez un montant valide d'au moins 5 €.", "Votre paiement n'a pas abouti. Vérifiez votre compte avant de réessayer. Vous pouvez également faire un don par virement bancaire, sans frais de notre part.", 'Windows 10 et 11 (64 bits)'), 'de': ('{importo} spenden', 'Empfohlen', 'Anderer Betrag', 'Betrag eingeben', 'Bitte geben Sie einen gültigen Betrag von mindestens 5 € ein.', 'Ihre Zahlung war nicht erfolgreich. Bitte überprüfen Sie Ihr Konto, bevor Sie es erneut versuchen. Sie können auch per Banküberweisung spenden, ohne Gebühren unsererseits.', 'Windows 10 und 11 (64 Bit)'), 'es': ('Dona {importo}', 'Sugerida', 'Otro importe', 'Introduce el importe', 'Introduce un importe válido de al menos 5 €.', 'El pago no se ha completado. Comprueba tu cuenta antes de volver a intentarlo. También puedes donar mediante transferencia bancaria, sin comisiones por nuestra parte.', 'Windows 10 y 11 (64 bits)')}
 for _l,(b,s,ol,ph,er,pe,win) in _D.items():
     T[_l].update(pay_btn=b, pay_sugg=s, other=ol, other_ph=ph, other_err=er, pay_err=pe, dl_micro=win)
+
+# ---- 14/12/2026 (Rosa): il modulo web conferma solo con e-mail. Frasi senza Telegram, testi ChatGPT (Sol), 5 lingue.
+import json as _json, os as _os, re as _re
+_EMAIL_ONLY = {
+ "it": ["Riceverai la licenza via e-mail.", "Conferma il tuo indirizzo e-mail seguendo le istruzioni nel messaggio di verifica.", "Se non hai un indirizzo e-mail, puoi chiedere a una persona di fiducia di scriverci:"],
+ "en": ["You will receive your licence by email.", "Verify your email address by following the instructions in the verification email.", "If you do not have an email address, you can ask someone you trust to write to us:"],
+ "fr": ["Vous recevrez votre licence par e-mail.", "Confirmez votre adresse e-mail en suivant les instructions du message de vérification.", "Si vous n’avez pas d’adresse e-mail, vous pouvez demander à une personne de confiance de nous écrire :"],
+ "de": ["Sie erhalten Ihre Lizenz per E-Mail.", "Bestätigen Sie Ihre E-Mail-Adresse, indem Sie den Anweisungen in der Bestätigungs-E-Mail folgen.", "Wenn Sie keine E-Mail-Adresse haben, können Sie eine Vertrauensperson bitten, uns zu schreiben:"],
+ "es": ["Recibirás tu licencia por correo electrónico.", "Verifica tu dirección de correo electrónico siguiendo las instrucciones del mensaje de verificación.", "Si no tienes una dirección de correo electrónico, puedes pedirle a una persona de confianza que nos escriba:"]}
+for _l in LANGS:
+    _s = T[_l]["lic_how_p"]
+    _n = _re.sub(r"(?:^|(?<=\. ))[^.]*Telegram\.", _EMAIL_ONLY[_l][0], _s, count=1)
+    assert "Telegram" not in _n, (_l, _n)
+    T[_l]["lic_how_p"] = _n
+    _li = list(T[_l]["lic_li"]); _li[1] = _EMAIL_ONLY[_l][1]; T[_l]["lic_li"] = _li
+    T[_l]["lic_mail_note"] = _EMAIL_ONLY[_l][2]

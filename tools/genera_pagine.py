@@ -247,10 +247,7 @@ def page_modulo(l):
        + "".join(f'<label class="f-chk"><input type="radio" name="usage_type" value="{v}"/> <span>{e(t["usage_"+v])}</span></label>' for v in ("personale","professionale","promiscuo"))
        + f'<small class="f-help">{e(t["usage_help"])}</small><p class="f-err" id="err-usage" role="alert" hidden></p></fieldset>'
      + f'<div id="terr-block" hidden class="f-err">{ml(t["terr_form"])}</div>'
-     + f'<fieldset class="f-row" id="row-channel"><legend class="f-label">{e(m["channel"])}</legend><label class="f-chk"><input type="radio" name="channel" value="email"/> <span>{e(m["emailoption"])}</span></label>'
-       f'<label class="f-chk"><input type="radio" name="channel" value="telegram"/> <span>{e(m["tgoption"])}</span></label><small class="f-help">{e(m["channelwhy"])}</small><p class="f-err" id="err-channel" role="alert" hidden></p></fieldset>'
-     + row("email", m["email"], inp("email", "email", 'autocomplete="email"'), m["emailhelp"], " hidden")
-     + f'<div class="f-row" id="row-tg" hidden><p>{e(m["tghelp"])}</p></div>'
+     + row("email", m["email"], inp("email", "email", 'required autocomplete="email"'), m["emailhelp"])
      + f'<p class="external-note ds-left">{e(m["nochannel"])}</p>'
      + f'<fieldset class="f-row" id="row-decl"><legend class="f-label">{e(m["termslabel"])}</legend>'
        + chk("age_declaration", m["age_declaration"]) + f'<small class="f-help">{e(m["minor_help"])}</small>'
@@ -423,6 +420,53 @@ def missing_page(l):
     return institutional(l, "missing", title, lead, "", actions(link(url(l, "home"), SITE[l]["nav"][0], True)))
 
 
+def _inl(x):
+    parts = re.split(r"(\*\*[^*]+\*\*)", x)
+    return "".join(f"<strong>{e(q[2:-2])}</strong>" if q.startswith("**") and q.endswith("**") and len(q) > 4 else e(q) for q in parts if q)
+
+def md_html(src):
+    """Markdown semplice (titoli, elenchi, tabelle, grassetto, righe) -> HTML già pronto nella pagina: non serve JavaScript."""
+    L = src.replace("\r", "").split("\n"); i = 0; out = []; first = True
+    while i < len(L):
+        ln = L[i]
+        if not ln.strip(): i += 1; continue
+        m = re.match(r"^(#{1,4})\s+(.*)$", ln)
+        if m:
+            if not (first and len(m.group(1)) == 1):
+                n = min(max(len(m.group(1)) + 1, 2), 4); out.append(f"<h{n}>{_inl(m.group(2))}</h{n}>")
+            first = False; i += 1; continue
+        first = False
+        if re.match(r"^\s*[-*]\s+", ln):
+            items = []
+            while i < len(L) and re.match(r"^\s*[-*]\s+", L[i]): items.append("<li>" + _inl(re.sub(r"^\s*[-*]\s+", "", L[i])) + "</li>"); i += 1
+            out.append("<ul>" + "".join(items) + "</ul>"); continue
+        if re.match(r"^\s*\|", ln):
+            rows = []
+            while i < len(L) and re.match(r"^\s*\|", L[i]): rows.append(L[i]); i += 1
+            tr = []
+            for ri, r in enumerate(rows):
+                if re.match(r"^\s*\|[\s:|-]+\|?\s*$", r): continue
+                cells = re.sub(r"^\||\|$", "", r.strip()).split("|"); tag = "th" if ri == 0 else "td"
+                tr.append("<tr>" + "".join(f"<{tag}>{_inl(c.strip())}</{tag}>" for c in cells) + "</tr>")
+            out.append('<table class="ds-doc-table">' + "".join(tr) + "</table>"); continue
+        para = []
+        while i < len(L) and L[i].strip() and not re.match(r"^(#{1,4}\s|\s*[-*]\s+|\s*\|)", L[i]): para.append(_inl(L[i])); i += 1
+        out.append("<p>" + "<br/>".join(para) + "</p>")
+    return "".join(out)
+
+def page_doc(l, key):
+    f = f"/legale/{DOCS[key]}-{l}.txt"; title = doc_title(key, l)
+    body = md_html(open(os.path.join(ROOT, "legale", f"{DOCS[key]}-{l}.txt"), encoding="utf-8").read())
+    body = body.replace('<h3>2bis.', '<h3 id="rapporti-tecnici">2bis.', 1) if key == "priv" else body   # ancora usata dal link del programma
+    return (head(l, title, title, key) + header(l, key) +
+     f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">DonorScribe</p><h1>{e(title)}</h1></div></div></section>'
+     f'<section class="volunteer-section"><div class="container"><article id="doc-text" class="ds-doc">{body}</article>'
+     f'<p><a class="text-link" href="{f}">.txt</a></p></div></section>'
+     + footer(l))
+
+
+
+
 PAGES = {
     "home": home_page, "work": work_page, "accanto": accanto_page, "about": about_page, "support": support_page,
     "tax": tax_page, "missing": missing_page, "sw": page_software, "ds": page_ds, "dona": page_dona,
@@ -436,6 +480,8 @@ def generate():
         for route, render in PAGES.items():
             page = render(l)
             write(url(l, route), with_editable_content(page, route) if l == "it" and route in EMBEDS else page)
+        for key in DOCS:
+            write(url(l, key), page_doc(l, key))
     for route, filename in EMBEDS.items():
         page = PAGES[route]("it")
         with open(os.path.join(ROOT, "contenuti", f"{filename}.html"), "w", encoding="utf-8") as file:
