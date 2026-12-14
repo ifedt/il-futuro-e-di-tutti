@@ -597,7 +597,7 @@ _cp[1] = "Non conserviamo l’indirizzo IP nei nostri registri applicativi né n
 _it["content_p"] = "\n".join(_cp)
 # M27: stessa frase nel modulo (la terr/IP è nel testo del riquadro: vedi sotto)
 # M30: conferma della richiesta, solo e-mail
-_it["review_text"] = "Grazie! Abbiamo ricevuto la tua richiesta. Il Futuro è di Tutti APS-ETS, una giovane associazione di volontariato, la valuterà personalmente. Se approvata, riceverai la chiave di licenza via email.\nDonare è facoltativo e non accelera né condiziona la risposta.\nContatti: donorscribe.licenza@ilfuturoeditutti.it"
+_it["review_text"] = "Grazie! Abbiamo ricevuto la tua richiesta. Per ricevere la chiave di licenza via e-mail, conferma il tuo indirizzo seguendo le istruzioni nel messaggio che ti abbiamo inviato.\nDonare è facoltativo e non accelera né condiziona la consegna della chiave.\nContatti: donorscribe.licenza@ilfuturoeditutti.it"
 # M04: «I primi passi» in Cosa facciamo (le voci di Chi siamo, senza la costituzione dell'associazione)
 _it["first_work"] = [x for x in _it["first_about"] if not x[0].startswith("Costituzione")]
 _it["ip_note"] = "Non conserviamo l’indirizzo IP nei nostri registri applicativi né nel database. Per i dettagli, consulta l’informativa sulla privacy."   # M27
