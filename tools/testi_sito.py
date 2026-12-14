@@ -5,7 +5,7 @@ SITE = {
         "nav": ("Home", "Cosa facciamo", "Accanto", "Chi siamo", "Sostienici", "Dona", "Software"),
         "ui": ("Navigazione principale", "Menu", "Scrivici", "Chiamaci", "Chiedi orientamento", "Scopri DonorScribe", "Sostieni i nostri progetti"),
         "home": (
-            "Oltrepò Pavese e provincia di Pavia",
+            "",
             "Nessuna famiglia dovrebbe affrontare la disabilità da sola.",
             "Un aiuto per orientarsi tra i servizi. Una rete con cui progettare una vita più autonoma.",
             "Persone che si incontrano con le colline dell’Oltrepò sullo sfondo",
@@ -36,7 +36,7 @@ SITE = {
         ),
         "support": (
             "Più sostegno oggi, più autonomia domani",
-            "Puoi dare continuità ad Accanto, aiutare a preparare i percorsi di autonomia o sostenere strumenti digitali che mettiamo a disposizione di tutti.",
+            "Puoi dare continuità ad Accanto, aiutare a preparare i percorsi di autonomia e sostenere gli strumenti digitali che mettiamo a disposizione di tutti.",
             "Fai una donazione",
             "Puoi donare con carta tramite SumUp o con bonifico bancario. Ogni contributo è volontario e distinto dalla quota associativa.",
             "Diventa socio",

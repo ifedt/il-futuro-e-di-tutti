@@ -131,12 +131,20 @@ def payments(l, tax=False):
      f'<div class="donation-grid ds-grid">{cards}</div>'
      f'<p class="ds-free"><strong>{e(t["free"])}</strong></p><p class="external-note">{e(t["sup_note"])}</p><p class="external-note">{e(t["sumup_note"])}</p></div></section>' + (f'<section class="donation-section"><div class="container"><p class="external-note" id="note-fiscali">{e(t["tax_note"])}</p></div></section>' if tax else ""))
 
-def impact(l):
+def impact(l, variant=None):
     t = T[l]
-    li = "".join(f"<li>{e(x)}</li>" for x in t["imp_items"])
-    return (f'<section class="volunteer-section" id="impatto"><div class="container volunteer-grid"><div><p class="eyebrow dark">{e(t["imp_eyebrow"])}</p><h2>{e(t["imp_h"])}</h2></div>'
-            f'<div><ul class="ds-list">{li}</ul><p>{e(t["imp_note"])}</p>'
-            f'<p><strong>{e(t["fiscal"])}:</strong> <a class="text-link" href="/sostienici/#benefici-fiscali">{e(t["fiscal_link"])}</a></p></div></div></section>')
+    items = t["imp_items"]; note = t["imp_note"]
+    fiscal = (f'<p><strong>{e(t["fiscal"])}:</strong> <a class="text-link" href="/sostienici/#benefici-fiscali">{e(t["fiscal_link"])}</a></p>')
+    head_ = (f'<section class="volunteer-section" id="impatto"><div class="container volunteer-grid"><div><p class="eyebrow dark">{e(t["imp_eyebrow"])}</p><h2>{e(t["imp_h"])}</h2></div>')
+    if variant == "site" and t.get("imp_site"):
+        # schede M02/M03/M08 (testi italiani del sito): frase guida, sei voci con etichetta in grassetto, chiusura
+        x = t["imp_site"]
+        li = "".join(f"<li><strong>{e(a)}</strong> {e(b)}</li>" for a, b in x["items"])
+        return (head_ + f'<div><p>{e(x["lead"])}</p><ul class="ds-list">{li}</ul><p><strong>{e(x["bold"])}</strong></p><p>{e(x["close"])}</p>{fiscal}</div></div></section>')
+    if variant == "ds" and t.get("imp_items_ds"): items = t["imp_items_ds"]   # scheda M22
+    if variant in ("ds", "dona") and t.get("imp_note_short"): note = t["imp_note_short"]   # schede M22/M24
+    li = "".join(f"<li>{e(x)}</li>" for x in items)
+    return (head_ + f'<div><ul class="ds-list">{li}</ul><p>{e(note)}</p>{fiscal}</div></div></section>')
 
 AVV = json.load(open(os.path.join(ROOT, "tools", "testi_download_avviso.json"), encoding="utf-8"))
 
@@ -164,26 +172,29 @@ def page_ds(l):
                  f'<h3>{e(t["content_h"])}</h3>' + "".join((f'<p><a class="text-link" href="{url(l,"priv")}">{e(x[7:-1])}</a></p>' if x.startswith("[LINK: ") else f'<p><span class="todo">{e(x)}</span></p>' if x.startswith("[") else f"<p>{e(x)}</p>") for x in t["content_p"].split("\n")))
     what = f'<p>{e(t["what_p1"])}</p>' if t.get("what_p1") else ""
     free_line = f'<p><strong>{e(t["lic_free_line"])}</strong></p>' if t.get("lic_free_line") else ""
-    free_line += f'<div class="ds-terr">{ml(t["terr_notice"])}</div>'
+    free_line += f'<div class="ds-terr">{ml(t.get("terr_notice_ds", t["terr_notice"]))}</div>'
     return (head(l, t["ds_title"], t["ds_desc"], "ds") + header(l, "ds") +
      f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">{e(t["ds_eyebrow"])}</p><h1>{e(t["ds_h1"])}</h1><p class="page-lead">{e(t["ds_lead"])}</p>'
      f'<p class="ds-cta"><a class="button button-coral" href="#licenza">{e(t["cta_lic"])}</a> <a class="button button-secondary-dark" href="#dona">{e(t["cta_don"])}</a></p>{free_line}</div></div></section>'
      f'<section class="volunteer-section" id="cose"><div class="container volunteer-grid"><div><h2>{e(t["what_h"])}</h2></div><div>{what}{extra}</div></div></section>'
      f'<section class="bank-section" id="licenza"><div class="container volunteer-grid"><div><h2>{e(t["lic_h"])}</h2><{lt} class="ds-list">{li}</{lt}></div>'
      f'<div><h3>{e(t["lic_how"])}</h3><p>{e(t["lic_how_p"])}</p>{send}'
-     f'<div class="ds-terr-box">{ml(t["terr_notice"])}</div>'
+     f'<div class="ds-terr-box">{ml(t.get("terr_notice_ds", t["terr_notice"]))}</div>'
      f'<p><label class="ds-decl"><input type="checkbox" disabled/> {e(t["terr_decl"])}</label></p>'
      f'<p><a class="button button-coral" href="{url(l,"mod")}">{e(t["cta_lic"])}</a></p>'
      f'<p><a class="text-link" href="{url(l,"ver")}">{e(VER[l]["link_label"])}</a></p>'
      f'<p>{e(t["dl_micro"])}</p>'
      + avviso(l) +
      f'<p>{e(t["lic_mail_note"])}<br/><a class="text-link" href="mailto:{MAIL}?subject={subj}">{MAIL}</a></p></div></div></section>'
-     + payments(l) + impact(l) + f'<section class="volunteer-section"><div class="container"><p class="ds-free"><strong>{e(t["closing"])}</strong></p></div></section>' + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script>'))
+     + payments(l) + impact(l, "ds") + f'<section class="volunteer-section"><div class="container"><p class="ds-free"><strong>{e(t["closing"])}</strong></p></div></section>' + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script>'))
 
-def first(l):
+def first(l, page=None):
     t = T[l]
     if not t.get("first_items"): return ""
-    li = "".join(f"<li>{e(x)}</li>" for x in t["first_items"])
+    if t.get("first_" + str(page)):   # schede M05 (Chi siamo) e M04 (Cosa facciamo)
+        li = "".join(f"<li><strong>{e(a)}</strong> {e(b)}</li>" for a, b in t["first_" + page])
+    else:
+        li = "".join(f"<li>{e(x)}</li>" for x in t["first_items"])
     return f'<section class="volunteer-section" id="primi-passi"><div class="container volunteer-grid"><div><h2>{e(t["first_h"])}</h2></div><div><ul class="ds-list">{li}</ul></div></div></section>'
 
 def before(l):
@@ -202,7 +213,7 @@ def page_dona(l):
     t = T[l]
     return (head(l, t["do_title"], t["do_desc"], "dona") + header(l, "dona") +
      f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">{e(t["do_eyebrow"])}</p><h1>{e(t["do_h1"])}</h1><p class="page-lead">{e(t["do_lead"])}</p></div></div></section>'
-     + requested(l) + before(l) + payments(l, tax=True) + impact(l) + first(l) +
+     + requested(l) + before(l) + payments(l, tax=True) + impact(l, "dona") + first(l) +
      f'<section class="volunteer-section"><div class="container"><p><a class="text-link" href="{url(l,"ds")}">{e(t["more"])}</a></p><p class="external-note ds-left">{e(t["member_note"])}</p></div></section>' + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script>'))
 
 VER = json.load(open(os.path.join(ROOT, "tools", "testi_verifica.json"), encoding="utf-8"))
@@ -324,7 +335,7 @@ TAX_SOURCE = (
     "&id=%7B11E8A11F-F215-4B21-9EAA-60707A2C6864%7D"
 )
 FIVE_PER_MILLE = {
-    "it": ("5 per mille", "Stiamo predisponendo gli adempimenti per permetterti di destinare il 5 per mille all’associazione. Aggiorneremo questa pagina quando la procedura sarà attiva."),
+    "it": ("5 per mille", "Stiamo predisponendo gli adempimenti per permetterti di destinare il 5 per mille all’associazione per il 2027. Aggiorneremo questa pagina quando la procedura sarà attiva."),
     "en": ("Italy’s 5 per mille scheme", "We are preparing the paperwork to take part in Italy’s 5 per mille tax allocation scheme. We will update this page when it becomes available."),
     "fr": ("Le 5 pour mille en Italie", "Nous préparons les démarches pour participer au dispositif fiscal italien du 5 pour mille. Nous actualiserons cette page dès qu’il sera disponible."),
     "de": ("5 Promille in Italien", "Wir bereiten die Formalitäten für die Teilnahme am italienischen Steuerprogramm „5 Promille“ vor. Sobald das Verfahren verfügbar ist, aktualisieren wir diese Seite."),
@@ -375,17 +386,17 @@ def home_page(l):
     return (head(l, f"{HOLDER} | {title}", lead, "home") + header(l, "home", home=True)
             + f'<section class="hero" id="inizio"><img class="hero-image" src="/hero-community.jpg" fetchpriority="high" width="1674" height="940" alt="{e(alt)}"/>'
               f'<div class="hero-shade"></div><div class="container hero-inner" id="contenuto"><div class="hero-copy">'
-              f'<p class="eyebrow">{e(area)}</p><h1>{e(title)}</h1><p class="hero-lead">{e(lead)}</p>'
+            + (f'<p class="eyebrow">{e(area)}</p>' if area else '') + f'<h1>{e(title)}</h1><p class="hero-lead">{e(lead)}</p>'
             + actions(link(url(l, "dona"), n[5], True), link(url(l, "sw"), n[6]), link(url(l, "work") + "#orientamento", ask, text=True))
             + '</div></div></section>\n'
-            + impact(l) + accanto + about + support + text_section(s["ui"][2], [], "contatti", contacts(l, "info@ilfuturoeditutti.it"))
+            + impact(l, "site") + accanto + about + support + text_section(s["ui"][2], [], "contatti", contacts(l, "info@ilfuturoeditutti.it"))
             + footer(l, software=False))
 
 
 def work_page(l):
     heading, lead, how, details = SITE[l]["work"]
     body = text_section(how, [details], "orientamento", contacts(l))
-    body += impact(l) + first(l)
+    body += impact(l, "site") + first(l, "work")
     return institutional(l, "work", heading, lead, body,
                          actions(link("#orientamento", SITE[l]["ui"][4], True), link(url(l, "dona"), SITE[l]["nav"][5], text=True)))
 
@@ -402,7 +413,7 @@ def accanto_page(l):
 
 def about_page(l):
     heading, lead, mission, method, identity = SITE[l]["about"]
-    body = (text_section(mission, [method], "missione") + first(l)
+    body = (text_section(mission, [method], "missione") + first(l, "about")
             + text_section(SITE[l]["nav"][3], [identity], "associazione", contacts(l)))
     return institutional(l, "about", heading, lead, body,
                          actions(link(url(l, "work"), SITE[l]["nav"][1], True), link(url(l, "dona"), SITE[l]["nav"][5], text=True)))
@@ -412,7 +423,7 @@ def support_page(l):
     (heading, lead, donate, donate_p, member, member_p, apply, fee, volunteer, volunteer_p,
      volunteer_cta, suggest, tax) = SITE[l]["support"]
     body = text_section(donate, [donate_p], "donazione", actions(link(url(l, "dona"), donate, True)))
-    body += '<div id="come-usiamo-i-contributi">' + impact(l) + '</div>'
+    body += '<div id="come-usiamo-i-contributi">' + impact(l, "site") + '</div>'
     body += text_section(tax, [], "benefici-fiscali", actions(link(url(l, "tax"), REV[l]["tax"], text=True)))
     body += text_section(member, [member_p], "socio", actions(
         link(INFO + "?subject=Richiesta%20adesione", apply, True),

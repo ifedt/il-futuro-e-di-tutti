@@ -538,3 +538,66 @@ for _l in LANGS:
     T[_l]["lic_how_p"] = _n
     _li = list(T[_l]["lic_li"]); _li[1] = _EMAIL_ONLY[_l][1]; T[_l]["lic_li"] = _li
     T[_l]["lic_mail_note"] = _EMAIL_ONLY[_l][2]
+
+# Schede di revisione dei testi italiani del sito (Rosa, 14/12/2026): solo italiano, solo schede PRONTO.
+_it = T["it"]
+# M11: apertura senza la frase finale
+_lead_old = " DonorScribe è uno strumento che Il Futuro è di Tutti APS-ETS mette gratuitamente a tua disposizione."
+assert _it["ds_lead"].endswith(_lead_old)
+_it["ds_lead"] = _it["ds_lead"][: -len(_lead_old)]
+# M12 / M18: pagina DonorScribe (apertura e riquadro licenza) «giovane associazione ... distribuzione geografica»; il modulo (M25) resta «piccola»
+assert "piccola associazione di volontariato, amplia gradualmente la distribuzione geografica" in _it["terr_notice"]
+_it["terr_notice_ds"] = _it["terr_notice"].replace("piccola associazione", "giovane associazione", 1)
+# M02 / M03 / M08: finalità delle donazioni in Home, Cosa facciamo e Sostienici
+_it["imp_site"] = dict(
+    lead="Le tue donazioni sostengono progetti concreti per le persone con disabilità e le loro famiglie.",
+    items=[
+        ("ACCANTO:", "ascolto, orientamento e accompagnamento nei percorsi assistenziali, sociosanitari e amministrativi, anche attraverso la collaborazione con le istituzioni territoriali."),
+        ("Sostegno alle famiglie:", "supporto psicologico, condivisione e mutuo aiuto per affrontare il carico assistenziale, emotivo e sociale quotidiano."),
+        ("Autonomia e diritti:", "tutela dei diritti, accesso ai servizi e alle prestazioni, accompagnamento nella costruzione del Progetto di Vita individuale e personalizzato."),
+        ("Dopo di Noi:", "promuovere percorsi di autonomia e soluzioni abitative assistite, costruendo un futuro dignitoso e sicuro anche quando i familiari non potranno più garantire assistenza."),
+        ("Ricerca e innovazione terapeutica:", "promuovere la ricerca, l’innovazione biomedica e l’accesso a nuove opportunità terapeutiche e riabilitative, favorendo anche lo sviluppo di un centro di neuromodulazione attraverso collaborazioni dedicate."),
+        ("Tecnologia accessibile:", "sviluppare e distribuire gratuitamente strumenti digitali a beneficio di studenti, ricercatori, professionisti e cittadini, rendendo la tecnologia un’opportunità per tutti."),
+    ],
+    bold="Sostenere l’associazione significa contribuire a migliorare la qualità della vita delle persone con disabilità grave, alleviare il carico delle famiglie e costruire un futuro che non lasci indietro nessuno.",
+    close="Vogliamo rendere conto delle risorse ricevute, delle spese sostenute e dei risultati raggiunti.")
+# M22 (pagina DonorScribe) e M24 (pagina Dona): rendicontazione abbreviata; M22 anche l'ultima voce
+_it["imp_note_short"] = "Le donazioni sostengono le finalità dell’associazione, compresi i costi ragionevoli di mantenimento e miglioramento di DonorScribe e lo sviluppo di altri strumenti gratuiti. Vogliamo rendere conto delle risorse ricevute, delle spese sostenute e dei risultati raggiunti. Aggiorneremo periodicamente questa sezione."
+assert _it["imp_items"][-1].startswith("Tecnologia accessibile")
+_it["imp_items_ds"] = list(_it["imp_items"][:-1]) + ["Tecnologia accessibile: strumenti digitali gratuiti."]
+# M05: «I primi passi che abbiamo compiuto» nella sola pagina Chi siamo
+_it["first_about"] = [
+    ("Costituzione dell’associazione:", "abbiamo ottenuto l’iscrizione al Registro Unico Nazionale del Terzo Settore (RUNTS) a ottobre 2026 come associazione di promozione sociale, dotandoci degli strumenti amministrativi e operativi necessari per perseguire le nostre finalità."),
+    ("Costruzione di una comunità di famiglie:", "stiamo già affiancando una ventina di famiglie del territorio, trasformando le difficoltà affrontate individualmente in percorsi di sostegno, condivisione e collaborazione."),
+    ("Dialogo con le istituzioni:", "abbiamo avviato interlocuzioni con l’assessorato regionale alle Politiche sociali e con i sindaci del nostro territorio, nella prospettiva di instaurare un rapporto di collaborazione e convenzionamento."),
+    ("Tutela dei diritti e Progetto di Vita:", "stiamo predisponendo materiali informativi e accompagnando concretamente le famiglie nelle pratiche amministrative, nell’accesso ai servizi e nei percorsi relativi al Progetto di Vita individuale e al Dopo di Noi."),
+    ("Comunicazione e accessibilità:", "abbiamo realizzato il sito istituzionale dell’associazione per far conoscere le nostre finalità, presentare il progetto ACCANTO e offrire alle famiglie un punto di riferimento facilmente accessibile."),
+    ("Innovazione e raccolta fondi:", "abbiamo avviato lo sviluppo di software gratuiti con l’obiettivo di offrire strumenti concretamente utili alla collettività e promuovere una raccolta fondi basata sulle donazioni volontarie."),
+]
+
+# Schede DA CONFERMARE decise da Rosa (14/12/2026, sera): solo italiano.
+# M17: la chiave arriva al recapito verificato (non c'è più un «canale» da scegliere)
+assert _it["send_p"][0].endswith(", tramite il canale che hai confermato.")
+_it["send_p"] = [_it["send_p"][0].replace(", tramite il canale che hai confermato.", "."), *_it["send_p"][1:]]
+# M13: funzioni (opzioni da usare anche con strumenti esterni o previste in futuro, decisione Rosa)
+_it["what_items"] = [
+    ("Trascrivere", "Trasforma singolarmente o in blocco sequenziale registrazioni audio, video e fonti web in testi, che potrai eventualmente rielaborare e riassumere con l’intelligenza artificiale. Puoi anche utilizzare i sottotitoli già pronti dei siti web."),
+    ("Dettare e organizzare", "Detta al microfono, acquisisci l’audio del PC, lavora con i tuoi contenuti testuali."),
+    ("Convertire", "Converti i formati audio e video."),
+]
+# M14
+_a = "Verifica sempre i risultati automatici"
+assert _a in _it["who_p"]
+_it["who_p"] = _it["who_p"].replace(_a, "Come avviene anche per i prodotti commerciali, verifica sempre i risultati automatici")
+# M15: «I tuoi contenuti restano tuoi» (resta la scelta facoltativa; senza Railway)
+_cp = _it["content_p"].split("\n")
+assert _cp[0].startswith("DonorScribe elabora i tuoi file") and "Railway" in _cp[1] and _cp[2].startswith("[LINK")
+_cp[0] = "DonorScribe elabora i tuoi file direttamente sul computer, senza inviarli all’associazione. Oltre alle informazioni necessarie alla gestione della licenza, è tuo interesse inviare automaticamente rapporti sugli errori e statistiche tecniche che ci permettono di aggiornare e migliorare il programma: ma soltanto se scegli di autorizzarli. Puoi cambiare idea quando vuoi, senza rinunciare ad alcuna funzione."
+_cp[1] = "Non conserviamo l’indirizzo IP nei nostri registri applicativi né nel database. Per i dettagli, consulta l’informativa sulla privacy."
+_it["content_p"] = "\n".join(_cp)
+# M27: stessa frase nel modulo (la terr/IP è nel testo del riquadro: vedi sotto)
+# M30: conferma della richiesta, solo e-mail
+_it["review_text"] = "Grazie! Abbiamo ricevuto la tua richiesta. Per ricevere la chiave di licenza via e-mail, conferma il tuo indirizzo seguendo le istruzioni nel messaggio che ti abbiamo inviato.\nDonare è facoltativo e non accelera né condiziona la consegna della chiave.\nContatti: donorscribe.licenza@ilfuturoeditutti.it"
+# M04: «I primi passi» in Cosa facciamo (le voci di Chi siamo, senza la costituzione dell'associazione)
+_it["first_work"] = [x for x in _it["first_about"] if not x[0].startswith("Costituzione")]
+_it["ip_note"] = "Non conserviamo l’indirizzo IP nei nostri registri applicativi né nel database. Per i dettagli, consulta l’informativa sulla privacy."   # M27
