@@ -294,6 +294,14 @@ def page_modulo(l):
 
 SCA = json.load(open(os.path.join(ROOT, "tools", "testi_scarica.json"), encoding="utf-8"))
 
+FFL = json.load(open(os.path.join(ROOT, "tools", "testi_ffmpeg_lgpl.json"), encoding="utf-8"))
+
+def source_line(l):
+    """Condizioni v6.4, art. 9: accanto al download, collegamento al sorgente corrispondente di FFmpeg (build LGPL dell'Associazione). Compare solo dalla v6.4."""
+    if tuple(int(x) for x in COND_VERSION[1:].split(".")) < (6, 4): return ""
+    x = FFL["testi"][l]
+    return f'<p class="ds-ffmpeg-src">{e(x["pre"])}<a class="text-link" href="{FFL["url"]}" rel="noopener">{e(x["link"])}</a>.</p>'
+
 def page_scarica(l):
     t = T[l]
     return (head(l, t["dl_btn"], t["dl_btn"], "dl") + header(l, "dl") +
@@ -301,6 +309,7 @@ def page_scarica(l):
      f'<section class="volunteer-section"><div class="container"><div id="dl-box" data-lang="{l}">'
      f'<div id="dl-need" class="ds-terr-box" hidden><h2>{e(SCA[l]["t1h"])}</h2><p>{e(SCA[l]["t1p"])}</p><p><a class="button button-coral" href="{url(l,"mod")}">{e(SCA[l]["t1b"])}</a></p></div>'
      f'<p id="dl-ready" hidden><button type="button" class="button button-coral" id="dl-btn">{e(t["dl_btn"])}</button><br/>{e(t["dl_micro"])}</p>'
+     + source_line(l) +
      f'<div id="dl-err" class="v-out v-bad" role="alert" hidden><h2>{e(SCA[l]["t2h"])}</h2><p>{e(SCA[l]["t2p"])}</p><p><a class="button button-coral" href="{url(l,"mod")}">{e(SCA[l]["t2b"])}</a></p></div></div></div></section>'
      + payments(l) + avviso(l)
      + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script><script src="/donorscribe-scarica.js" defer></script>'))

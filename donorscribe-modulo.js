@@ -19,7 +19,7 @@
 
   function err(id, msg) { var el = document.getElementById('err-' + id); if (el) { el.textContent = msg || ''; el.hidden = !msg; } return !msg; }
   // Dalla v6.3 (art. 12) la richiesta ha DUE manifestazioni: accettazione generale e approvazione specifica (accept_specific). Con v6.2 il blocco resta nascosto.
-  function specificOn() { return ((CFG.conditions || {}).version || '') === 'v6.3'; }
+  function specificOn() { return /^v6\.([3-9]|[1-9][0-9])$/.test((CFG.conditions || {}).version || ''); }   // v6.3 e successive: seconda casella
   var rowSpecific = document.getElementById('row-specific'); if (rowSpecific) rowSpecific.hidden = !specificOn();
   function validate() {
     var f = form.elements, ok = true, first = null;
@@ -45,6 +45,7 @@
       website: f.website.value };
     var C = CFG.conditions || {}, h = (C.sha256 || {})[lang] || '';
     body.usage_type = f.usage_type.value; body.conditions_version = C.version || ''; body.conditions_sha256 = h;   // impronta del testo delle condizioni mostrato nella lingua scelta
+    if ((CFG.privacy || {}).version) body.privacy_version = CFG.privacy.version;   // versione dell'informativa (v3.2): si accende in modulo-config.js solo quando il server la accetta
     if (specificOn()) body.accept_specific = !!f.accept_specific.checked;   // il codice monouso lo gestisce il server, con una sua pagina
     body.email = f.email.value.trim();   // il canale di conferma è solo l'email
     return body;
