@@ -234,8 +234,8 @@ def page_ds(l):
      f'<section class="bank-section" id="licenza"><div class="container volunteer-grid"><div><h2>{e(t["lic_h"])}</h2><{lt} class="ds-list">{li}</{lt}></div>'
      f'<div><h3>{e(t["lic_how"])}</h3><p>{e(t["lic_how_p"])}</p>{send}'
      f'<div class="ds-terr-box">{ml(t.get("terr_notice_ds", t["terr_notice"]))}</div>'
-     f'<p><label class="ds-decl"><input type="checkbox" disabled/> {e(t["terr_decl"])}</label></p>'
-     f'<p><a class="button button-coral" href="{url(l,"mod")}">{e(t["cta_lic"])}</a></p>'
+     f'<p><label class="ds-decl"><input type="checkbox" id="ds-terr-ok"/> {e(t["terr_decl"])}</label></p>'
+     f'<p><a class="button button-coral" id="ds-req" href="{url(l,"mod")}">{e(t["cta_lic"])}</a></p>'
      f'<p><a class="text-link" href="{url(l,"ver")}">{e(VER[l]["link_label"])}</a></p>'
      f'<p>{e(t["dl_micro"])}</p>'
      + avviso(l) +
