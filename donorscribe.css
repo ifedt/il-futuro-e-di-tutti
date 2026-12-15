@@ -82,3 +82,4 @@
   font-size: clamp(2.35rem, 5vw, 4.65rem);
   overflow-wrap: anywhere;
 }
+.ds-off{opacity:.45;cursor:not-allowed;pointer-events:none}
