@@ -39,7 +39,7 @@ def ml(x):
 
 
 COND_VERSION = open(os.path.join(ROOT, "tools", "versione_condizioni.txt")).read().strip()   # v6.2 (pubblicata) o v6.3: si cambia solo con tools/imposta_condizioni.py
-DOCS = {"cond": "condizioni-" + COND_VERSION, "priv": "informativa-privacy-v3.1", "aup": "aup-v1.0", "don": "informativa-donatori-v1"}
+DOCS = {"cond": "condizioni-" + COND_VERSION, "priv": "informativa-privacy-v3.2", "aup": "aup-v1.0", "don": "informativa-donatori-v1"}
 
 def doc_title(key, l):
     first = open(os.path.join(ROOT, "legale", f"{DOCS[key]}-{l}.txt"), encoding="utf-8").readline().lstrip("# ").strip()
