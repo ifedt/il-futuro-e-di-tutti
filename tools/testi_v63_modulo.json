@@ -1,0 +1,282 @@
+{
+ "it": {
+  "heading": "Approvazione specifica",
+  "formula": "Ai sensi degli artt. 1341 e 1342 del Codice civile approvo specificamente, nei limiti in cui mi sono applicabili, le clausole di seguito indicate per numero e contenuto.",
+  "clauses": [
+   {
+    "art": "Art. 7.1",
+    "text": "Limitazioni delle garanzie."
+   },
+   {
+    "art": "Art. 7.4",
+    "text": "Uso del Programma, servizi esterni e contributo dell’utente al danno."
+   },
+   {
+    "art": "Art. 7.5",
+    "text": "Esonero per colpa lieve, esclusione di determinate voci di danno e tetto complessivo di 1.000 euro per gli Utenti professionali."
+   },
+   {
+    "art": "Art. 7.6",
+    "text": "Sospensione dei servizi."
+   },
+   {
+    "art": "Art. 7.7",
+    "text": "Manleva per pretese di terzi e rimborso delle spese di difesa, per gli Utenti professionali."
+   },
+   {
+    "art": "Art. 7.9",
+    "text": "Componenti di terzi e limitazioni relative ai danni da essi derivanti."
+   },
+   {
+    "art": "Art. 7.11",
+    "text": "Obblighi sulle registrazioni e sui diritti di terzi, con rinvio alla manleva."
+   },
+   {
+    "art": "Art. 7.14",
+    "text": "Estensione delle limitazioni ad amministratori, collaboratori e volontari."
+   },
+   {
+    "art": "Art. 8",
+    "text": "Modifiche e sospensione delle funzioni, sospensione o revoca della licenza e continuità del servizio licenze."
+   },
+   {
+    "art": "Art. 10",
+    "text": "Legge italiana, foro esclusivo di Pavia per gli Utenti professionali e cessione soggetta ad autorizzazione."
+   },
+   {
+    "art": "Art. 11",
+    "text": "Requisiti territoriali di rilascio e uso della licenza, con rinvio alla manleva."
+   },
+   {
+    "art": "Art. 7 delle Regole d’uso responsabile",
+    "text": "Misure individuali, sospensione e revoca."
+   }
+  ],
+  "err": "Spunta la seconda casella per approvare le clausole indicate.",
+  "codenote": "Dopo aver confermato il tuo indirizzo email, riceverai allo stesso indirizzo un’altra email con un codice di 6 cifre, valido per 30 minuti, per completare l’approvazione specifica."
+ },
+ "en": {
+  "heading": "Specific approval",
+  "formula": "Pursuant to arts. 1341 and 1342 of the Italian Civil Code, I specifically approve, to the extent that they apply to me, the clauses identified below by number and content.",
+  "clauses": [
+   {
+    "art": "Art. 7.1",
+    "text": "Limitations of warranties."
+   },
+   {
+    "art": "Art. 7.4",
+    "text": "Use of the Program, external services and the user’s contribution to the damage."
+   },
+   {
+    "art": "Art. 7.5",
+    "text": "Exclusion of liability for slight negligence, exclusion of certain categories of damage and overall cap of 1,000 euros for Professional Users."
+   },
+   {
+    "art": "Art. 7.6",
+    "text": "Suspension of services."
+   },
+   {
+    "art": "Art. 7.7",
+    "text": "Indemnity for third-party claims and reimbursement of defence costs, for Professional Users."
+   },
+   {
+    "art": "Art. 7.9",
+    "text": "Third-party components and limitations relating to damage arising from them."
+   },
+   {
+    "art": "Art. 7.11",
+    "text": "Obligations concerning recordings and third-party rights, with a reference to the indemnity."
+   },
+   {
+    "art": "Art. 7.14",
+    "text": "Extension of the limitations to officers, collaborators and volunteers."
+   },
+   {
+    "art": "Art. 8",
+    "text": "Modification and suspension of functions, suspension or revocation of the licence and continuity of the licence service."
+   },
+   {
+    "art": "Art. 10",
+    "text": "Italian law, exclusive jurisdiction of the courts of Pavia for Professional Users and assignment subject to authorisation."
+   },
+   {
+    "art": "Art. 11",
+    "text": "Territorial requirements for issuing and using the licence, with a reference to the indemnity."
+   },
+   {
+    "art": "Art. 7 of the Responsible Use Rules",
+    "text": "Individual measures, suspension and revocation."
+   }
+  ],
+  "err": "Tick the second box to approve the listed clauses.",
+  "codenote": "Once you confirm your email address, you’ll receive another email at the same address with a 6-digit code valid for 30 minutes to complete your specific approval."
+ },
+ "fr": {
+  "heading": "Approbation spécifique",
+  "formula": "Conformément aux art. 1341 et 1342 du Code civil italien, j’approuve spécifiquement, dans la mesure où elles me sont applicables, les clauses indiquées ci-dessous par leur numéro et leur contenu.",
+  "clauses": [
+   {
+    "art": "Art. 7.1",
+    "text": "Limitations des garanties."
+   },
+   {
+    "art": "Art. 7.4",
+    "text": "Utilisation du Programme, services externes et contribution de l’utilisateur au dommage."
+   },
+   {
+    "art": "Art. 7.5",
+    "text": "Exonération de responsabilité pour faute légère, exclusion de certains postes de préjudice et plafond global de 1 000 euros pour les Utilisateurs professionnels."
+   },
+   {
+    "art": "Art. 7.6",
+    "text": "Suspension des services."
+   },
+   {
+    "art": "Art. 7.7",
+    "text": "Garantie d’indemnisation au titre des réclamations de tiers et remboursement des frais de défense, pour les Utilisateurs professionnels."
+   },
+   {
+    "art": "Art. 7.9",
+    "text": "Composants tiers et limitations relatives aux dommages qui en résultent."
+   },
+   {
+    "art": "Art. 7.11",
+    "text": "Obligations relatives aux enregistrements et aux droits des tiers, avec renvoi à la garantie d’indemnisation."
+   },
+   {
+    "art": "Art. 7.14",
+    "text": "Extension des limitations aux administrateurs, collaborateurs et bénévoles."
+   },
+   {
+    "art": "Art. 8",
+    "text": "Modifications et suspension des fonctionnalités, suspension ou révocation de la licence et continuité du service de gestion des licences."
+   },
+   {
+    "art": "Art. 10",
+    "text": "Droit italien, compétence exclusive des juridictions de Pavie pour les Utilisateurs professionnels et cession soumise à autorisation."
+   },
+   {
+    "art": "Art. 11",
+    "text": "Conditions territoriales de délivrance et d’utilisation de la licence, avec renvoi à la garantie d’indemnisation."
+   },
+   {
+    "art": "Art. 7 des Règles d’utilisation responsable",
+    "text": "Mesures individuelles, suspension et révocation."
+   }
+  ],
+  "err": "Coche la deuxième case pour approuver les clauses indiquées.",
+  "codenote": "Une fois ton adresse e-mail confirmée, tu recevras à cette même adresse un autre e-mail avec un code à 6 chiffres, valable 30 minutes, pour finaliser l’approbation spécifique."
+ },
+ "de": {
+  "heading": "Gesonderte Genehmigung",
+  "formula": "Gemäß Art. 1341 und 1342 des italienischen Zivilgesetzbuchs genehmige ich ausdrücklich, soweit sie auf mich anwendbar sind, die nachstehend nach Nummer und Inhalt bezeichneten Klauseln.",
+  "clauses": [
+   {
+    "art": "Art. 7.1",
+    "text": "Beschränkungen der Garantien."
+   },
+   {
+    "art": "Art. 7.4",
+    "text": "Nutzung des Programms, externe Dienste und Mitverursachung des Schadens durch den Nutzer."
+   },
+   {
+    "art": "Art. 7.5",
+    "text": "Haftungsausschluss bei leichter Fahrlässigkeit, Ausschluss bestimmter Schadenspositionen und Gesamthaftungsobergrenze von 1.000 Euro für gewerbliche Nutzer."
+   },
+   {
+    "art": "Art. 7.6",
+    "text": "Aussetzung der Dienste."
+   },
+   {
+    "art": "Art. 7.7",
+    "text": "Freistellung von Ansprüchen Dritter und Erstattung der Verteidigungskosten für gewerbliche Nutzer."
+   },
+   {
+    "art": "Art. 7.9",
+    "text": "Drittanbieterkomponenten und Beschränkungen in Bezug auf daraus entstehende Schäden."
+   },
+   {
+    "art": "Art. 7.11",
+    "text": "Pflichten in Bezug auf Aufzeichnungen und Rechte Dritter, mit Verweis auf die Freistellung."
+   },
+   {
+    "art": "Art. 7.14",
+    "text": "Erstreckung der Beschränkungen auf Vorstandsmitglieder, Mitarbeitende und Ehrenamtliche."
+   },
+   {
+    "art": "Art. 8",
+    "text": "Änderungen und Aussetzung von Funktionen, Aussetzung oder Widerruf der Lizenz sowie Fortführung des Lizenzdienstes."
+   },
+   {
+    "art": "Art. 10",
+    "text": "Italienisches Recht, ausschließlicher Gerichtsstand Pavia für gewerbliche Nutzer und Übertragung vorbehaltlich einer Genehmigung."
+   },
+   {
+    "art": "Art. 11",
+    "text": "Territoriale Voraussetzungen für die Erteilung und Nutzung der Lizenz, mit Verweis auf die Freistellung."
+   },
+   {
+    "art": "Art. 7 der Regeln zur verantwortungsvollen Nutzung",
+    "text": "Individuelle Maßnahmen, Aussetzung und Widerruf."
+   }
+  ],
+  "err": "Setze das Häkchen im zweiten Kästchen, um die aufgeführten Klauseln zu genehmigen.",
+  "codenote": "Sobald du deine E-Mail-Adresse bestätigt hast, erhältst du an dieselbe Adresse eine weitere E-Mail mit einem 6-stelligen Code, der 30 Minuten gültig ist und mit dem du die gesonderte Genehmigung abschließen kannst."
+ },
+ "es": {
+  "heading": "Aprobación específica",
+  "formula": "De conformidad con los arts. 1341 y 1342 del Código Civil italiano, apruebo específicamente, en la medida en que me sean aplicables, las cláusulas que se indican a continuación por su número y contenido.",
+  "clauses": [
+   {
+    "art": "Art. 7.1",
+    "text": "Limitaciones de las garantías."
+   },
+   {
+    "art": "Art. 7.4",
+    "text": "Uso del Programa, servicios externos y contribución del usuario al daño."
+   },
+   {
+    "art": "Art. 7.5",
+    "text": "Exoneración de responsabilidad por culpa leve, exclusión de determinadas partidas de daños y límite total de 1.000 euros para los Usuarios profesionales."
+   },
+   {
+    "art": "Art. 7.6",
+    "text": "Suspensión de los servicios."
+   },
+   {
+    "art": "Art. 7.7",
+    "text": "Obligación de indemnidad por reclamaciones de terceros y reembolso de los gastos de defensa, para los Usuarios profesionales."
+   },
+   {
+    "art": "Art. 7.9",
+    "text": "Componentes de terceros y limitaciones relativas a los daños derivados de ellos."
+   },
+   {
+    "art": "Art. 7.11",
+    "text": "Obligaciones relativas a las grabaciones y a los derechos de terceros, con remisión a la obligación de indemnidad."
+   },
+   {
+    "art": "Art. 7.14",
+    "text": "Extensión de las limitaciones a administradores, colaboradores y voluntarios."
+   },
+   {
+    "art": "Art. 8",
+    "text": "Modificación y suspensión de funciones, suspensión o revocación de la licencia y continuidad del servicio de licencias."
+   },
+   {
+    "art": "Art. 10",
+    "text": "Legislación italiana, competencia exclusiva de los juzgados y tribunales de Pavía para los Usuarios profesionales y cesión sujeta a autorización."
+   },
+   {
+    "art": "Art. 11",
+    "text": "Requisitos territoriales para la concesión y el uso de la licencia, con remisión a la obligación de indemnidad."
+   },
+   {
+    "art": "Art. 7 de las Normas de uso responsable",
+    "text": "Medidas individuales, suspensión y revocación."
+   }
+  ],
+  "err": "Marca la segunda casilla para aprobar las cláusulas indicadas.",
+  "codenote": "Después de confirmar tu dirección de correo electrónico, recibirás en esa misma dirección otro correo con un código de 6 dígitos, válido durante 30 minutos, para completar la aprobación específica."
+ }
+}
