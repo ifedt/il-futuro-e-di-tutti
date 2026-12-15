@@ -17,7 +17,7 @@
   cp.addEventListener('click', function () {
     var old = cp.textContent, done = function () { cp.textContent = cp.getAttribute('data-done'); setTimeout(function () { cp.textContent = old; }, 2000); };
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(key).then(done, function () {});
-    else { var r = document.createRange(); r.selectNodeContents(out); var s = getSelection(); s.removeAllRanges(); s.addRange(r); try { document.execCommand('copy'); done(); } catch (x) {} }
+    else { var r = document.createRange(); r.selectNodeContents(out); var s = getSelection(); s.removeAllRanges(); s.addRange(r); try { if (document.execCommand('copy')) done(); } catch (x) {} }
   });
   setTimeout(open, 600);
 })();
