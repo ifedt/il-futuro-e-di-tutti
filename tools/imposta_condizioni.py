@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Interruttore unico delle Condizioni: v6.2 (pubblicata) o v6.3 (art. 12 con approvazione specifica).
+"""Interruttore unico delle Condizioni: v6.2, v6.3 (art. 12 con approvazione specifica), v6.4 (art. 9 LGPL) o successive.
 Uso:  python3 tools/imposta_condizioni.py v6.3     (poi: genera_pagine.py e percorsi_protetti.py snapshot sono già eseguiti da qui)
 Cambia in un colpo solo: pagine Condizioni (5 lingue), modulo-config.js (versione + 5 impronte SHA-256 dei BYTE dei .txt), tools/versione_condizioni.txt.
 Va usato SOLO quando il server licenze ha CONDITIONS_REGISTRY con le stesse impronte (stampate qui) e dopo la scheda di Rosa."""
@@ -7,7 +7,7 @@ import hashlib, os, re, subprocess, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LANGS = ["it", "en", "fr", "de", "es"]
 ver = sys.argv[1] if len(sys.argv) > 1 else ""
-if ver not in ("v6.2", "v6.3"): sys.exit("uso: imposta_condizioni.py v6.2|v6.3")
+if not re.fullmatch(r"v\d+\.\d+", ver) or not os.path.exists(os.path.join(ROOT, "legale", f"condizioni-{ver}-it.txt")): sys.exit("uso: imposta_condizioni.py vX.Y (con i 5 file legale/condizioni-vX.Y-xx.txt)")
 h = {}
 for l in LANGS:
     h[l] = hashlib.sha256(open(os.path.join(ROOT, "legale", f"condizioni-{ver}-{l}.txt"), "rb").read()).hexdigest()
