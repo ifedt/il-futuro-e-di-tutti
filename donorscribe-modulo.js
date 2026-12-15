@@ -18,16 +18,20 @@
   sel.addEventListener('change', syncCountry); syncCountry();
 
   function err(id, msg) { var el = document.getElementById('err-' + id); if (el) { el.textContent = msg || ''; el.hidden = !msg; } return !msg; }
+  // Dalla v6.3 (art. 12) la richiesta ha DUE manifestazioni: accettazione generale e approvazione specifica (accept_specific). Con v6.2 il blocco resta nascosto.
+  function specificOn() { return /^v6\.([3-9]|[1-9][0-9])$/.test((CFG.conditions || {}).version || ''); }   // v6.3 e successive: seconda casella
+  var rowSpecific = document.getElementById('row-specific'); if (rowSpecific) rowSpecific.hidden = !specificOn();
   function validate() {
     var f = form.elements, ok = true, first = null;
     function bad(id, msg) { ok = false; err(id, msg); if (!first) first = document.getElementById('row-' + id) || document.getElementById(id); }
-    ['first', 'last', 'country', 'usage', 'email', 'decl', 'minor'].forEach(function (k) { err(k, ''); });
+    ['first', 'last', 'country', 'usage', 'email', 'decl', 'minor', 'specific'].forEach(function (k) { err(k, ''); });
     if (!f.first.value.trim()) bad('first', T.firsthelp); else if (f.first.value.length > 80) bad('first', T.max80);
     if (!f.last.value.trim()) bad('last', T.lasthelp); else if (f.last.value.length > 80) bad('last', T.max80);
     if (!f.country.value) bad('country', T.countryerror);
     if (!f.usage_type.value) bad('usage', T.usage_err);
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email.value.trim())) bad('email', T.emailerror);
     if (!(f.age_declaration.checked && f.terms.checked && f.privacy_ack.checked && f.territory_ok.checked)) bad('decl', T.errterms);
+    if (specificOn() && !f.accept_specific.checked) bad('specific', form.getAttribute('data-errspecific'));   // Condizioni v6.3: seconda casella, distinta dalla prima
     if (first && first.scrollIntoView) first.scrollIntoView({ block: 'center' });
     return ok;
   }
@@ -41,6 +45,8 @@
       website: f.website.value };
     var C = CFG.conditions || {}, h = (C.sha256 || {})[lang] || '';
     body.usage_type = f.usage_type.value; body.conditions_version = C.version || ''; body.conditions_sha256 = h;   // impronta del testo delle condizioni mostrato nella lingua scelta
+    if ((CFG.privacy || {}).version) body.privacy_version = CFG.privacy.version;   // versione dell'informativa (v3.2): si accende in modulo-config.js solo quando il server la accetta
+    if (specificOn()) body.accept_specific = !!f.accept_specific.checked;   // il codice monouso lo gestisce il server, con una sua pagina
     body.email = f.email.value.trim();   // il canale di conferma è solo l'email
     return body;
   }
@@ -62,6 +68,7 @@
           else if (r.j.review === 'pending') p.textContent = T.review;
           else p.textContent = T.almost + ' ' + T.sent + ' ' + T.sentemail;
           out.appendChild(p);
+          if (specificOn() && r.j.review !== 'pending') { var q = document.createElement('p'); q.textContent = form.getAttribute('data-codenote'); out.appendChild(q); }   // v6.3: avviso del codice monouso (email separata)
           form.hidden = true; form.parentNode.appendChild(out);
         } else {
           out.className = 'v-out v-bad';

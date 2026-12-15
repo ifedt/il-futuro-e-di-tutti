@@ -1,4 +1,5 @@
 /* Configurazione del modulo licenza. Invio ACCESO (server online dal 12/12). Senza impronta delle condizioni (sha256 qui sotto) il modulo non spedisce. */
 window.DS_MODULO = { enabled: true, apiBase: 'https://licenze.ilfuturoeditutti.it',
   // condizioni d'uso v6: impronta SHA-256 (esadecimale minuscolo) del testo mostrato in ciascuna lingua. Condizioni v6.2 (13/12/2026), impronte dei file approvati: se il testo pubblicato cambia, vanno ricalcolate.
-  conditions: { version: 'v6.2', sha256: { it: '2ebcf9ecab6a727b879bb6749fabe512cf74ad5b63078d6e2d33d287b8eede52', en: '7eda0b8492eeb0e028c5df08d392d5e626bfade3dac90ff555967f34ac6d55fd', fr: 'b473b6835d8c59e2a43cc832b2caf84116b52c1eb3b6df51c1443cb104953c3d', de: '0e26beee281c928e7bf325482cab9198bb3eb5ad149fceb4dca072f72c2c6c64', es: '46962eeb9acfe721f4d8ba4f383bdcb65e161f603e08574957e9f2b0600098f0' } } };
+  conditions: { version: 'v6.4', sha256: { it: '1c9bddf610c0f2d0db0fcce45577ba1419d7a27d16a10849b1e7562f31fee9e4', en: '2653b7da776fa5334717b172db740c469f177ad57cfbf5f72d553190bf485f99', fr: '64f3baf4a42b6597bad2e432261f0e8e770f607f5e7acd00eb6e02ec039c1b3e', de: 'b4be6a7d8adac1d7575e3c0b3144e4b2b3a748f38e1f6036f25e0c16e79ad6c9', es: 'df878fba6ca950327f27d661432fcc636f80127d6bfe07da1bcb82ca15ab2d0c' } },
+  privacy: { version: 'v3.2' } };

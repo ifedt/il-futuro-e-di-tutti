@@ -38,7 +38,8 @@ def ml(x):
 
 
 
-DOCS = {"cond": "condizioni-v6.2", "priv": "informativa-privacy-v3.1", "aup": "aup-v1.0", "don": "informativa-donatori-v1"}
+COND_VERSION = open(os.path.join(ROOT, "tools", "versione_condizioni.txt")).read().strip()   # v6.2 (pubblicata) o v6.3: si cambia solo con tools/imposta_condizioni.py
+DOCS = {"cond": "condizioni-" + COND_VERSION, "priv": "informativa-privacy-v3.2", "aup": "aup-v1.0", "don": "informativa-donatori-v1"}
 
 def doc_title(key, l):
     first = open(os.path.join(ROOT, "legale", f"{DOCS[key]}-{l}.txt"), encoding="utf-8").readline().lstrip("# ").strip()
@@ -238,6 +239,21 @@ def page_verifica(l):
 MOD = json.load(open(os.path.join(ROOT, "tools", "testi_modulo.json"), encoding="utf-8"))
 OFF = {"it": "Il modulo non è ancora attivo: la richiesta non è stata inviata.", "en": "The form is not active yet: your request has not been sent.", "fr": "Le formulaire n’est pas encore actif : votre demande n’a pas été envoyée.", "de": "Das Formular ist noch nicht aktiv: Ihre Anfrage wurde nicht gesendet.", "es": "El formulario aún no está activo: tu solicitud no se ha enviado."}
 
+V63 = json.load(open(os.path.join(ROOT, "tools", "testi_v63_modulo.json"), encoding="utf-8"))
+
+def specific_block(l):
+    """Condizioni v6.3, art. 12: seconda casella (approvazione specifica ex artt. 1341-1342 c.c.). Nascosta finché modulo-config.js non porta conditions.version a v6.3
+    (il server la richiede solo con v6.3). Formula e 12 clausole: testi delle Condizioni v6.3 (IT di riferimento; EN/FR/DE/ES tradotti da ChatGPT). Il codice monouso lo gestisce il server."""
+    v = V63[l]; items = []
+    for i, c in enumerate(v["clauses"]):
+        num = re.search(r"(\d+(?:\.\d+)?)", c["art"]).group(1)
+        href = f'{url(l, "aup")}#art-7' if i == len(v["clauses"]) - 1 else f'{url(l, "cond")}#art-{num.replace(".", "-")}'
+        items.append(f'<li><a href="{href}"><strong>{e(c["art"])}</strong></a> — {e(c["text"])}</li>')
+    return (f'<fieldset class="f-row" id="row-specific" hidden><legend class="f-label">{e(v["heading"])}</legend>'
+            f'<p>{e(v["formula"])}</p><ul>{"".join(items)}</ul>'
+            f'<label class="f-chk"><input type="checkbox" name="accept_specific"/> <span>{e(v["formula"])}</span></label>'
+            f'<p class="f-err" id="err-specific" role="alert" hidden></p></fieldset>')
+
 def page_modulo(l):
     m = MOD[l]; t = T[l]
     def row(id, label, inner, help_="", extra=""):
@@ -251,7 +267,7 @@ def page_modulo(l):
     body = (
      f'<p>{e(m["intro"])}</p><p class="external-note ds-left">{e(m["required"])}</p>'
      f'<div class="ds-terr-box">{ml(t["terr_notice"])}</div>'
-     f'<form id="modulo" novalidate data-off="{_esc(OFF[l])}" data-testi="{_esc(json.dumps(dict(m, review=T[l]["review_text"], usage_err=T[l]["usage_err"]), ensure_ascii=False), quote=True)}">'
+     f'<form id="modulo" novalidate data-off="{_esc(OFF[l])}" data-errspecific="{_esc(V63[l]["err"])}" data-codenote="{_esc(V63[l]["codenote"])}" data-testi="{_esc(json.dumps(dict(m, review=T[l]["review_text"], usage_err=T[l]["usage_err"]), ensure_ascii=False), quote=True)}">'
      + row("first", m["first"], inp("first", extra='maxlength="80" autocomplete="given-name"'))
      + row("last", m["last"], inp("last", extra='maxlength="80" autocomplete="family-name"'))
      + row("country", m["country"], '<select class="f-in" id="country" name="country"><option value=""></option></select>', t["terr_help"])
@@ -265,6 +281,7 @@ def page_modulo(l):
        + chk("age_declaration", m["age_declaration"]) + f'<small class="f-help">{e(m["minor_help"])}</small>'
        + chk("terms", m["terms"]) + chk("privacy_ack", m["privacy_ack"]) + chk("territory_ok", t["terr_decl"])
        + f'<p class="ds-terr-box">{e(t["ip_note"])}</p><p><a href="{url(l,"cond")}">{e(t["l_terms"])}</a> <a href="{url(l,"priv")}">{e(t["l_priv"])}</a></p><p class="f-err" id="err-decl" role="alert" hidden></p></fieldset>'
+     + specific_block(l)
      + f'<fieldset class="f-row"><legend class="f-label">{e(m["choices"])}</legend>'
        + chk("product", m["product"]) + chk("improve", m["improve"]) + chk("collabconsent", m["collabconsent"]) + chk("fundraising", m["fundraising"])
        + f'<small class="f-help">{e(m["revoke"])} {e(m["nopenalty"])}</small></fieldset>'
@@ -278,6 +295,14 @@ def page_modulo(l):
 
 SCA = json.load(open(os.path.join(ROOT, "tools", "testi_scarica.json"), encoding="utf-8"))
 
+FFL = json.load(open(os.path.join(ROOT, "tools", "testi_ffmpeg_lgpl.json"), encoding="utf-8"))
+
+def source_line(l):
+    """Condizioni v6.4, art. 9: accanto al download, collegamento al sorgente corrispondente di FFmpeg (build LGPL dell'Associazione). Compare solo dalla v6.4."""
+    if tuple(int(x) for x in COND_VERSION[1:].split(".")) < (6, 4): return ""
+    x = FFL["testi"][l]
+    return f'<p class="ds-ffmpeg-src">{e(x["pre"])}<a class="text-link" href="{FFL["url"]}" rel="noopener">{e(x["link"])}</a>.</p>'
+
 def page_scarica(l):
     t = T[l]
     return (head(l, t["dl_btn"], t["dl_btn"], "dl") + header(l, "dl") +
@@ -285,6 +310,7 @@ def page_scarica(l):
      f'<section class="volunteer-section"><div class="container"><div id="dl-box" data-lang="{l}">'
      f'<div id="dl-need" class="ds-terr-box" hidden><h2>{e(SCA[l]["t1h"])}</h2><p>{e(SCA[l]["t1p"])}</p><p><a class="button button-coral" href="{url(l,"mod")}">{e(SCA[l]["t1b"])}</a></p></div>'
      f'<p id="dl-ready" hidden><button type="button" class="button button-coral" id="dl-btn">{e(t["dl_btn"])}</button><br/>{e(t["dl_micro"])}</p>'
+     + source_line(l) +
      f'<div id="dl-err" class="v-out v-bad" role="alert" hidden><h2>{e(SCA[l]["t2h"])}</h2><p>{e(SCA[l]["t2p"])}</p><p><a class="button button-coral" href="{url(l,"mod")}">{e(SCA[l]["t2b"])}</a></p></div></div></div></section>'
      + payments(l) + avviso(l)
      + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script><script src="/donorscribe-scarica.js" defer></script>'))
@@ -455,7 +481,7 @@ def _inl(x):
     parts = re.split(r"(\*\*[^*]+\*\*)", x)
     return "".join(f"<strong>{e(q[2:-2])}</strong>" if q.startswith("**") and q.endswith("**") and len(q) > 4 else e(q) for q in parts if q)
 
-def md_html(src):
+def md_html(src, anchors=False):
     """Markdown semplice (titoli, elenchi, tabelle, grassetto, righe) -> HTML già pronto nella pagina: non serve JavaScript."""
     L = src.replace("\r", "").split("\n"); i = 0; out = []; first = True
     while i < len(L):
@@ -464,7 +490,10 @@ def md_html(src):
         m = re.match(r"^(#{1,4})\s+(.*)$", ln)
         if m:
             if not (first and len(m.group(1)) == 1):
-                n = min(max(len(m.group(1)) + 1, 2), 4); out.append(f"<h{n}>{_inl(m.group(2))}</h{n}>")
+                n = min(max(len(m.group(1)) + 1, 2), 4)
+                am = re.match(r"^(?:[^\W\d_]+\.?\s+)?(\d+(?:-bis)?(?:\.\d+)?)(?![\d])", m.group(2)) if anchors else None   # ancora stabile per articolo: art-7-5, art-12, art-6-bis (stessa in ogni lingua)
+                aid = f' id="art-{am.group(1).replace(".", "-")}"' if am else ""
+                out.append(f"<h{n}{aid}>{_inl(m.group(2))}</h{n}>")
             first = False; i += 1; continue
         first = False
         if re.match(r"^\s*[-*]\s+", ln):
@@ -487,7 +516,7 @@ def md_html(src):
 
 def page_doc(l, key):
     f = f"/legale/{DOCS[key]}-{l}.txt"; title = doc_title(key, l)
-    body = md_html(open(os.path.join(ROOT, "legale", f"{DOCS[key]}-{l}.txt"), encoding="utf-8").read())
+    body = md_html(open(os.path.join(ROOT, "legale", f"{DOCS[key]}-{l}.txt"), encoding="utf-8").read(), anchors=key in ("cond", "aup"))
     body = body.replace('<h3>2bis.', '<h3 id="rapporti-tecnici">2bis.', 1) if key == "priv" else body   # ancora usata dal link del programma
     return (head(l, title, title, key) + header(l, key) +
      f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">DonorScribe</p><h1>{e(title)}</h1></div></div></section>'
