@@ -621,3 +621,61 @@ T["it"]["emo_tiers_more"] = [
 T["it"]["emo_other"] = ("Un dono dal cuore", "Qualunque sia il tuo contributo, fai parte del nostro futuro.")
 # i titoli sono simbolici (frase del mandato, §6): sostituisce la nota sulla denominazione «Sostenitore»
 T["it"]["sup_note_emo"] = "Gli importi sono suggerimenti e non corrispondono all’acquisto di specifiche prestazioni o funzionalità. I titoli sono simbolici: nessuna qualifica associativa, privilegio, prestazione o obbligo deriva dal titolo."
+
+# Traduzioni dei riconoscimenti (ChatGPT Sol, 15/12/2026, chat «! Nomi per donazioni»). DE con «ß» come nel resto del sito.
+_EMO_I = {"39": ("sprout", "green"), "50": ("heart-handshake", "blue"), "80": ("hand-heart", "purple"), "100": ("sun", "gold"),
+          "150": ("shield-check", "teal"), "250": ("flag", "indigo"), "500": ("landmark", "brown"), "1000": ("gem", "amber"), "5000": ("sparkles", "violet")}
+_EMO = {
+ "en": ("""39 | Friend of the Future | Every great change begins with an act of generosity.
+50 | Ally of the Future | By our side, opening up new possibilities.
+80 | Builder of the Future | Help us turn hope into real opportunities.
+100 | Shaper of the Future | Help build a tomorrow where no one is left out.
+150 | Guardian of the Future | Support everyone's right to shape their own life.
+250 | Champion of the Future | Give strength to a vision of inclusion, dignity and freedom.
+500 | Pillar of the Future | Help us build strong and lasting projects.
+1000 | Benefactor of the Future | Support new opportunities for future generations.
+5000 | Visionary of the Future | Help us create today what could change many lives tomorrow.""",
+  ("A Gift from the Heart", "Whatever your contribution, you are part of our future."), "More ways to support us",
+  "The amounts are suggestions and do not constitute payment for specific services or features. The titles are symbolic: they confer no membership status, privileges, services or obligations."),
+ "fr": ("""39 | Ami de l’avenir | Tout grand changement commence par un geste de générosité.
+50 | Allié de l’avenir | À nos côtés, pour ouvrir de nouvelles possibilités.
+80 | Bâtisseur de l’avenir | Aidez-nous à transformer l’espoir en possibilités concrètes.
+100 | Artisan de l’avenir | Contribuez à construire un avenir sans exclusion.
+150 | Gardien de l’avenir | Soutenez le droit de chacun à construire son propre projet de vie.
+250 | Porteur d’avenir | Donnez de la force à une vision d’inclusion, de dignité et de liberté.
+500 | Pilier de l’avenir | Contribuez à rendre nos projets solides et durables.
+1000 | Mécène de l’avenir | Soutenez l’émergence de nouvelles possibilités pour les générations futures.
+5000 | Visionnaire de l’avenir | Aidez-nous à réaliser aujourd’hui ce qui pourrait changer de nombreuses vies demain.""",
+  ("Un don du cœur", "Quelle que soit votre contribution, vous faites partie de notre avenir."), "D’autres façons de nous soutenir",
+  "Les montants sont indicatifs et ne correspondent pas à l’achat de prestations ou de fonctionnalités spécifiques. Les titres sont symboliques : ils ne confèrent ni qualité de membre, ni privilège, ni prestation, ni obligation."),
+ "de": ("""39 | Freund der Zukunft | Jede große Veränderung beginnt mit einer Geste der Großzügigkeit.
+50 | Weggefährte der Zukunft | An unserer Seite, um neue Möglichkeiten zu eröffnen.
+80 | Wegbereiter der Zukunft | Helfen Sie uns, Hoffnung in konkrete Chancen zu verwandeln.
+100 | Gestalter der Zukunft | Helfen Sie mit, eine Zukunft ohne Ausgrenzung zu gestalten.
+150 | Hüter der Zukunft | Unterstützen Sie das Recht jedes Menschen, sein Leben selbst zu gestalten.
+250 | Fürsprecher der Zukunft | Stärken Sie eine Vision von Inklusion, Würde und Freiheit.
+500 | Säule der Zukunft | Helfen Sie uns, unsere Projekte nachhaltig zu stärken.
+1000 | Förderer der Zukunft | Unterstützen Sie neue Chancen für kommende Generationen.
+5000 | Visionär der Zukunft | Helfen Sie uns, heute zu verwirklichen, was morgen viele Leben verändern könnte.""",
+  ("Ein Geschenk von Herzen", "Wie hoch Ihr Beitrag auch ist, Sie sind Teil unserer Zukunft."), "Weitere Möglichkeiten, uns zu unterstützen",
+  "Die Beträge sind Vorschläge und stellen keinen Kauf bestimmter Leistungen oder Funktionen dar. Die Bezeichnungen sind symbolisch: Aus ihnen ergeben sich weder eine Vereinsmitgliedschaft noch Privilegien, Leistungen oder Verpflichtungen."),
+ "es": ("""39 | Amigo del futuro | Todo gran cambio comienza con un gesto de generosidad.
+50 | Aliado del futuro | A nuestro lado, para abrir nuevas posibilidades.
+80 | Constructor del futuro | Ayúdanos a transformar la esperanza en oportunidades concretas.
+100 | Artífice del futuro | Contribuye a construir un mañana sin exclusiones.
+150 | Guardián del futuro | Apoya el derecho de cada persona a diseñar su propia vida.
+250 | Impulsor del futuro | Da fuerza a una visión de inclusión, dignidad y libertad.
+500 | Pilar del futuro | Contribuye a que nuestros proyectos sean sólidos y duraderos.
+1000 | Mecenas del futuro | Apoya el nacimiento de nuevas oportunidades para las generaciones futuras.
+5000 | Visionario del futuro | Ayúdanos a hacer realidad hoy lo que mañana podría cambiar muchas vidas.""",
+  ("Un regalo de corazón", "Sea cual sea tu aportación, formas parte de nuestro futuro."), "Más formas de apoyarnos",
+  "Los importes son orientativos y no corresponden a la compra de prestaciones o funcionalidades específicas. Los títulos son simbólicos: no otorgan la condición de socio ni implican privilegios, prestaciones u obligaciones."),
+}
+for _l, (_rows, _other, _more, _note) in _EMO.items():
+    _t = []
+    for _r in _rows.split("\n"):
+        _a, _n, _m = [x.strip() for x in _r.split("|")]
+        _t.append((_a, _n, _m) + _EMO_I[_a])
+    T[_l]["emo_tiers"], T[_l]["emo_tiers_more"] = _t[:4], _t[4:]
+    T[_l]["emo_other"], T[_l]["emo_more"], T[_l]["sup_note_emo"] = _other, _more, _note
+    assert len(_t) == 9
