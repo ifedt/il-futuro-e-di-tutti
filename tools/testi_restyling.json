@@ -1,0 +1,555 @@
+{
+ "home_lead": {
+  "it": "Un punto di riferimento per orientarsi tra i servizi. Una comunità con cui costruire percorsi di autonomia, dignità e partecipazione.",
+  "en": "A point of reference for navigating services. A community with which to build pathways towards autonomy, dignity and participation.",
+  "fr": "Un point de repère pour s'orienter parmi les services. Une communauté avec laquelle construire des parcours d'autonomie, de dignité et de participation.",
+  "de": "Eine Anlaufstelle zur Orientierung im Hilfesystem. Eine Gemeinschaft, mit der Sie Wege zu Selbstbestimmung, Würde und Teilhabe gestalten können.",
+  "es": "Un punto de referencia para orientarte entre los servicios disponibles. Una comunidad con la que construir caminos hacia la autonomía, la dignidad y la participación."
+ },
+ "imp_h_home": {
+  "it": "Il futuro che vogliamo costruire, insieme.",
+  "en": "The future we want to build together.",
+  "fr": "L'avenir que nous voulons construire ensemble.",
+  "de": "Die Zukunft, die wir gemeinsam gestalten wollen.",
+  "es": "El futuro que queremos construir juntos."
+ },
+ "imp_lead_home": {
+  "it": "Crediamo in un futuro in cui ogni persona possa scegliere, partecipare e vivere con dignità. Il tuo sostegno ci aiuta a costruirlo.",
+  "en": "We believe in a future where everyone can make their own choices, participate and live with dignity. Your support helps us build it.",
+  "fr": "Nous croyons en un avenir où chaque personne puisse choisir, participer et vivre dans la dignité. Votre soutien nous aide à le construire.",
+  "de": "Wir glauben an eine Zukunft, in der jeder Mensch selbst entscheiden, teilhaben und in Würde leben kann. Ihre Unterstützung hilft uns, sie zu gestalten.",
+  "es": "Creemos en un futuro en el que cada persona pueda elegir, participar y vivir con dignidad. Tu apoyo nos ayuda a construirlo."
+ },
+ "imp_close_home": {
+  "it": "Insieme possiamo costruire nuove opportunità per le persone con disabilità e dare alle famiglie la possibilità di guardare al futuro con maggiore serenità.",
+  "en": "Together, we can create new opportunities for people with disabilities and help families look to the future with greater peace of mind.",
+  "fr": "Ensemble, nous pouvons créer de nouvelles possibilités pour les personnes en situation de handicap et permettre aux familles d'envisager l'avenir avec davantage de sérénité.",
+  "de": "Gemeinsam können wir neue Möglichkeiten für Menschen mit Behinderungen schaffen und Familien helfen, mit mehr Zuversicht in die Zukunft zu blicken.",
+  "es": "Juntos podemos crear nuevas oportunidades para las personas con discapacidad y ayudar a las familias a mirar al futuro con mayor serenidad."
+ },
+ "home_report": {
+  "it": "La tua fiducia è importante. Ci impegniamo a raccontarti come utilizziamo le risorse ricevute, quali attività realizziamo e quali risultati raggiungiamo.",
+  "en": "Your trust matters to us. We are committed to keeping you informed about how we use the resources we receive, what we do and what we achieve.",
+  "fr": "Votre confiance compte pour nous. Nous nous engageons à vous informer de l'utilisation des ressources reçues, des activités menées et des résultats obtenus.",
+  "de": "Ihr Vertrauen ist uns wichtig. Wir verpflichten uns, Sie darüber zu informieren, wie wir die erhaltenen Mittel einsetzen, welche Aktivitäten wir durchführen und welche Ergebnisse wir erzielen.",
+  "es": "Tu confianza es importante para nosotros. Nos comprometemos a informarte de cómo utilizamos los recursos recibidos, qué actividades realizamos y qué resultados alcanzamos."
+ },
+ "home_accanto": {
+  "it": "Quando non sai da dove cominciare, possiamo ascoltarti.",
+  "en": "When you don't know where to start, we're here to listen.",
+  "fr": "Lorsque vous ne savez pas par où commencer, nous sommes là pour vous écouter.",
+  "de": "Wenn Sie nicht wissen, wo Sie anfangen sollen, sind wir da, um Ihnen zuzuhören.",
+  "es": "Cuando no sabes por dónde empezar, estamos aquí para escucharte."
+ },
+ "home_who": {
+  "it": "Conosciamo le difficoltà di cercare risposte, comprendere i propri diritti e progettare il domani. È da questa esperienza che nasce Il Futuro è di Tutti APS-ETS. Vogliamo trasformare difficoltà affrontate individualmente in opportunità costruite insieme.",
+  "en": "We understand the challenges of finding answers, understanding your rights and planning for the future. Il Futuro è di Tutti APS-ETS grew out of this experience. We want to turn challenges faced alone into opportunities built together.",
+  "fr": "Nous connaissons les difficultés liées à la recherche de réponses, à la compréhension de ses droits et à la préparation de l'avenir. C'est de cette expérience qu'est née Il Futuro è di Tutti APS-ETS. Nous voulons transformer les difficultés vécues individuellement en possibilités construites ensemble.",
+  "de": "Wir wissen, wie schwierig es sein kann, Antworten zu finden, die eigenen Rechte zu verstehen und die Zukunft zu planen. Aus dieser Erfahrung ist Il Futuro è di Tutti APS-ETS entstanden. Wir wollen aus Herausforderungen, die Menschen allein bewältigen müssen, gemeinsam gestaltete Möglichkeiten machen.",
+  "es": "Conocemos las dificultades de buscar respuestas, comprender los propios derechos y planificar el futuro. De esta experiencia nace Il Futuro è di Tutti APS-ETS. Queremos transformar las dificultades afrontadas individualmente en oportunidades construidas entre todos."
+ },
+ "home_support_h": {
+  "it": "Il futuro è di tutti. Con il tuo aiuto, può esserlo davvero.",
+  "en": "The future belongs to everyone. With your help, it really can.",
+  "fr": "L'avenir appartient à tous. Avec votre aide, il peut vraiment en être ainsi.",
+  "de": "Die Zukunft gehört allen. Mit Ihrer Hilfe kann das Wirklichkeit werden.",
+  "es": "El futuro es de todos. Con tu ayuda, puede serlo de verdad."
+ },
+ "home_contact_h": {
+  "it": "Parliamone.",
+  "en": "Let's talk.",
+  "fr": "Parlons-en.",
+  "de": "Lassen Sie uns darüber sprechen.",
+  "es": "Hablemos."
+ },
+ "home_contact_p": {
+  "it": "Che tu stia cercando orientamento, voglia collaborare o semplicemente conoscerci, puoi contattarci.",
+  "en": "Whether you're looking for guidance, would like to collaborate or simply want to get to know us, you're welcome to contact us.",
+  "fr": "Que vous recherchiez des conseils, souhaitiez collaborer ou simplement faire notre connaissance, vous pouvez nous contacter.",
+  "de": "Ob Sie Orientierung suchen, mit uns zusammenarbeiten oder uns einfach kennenlernen möchten – Sie können sich gerne an uns wenden.",
+  "es": "Tanto si buscas orientación como si quieres colaborar o simplemente conocernos, puedes ponerte en contacto con nosotros."
+ },
+ "c1_phrase": {
+  "it": "Nessuna famiglia dovrebbe affrontare da sola le proprie difficoltà.",
+  "en": "No family should have to face its challenges alone.",
+  "fr": "Aucune famille ne devrait affronter seule ses difficultés.",
+  "de": "Keine Familie sollte ihre Herausforderungen allein bewältigen müssen.",
+  "es": "Ninguna familia debería afrontar sola sus dificultades."
+ },
+ "c1_desc": {
+  "it": "Ascolto, orientamento e accompagnamento per individuare informazioni, servizi e opportunità.",
+  "en": "Listening, guidance and support in finding information, services and opportunities.",
+  "fr": "Écoute, orientation et accompagnement pour trouver des informations, des services et des possibilités.",
+  "de": "Zuhören, Orientierung und Begleitung bei der Suche nach Informationen, Angeboten und Möglichkeiten.",
+  "es": "Escucha, orientación y acompañamiento para encontrar información, servicios y oportunidades."
+ },
+ "c2_phrase": {
+  "it": "Condividere le difficoltà, ritrovare nuove possibilità.",
+  "en": "Sharing challenges, discovering new possibilities.",
+  "fr": "Partager les difficultés, retrouver de nouvelles possibilités.",
+  "de": "Herausforderungen teilen, neue Möglichkeiten entdecken.",
+  "es": "Compartir las dificultades, descubrir nuevas posibilidades."
+ },
+ "c2_desc": {
+  "it": "Promuovere supporto psicologico, condivisione delle esperienze e mutuo aiuto.",
+  "en": "Promoting psychological support, shared experiences and mutual support.",
+  "fr": "Promouvoir le soutien psychologique, le partage d'expériences et l'entraide.",
+  "de": "Psychologische Unterstützung, Erfahrungsaustausch und gegenseitige Hilfe fördern.",
+  "es": "Promover el apoyo psicológico, el intercambio de experiencias y la ayuda mutua."
+ },
+ "c3_phrase": {
+  "it": "Il diritto di scegliere il proprio futuro.",
+  "en": "The right to shape your own future.",
+  "fr": "Le droit de choisir son propre avenir.",
+  "de": "Das Recht, die eigene Zukunft selbst zu gestalten.",
+  "es": "El derecho a elegir tu propio futuro."
+ },
+ "c3_desc": {
+  "it": "Favorire la conoscenza dei diritti, l'inclusione e lo sviluppo di percorsi personalizzati di vita.",
+  "en": "Promoting awareness of rights, inclusion and personalised life pathways.",
+  "fr": "Favoriser la connaissance des droits, l'inclusion et l'élaboration de projets de vie personnalisés.",
+  "de": "Das Bewusstsein für die eigenen Rechte, Inklusion und individuelle Lebensplanung fördern.",
+  "es": "Favorecer el conocimiento de los derechos, la inclusión y el desarrollo de proyectos de vida personalizados."
+ },
+ "c4_phrase": {
+  "it": "Costruire oggi le opportunità di domani.",
+  "en": "Building tomorrow's opportunities today.",
+  "fr": "Construire aujourd'hui les possibilités de demain.",
+  "de": "Heute die Möglichkeiten von morgen gestalten.",
+  "es": "Construir hoy las oportunidades del mañana."
+ },
+ "c4_desc": {
+  "it": "Promuovere prospettive di autonomia, soluzioni abitative e continuità del sostegno nel tempo.",
+  "en": "Promoting opportunities for independent living, housing solutions and continuity of support over time.",
+  "fr": "Promouvoir les perspectives d'autonomie, les solutions de logement et la continuité de l'accompagnement dans le temps.",
+  "de": "Perspektiven für ein selbstbestimmtes Leben, Wohnlösungen und langfristige Unterstützung fördern.",
+  "es": "Promover perspectivas de autonomía, soluciones de vivienda y continuidad del apoyo a lo largo del tiempo."
+ },
+ "c5_phrase": {
+  "it": "Nuove conoscenze, nuove prospettive.",
+  "en": "New knowledge, new perspectives.",
+  "fr": "De nouvelles connaissances, de nouvelles perspectives.",
+  "de": "Neue Erkenntnisse, neue Perspektiven.",
+  "es": "Nuevos conocimientos, nuevas perspectivas."
+ },
+ "c5_desc": {
+  "it": "Promuovere la conoscenza e la valutazione di approcci terapeutici, riabilitativi e assistivi innovativi.",
+  "en": "Promoting awareness and evaluation of innovative approaches to treatment, rehabilitation and support.",
+  "fr": "Promouvoir la connaissance et l'évaluation d'approches innovantes en matière de thérapie, de réadaptation et d'accompagnement.",
+  "de": "Das Wissen über innovative therapeutische, rehabilitative und unterstützende Ansätze sowie deren Bewertung fördern.",
+  "es": "Promover el conocimiento y la evaluación de enfoques innovadores de tratamiento, rehabilitación y apoyo."
+ },
+ "c6_phrase": {
+  "it": "L'innovazione al servizio di tutti.",
+  "en": "Innovation for the benefit of everyone.",
+  "fr": "L'innovation au service de tous.",
+  "de": "Innovation im Dienste aller.",
+  "es": "La innovación al servicio de todos."
+ },
+ "c6_desc": {
+  "it": "Sviluppare e mettere a disposizione strumenti digitali gratuiti, come DonorScribe.",
+  "en": "Developing and providing free digital tools, such as DonorScribe.",
+  "fr": "Développer et mettre à disposition des outils numériques gratuits, comme DonorScribe.",
+  "de": "Kostenlose digitale Werkzeuge wie DonorScribe entwickeln und bereitstellen.",
+  "es": "Desarrollar y poner a disposición herramientas digitales gratuitas, como DonorScribe."
+ },
+ "work_h1": {
+  "it": "Dall'ascolto alle opportunità di una vita più autonoma.",
+  "en": "From listening to opportunities for a more independent life.",
+  "fr": "De l'écoute aux possibilités d'une vie plus autonome.",
+  "de": "Vom Zuhören zu neuen Möglichkeiten für ein selbstbestimmteres Leben.",
+  "es": "De la escucha a las oportunidades de una vida más autónoma."
+ },
+ "work_lead": {
+  "it": "Ogni persona ha bisogni, desideri e progetti diversi. Partiamo dall'ascolto per aiutare le persone con disabilità e le loro famiglie a orientarsi tra servizi, diritti e opportunità.",
+  "en": "Everyone has different needs, wishes and aspirations. We start by listening, helping people with disabilities and their families navigate services, rights and opportunities.",
+  "fr": "Chaque personne a des besoins, des souhaits et des projets différents. Nous partons de l'écoute pour aider les personnes en situation de handicap et leurs familles à s'orienter parmi les services, les droits et les possibilités.",
+  "de": "Jeder Mensch hat unterschiedliche Bedürfnisse, Wünsche und Pläne. Wir beginnen mit dem Zuhören, um Menschen mit Behinderungen und ihren Familien bei der Orientierung im Hilfesystem, bei ihren Rechten und Möglichkeiten zu helfen.",
+  "es": "Cada persona tiene necesidades, deseos y proyectos diferentes. Partimos de la escucha para ayudar a las personas con discapacidad y a sus familias a orientarse entre los servicios, sus derechos y las oportunidades disponibles."
+ },
+ "work_how_h": {
+  "it": "Da dove possiamo cominciare?",
+  "en": "Where can we start?",
+  "fr": "Par où pouvons-nous commencer ?",
+  "de": "Wo können wir anfangen?",
+  "es": "¿Por dónde podemos empezar?"
+ },
+ "work_how_p": {
+  "it": "Scrivici o chiamaci. Raccontaci ciò che desideri condividere e qual è il bisogno più urgente. Ti ascolteremo e, quando possibile, ti aiuteremo a individuare servizi e contatti utili.",
+  "en": "Write to us or give us a call. Tell us what you feel comfortable sharing and what you need most urgently. We'll listen and, where possible, help you find useful services and contacts.",
+  "fr": "Écrivez-nous ou appelez-nous. Racontez-nous ce que vous souhaitez partager et quel est votre besoin le plus urgent. Nous vous écouterons et, lorsque cela sera possible, nous vous aiderons à trouver des services et des contacts utiles.",
+  "de": "Schreiben Sie uns oder rufen Sie uns an. Erzählen Sie uns, was Sie mit uns teilen möchten und was Sie am dringendsten brauchen. Wir hören Ihnen zu und helfen Ihnen, wenn möglich, geeignete Angebote und hilfreiche Kontakte zu finden.",
+  "es": "Escríbenos o llámanos. Cuéntanos lo que quieras compartir y cuál es tu necesidad más urgente. Te escucharemos y, cuando sea posible, te ayudaremos a encontrar servicios y contactos útiles."
+ },
+ "work_who": {
+  "it": "Puoi rivolgerti a noi se sei una persona con disabilità, un familiare, un caregiver o un professionista interessato a collaborare.",
+  "en": "You can contact us if you are a person with a disability, a family member, a carer or a professional interested in collaborating.",
+  "fr": "Vous pouvez vous adresser à nous si vous êtes une personne en situation de handicap, un membre de la famille, un aidant ou un professionnel souhaitant collaborer.",
+  "de": "Sie können sich an uns wenden, wenn Sie ein Mensch mit Behinderung, ein Familienmitglied, ein betreuender Angehöriger oder eine an Zusammenarbeit interessierte Fachkraft sind.",
+  "es": "Puedes acudir a nosotros si eres una persona con discapacidad, un familiar, un cuidador o un profesional interesado en colaborar."
+ },
+ "work_s1_h": {
+  "it": "Contattaci",
+  "en": "Contact us",
+  "fr": "Contactez-nous",
+  "de": "Nehmen Sie Kontakt zu uns auf",
+  "es": "Contacta con nosotros"
+ },
+ "work_s1_p": {
+  "it": "Scrivici o chiamaci.",
+  "en": "Write to us or give us a call.",
+  "fr": "Écrivez-nous ou appelez-nous.",
+  "de": "Schreiben Sie uns oder rufen Sie uns an.",
+  "es": "Escríbenos o llámanos."
+ },
+ "work_s2_h": {
+  "it": "Raccontaci il tuo bisogno",
+  "en": "Tell us what you need",
+  "fr": "Parlez-nous de vos besoins",
+  "de": "Erzählen Sie uns, was Sie brauchen",
+  "es": "Cuéntanos qué necesitas"
+ },
+ "work_s2_p": {
+  "it": "Condividi soltanto ciò che desideri.",
+  "en": "Share only what you feel comfortable sharing.",
+  "fr": "Partagez uniquement ce que vous souhaitez.",
+  "de": "Teilen Sie nur das mit uns, was Sie möchten.",
+  "es": "Comparte únicamente lo que desees."
+ },
+ "work_s3_h": {
+  "it": "Cerchiamo insieme una direzione",
+  "en": "Let's find a way forward together",
+  "fr": "Cherchons ensemble une voie à suivre",
+  "de": "Gemeinsam finden wir eine Richtung",
+  "es": "Busquemos juntos un camino"
+ },
+ "work_s3_p": {
+  "it": "Quando possibile, ti orientiamo verso servizi e contatti utili.",
+  "en": "Where possible, we'll guide you towards useful services and contacts.",
+  "fr": "Lorsque cela est possible, nous vous orientons vers des services et des contacts utiles.",
+  "de": "Wenn möglich, helfen wir Ihnen, geeignete Angebote und hilfreiche Kontakte zu finden.",
+  "es": "Cuando sea posible, te orientamos hacia servicios y contactos útiles."
+ },
+ "imp_h_work": {
+  "it": "I nostri ambiti di impegno",
+  "en": "Our areas of commitment",
+  "fr": "Nos domaines d'engagement",
+  "de": "Unsere Tätigkeitsbereiche",
+  "es": "Nuestros ámbitos de compromiso"
+ },
+ "first_h_work": {
+  "it": "Il nostro cammino è iniziato.",
+  "en": "Our journey has begun.",
+  "fr": "Notre chemin a commencé.",
+  "de": "Unser gemeinsamer Weg hat begonnen.",
+  "es": "Nuestro camino ha comenzado."
+ },
+ "work_close": {
+  "it": "Aiutaci a dare continuità a questo cammino. Con il tuo contributo possiamo lavorare per ampliare le opportunità di sostegno, autonomia e partecipazione.",
+  "en": "Help us continue this journey. With your contribution, we can work towards expanding opportunities for support, autonomy and participation.",
+  "fr": "Aidez-nous à poursuivre ce chemin. Grâce à votre contribution, nous pouvons œuvrer pour élargir les possibilités de soutien, d'autonomie et de participation.",
+  "de": "Helfen Sie uns, diesen Weg weiterzugehen. Mit Ihrem Beitrag können wir daran arbeiten, die Möglichkeiten für Unterstützung, Selbstbestimmung und Teilhabe zu erweitern.",
+  "es": "Ayúdanos a continuar este camino. Con tu aportación podemos trabajar para ampliar las oportunidades de apoyo, autonomía y participación."
+ },
+ "sup_lead": {
+  "it": "Ci sono molti modi per costruire un futuro più inclusivo: donare, partecipare, condividere competenze o mettere in relazione persone. Ogni contributo può fare la differenza.",
+  "en": "There are many ways to build a more inclusive future: donating, taking part, sharing skills or bringing people together. Every contribution can make a difference.",
+  "fr": "Il existe de nombreuses façons de construire un avenir plus inclusif : faire un don, participer, partager ses compétences ou mettre des personnes en relation. Chaque contribution peut faire la différence.",
+  "de": "Es gibt viele Wege, eine inklusivere Zukunft zu gestalten: spenden, mitwirken, Wissen und Fähigkeiten teilen oder Menschen miteinander vernetzen. Jeder Beitrag kann etwas bewegen.",
+  "es": "Hay muchas formas de construir un futuro más inclusivo: donar, participar, compartir conocimientos o poner en contacto a personas. Cada aportación puede marcar la diferencia."
+ },
+ "sup_modes_h": {
+  "it": "Scegli come costruire il futuro con noi",
+  "en": "Choose how to build the future with us",
+  "fr": "Choisissez comment construire l'avenir avec nous",
+  "de": "Entscheiden Sie, wie Sie mit uns die Zukunft gestalten möchten",
+  "es": "Elige cómo construir el futuro con nosotros"
+ },
+ "sup_m1_h": {
+  "it": "Dona",
+  "en": "Donate",
+  "fr": "Faites un don",
+  "de": "Spenden Sie",
+  "es": "Dona"
+ },
+ "sup_m1_p": {
+  "it": "Sostieni i nostri progetti con un contributo libero.",
+  "en": "Support our projects with a voluntary contribution.",
+  "fr": "Soutenez nos projets par une contribution libre.",
+  "de": "Unterstützen Sie unsere Projekte mit einem freiwilligen Beitrag.",
+  "es": "Apoya nuestros proyectos con una aportación voluntaria."
+ },
+ "sup_m2_h": {
+  "it": "Diventa socio",
+  "en": "Become a member",
+  "fr": "Devenez membre",
+  "de": "Werden Sie Mitglied",
+  "es": "Hazte socio"
+ },
+ "sup_m2_p": {
+  "it": "Partecipa alla vita dell'associazione.",
+  "en": "Take part in the life of our association.",
+  "fr": "Participez à la vie de l'association.",
+  "de": "Nehmen Sie am Vereinsleben teil.",
+  "es": "Participa en la vida de la asociación."
+ },
+ "sup_m3_h": {
+  "it": "Dona il tuo tempo",
+  "en": "Give your time",
+  "fr": "Donnez de votre temps",
+  "de": "Schenken Sie Ihre Zeit",
+  "es": "Dona tu tiempo"
+ },
+ "sup_m3_p": {
+  "it": "Condividi esperienza e competenze.",
+  "en": "Share your experience and skills.",
+  "fr": "Partagez votre expérience et vos compétences.",
+  "de": "Teilen Sie Ihre Erfahrungen und Fähigkeiten.",
+  "es": "Comparte tu experiencia y tus conocimientos."
+ },
+ "sup_m4_h": {
+  "it": "Costruiamo una rete",
+  "en": "Let's build a network",
+  "fr": "Construisons un réseau",
+  "de": "Gemeinsam bauen wir ein Netzwerk auf",
+  "es": "Construyamos una red"
+ },
+ "sup_m4_p": {
+  "it": "Metti in relazione persone e organizzazioni.",
+  "en": "Bring people and organisations together.",
+  "fr": "Mettez en relation des personnes et des organisations.",
+  "de": "Bringen Sie Menschen und Organisationen miteinander in Kontakt.",
+  "es": "Pon en contacto a personas y organizaciones."
+ },
+ "sup_donate_h": {
+  "it": "Dona per il futuro.",
+  "en": "Give for the future.",
+  "fr": "Donnez pour l'avenir.",
+  "de": "Spenden Sie für die Zukunft.",
+  "es": "Dona por el futuro."
+ },
+ "sup_donate_p": {
+  "it": "Con il tuo dono puoi sostenere le finalità dell'associazione, i percorsi per le famiglie e gli strumenti gratuiti che mettiamo a disposizione di tutti.",
+  "en": "Your gift can support the aims of our association, initiatives for families and the free tools we make available to everyone.",
+  "fr": "Votre don peut soutenir les objectifs de l'association, les initiatives destinées aux familles et les outils gratuits que nous mettons à la disposition de tous.",
+  "de": "Mit Ihrer Spende können Sie die Ziele unseres Vereins, Angebote für Familien und die kostenlosen Werkzeuge unterstützen, die wir allen zur Verfügung stellen.",
+  "es": "Con tu donación puedes apoyar los objetivos de la asociación, las iniciativas para las familias y las herramientas gratuitas que ponemos a disposición de todos."
+ },
+ "sup_costr": {
+  "it": "I Costruttori del Futuro: ogni donatore ne fa parte, qualunque sia l'importo del suo dono. È la comunità di chi crede in un futuro che appartenga davvero a tutti.",
+  "en": "Builders of the Future: every donor is part of this community, whatever the size of their gift. It brings together people who believe in a future that truly belongs to everyone.",
+  "fr": "Les Bâtisseurs de l'avenir : chaque donateur en fait partie, quel que soit le montant de son don. C'est la communauté de celles et ceux qui croient en un avenir qui appartienne vraiment à tous.",
+  "de": "Wegbereiter der Zukunft: Alle Spendenden gehören dazu, unabhängig von der Höhe ihrer Spende. Es ist die Gemeinschaft der Menschen, die an eine Zukunft glauben, die wirklich allen gehört.",
+  "es": "Los Constructores del futuro: todos los donantes forman parte de esta comunidad, sea cual sea el importe de su donación. Es la comunidad de quienes creen en un futuro que pertenezca realmente a todos."
+ },
+ "sup_member_pre": {
+  "it": "Partecipa alla vita dell'associazione.",
+  "en": "Take part in the life of our association.",
+  "fr": "Participez à la vie de l'association.",
+  "de": "Nehmen Sie am Vereinsleben teil.",
+  "es": "Participa en la vida de la asociación."
+ },
+ "sup_vol_h": {
+  "it": "Anche il tuo tempo può costruire il futuro.",
+  "en": "Your time can help build the future too.",
+  "fr": "Votre temps aussi peut contribuer à construire l'avenir.",
+  "de": "Auch mit Ihrer Zeit können Sie die Zukunft mitgestalten.",
+  "es": "Tu tiempo también puede ayudar a construir el futuro."
+ },
+ "sup_collab": {
+  "it": "Hai competenze, esperienza o conosci persone e realtà che potrebbero condividere i nostri obiettivi? Parliamone.",
+  "en": "Do you have skills or experience to share, or know people and organisations that might share our goals? Let's talk.",
+  "fr": "Vous avez des compétences, de l'expérience ou connaissez des personnes et des organisations qui pourraient partager nos objectifs ? Parlons-en.",
+  "de": "Haben Sie Fähigkeiten oder Erfahrungen, die Sie einbringen möchten, oder kennen Sie Menschen und Organisationen, die unsere Ziele teilen könnten? Lassen Sie uns darüber sprechen.",
+  "es": "¿Tienes conocimientos, experiencia o conoces a personas y organizaciones que podrían compartir nuestros objetivos? Hablemos."
+ },
+ "sup_see_work": {
+  "it": "Scopri cosa facciamo",
+  "en": "Discover what we do",
+  "fr": "Découvrez nos actions",
+  "de": "Entdecken Sie, was wir tun",
+  "es": "Descubre lo que hacemos"
+ },
+ "do_lead": {
+  "it": "Il tuo sostegno ci aiuta a costruire nuove opportunità per le persone con disabilità e le loro famiglie, promuovendo autonomia, inclusione e dignità. Insieme possiamo dare continuità ai nostri progetti e mantenere accessibili a tutti i nostri strumenti digitali.",
+  "en": "Your support helps us create new opportunities for people with disabilities and their families, promoting autonomy, inclusion and dignity. Together, we can sustain our projects and keep our digital tools accessible to everyone.",
+  "fr": "Votre soutien nous aide à créer de nouvelles possibilités pour les personnes en situation de handicap et leurs familles, en favorisant l'autonomie, l'inclusion et la dignité. Ensemble, nous pouvons assurer la continuité de nos projets et maintenir nos outils numériques accessibles à tous.",
+  "de": "Ihre Unterstützung hilft uns, neue Möglichkeiten für Menschen mit Behinderungen und ihre Familien zu schaffen und Selbstbestimmung, Inklusion und Würde zu fördern. Gemeinsam können wir unsere Projekte fortführen und unsere digitalen Werkzeuge für alle zugänglich halten.",
+  "es": "Tu apoyo nos ayuda a crear nuevas oportunidades para las personas con discapacidad y sus familias, promoviendo la autonomía, la inclusión y la dignidad. Juntos podemos dar continuidad a nuestros proyectos y mantener nuestras herramientas digitales accesibles para todos."
+ },
+ "do_slogan": {
+  "it": "Il futuro è di tutti. Con il tuo aiuto, può esserlo davvero.",
+  "en": "The future belongs to everyone. With your help, it really can.",
+  "fr": "L'avenir appartient à tous. Avec votre aide, il peut vraiment en être ainsi.",
+  "de": "Die Zukunft gehört allen. Mit Ihrer Hilfe kann das Wirklichkeit werden.",
+  "es": "El futuro es de todos. Con tu ayuda, puede serlo de verdad."
+ },
+ "do_story_h": {
+  "it": "Un regalo che può generare altre opportunità.",
+  "en": "A gift that can create new opportunities.",
+  "fr": "Un cadeau qui peut ouvrir de nouvelles possibilités.",
+  "de": "Ein Geschenk, das neue Möglichkeiten eröffnen kann.",
+  "es": "Un regalo que puede generar nuevas oportunidades."
+ },
+ "do_story_p": {
+  "it": "DonorScribe nasce da mesi di lavoro volontario, svolto senza compenso. Abbiamo scelto di metterlo gratuitamente a disposizione di tutti. Se desideri sostenerci, il tuo contributo può aiutarci a mantenere e migliorare questi strumenti e a portare avanti le finalità dell'associazione.",
+  "en": "DonorScribe grew out of months of unpaid voluntary work. We chose to make it freely available to everyone. If you would like to support us, your contribution can help us maintain and improve these tools and further the aims of our association.",
+  "fr": "DonorScribe est né de plusieurs mois de travail bénévole, réalisé sans rémunération. Nous avons choisi de le mettre gratuitement à la disposition de tous. Si vous souhaitez nous soutenir, votre contribution peut nous aider à maintenir et à améliorer ces outils ainsi qu'à poursuivre les objectifs de l'association.",
+  "de": "DonorScribe ist aus monatelanger ehrenamtlicher und unentgeltlicher Arbeit entstanden. Wir haben uns entschieden, das Programm allen kostenlos zur Verfügung zu stellen. Wenn Sie uns unterstützen möchten, kann Ihr Beitrag uns helfen, diese Werkzeuge zu erhalten und zu verbessern sowie die Ziele unseres Vereins weiterzuverfolgen.",
+  "es": "DonorScribe nace de meses de trabajo voluntario, realizado sin remuneración. Hemos decidido ponerlo gratuitamente a disposición de todos. Si deseas apoyarnos, tu aportación puede ayudarnos a mantener y mejorar estas herramientas y a seguir trabajando por los objetivos de la asociación."
+ },
+ "imp_h_dona": {
+  "it": "Che cosa contribuisce a rendere possibile il tuo dono?",
+  "en": "What does your gift help make possible?",
+  "fr": "Qu'est-ce que votre don contribue à rendre possible ?",
+  "de": "Was kann Ihre Spende mit ermöglichen?",
+  "es": "¿Qué contribuye a hacer posible tu donación?"
+ },
+ "first_h_dona": {
+  "it": "Il cammino che abbiamo iniziato.",
+  "en": "The journey we've begun.",
+  "fr": "Le chemin que nous avons commencé à parcourir.",
+  "de": "Der Weg, den wir begonnen haben.",
+  "es": "El camino que hemos comenzado."
+ },
+ "do_thanks": {
+  "it": "Grazie per aver dedicato del tempo a conoscere il nostro impegno. Qualunque sia la tua scelta, siamo felici che tu sia qui.",
+  "en": "Thank you for taking the time to learn about our work. Whatever you choose, we're glad you're here.",
+  "fr": "Merci d'avoir pris le temps de découvrir notre engagement. Quel que soit votre choix, nous sommes heureux de vous accueillir.",
+  "de": "Danke, dass Sie sich die Zeit genommen haben, unser Engagement kennenzulernen. Wie auch immer Sie sich entscheiden, wir freuen uns, dass Sie hier sind.",
+  "es": "Gracias por dedicar parte de tu tiempo a conocer nuestro compromiso. Sea cual sea tu decisión, nos alegra que estés aquí."
+ },
+ "about_lead": {
+  "it": "Il Futuro è di Tutti APS-ETS nasce dall'esperienza di famiglie che conoscono direttamente le difficoltà legate alla disabilità e la necessità di progettare il futuro. Crediamo nel diritto di ogni persona a scegliere, partecipare e vivere con dignità.",
+  "en": "Il Futuro è di Tutti APS-ETS grew out of the experiences of families who understand first-hand the challenges associated with disability and the need to plan for the future. We believe in everyone's right to make their own choices, participate and live with dignity.",
+  "fr": "Il Futuro è di Tutti APS-ETS est née de l'expérience de familles qui connaissent directement les difficultés liées au handicap et la nécessité de préparer l'avenir. Nous croyons au droit de chaque personne de choisir, de participer et de vivre dans la dignité.",
+  "de": "Il Futuro è di Tutti APS-ETS ist aus den Erfahrungen von Familien entstanden, die die Herausforderungen im Zusammenhang mit Behinderung und die Notwendigkeit der Zukunftsplanung aus erster Hand kennen. Wir glauben an das Recht jedes Menschen, selbst zu entscheiden, teilzuhaben und in Würde zu leben.",
+  "es": "Il Futuro è di Tutti APS-ETS nace de la experiencia de familias que conocen de primera mano las dificultades relacionadas con la discapacidad y la necesidad de planificar el futuro. Creemos en el derecho de cada persona a elegir, participar y vivir con dignidad."
+ },
+ "about_why_h": {
+  "it": "Perché abbiamo scelto di unirci.",
+  "en": "Why we chose to come together.",
+  "fr": "Pourquoi nous avons choisi de nous unir.",
+  "de": "Warum wir uns zusammengeschlossen haben.",
+  "es": "Por qué hemos decidido unirnos."
+ },
+ "about_why_p": {
+  "it": "Cercare informazioni, comprendere i propri diritti, individuare i sostegni disponibili e immaginare il domani sono impegni che molte famiglie affrontano ogni giorno. Abbiamo scelto di condividere esperienze e competenze, perché queste difficoltà non debbano essere affrontate da soli.",
+  "en": "Finding information, understanding your rights, identifying available support and imagining the future are challenges many families face every day. We chose to share our experiences and skills so that no one has to face these challenges alone.",
+  "fr": "Rechercher des informations, comprendre ses droits, identifier les aides disponibles et imaginer l'avenir sont des défis auxquels de nombreuses familles font face chaque jour. Nous avons choisi de partager nos expériences et nos compétences pour que personne n'ait à affronter seul ces difficultés.",
+  "de": "Informationen suchen, die eigenen Rechte verstehen, verfügbare Unterstützung finden und sich die Zukunft vorstellen – das sind Herausforderungen, denen viele Familien täglich begegnen. Wir haben uns entschieden, unsere Erfahrungen und Fähigkeiten zu teilen, damit niemand diese Herausforderungen allein bewältigen muss.",
+  "es": "Buscar información, comprender los propios derechos, identificar los apoyos disponibles e imaginar el futuro son retos que muchas familias afrontan cada día. Hemos decidido compartir nuestras experiencias y conocimientos para que nadie tenga que afrontar estas dificultades en soledad."
+ },
+ "about_how_p": {
+  "it": "Ascoltiamo le priorità delle persone e delle famiglie. Cerchiamo il dialogo con chi opera sul territorio e lavoriamo per costruire risposte condivise. Ci impegniamo a documentare ciò che facciamo e come utilizziamo le risorse ricevute.",
+  "en": "We listen to the priorities of individuals and families. We seek dialogue with those working in the local community and work towards shared solutions. We are committed to documenting what we do and how we use the resources we receive.",
+  "fr": "Nous écoutons les priorités des personnes et des familles. Nous recherchons le dialogue avec les acteurs locaux et travaillons à construire des réponses communes. Nous nous engageons à documenter nos actions et l'utilisation des ressources reçues.",
+  "de": "Wir hören auf die Anliegen der Menschen und ihrer Familien. Wir suchen den Dialog mit lokalen Akteuren und arbeiten daran, gemeinsame Lösungen zu entwickeln. Wir verpflichten uns, unsere Aktivitäten und die Verwendung der erhaltenen Mittel zu dokumentieren.",
+  "es": "Escuchamos las prioridades de las personas y las familias. Buscamos el diálogo con quienes trabajan en la comunidad local y colaboramos para construir respuestas compartidas. Nos comprometemos a documentar lo que hacemos y cómo utilizamos los recursos recibidos."
+ },
+ "first_h_about": {
+  "it": "La nostra storia, un passo alla volta.",
+  "en": "Our story, one step at a time.",
+  "fr": "Notre histoire, un pas à la fois.",
+  "de": "Unsere Geschichte, Schritt für Schritt.",
+  "es": "Nuestra historia, paso a paso."
+ },
+ "about_close": {
+  "it": "Il nostro cammino è appena iniziato. Se condividi i nostri valori, puoi aiutarci a costruire ciò che verrà.",
+  "en": "Our journey has only just begun. If you share our values, you can help us build what comes next.",
+  "fr": "Notre chemin ne fait que commencer. Si vous partagez nos valeurs, vous pouvez nous aider à construire la suite.",
+  "de": "Unser Weg hat gerade erst begonnen. Wenn Sie unsere Werte teilen, können Sie uns helfen, die Zukunft mitzugestalten.",
+  "es": "Nuestro camino acaba de comenzar. Si compartes nuestros valores, puedes ayudarnos a construir lo que está por venir."
+ },
+ "acc_lead": {
+  "it": "A volte la difficoltà più grande è capire da dove cominciare. ACCANTO nasce per ascoltare le persone con disabilità e le loro famiglie e aiutarle a orientarsi tra informazioni, servizi e opportunità.",
+  "en": "Sometimes the greatest challenge is knowing where to start. ACCANTO was created to listen to people with disabilities and their families and help them navigate information, services and opportunities.",
+  "fr": "Parfois, la plus grande difficulté est de savoir par où commencer. ACCANTO est né pour écouter les personnes en situation de handicap et leurs familles, et les aider à s'orienter parmi les informations, les services et les possibilités.",
+  "de": "Manchmal ist die größte Herausforderung, zu wissen, wo man anfangen soll. ACCANTO wurde ins Leben gerufen, um Menschen mit Behinderungen und ihren Familien zuzuhören und ihnen dabei zu helfen, sich unter den verfügbaren Informationen, Angeboten und Möglichkeiten zurechtzufinden.",
+  "es": "A veces, la mayor dificultad es saber por dónde empezar. ACCANTO nace para escuchar a las personas con discapacidad y a sus familias, y ayudarlas a orientarse entre la información, los servicios y las oportunidades disponibles."
+ },
+ "acc_intro": {
+  "it": "ACCANTO è il nostro progetto pilota di ascolto, orientamento e accompagnamento.",
+  "en": "ACCANTO is our pilot project for listening, guidance and support.",
+  "fr": "ACCANTO est notre projet pilote d'écoute, d'orientation et d'accompagnement.",
+  "de": "ACCANTO ist unser Pilotprojekt für Zuhören, Orientierung und Begleitung.",
+  "es": "ACCANTO es nuestro proyecto piloto de escucha, orientación y acompañamiento."
+ },
+ "acc_listen": {
+  "it": "Partiamo da ciò che desideri raccontarci, dai tuoi bisogni e dalle domande alle quali stai cercando una risposta.",
+  "en": "We start with what you wish to share, your needs and the questions you're looking to answer.",
+  "fr": "Nous partons de ce que vous souhaitez nous raconter, de vos besoins et des questions auxquelles vous cherchez des réponses.",
+  "de": "Wir gehen von dem aus, was Sie uns erzählen möchten, von Ihren Bedürfnissen und den Fragen, auf die Sie Antworten suchen.",
+  "es": "Partimos de lo que deseas contarnos, de tus necesidades y de las preguntas para las que buscas respuesta."
+ },
+ "acc_guide": {
+  "it": "Quando possibile, ti aiutiamo a individuare informazioni, servizi e riferimenti utili.",
+  "en": "Where possible, we help you find useful information, services and contacts.",
+  "fr": "Lorsque cela est possible, nous vous aidons à trouver des informations, des services et des contacts utiles.",
+  "de": "Wenn möglich, helfen wir Ihnen, nützliche Informationen, geeignete Angebote und hilfreiche Kontakte zu finden.",
+  "es": "Cuando es posible, te ayudamos a encontrar información, servicios y contactos útiles."
+ },
+ "acc_connect": {
+  "it": "Cerchiamo di favorire il dialogo con le persone e le realtà del territorio che possono contribuire a rispondere ai tuoi bisogni.",
+  "en": "We seek to encourage dialogue with people and organisations in the local community that may help address your needs.",
+  "fr": "Nous cherchons à favoriser le dialogue avec les personnes et les acteurs locaux susceptibles de contribuer à répondre à vos besoins.",
+  "de": "Wir möchten den Dialog mit Menschen und Organisationen vor Ort fördern, die dazu beitragen können, Ihren Bedürfnissen gerecht zu werden.",
+  "es": "Buscamos favorecer el diálogo con las personas y organizaciones de la comunidad local que puedan contribuir a responder a tus necesidades."
+ },
+ "acc_for_h": {
+  "it": "A chi si rivolge ACCANTO?",
+  "en": "Who is ACCANTO for?",
+  "fr": "À qui s'adresse ACCANTO ?",
+  "de": "An wen richtet sich ACCANTO?",
+  "es": "¿A quién se dirige ACCANTO?"
+ },
+ "acc_for_p": {
+  "it": "Alle persone con disabilità, ai loro familiari e caregiver e a chi cerca informazioni per orientarsi tra servizi e opportunità.",
+  "en": "People with disabilities, their families and carers, and anyone seeking information to navigate services and opportunities.",
+  "fr": "Aux personnes en situation de handicap, à leurs proches et aidants, ainsi qu'à toute personne recherchant des informations pour s'orienter parmi les services et les possibilités.",
+  "de": "An Menschen mit Behinderungen, ihre Familien und betreuenden Angehörigen sowie an alle, die Informationen zur Orientierung im Hilfesystem und zu verfügbaren Möglichkeiten suchen.",
+  "es": "A las personas con discapacidad, sus familiares y cuidadores, y a quienes buscan información para orientarse entre los servicios y las oportunidades disponibles."
+ },
+ "acc_contact_h": {
+  "it": "Non sai da dove cominciare?",
+  "en": "Not sure where to start?",
+  "fr": "Vous ne savez pas par où commencer ?",
+  "de": "Wissen Sie nicht, wo Sie anfangen sollen?",
+  "es": "¿No sabes por dónde empezar?"
+ },
+ "acc_contact_p": {
+  "it": "Puoi scriverci o chiamarci anche se non sai ancora formulare con precisione la tua richiesta. Cominciamo dall'ascolto.",
+  "en": "You can write to us or give us a call even if you're not yet sure how to explain what you need. We start by listening.",
+  "fr": "Vous pouvez nous écrire ou nous appeler même si vous ne savez pas encore formuler précisément votre demande. Nous commençons par vous écouter.",
+  "de": "Sie können uns schreiben oder anrufen, auch wenn Sie Ihr Anliegen noch nicht genau formulieren können. Wir beginnen damit, Ihnen zuzuhören.",
+  "es": "Puedes escribirnos o llamarnos aunque todavía no sepas expresar con precisión lo que necesitas. Empezamos escuchándote."
+ },
+ "acc_support_p": {
+  "it": "Con il tuo sostegno puoi contribuire a dare continuità e sviluppare il progetto ACCANTO.",
+  "en": "Your support can help sustain and develop the ACCANTO project.",
+  "fr": "Votre soutien peut contribuer à assurer la continuité et le développement du projet ACCANTO.",
+  "de": "Mit Ihrer Unterstützung können Sie dazu beitragen, das Projekt ACCANTO fortzuführen und weiterzuentwickeln.",
+  "es": "Con tu apoyo puedes contribuir a dar continuidad y desarrollar el proyecto ACCANTO."
+ },
+ "acc_cta2": {
+  "it": "Sostieni il progetto ACCANTO",
+  "en": "Support the ACCANTO project",
+  "fr": "Soutenez le projet ACCANTO",
+  "de": "Unterstützen Sie das Projekt ACCANTO",
+  "es": "Apoya el proyecto ACCANTO"
+ },
+ "dn_p1": {
+  "it": "La tua licenza DonorScribe è gratuita. Riceverai subito la chiave di licenza per e-mail dopo aver confermato il tuo indirizzo seguendo le istruzioni del messaggio che ti abbiamo inviato. Donare è completamente facoltativo: non accelera né condiziona l'invio della tua chiave.",
+  "en": "Your DonorScribe licence is free. Your licence key will be sent to you by email immediately after you confirm your email address by following the instructions in the message we sent you. Donating is entirely optional and neither speeds up nor affects delivery of your key.",
+  "fr": "Votre licence DonorScribe est gratuite. Votre clé de licence vous sera envoyée immédiatement par e-mail après confirmation de votre adresse électronique, en suivant les instructions du message que nous vous avons envoyé. Le don est entièrement facultatif : il n'accélère ni ne conditionne l'envoi de votre clé.",
+  "de": "Ihre DonorScribe-Lizenz ist kostenlos. Sobald Sie Ihre E-Mail-Adresse gemäß den Anweisungen in der Nachricht, die wir Ihnen geschickt haben, bestätigen, erhalten Sie Ihren Lizenzschlüssel sofort per E-Mail. Eine Spende ist völlig freiwillig: Sie beschleunigt den Versand Ihres Lizenzschlüssels nicht und ist keine Voraussetzung dafür.",
+  "es": "Tu licencia de DonorScribe es gratuita. Recibirás tu clave de licencia inmediatamente por correo electrónico después de confirmar tu dirección de correo siguiendo las instrucciones del mensaje que te hemos enviado. Donar es totalmente voluntario: no acelera ni condiciona el envío de tu clave."
+ },
+ "bank_zero": {
+  "it": "Il bonifico ci permette di valorizzare al meglio la tua donazione, evitando all'associazione le commissioni di elaborazione dei pagamenti con carta. La tua banca potrebbe applicare costi propri.",
+  "en": "A bank transfer helps us make the most of your donation by avoiding card payment processing fees for our association. Your bank may apply its own charges.",
+  "fr": "Le virement nous permet de mieux valoriser votre don en évitant à l'association les frais de traitement des paiements par carte. Votre banque peut appliquer ses propres frais.",
+  "de": "Mit einer Überweisung können wir Ihre Spende besser nutzen, da für unseren Verein keine Bearbeitungsgebühren für Kartenzahlungen anfallen. Ihre Bank kann eigene Gebühren erheben.",
+  "es": "La transferencia bancaria nos permite aprovechar mejor tu donación al evitar a la asociación las comisiones de procesamiento de los pagos con tarjeta. Tu banco puede aplicar sus propias comisiones."
+ }
+}

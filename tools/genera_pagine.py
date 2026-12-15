@@ -7,6 +7,10 @@ from testi_sito import SITE
 from testi_revisione_donorscribe import REV
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+_RS = json.load(open(os.path.join(ROOT, "tools", "testi_restyling.json"), encoding="utf-8"))   # testi della revisione ChatGPT del 15/12 (approvati da Rosa), per lingua
+def RS(l, key, default=None):
+    """Testo della revisione per lingua; se manca in quella lingua torna il valore di prima (nessun buco)."""
+    return _RS.get(key, {}).get(l) or default
 CSS = "/donorscribe-base.css"  # copia del foglio di stile del sito, indipendente dal nome (con hash) che cambia a ogni esportazione di ChatGPT Sites
 _esc = html.escape
 def e(x, quote=True):
@@ -144,37 +148,53 @@ def payments(l, tax=False, emo=False):
     if emo and t.get("emo_tiers_more"):
         mc = "".join(donation_card(a, n, m, False, ic, tone) for a, n, m, ic, tone in t["emo_tiers_more"])
         more = f'<details class="ifedt-more"><summary>{e(t["emo_more"])}</summary><div class="donation-grid ds-grid">{mc}</div></details>'
-    return (
-     f'<div id="ds-pay" data-lang="{l}" data-err="{_esc(t["pay_err"])}" hidden></div>'
-     f'<section class="donation-section" id="dona"><div class="container"><div class="section-heading donation-heading"><p class="eyebrow dark">{e(t["pay_eyebrow"])}</p><h2>{e(t["pay_h"])}</h2><p>{e(t["pay_intro"])}</p></div></div></section>'
+    banksec = (
      f'<section class="bank-section" id="bonifico"><div class="container bank-grid"><div><p class="eyebrow dark">{e(t["bank_eyebrow"])}</p><h2>{e(t["bank_h"])}</h2><p>{e(t["bank_p"])}</p>'
-     f'<p><strong>{e(t["reason"])}:</strong> {e(t["reason_v"]).replace(" - [RIFERIMENTO]", "")}</p><p class="external-note ds-left">{e(t["bank_note"])}</p></div>'
+     f'<p><strong>{e(t["reason"])}:</strong> {e(t["reason_v"]).replace(" - [RIFERIMENTO]", "")}</p><p class="external-note ds-left">{e(t["bank_note"])}</p>' + (f'<p class="ds-left"><strong>{e(RS(l, "bank_zero"))}</strong></p>' if emo and RS(l, "bank_zero") else '') + f'</div>'
      f'<div class="iban-box ds-iban"><div><small>{e(t["holder"])}</small><strong>{HOLDER}</strong></div>'
      f'<div><small>{e(t["iban"])}</small><strong id="iban-val">{IBAN_SP}</strong></div>'
      f'<div><small>{e(t["cf"])}</small><strong>{CF}</strong></div>'
-     f'<button type="button" data-copy="{IBAN}" data-done="{e(t["copied"])}">{e(t["copy"])}</button></div></div></section>'
+     f'<button type="button" data-copy="{IBAN}" data-done="{e(t["copied"])}">{e(t["copy"])}</button></div></div></section>')
+    cardsec = (
      f'<section class="donation-section" id="carta"><div class="container"><div class="section-heading donation-heading"><h2>{e(t["card_h"])}</h2></div>'
      f'<div class="donation-grid ds-grid">{cards}</div>' + more +
-     f'<p class="ds-free"><strong>{e(t["free"])}</strong></p><p class="external-note">{e(t["sup_note_emo"] if emo and t.get("sup_note_emo") else t["sup_note"])}</p><p class="external-note">{e(t["sumup_note"])}</p></div></section>' + (f'<section class="donation-section"><div class="container"><p class="external-note" id="note-fiscali">{e(t["tax_note"])}</p></div></section>' if tax else ""))
+     f'<p class="ds-free"><strong>{e(t["free"])}</strong></p><p class="external-note">{e(t["sup_note_emo"] if emo and t.get("sup_note_emo") else t["sup_note"])}</p><p class="external-note">{e(t["sumup_note"])}</p></div></section>')
+    return (
+     f'<div id="ds-pay" data-lang="{l}" data-err="{_esc(t["pay_err"])}" hidden></div>'
+     f'<section class="donation-section" id="dona"><div class="container"><div class="section-heading donation-heading"><p class="eyebrow dark">{e(t["pay_eyebrow"])}</p><h2>{e(t["pay_h"])}</h2><p>{e(t["pay_intro"])}</p></div></div></section>'
+     + (cardsec + banksec if emo else banksec + cardsec) + (f'<section class="donation-section"><div class="container"><p class="external-note" id="note-fiscali">{e(t["tax_note"])}</p></div></section>' if tax else ""))
 
 def impact(l, variant=None):
     t = T[l]
     items = t["imp_items"]; note = t["imp_note"]
     fiscal = (f'<p><strong>{e(t["fiscal"])}:</strong> <a class="text-link" href="/sostienici/#benefici-fiscali">{e(t["fiscal_link"])}</a></p>')
     head_ = (f'<section class="volunteer-section" id="impatto"><div class="container volunteer-grid"><div><p class="eyebrow dark">{e(t["imp_eyebrow"])}</p><h2>{e(t["imp_h"])}</h2></div>')
-    if variant == "site":
-        # Design System: sei schede progetto a tutta larghezza (icona, titolo, descrizione) — schede M02/M03/M08 per l'italiano
+    if variant in ("site", "home", "work", "support"):
+        # Design System: sei schede progetto a tutta larghezza (icona, titolo, frase, descrizione); testi di revisione per pagina
         x = t.get("imp_site")
         if x:
             cards, lead, bold, close = [(a.rstrip(":").rstrip(), b) for a, b in x["items"]], x["lead"], x["bold"], x["close"]
         else:
             cards = [tuple(v.strip() for v in it.split(":", 1)) if ":" in it else (it, "") for it in t["imp_items"]]
             lead = bold = close = ""
-        grid = "".join(f'<article class="ifedt-card" data-tone="{tone}"><div class="ifedt-row">{icon(ic, tone)}<h3>{e(ti)}</h3></div>' + (f'<p class="ifedt-copy">{e(de)}</p>' if de else '') + '</article>'
-                       for (ti, de), (ic, tone) in zip(cards, PROJECT_ICONS))
-        return (f'<section class="volunteer-section ifedt-impact" id="impatto"><div class="container"><p class="eyebrow dark">{e(t["imp_eyebrow"])}</p><h2>{e(t["imp_h"])}</h2>'
+        title_h = t["imp_h"]; report = ""
+        if variant == "home":
+            title_h = RS(l, "imp_h_home", title_h); lead = RS(l, "imp_lead_home", lead); bold = ""; close = RS(l, "imp_close_home", close); report = RS(l, "home_report", "")
+        elif variant == "work":
+            title_h = RS(l, "imp_h_work", title_h)
+        use_desc = variant in ("home", "support")
+        def card_html(i, ti, de, ic, tone):
+            ph = RS(l, f"c{i+1}_phrase"); ds = RS(l, f"c{i+1}_desc") if use_desc else None
+            return (f'<article class="ifedt-card" data-tone="{tone}"><div class="ifedt-row">{icon(ic, tone)}<h3>{e(ti)}</h3></div>'
+                    + (f'<p class="ifedt-phrase">{e(ph)}</p>' if ph else '') + (f'<p class="ifedt-copy">{e(ds or de)}</p>' if (ds or de) else '') + '</article>')
+        grid = "".join(card_html(i, ti, de, ic, tone) for i, ((ti, de), (ic, tone)) in enumerate(zip(cards, PROJECT_ICONS)))
+        more = f'<p><a class="text-link" href="{url(l, "work")}">{e(RS(l, "sup_see_work"))}</a></p>' if variant == "support" and RS(l, "sup_see_work") else ""
+        return (f'<section class="volunteer-section ifedt-impact" id="impatto"><div class="container"><p class="eyebrow dark">{e(t["imp_eyebrow"])}</p><h2>{e(title_h)}</h2>'
                 + (f'<p class="ifedt-lead">{e(lead)}</p>' if lead else '') + f'<div class="ifedt-grid">{grid}</div>'
-                + (f'<p><strong>{e(bold)}</strong></p>' if bold else '') + (f'<p>{e(close)}</p>' if close else '') + (f'<p>{e(t["imp_note"])}</p>' if not x else '') + fiscal + '</div></section>')
+                + (f'<p><strong>{e(bold)}</strong></p>' if bold else '') + (f'<p>{e(close)}</p>' if close else '') + (f'<p>{e(report)}</p>' if report else '')
+                + (f'<p>{e(t["imp_note"])}</p>' if not x else '') + more + fiscal + '</div></section>')
+    if variant == "dona" and RS(l, "imp_h_dona"):
+        head_ = head_.replace(e(t["imp_h"]), e(RS(l, "imp_h_dona")))
     if variant == "ds" and t.get("imp_items_ds"): items = t["imp_items_ds"]   # scheda M22
     if variant in ("ds", "dona") and t.get("imp_note_short"): note = t["imp_note_short"]   # schede M22/M24
     li = "".join(f"<li>{e(x)}</li>" for x in items)
@@ -225,11 +245,13 @@ def page_ds(l):
 def first(l, page=None):
     t = T[l]
     if not t.get("first_items"): return ""
-    if t.get("first_" + str(page)):   # schede M05 (Chi siamo) e M04 (Cosa facciamo)
-        li = "".join(f"<li><strong>{e(a)}</strong> {e(b)}</li>" for a, b in t["first_" + page])
+    fh = RS(l, "first_h_" + str(page), t["first_h"]) if page else t["first_h"]
+    lk = "about" if page == "dona" else page   # la pagina Dona usa la scheda M05 (stessi fatti verificati di Chi siamo)
+    if t.get("first_" + str(lk)):   # schede M05 (Chi siamo) e M04 (Cosa facciamo)
+        li = "".join(f"<li><strong>{e(a)}</strong> {e(b)}</li>" for a, b in t["first_" + lk])
     else:
         li = "".join(f"<li>{e(x)}</li>" for x in t["first_items"])
-    return f'<section class="volunteer-section" id="primi-passi"><div class="container volunteer-grid"><div><h2>{e(t["first_h"])}</h2></div><div><ul class="ds-list">{li}</ul></div></div></section>'
+    return f'<section class="volunteer-section" id="primi-passi"><div class="container volunteer-grid"><div><h2>{e(fh)}</h2></div><div><ul class="ds-list">{li}</ul></div></div></section>'
 
 def before(l):
     t = T[l]
@@ -245,10 +267,21 @@ def vurl(l): return f"{prefix(l)}/software/donorscribe/verifica/"
 
 def page_dona(l):
     t = T[l]
-    return (head(l, t["do_title"], t["do_desc"], "dona") + header(l, "dona") +
-     f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">{e(t["do_eyebrow"])}</p><h1>{e(t["do_h1"])}</h1><p class="page-lead">{e(t["do_lead"])}</p></div></div></section>'
-     + requested(l) + before(l) + payments(l, tax=True, emo=True) + impact(l, "dona") + first(l) +
-     f'<section class="volunteer-section"><div class="container"><p><a class="text-link" href="{url(l,"ds")}">{e(t["more"])}</a></p><p class="external-note ds-left">{e(t["member_note"])}</p></div></section>' + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script>'))
+    lead = RS(l, "do_lead", t["do_lead"]); slogan = RS(l, "do_slogan")
+    hero = (f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">{e(t["do_eyebrow"])}</p><h1>{e(t["do_h1"])}</h1><p class="page-lead">{e(lead)}</p>'
+            + (f'<p class="page-lead"><strong>{e(slogan)}</strong></p>' if slogan else '') + '</div></div></section>')
+    req = requested(l)
+    if RS(l, "dn_p1"):   # riquadro «Hai richiesto DonorScribe?»: licenza gratuita, chiave subito, donare facoltativo
+        req = (f'<section class="bank-section" id="hai-richiesto"><div class="container volunteer-grid"><div><h2>{e(t["dn_h"])}</h2></div><div><p>{e(RS(l, "dn_p1"))}</p></div></div></section>')
+    story = ""
+    if RS(l, "do_story_h"):
+        story = (f'<section class="volunteer-section" id="prima-di-iniziare"><div class="container volunteer-grid"><div><h2>{e(RS(l, "do_story_h"))}</h2></div><div><p>{e(RS(l, "do_story_p"))}</p></div></div></section>')
+    else:
+        story = before(l)
+    thanks = (f'<section class="volunteer-section" id="grazie"><div class="container"><p class="ds-free"><strong>{e(RS(l, "do_thanks"))}</strong></p></div></section>' if RS(l, "do_thanks") else "")
+    return (head(l, t["do_title"], t["do_desc"], "dona") + header(l, "dona") + hero
+     + req + payments(l, tax=True, emo=True) + impact(l, "dona") + first(l, "dona") + story +
+     f'<section class="volunteer-section"><div class="container"><p><a class="text-link" href="{url(l,"ds")}">{e(t["more"])}</a></p><p class="external-note ds-left">{e(t["member_note"])}</p></div></section>' + thanks + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script>'))
 
 VER = json.load(open(os.path.join(ROOT, "tools", "testi_verifica.json"), encoding="utf-8"))
 
@@ -440,10 +473,13 @@ def home_page(l):
     area, title, lead, alt, who_h, who_p, who_link = s["home"]
     _, _, _, _, ask, _, _ = s["ui"]
     n = s["nav"]
+    lead = RS(l, "home_lead", lead)
+    who_p = RS(l, "home_who", who_p)
     about = text_section(who_h, [who_p], "chi-siamo", actions(link(url(l, "about"), who_link, text=True)))
     a_title, a_text, *_ = s["accanto"]
+    a_text = RS(l, "home_accanto", a_text)
     accanto = text_section(a_title, [a_text], "accanto", actions(link(url(l, "accanto"), n[2], text=True)))
-    support = text_section(s["support"][0], [s["support"][1]], "sostienici",
+    support = text_section(RS(l, "home_support_h", s["support"][0]), [s["support"][1]], "sostienici",
                            actions(link(url(l, "dona"), n[5], True), link(url(l, "support"), n[4], text=True)))
     return (head(l, f"{HOLDER} | {title}", lead, "home") + header(l, "home", home=True)
             + f'<section class="hero" id="inizio"><img class="hero-image" src="/hero-community.jpg" fetchpriority="high" width="1674" height="940" alt="{e(alt)}"/>'
@@ -451,31 +487,48 @@ def home_page(l):
             + (f'<p class="eyebrow">{e(area)}</p>' if area else '') + f'<h1>{e(title)}</h1><p class="hero-lead">{e(lead)}</p>'
             + actions(link(url(l, "dona"), n[5], True), link(url(l, "sw"), n[6]), link(url(l, "work") + "#orientamento", ask, text=True))
             + '</div></div></section>\n'
-            + impact(l, "site") + accanto + about + support + text_section(s["ui"][2], [], "contatti", contacts(l, "info@ilfuturoeditutti.it"))
+            + impact(l, "home") + accanto + about + support + text_section(RS(l, "home_contact_h", s["ui"][2]), [RS(l, "home_contact_p")] if RS(l, "home_contact_p") else [], "contatti", contacts(l, "info@ilfuturoeditutti.it"))
             + footer(l, software=False))
 
 
 def work_page(l):
     heading, lead, how, details = SITE[l]["work"]
-    body = text_section(how, [details], "orientamento", contacts(l))
-    body += impact(l, "site") + first(l, "work")
+    heading = RS(l, "work_h1", heading); lead = RS(l, "work_lead", lead)
+    how = RS(l, "work_how_h", how); details = RS(l, "work_how_p", details)
+    paras = [details] + ([RS(l, "work_who")] if RS(l, "work_who") else [])
+    steps = ""
+    if RS(l, "work_s1_h"):
+        steps = '<ol class="ds-list ifedt-steps">' + "".join(f'<li><strong>{e(RS(l, f"work_s{i}_h"))}</strong> {e(RS(l, f"work_s{i}_p"))}</li>' for i in (1, 2, 3)) + '</ol>'
+    body = text_section(how, paras, "orientamento", steps + contacts(l))
+    body += impact(l, "work") + first(l, "work")
+    if RS(l, "work_close"):
+        body += text_section(SITE[l]["ui"][6], [RS(l, "work_close")], "continuita", actions(link(url(l, "dona"), SITE[l]["nav"][5], True)))
     return institutional(l, "work", heading, lead, body,
                          actions(link("#orientamento", SITE[l]["ui"][4], True), link(url(l, "dona"), SITE[l]["nav"][5], text=True)))
 
 
 def accanto_page(l):
     heading, lead, listen, listen_p, guide, guide_p, connect, connect_p, contact = SITE[l]["accanto"]
+    lead = RS(l, "acc_lead", lead); listen_p = RS(l, "acc_listen", listen_p); guide_p = RS(l, "acc_guide", guide_p); connect_p = RS(l, "acc_connect", connect_p)
     cards = "".join(f'<article class="feature-card"><h2>{e(title)}</h2><p>{e(body)}</p></article>'
                     for title, body in [(listen, listen_p), (guide, guide_p), (connect, connect_p)])
     body = f'<section class="section pale-section"><div class="container feature-grid">{cards}</div></section>\n'
-    body += text_section(contact, [], "contatti", contacts(l, mailbox=INFO + "?subject=ACCANTO"))
+    if RS(l, "acc_intro"):
+        body = text_section(heading, [RS(l, "acc_intro")], "presentazione") + body
+        body += text_section(RS(l, "acc_for_h"), [RS(l, "acc_for_p")], "destinatari")
+    body += text_section(RS(l, "acc_contact_h", contact), [RS(l, "acc_contact_p")] if RS(l, "acc_contact_p") else [], "contatti", contacts(l, mailbox=INFO + "?subject=ACCANTO"))
+    if RS(l, "acc_support_p"):
+        body += text_section(RS(l, "acc_cta2"), [RS(l, "acc_support_p")], "sostegno", actions(link(url(l, "dona"), RS(l, "acc_cta2"), False, True)))
     return institutional(l, "accanto", heading, lead, body,
-                         actions(link("#contatti", contact, True), link(url(l, "dona"), SITE[l]["nav"][5], text=True)))
+                         actions(link("#contatti", contact, True), link(url(l, "dona"), RS(l, "acc_cta2", SITE[l]["nav"][5]), text=True)))
 
 
 def about_page(l):
     heading, lead, mission, method, identity = SITE[l]["about"]
-    body = (text_section(mission, [method], "missione") + first(l, "about")
+    lead = RS(l, "about_lead", lead); method = RS(l, "about_how_p", method)
+    why = text_section(RS(l, "about_why_h"), [RS(l, "about_why_p")], "perche") if RS(l, "about_why_h") else ""
+    close = text_section(SITE[l]["ui"][6], [RS(l, "about_close")], "chiusura", actions(link(url(l, "work"), SITE[l]["nav"][1], True), link(url(l, "dona"), SITE[l]["nav"][5], text=True))) if RS(l, "about_close") else ""
+    body = (why + text_section(mission, [method], "missione") + first(l, "about") + close
             + text_section(SITE[l]["nav"][3], [identity], "associazione", contacts(l)))
     return institutional(l, "about", heading, lead, body,
                          actions(link(url(l, "work"), SITE[l]["nav"][1], True), link(url(l, "dona"), SITE[l]["nav"][5], text=True)))
@@ -484,13 +537,21 @@ def about_page(l):
 def support_page(l):
     (heading, lead, donate, donate_p, member, member_p, apply, fee, volunteer, volunteer_p,
      volunteer_cta, suggest, tax) = SITE[l]["support"]
-    body = text_section(donate, [donate_p], "donazione", actions(link(url(l, "dona"), donate, True)))
-    body += '<div id="come-usiamo-i-contributi">' + impact(l, "site") + '</div>'
+    lead = RS(l, "sup_lead", lead)
+    modes = ""
+    if RS(l, "sup_modes_h"):
+        tgt = {1: "#donazione", 2: "#socio", 3: "#volontariato", 4: "#volontariato"}
+        ic = {1: ("heart-handshake", "green"), 2: ("users", "blue"), 3: ("sun", "gold"), 4: ("route", "purple")}
+        cards_ = "".join(f'<a class="ifedt-card ifedt-mode" data-tone="{ic[i][1]}" href="{tgt[i]}"><div class="ifedt-row">{icon(ic[i][0], ic[i][1])}<h3>{e(RS(l, f"sup_m{i}_h"))}</h3></div><p class="ifedt-copy">{e(RS(l, f"sup_m{i}_p"))}</p></a>' for i in (1, 2, 3, 4))
+        modes = f'<section class="volunteer-section ifedt-impact" id="modi"><div class="container"><h2>{e(RS(l, "sup_modes_h"))}</h2><div class="ifedt-grid ifedt-grid-4">{cards_}</div></div></section>\n'
+    body = modes
+    body += text_section(RS(l, "sup_donate_h", donate), [RS(l, "sup_donate_p", donate_p)] + ([RS(l, "sup_costr")] if RS(l, "sup_costr") else []), "donazione", actions(link(url(l, "dona"), donate, True)))
+    body += '<div id="come-usiamo-i-contributi">' + impact(l, "support") + '</div>'
     body += text_section(tax, [], "benefici-fiscali", actions(link(url(l, "tax"), REV[l]["tax"], text=True)))
     body += text_section(member, [member_p], "socio", actions(
         link(INFO + "?subject=Richiesta%20adesione", apply, True),
         link("https://pay.sumup.com/b2c/QKWM8775", fee, text=True)))
-    body += text_section(volunteer, [volunteer_p], "volontariato", actions(
+    body += text_section(RS(l, "sup_vol_h", volunteer), [volunteer_p] + ([RS(l, "sup_collab")] if RS(l, "sup_collab") else []), "volontariato", actions(
         link(INFO + "?subject=Proposta%20di%20collaborazione", volunteer_cta, True),
         link(INFO + "?subject=Segnalazione%20contatto", suggest, text=True)))
     five_title, five_notice = FIVE_PER_MILLE[l]
