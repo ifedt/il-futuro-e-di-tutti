@@ -601,3 +601,23 @@ _it["review_text"] = "Grazie! Abbiamo ricevuto la tua richiesta. Per ricevere la
 # M04: «I primi passi» in Cosa facciamo (le voci di Chi siamo, senza la costituzione dell'associazione)
 _it["first_work"] = [x for x in _it["first_about"] if not x[0].startswith("Costituzione")]
 _it["ip_note"] = "Non conserviamo l’indirizzo IP nei nostri registri applicativi né nel database. Per i dettagli, consulta l’informativa sulla privacy."   # M27
+
+# ---- Design System IFEDT (mandato Emotionraising 14/12/2026), revisione: schede donatore in italiano (testi del mandato, scritti da ChatGPT).
+# Le altre lingue restano con i testi attuali finché ChatGPT non consegna le traduzioni.
+T["it"]["emo_tiers"] = [  # (importo, titolo simbolico, messaggio, icona, tonalità)  — 80 € al posto di 75 € (decisione di Rosa)
+    ("39", "Amico del Futuro", "Ogni grande cambiamento nasce da un gesto di generosità.", "sprout", "green"),
+    ("50", "Alleato del Futuro", "Al nostro fianco, per aprire nuove possibilità.", "heart-handshake", "blue"),
+    ("80", "Costruttore del Futuro", "Aiutaci a trasformare la speranza in opportunità concrete.", "hand-heart", "purple"),
+    ("100", "Artefice del Futuro", "Contribuisci a costruire un domani senza esclusioni.", "sun", "gold"),
+]
+T["it"]["emo_more"] = "Altre possibilità di sostegno"
+T["it"]["emo_tiers_more"] = [
+    ("150", "Custode del Futuro", "Sostieni il diritto di ogni persona a progettare la propria vita.", "shield-check", "teal"),
+    ("250", "Ambasciatore del Futuro", "Dai forza a una visione di inclusione, dignità e libertà.", "flag", "indigo"),
+    ("500", "Pilastro del Futuro", "Contribuisci a rendere solidi e duraturi i nostri progetti.", "landmark", "brown"),
+    ("1000", "Mecenate del Futuro", "Sostieni la nascita di nuove opportunità per le generazioni di domani.", "gem", "amber"),
+    ("5000", "Visionario del Futuro", "Aiutaci a realizzare oggi ciò che domani potrà cambiare molte vite.", "sparkles", "violet"),
+]
+T["it"]["emo_other"] = ("Un dono dal cuore", "Qualunque sia il tuo contributo, fai parte del nostro futuro.")
+# i titoli sono simbolici (frase del mandato, §6): sostituisce la nota sulla denominazione «Sostenitore»
+T["it"]["sup_note_emo"] = "Gli importi sono suggerimenti e non corrispondono all’acquisto di specifiche prestazioni o funzionalità. I titoli sono simbolici: nessuna qualifica associativa, privilegio, prestazione o obbligo deriva dal titolo."

@@ -23,6 +23,16 @@ ROUTES = {
 }
 ORIGIN = "https://ilfuturoeditutti.it"
 
+ICONS = json.load(open(os.path.join(ROOT, "tools", "icone_lucide.json"), encoding="utf-8"))
+
+
+def icon(name, tone):
+    """Icona Lucide in linea (decorativa) dentro il riquadro tonale del Design System."""
+    return f'<span class="ifedt-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false">{ICONS[name]}</svg></span>'
+
+
+PROJECT_ICONS = [("heart-handshake", "green"), ("users", "rose"), ("route", "blue"), ("house", "purple"), ("brain", "teal"), ("monitor", "indigo")]
+
 
 def prefix(l):
     return "" if l == "it" else "/" + l
@@ -50,13 +60,14 @@ def doc_label(key, l):
     return doc_title(key, l).split(" — ")[1].strip()
 
 def head(l, title, desc, page):
+    emo = '<link rel="stylesheet" href="/ifedt-emotion.css"/>' if page in ("home", "work", "support", "dona") else ""
     alts = "".join(f'<link rel="alternate" hreflang="{x}" href="{ORIGIN}{url(x,page)}"/>' for x in LANGS)
     alts += f'<link rel="alternate" hreflang="x-default" href="{ORIGIN}{url("it",page)}"/>'
     robots = '<meta name="robots" content="noindex"/>' if page in ("missing", "act") else ""
     if page == "act": robots += '<meta name="referrer" content="no-referrer"/>'   # la chiave sta nel frammento: niente referrer, niente statistiche
     return (f'<!DOCTYPE html>\n<html lang="{l}"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>'
             f'<title>{e(title)}</title><meta name="description" content="{e(desc)}"/><link rel="stylesheet" href="{CSS}"/><link rel="stylesheet" href="/donorscribe.css"/>'
-            f'<link rel="stylesheet" href="/sito.css"/><link rel="canonical" href="{ORIGIN}{url(l,page)}"/>{alts}{robots}'
+            f'<link rel="stylesheet" href="/sito.css"/>{emo}<link rel="canonical" href="{ORIGIN}{url(l,page)}"/>{alts}{robots}'
             f'<meta property="og:title" content="{e(title)}"/><meta property="og:description" content="{e(desc)}"/><meta property="og:locale" content="{LOCALE[l]}"/>'
             f'<meta property="og:image" content="{ORIGIN}/hero-community.jpg"/><meta property="og:type" content="website"/>'
             '</head><body>\n')
@@ -106,19 +117,33 @@ def footer(l, software=True):
             '</main><script src="/donorscribe.js" defer></script></body></html>\n')
 
 
-def payments(l, tax=False):
+def payments(l, tax=False, emo=False):
     # Il collegamento SumUp (checkout dal server licenze) è ancora da attivare: pulsanti disabilitati.
     # Non riusare i link SumUp della quota associativa.
     t = T[l]
     cards = ""
-    for i, (amt, name, text) in enumerate(t["cards"]):
-        feat = i == 0
-        cards += (f'<article class="donation-card{" featured" if feat else ""}">' + (f'<span class="recommended">{e(t["rec"])}</span>' if feat else "") +
-                  f'<p class="donation-name">{e(name)}</p><p class="donation-amount"><span>€</span>{amt}</p>' + (f'<p class="donation-sugg"><small>{e(t["pay_sugg"])}</small></p>' if feat else '') + f'<p>{e(text)}</p>'
-                  f'<span class="button {"button-coral" if feat else "button-secondary-dark"}" role="button" tabindex="0" data-pay="{amt}" data-on="{e(t["pay_btn"].replace("{importo}", amt + " €"))}">{e(t["pay_btn"].replace("{importo}", amt + " €"))}</span></article>')
-    cards += (f'<article class="donation-card"><p class="donation-name">{e(t["other"])}</p><p class="donation-amount"><span>€</span><input class="f-in ds-other" id="pay-other" type="number" inputmode="numeric" min="5" max="10000" step="1" placeholder="{e(t["other_ph"])}" aria-label="{e(t["other"])}" data-err="{e(t["other_err"])}"/></p><p>{e(t["other_t"])}</p>'
+    def donation_card(amt, name, text, feat, ic=None, tone=None):
+        head_row = (f'<div class="ifedt-row">{icon(ic, tone)}<p class="donation-name">{e(name)}</p></div>' if emo and ic else f'<p class="donation-name">{e(name)}</p>')
+        return (f'<article class="donation-card{" featured" if feat else ""}"' + (f' data-tone="{tone}"' if emo and tone else '') + '>' + (f'<span class="recommended">{e(t["rec"])}</span>' if feat else "") +
+                head_row + f'<p class="donation-amount"><span>€</span>{amt}</p>' + (f'<p class="donation-sugg"><small>{e(t["pay_sugg"])}</small></p>' if feat else '') + f'<p{" class=\"ifedt-msg\"" if emo else ""}>{e(text)}</p>'
+                f'<span class="button {"button-coral" if feat else "button-secondary-dark"}" role="button" tabindex="0" data-pay="{amt}" data-on="{e(t["pay_btn"].replace("{importo}", amt + " €"))}">{e(t["pay_btn"].replace("{importo}", amt + " €"))}</span></article>')
+    fallback_tones = [("sprout", "green"), ("heart-handshake", "blue"), ("hand-heart", "purple"), ("sun", "gold")]
+    if emo and t.get("emo_tiers"):
+        for i, (amt, name, text, ic, tone) in enumerate(t["emo_tiers"]):
+            cards += donation_card(amt, name, text, i == 0, ic, tone)
+    else:
+        for i, (amt, name, text) in enumerate(t["cards"]):
+            ic, tone = fallback_tones[i] if i < 4 else (None, None)
+            cards += donation_card(amt, name, text, i == 0, ic, tone)
+    on, ot = (t["emo_other"] if emo and t.get("emo_other") else (t["other"], t["other_t"]))
+    oicon = f'<div class="ifedt-row">{icon("heart", "rose")}<p class="donation-name">{e(on)}</p></div>' if emo and t.get("emo_other") else f'<p class="donation-name">{e(t["other"])}</p>'
+    cards += (f'<article class="donation-card"' + (' data-tone="rose"' if emo and t.get("emo_other") else '') + f'>{oicon}<p class="donation-amount"><span>€</span><input class="f-in ds-other" id="pay-other" type="number" inputmode="numeric" min="5" max="10000" step="1" placeholder="{e(t["other_ph"])}" aria-label="{e(t["other"])}" data-err="{e(t["other_err"])}"/></p><p{" class=\"ifedt-msg\"" if emo else ""}>{e(ot)}</p>'
               f'<p class="f-err" id="pay-other-err" role="alert" hidden></p>'
               f'<span class="button button-secondary-dark" role="button" tabindex="0" data-pay-other data-on="{e(t["pay_btn"])}">{e(t["pay_btn"].replace("{importo}", "… €"))}</span></article>')
+    more = ""
+    if emo and t.get("emo_tiers_more"):
+        mc = "".join(donation_card(a, n, m, False, ic, tone) for a, n, m, ic, tone in t["emo_tiers_more"])
+        more = f'<details class="ifedt-more"><summary>{e(t["emo_more"])}</summary><div class="donation-grid ds-grid">{mc}</div></details>'
     return (
      f'<div id="ds-pay" data-lang="{l}" data-err="{_esc(t["pay_err"])}" hidden></div>'
      f'<section class="donation-section" id="dona"><div class="container"><div class="section-heading donation-heading"><p class="eyebrow dark">{e(t["pay_eyebrow"])}</p><h2>{e(t["pay_h"])}</h2><p>{e(t["pay_intro"])}</p></div></div></section>'
@@ -129,19 +154,27 @@ def payments(l, tax=False):
      f'<div><small>{e(t["cf"])}</small><strong>{CF}</strong></div>'
      f'<button type="button" data-copy="{IBAN}" data-done="{e(t["copied"])}">{e(t["copy"])}</button></div></div></section>'
      f'<section class="donation-section" id="carta"><div class="container"><div class="section-heading donation-heading"><h2>{e(t["card_h"])}</h2></div>'
-     f'<div class="donation-grid ds-grid">{cards}</div>'
-     f'<p class="ds-free"><strong>{e(t["free"])}</strong></p><p class="external-note">{e(t["sup_note"])}</p><p class="external-note">{e(t["sumup_note"])}</p></div></section>' + (f'<section class="donation-section"><div class="container"><p class="external-note" id="note-fiscali">{e(t["tax_note"])}</p></div></section>' if tax else ""))
+     f'<div class="donation-grid ds-grid">{cards}</div>' + more +
+     f'<p class="ds-free"><strong>{e(t["free"])}</strong></p><p class="external-note">{e(t["sup_note_emo"] if emo and t.get("sup_note_emo") else t["sup_note"])}</p><p class="external-note">{e(t["sumup_note"])}</p></div></section>' + (f'<section class="donation-section"><div class="container"><p class="external-note" id="note-fiscali">{e(t["tax_note"])}</p></div></section>' if tax else ""))
 
 def impact(l, variant=None):
     t = T[l]
     items = t["imp_items"]; note = t["imp_note"]
     fiscal = (f'<p><strong>{e(t["fiscal"])}:</strong> <a class="text-link" href="/sostienici/#benefici-fiscali">{e(t["fiscal_link"])}</a></p>')
     head_ = (f'<section class="volunteer-section" id="impatto"><div class="container volunteer-grid"><div><p class="eyebrow dark">{e(t["imp_eyebrow"])}</p><h2>{e(t["imp_h"])}</h2></div>')
-    if variant == "site" and t.get("imp_site"):
-        # schede M02/M03/M08 (testi italiani del sito): frase guida, sei voci con etichetta in grassetto, chiusura
-        x = t["imp_site"]
-        li = "".join(f"<li><strong>{e(a)}</strong> {e(b)}</li>" for a, b in x["items"])
-        return (head_ + f'<div><p>{e(x["lead"])}</p><ul class="ds-list">{li}</ul><p><strong>{e(x["bold"])}</strong></p><p>{e(x["close"])}</p>{fiscal}</div></div></section>')
+    if variant == "site":
+        # Design System: sei schede progetto a tutta larghezza (icona, titolo, descrizione) — schede M02/M03/M08 per l'italiano
+        x = t.get("imp_site")
+        if x:
+            cards, lead, bold, close = [(a.rstrip(":").rstrip(), b) for a, b in x["items"]], x["lead"], x["bold"], x["close"]
+        else:
+            cards = [tuple(v.strip() for v in it.split(":", 1)) if ":" in it else (it, "") for it in t["imp_items"]]
+            lead = bold = close = ""
+        grid = "".join(f'<article class="ifedt-card" data-tone="{tone}"><div class="ifedt-row">{icon(ic, tone)}<h3>{e(ti)}</h3></div>' + (f'<p class="ifedt-copy">{e(de)}</p>' if de else '') + '</article>'
+                       for (ti, de), (ic, tone) in zip(cards, PROJECT_ICONS))
+        return (f'<section class="volunteer-section ifedt-impact" id="impatto"><div class="container"><p class="eyebrow dark">{e(t["imp_eyebrow"])}</p><h2>{e(t["imp_h"])}</h2>'
+                + (f'<p class="ifedt-lead">{e(lead)}</p>' if lead else '') + f'<div class="ifedt-grid">{grid}</div>'
+                + (f'<p><strong>{e(bold)}</strong></p>' if bold else '') + (f'<p>{e(close)}</p>' if close else '') + (f'<p>{e(t["imp_note"])}</p>' if not x else '') + fiscal + '</div></section>')
     if variant == "ds" and t.get("imp_items_ds"): items = t["imp_items_ds"]   # scheda M22
     if variant in ("ds", "dona") and t.get("imp_note_short"): note = t["imp_note_short"]   # schede M22/M24
     li = "".join(f"<li>{e(x)}</li>" for x in items)
@@ -214,7 +247,7 @@ def page_dona(l):
     t = T[l]
     return (head(l, t["do_title"], t["do_desc"], "dona") + header(l, "dona") +
      f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">{e(t["do_eyebrow"])}</p><h1>{e(t["do_h1"])}</h1><p class="page-lead">{e(t["do_lead"])}</p></div></div></section>'
-     + requested(l) + before(l) + payments(l, tax=True) + impact(l, "dona") + first(l) +
+     + requested(l) + before(l) + payments(l, tax=True, emo=True) + impact(l, "dona") + first(l) +
      f'<section class="volunteer-section"><div class="container"><p><a class="text-link" href="{url(l,"ds")}">{e(t["more"])}</a></p><p class="external-note ds-left">{e(t["member_note"])}</p></div></section>' + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script>'))
 
 VER = json.load(open(os.path.join(ROOT, "tools", "testi_verifica.json"), encoding="utf-8"))
