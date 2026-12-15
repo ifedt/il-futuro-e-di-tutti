@@ -45,6 +45,7 @@
       website: f.website.value };
     var C = CFG.conditions || {}, h = (C.sha256 || {})[lang] || '';
     body.usage_type = f.usage_type.value; body.conditions_version = C.version || ''; body.conditions_sha256 = h;   // impronta del testo delle condizioni mostrato nella lingua scelta
+    if ((CFG.privacy || {}).version) body.privacy_version = CFG.privacy.version;   // versione dell'informativa (v3.2): si accende in modulo-config.js solo quando il server la accetta
     if (specificOn()) body.accept_specific = !!f.accept_specific.checked;   // il codice monouso lo gestisce il server, con una sua pagina
     body.email = f.email.value.trim();   // il canale di conferma è solo l'email
     return body;
