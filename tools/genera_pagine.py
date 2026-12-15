@@ -19,7 +19,7 @@ ROUTES = {
     "ds": "software/donorscribe", "dona": "dona", "ver": "software/donorscribe/verifica",
     "mod": "software/donorscribe/richiedi", "cond": "legale/condizioni",
     "dl": "software/donorscribe/scarica", "sw": "software", "priv": "legale/privacy",
-    "aup": "legale/aup", "don": "legale/donatori", "missing": "404",
+    "aup": "legale/aup", "don": "legale/donatori", "act": "attiva", "missing": "404",
 }
 ORIGIN = "https://ilfuturoeditutti.it"
 
@@ -51,7 +51,8 @@ def doc_label(key, l):
 def head(l, title, desc, page):
     alts = "".join(f'<link rel="alternate" hreflang="{x}" href="{ORIGIN}{url(x,page)}"/>' for x in LANGS)
     alts += f'<link rel="alternate" hreflang="x-default" href="{ORIGIN}{url("it",page)}"/>'
-    robots = '<meta name="robots" content="noindex"/>' if page == "missing" else ""
+    robots = '<meta name="robots" content="noindex"/>' if page in ("missing", "act") else ""
+    if page == "act": robots += '<meta name="referrer" content="no-referrer"/>'   # la chiave sta nel frammento: niente referrer, niente statistiche
     return (f'<!DOCTYPE html>\n<html lang="{l}"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>'
             f'<title>{e(title)}</title><meta name="description" content="{e(desc)}"/><link rel="stylesheet" href="{CSS}"/><link rel="stylesheet" href="/donorscribe.css"/>'
             f'<link rel="stylesheet" href="/sito.css"/><link rel="canonical" href="{ORIGIN}{url(l,page)}"/>{alts}{robots}'
@@ -288,6 +289,25 @@ def page_scarica(l):
      + payments(l) + avviso(l)
      + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script><script src="/donorscribe-scarica.js" defer></script>'))
 
+ATT = json.load(open(os.path.join(ROOT, "tools", "testi_attiva.json"), encoding="utf-8"))
+
+
+def page_attiva(l):
+    """Pagina del pulsante «Attiva DonorScribe» dell'email: la chiave arriva nel frammento (#k=...), che non va a nessun server.
+    Il programma si apre con donorscribe://attiva?k=CHIAVE; la chiave resta comunque visibile e copiabile."""
+    a = ATT[l]
+    return (head(l, a["title"], a["desc"], "act") + header(l, "act") +
+     f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">DonorScribe</p><h1>{e(a["h1"])}</h1></div></div></section>'
+     f'<section class="volunteer-section"><div class="container"><div id="att-box" data-lang="{l}">'
+     f'<div id="att-ok" hidden><p>{e(a["lead"])}</p><p><strong>{e(a["key_label"])}</strong></p>'
+     f'<p><code id="att-key" class="ds-key"></code></p>'
+     f'<p><button type="button" class="button button-coral" id="att-open">{e(a["open_btn"])}</button> '
+     f'<button type="button" class="button button-secondary-dark" id="att-copy" data-done="{_esc(a["copied"])}">{e(a["copy"])}</button></p>'
+     f'<p>{e(a["fallback"])}</p><p>{e(a["nodl"])} <a class="text-link" href="{url(l,"dl")}">{e(a["download"])}</a></p></div>'
+     f'<div id="att-no" class="ds-terr-box" hidden><h2>{e(a["nokey_h"])}</h2><p>{e(a["nokey_p"])}</p><p><a class="button button-coral" href="{url(l,"mod")}">{e(a["request"])}</a></p></div>'
+     f'<noscript><p>{e(a["noscript"])}</p></noscript></div></div></section>'
+     + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/donorscribe-attiva.js" defer></script>'))
+
 SWT = json.load(open(os.path.join(ROOT, "tools", "testi_software_sites.json"), encoding="utf-8"))
 
 
@@ -481,7 +501,7 @@ def page_doc(l, key):
 PAGES = {
     "home": home_page, "work": work_page, "accanto": accanto_page, "about": about_page, "support": support_page,
     "tax": tax_page, "missing": missing_page, "sw": page_software, "ds": page_ds, "dona": page_dona,
-    "ver": page_verifica, "mod": page_modulo, "dl": page_scarica,
+    "ver": page_verifica, "mod": page_modulo, "dl": page_scarica, "act": page_attiva,
 }
 EMBEDS = {"home": "home", "work": "cosa-facciamo", "accanto": "accanto", "about": "chi-siamo", "support": "sostienici"}
 
@@ -504,7 +524,7 @@ def generate():
         file.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
         for l in LANGS:
             for route in (*PAGES, *DOCS):
-                if route != "missing":
+                if route not in ("missing", "act"):
                     file.write(f"  <url><loc>{ORIGIN}{url(l, route)}</loc></url>\n")
         file.write("</urlset>\n")
     print("ok", len(LANGS) * len(PAGES), "pagine generate in 5 lingue")
