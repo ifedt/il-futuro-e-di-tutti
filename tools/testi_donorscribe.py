@@ -567,7 +567,7 @@ assert _it["imp_items"][-1].startswith("Tecnologia accessibile")
 _it["imp_items_ds"] = list(_it["imp_items"][:-1]) + ["Tecnologia accessibile: strumenti digitali gratuiti."]
 # M05: «I primi passi che abbiamo compiuto» nella sola pagina Chi siamo
 _it["first_about"] = [
-    ("Costituzione dell’associazione:", "abbiamo ottenuto l’iscrizione al Registro Unico Nazionale del Terzo Settore (RUNTS) a ottobre 2026 come associazione di promozione sociale, dotandoci degli strumenti amministrativi e operativi necessari per perseguire le nostre finalità."),
+    ("Costituzione dell’associazione:", "abbiamo ottenuto l’iscrizione al Registro Unico Nazionale del Terzo Settore (RUNTS) a settembre 2026 come associazione di promozione sociale, dotandoci degli strumenti amministrativi e operativi necessari per perseguire le nostre finalità."),
     ("Costruzione di una comunità di famiglie:", "stiamo già affiancando una ventina di famiglie del territorio, trasformando le difficoltà affrontate individualmente in percorsi di sostegno, condivisione e collaborazione."),
     ("Dialogo con le istituzioni:", "abbiamo avviato interlocuzioni con l’assessorato regionale alle Politiche sociali e con i sindaci del nostro territorio, nella prospettiva di instaurare un rapporto di collaborazione e convenzionamento."),
     ("Tutela dei diritti e Progetto di Vita:", "stiamo predisponendo materiali informativi e accompagnando concretamente le famiglie nelle pratiche amministrative, nell’accesso ai servizi e nei percorsi relativi al Progetto di Vita individuale e al Dopo di Noi."),
@@ -679,3 +679,10 @@ for _l, (_rows, _other, _more, _note) in _EMO.items():
     T[_l]["emo_tiers"], T[_l]["emo_tiers_more"] = _t[:4], _t[4:]
     T[_l]["emo_other"], T[_l]["emo_more"], T[_l]["sup_note_emo"] = _other, _more, _note
     assert len(_t) == 9
+
+# Scheda «primi passi» M05 (Chi siamo, Dona) e M04 (Cosa facciamo = M05 senza la «Costituzione») nelle altre lingue: ChatGPT Sol, 15/12/2026.
+# La data del RUNTS è settembre 2026 (determinazione n. 1131 dell'11/09/2026, confermata da Rosa).
+import json as _json, os as _os
+for _l, _items in _json.load(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "testi_primi_passi.json"), encoding="utf-8")).items():
+    T[_l]["first_about"] = [tuple(x) for x in _items]
+    T[_l]["first_work"] = [tuple(x) for x in _items[1:]]
