@@ -567,7 +567,7 @@ assert _it["imp_items"][-1].startswith("Tecnologia accessibile")
 _it["imp_items_ds"] = list(_it["imp_items"][:-1]) + ["Tecnologia accessibile: strumenti digitali gratuiti."]
 # M05: «I primi passi che abbiamo compiuto» nella sola pagina Chi siamo
 _it["first_about"] = [
-    ("Costituzione dell’associazione:", "abbiamo ottenuto l’iscrizione al Registro Unico Nazionale del Terzo Settore (RUNTS) a ottobre 2026 come associazione di promozione sociale, dotandoci degli strumenti amministrativi e operativi necessari per perseguire le nostre finalità."),
+    ("Costituzione dell’associazione:", "abbiamo ottenuto l’iscrizione al Registro Unico Nazionale del Terzo Settore (RUNTS) a settembre 2026 come associazione di promozione sociale, dotandoci degli strumenti amministrativi e operativi necessari per perseguire le nostre finalità."),
     ("Costruzione di una comunità di famiglie:", "stiamo già affiancando una ventina di famiglie del territorio, trasformando le difficoltà affrontate individualmente in percorsi di sostegno, condivisione e collaborazione."),
     ("Dialogo con le istituzioni:", "abbiamo avviato interlocuzioni con l’assessorato regionale alle Politiche sociali e con i sindaci del nostro territorio, nella prospettiva di instaurare un rapporto di collaborazione e convenzionamento."),
     ("Tutela dei diritti e Progetto di Vita:", "stiamo predisponendo materiali informativi e accompagnando concretamente le famiglie nelle pratiche amministrative, nell’accesso ai servizi e nei percorsi relativi al Progetto di Vita individuale e al Dopo di Noi."),
@@ -601,3 +601,88 @@ _it["review_text"] = "Grazie! Abbiamo ricevuto la tua richiesta. Per ricevere la
 # M04: «I primi passi» in Cosa facciamo (le voci di Chi siamo, senza la costituzione dell'associazione)
 _it["first_work"] = [x for x in _it["first_about"] if not x[0].startswith("Costituzione")]
 _it["ip_note"] = "Non conserviamo l’indirizzo IP nei nostri registri applicativi né nel database. Per i dettagli, consulta l’informativa sulla privacy."   # M27
+
+# ---- Design System IFEDT (mandato Emotionraising 14/12/2026), revisione: schede donatore in italiano (testi del mandato, scritti da ChatGPT).
+# Le altre lingue restano con i testi attuali finché ChatGPT non consegna le traduzioni.
+T["it"]["emo_tiers"] = [  # (importo, titolo simbolico, messaggio, icona, tonalità)  — 80 € al posto di 75 € (decisione di Rosa)
+    ("39", "Amico del Futuro", "Ogni grande cambiamento nasce da un gesto di generosità.", "sprout", "green"),
+    ("50", "Alleato del Futuro", "Al nostro fianco, per aprire nuove possibilità.", "heart-handshake", "blue"),
+    ("80", "Costruttore del Futuro", "Aiutaci a trasformare la speranza in opportunità concrete.", "hand-heart", "purple"),
+    ("100", "Artefice del Futuro", "Contribuisci a costruire un domani senza esclusioni.", "sun", "gold"),
+]
+T["it"]["emo_more"] = "Altre possibilità di sostegno"
+T["it"]["emo_tiers_more"] = [
+    ("150", "Custode del Futuro", "Sostieni il diritto di ogni persona a progettare la propria vita.", "shield-check", "teal"),
+    ("250", "Ambasciatore del Futuro", "Dai forza a una visione di inclusione, dignità e libertà.", "flag", "indigo"),
+    ("500", "Pilastro del Futuro", "Contribuisci a rendere solidi e duraturi i nostri progetti.", "landmark", "brown"),
+    ("1000", "Mecenate del Futuro", "Sostieni la nascita di nuove opportunità per le generazioni di domani.", "gem", "amber"),
+    ("5000", "Visionario del Futuro", "Aiutaci a realizzare oggi ciò che domani potrà cambiare molte vite.", "sparkles", "violet"),
+]
+T["it"]["emo_other"] = ("Un dono dal cuore", "Qualunque sia il tuo contributo, fai parte del nostro futuro.")
+# i titoli sono simbolici (frase del mandato, §6): sostituisce la nota sulla denominazione «Sostenitore»
+T["it"]["sup_note_emo"] = "Gli importi sono suggerimenti e non corrispondono all’acquisto di specifiche prestazioni o funzionalità. I titoli sono simbolici: nessuna qualifica associativa, privilegio, prestazione o obbligo deriva dal titolo."
+
+# Traduzioni dei riconoscimenti (ChatGPT Sol, 15/12/2026, chat «! Nomi per donazioni»). DE con «ß» come nel resto del sito.
+_EMO_I = {"39": ("sprout", "green"), "50": ("heart-handshake", "blue"), "80": ("hand-heart", "purple"), "100": ("sun", "gold"),
+          "150": ("shield-check", "teal"), "250": ("flag", "indigo"), "500": ("landmark", "brown"), "1000": ("gem", "amber"), "5000": ("sparkles", "violet")}
+_EMO = {
+ "en": ("""39 | Friend of the Future | Every great change begins with an act of generosity.
+50 | Ally of the Future | By our side, opening up new possibilities.
+80 | Builder of the Future | Help us turn hope into real opportunities.
+100 | Shaper of the Future | Help build a tomorrow where no one is left out.
+150 | Guardian of the Future | Support everyone's right to shape their own life.
+250 | Champion of the Future | Give strength to a vision of inclusion, dignity and freedom.
+500 | Pillar of the Future | Help us build strong and lasting projects.
+1000 | Benefactor of the Future | Support new opportunities for future generations.
+5000 | Visionary of the Future | Help us create today what could change many lives tomorrow.""",
+  ("A Gift from the Heart", "Whatever your contribution, you are part of our future."), "More ways to support us",
+  "The amounts are suggestions and do not constitute payment for specific services or features. The titles are symbolic: they confer no membership status, privileges, services or obligations."),
+ "fr": ("""39 | Ami de l’avenir | Tout grand changement commence par un geste de générosité.
+50 | Allié de l’avenir | À nos côtés, pour ouvrir de nouvelles possibilités.
+80 | Bâtisseur de l’avenir | Aidez-nous à transformer l’espoir en possibilités concrètes.
+100 | Artisan de l’avenir | Contribuez à construire un avenir sans exclusion.
+150 | Gardien de l’avenir | Soutenez le droit de chacun à construire son propre projet de vie.
+250 | Porteur d’avenir | Donnez de la force à une vision d’inclusion, de dignité et de liberté.
+500 | Pilier de l’avenir | Contribuez à rendre nos projets solides et durables.
+1000 | Mécène de l’avenir | Soutenez l’émergence de nouvelles possibilités pour les générations futures.
+5000 | Visionnaire de l’avenir | Aidez-nous à réaliser aujourd’hui ce qui pourrait changer de nombreuses vies demain.""",
+  ("Un don du cœur", "Quelle que soit votre contribution, vous faites partie de notre avenir."), "D’autres façons de nous soutenir",
+  "Les montants sont indicatifs et ne correspondent pas à l’achat de prestations ou de fonctionnalités spécifiques. Les titres sont symboliques : ils ne confèrent ni qualité de membre, ni privilège, ni prestation, ni obligation."),
+ "de": ("""39 | Freund der Zukunft | Jede große Veränderung beginnt mit einer Geste der Großzügigkeit.
+50 | Weggefährte der Zukunft | An unserer Seite, um neue Möglichkeiten zu eröffnen.
+80 | Wegbereiter der Zukunft | Helfen Sie uns, Hoffnung in konkrete Chancen zu verwandeln.
+100 | Gestalter der Zukunft | Helfen Sie mit, eine Zukunft ohne Ausgrenzung zu gestalten.
+150 | Hüter der Zukunft | Unterstützen Sie das Recht jedes Menschen, sein Leben selbst zu gestalten.
+250 | Fürsprecher der Zukunft | Stärken Sie eine Vision von Inklusion, Würde und Freiheit.
+500 | Säule der Zukunft | Helfen Sie uns, unsere Projekte nachhaltig zu stärken.
+1000 | Förderer der Zukunft | Unterstützen Sie neue Chancen für kommende Generationen.
+5000 | Visionär der Zukunft | Helfen Sie uns, heute zu verwirklichen, was morgen viele Leben verändern könnte.""",
+  ("Ein Geschenk von Herzen", "Wie hoch Ihr Beitrag auch ist, Sie sind Teil unserer Zukunft."), "Weitere Möglichkeiten, uns zu unterstützen",
+  "Die Beträge sind Vorschläge und stellen keinen Kauf bestimmter Leistungen oder Funktionen dar. Die Bezeichnungen sind symbolisch: Aus ihnen ergeben sich weder eine Vereinsmitgliedschaft noch Privilegien, Leistungen oder Verpflichtungen."),
+ "es": ("""39 | Amigo del futuro | Todo gran cambio comienza con un gesto de generosidad.
+50 | Aliado del futuro | A nuestro lado, para abrir nuevas posibilidades.
+80 | Constructor del futuro | Ayúdanos a transformar la esperanza en oportunidades concretas.
+100 | Artífice del futuro | Contribuye a construir un mañana sin exclusiones.
+150 | Guardián del futuro | Apoya el derecho de cada persona a diseñar su propia vida.
+250 | Impulsor del futuro | Da fuerza a una visión de inclusión, dignidad y libertad.
+500 | Pilar del futuro | Contribuye a que nuestros proyectos sean sólidos y duraderos.
+1000 | Mecenas del futuro | Apoya el nacimiento de nuevas oportunidades para las generaciones futuras.
+5000 | Visionario del futuro | Ayúdanos a hacer realidad hoy lo que mañana podría cambiar muchas vidas.""",
+  ("Un regalo de corazón", "Sea cual sea tu aportación, formas parte de nuestro futuro."), "Más formas de apoyarnos",
+  "Los importes son orientativos y no corresponden a la compra de prestaciones o funcionalidades específicas. Los títulos son simbólicos: no otorgan la condición de socio ni implican privilegios, prestaciones u obligaciones."),
+}
+for _l, (_rows, _other, _more, _note) in _EMO.items():
+    _t = []
+    for _r in _rows.split("\n"):
+        _a, _n, _m = [x.strip() for x in _r.split("|")]
+        _t.append((_a, _n, _m) + _EMO_I[_a])
+    T[_l]["emo_tiers"], T[_l]["emo_tiers_more"] = _t[:4], _t[4:]
+    T[_l]["emo_other"], T[_l]["emo_more"], T[_l]["sup_note_emo"] = _other, _more, _note
+    assert len(_t) == 9
+
+# Scheda «primi passi» M05 (Chi siamo, Dona) e M04 (Cosa facciamo = M05 senza la «Costituzione») nelle altre lingue: ChatGPT Sol, 15/12/2026.
+# La data del RUNTS è settembre 2026 (determinazione n. 1131 dell'11/09/2026, confermata da Rosa).
+import json as _json, os as _os
+for _l, _items in _json.load(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "testi_primi_passi.json"), encoding="utf-8")).items():
+    T[_l]["first_about"] = [tuple(x) for x in _items]
+    T[_l]["first_work"] = [tuple(x) for x in _items[1:]]
