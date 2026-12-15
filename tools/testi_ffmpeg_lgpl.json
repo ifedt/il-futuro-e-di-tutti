@@ -1,0 +1,25 @@
+{
+ "url": "https://github.com/ifedt/il-futuro-e-di-tutti/releases/tag/ffmpeg-lgpl-9.1",
+ "testi": {
+  "it": {
+   "pre": "DonorScribe utilizza FFmpeg: ",
+   "link": "codice sorgente di FFmpeg 9.1 (licenza LGPL v2.1 o successiva)"
+  },
+  "en": {
+   "pre": "DonorScribe uses FFmpeg: ",
+   "link": "FFmpeg 9.1 source code (LGPL v2.1 or later licence)"
+  },
+  "fr": {
+   "pre": "DonorScribe utilise FFmpeg : ",
+   "link": "code source de FFmpeg 9.1 (licence LGPL v2.1 ou ultérieure)"
+  },
+  "de": {
+   "pre": "DonorScribe verwendet FFmpeg: ",
+   "link": "Quellcode von FFmpeg 9.1 (LGPL-Lizenz v2.1 oder später)"
+  },
+  "es": {
+   "pre": "DonorScribe utiliza FFmpeg: ",
+   "link": "código fuente de FFmpeg 9.1 (licencia LGPL v2.1 o posterior)"
+  }
+ }
+}
