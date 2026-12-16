@@ -273,32 +273,32 @@ Ai fini del rilascio rileva il paese dichiarato dall’utente. La stima del paes
 
 > Dichiaro che il paese indicato corrisponde alla mia residenza abituale e che ho preso visione delle condizioni di disponibilità territoriale.
 
-**1. Accettazione delle Condizioni.** Nella stessa schermata, sopra la casella, il modulo mostra in chiaro, non dietro un collegamento, i limiti noti dell’art. 7.1-bis. Prima di accettare, puoi consultare e scaricare la versione delle Condizioni e delle Regole d’uso responsabile che ti viene sottoposta. La prima casella, non preselezionata, riporta:
+**1. Accettazione delle Condizioni.** Nella stessa schermata il modulo mostra, prima delle caselle, i punti essenziali dei limiti noti dell’art. 7.1-bis, con un collegamento al testo completo. Prima di accettare, puoi consultare e scaricare la versione delle Condizioni e delle Regole d’uso responsabile che ti viene sottoposta. Le caselle di questo passaggio, non preselezionate, riguardano la maggiore età e la capacità di concludere il contratto, l’accettazione delle Condizioni e delle Regole d’uso responsabile, la presa visione dell’informativa sulla privacy e la dichiarazione sul paese. Una casella distinta riporta:
 
-> Ho almeno 18 anni, posso concludere il contratto, accetto le Condizioni e le Regole d’uso responsabile di DonorScribe e lo userò solo per uso non professionale (art. 6-bis).
+> Userò DonorScribe solo per uso non professionale.
 
-**2. Presa d’atto dei limiti noti.** Prima di proseguire restano visibili, in forma leggibile, i limiti noti dell’art. 7.1-bis. Una seconda casella, distinta e non preselezionata, riporta:
+**2. Presa d’atto dei limiti noti.** Prima di proseguire restano visibili, a schermo, i punti essenziali dei limiti noti dell’art. 7.1-bis, con un collegamento al testo completo. Una seconda casella, distinta e non preselezionata, riporta:
 
-> Ho letto i limiti noti di DonorScribe indicati qui sopra: le trascrizioni possono contenere errori, omissioni, parole travisate o frasi non presenti nell’audio e dipendono dal modello e dal mio computer. Le funzioni che usano siti e servizi di terzi possono funzionare in parte o smettere di funzionare quando questi cambiano. Li accetto espressamente come caratteristiche del programma.
+> Ho letto i limiti qui sopra e li accetto come caratteristiche del programma.
 
-**3. Approvazione specifica.** L’approvazione delle clausole che la richiedono è raccolta separatamente mediante una terza casella non preselezionata, confermata con un codice monouso inviato al recapito verificato. Il codice è associato a quella specifica operazione e ai testi mostrati. Prima della conferma, il modulo rende consultabile il testo di ciascuna clausola e presenta la seguente formula:
+**3. Approvazione specifica.** L’approvazione delle clausole che la richiedono è raccolta separatamente mediante una terza casella non preselezionata, confermata con un codice monouso inviato al recapito verificato. Il codice è associato a quella specifica operazione e ai testi mostrati. Il modulo elenca le clausole per numero e titolo breve, ciascuna con un collegamento al testo integrale, e presenta la seguente formula:
 
-> Approvo specificamente le clausole elencate qui sotto, ai sensi degli artt. 1341 e 1342 del Codice civile. Confermo questa approvazione con il codice monouso.
+> Ho letto e approvo specificamente, ai sensi degli artt. 1341 e 1342 del Codice civile, le clausole elencate qui sopra (codice di conferma via email).
 
-- **Art. 7.1** — «Così com’è» e assenza di garanzie ulteriori.
-- **Art. 7.4, lettere b) e c)** — Esclusione per i danni causati dalla tua condotta o da servizi che scegli tu; concorso del danneggiato.
-- **Art. 7.5** — Esclusione della responsabilità per colpa lieve, per i risultati, per la perdita di dati, per i danni indiretti, per i servizi esterni, per la disponibilità e per l’uso vietato.
-- **Art. 7.6** — Modifica, sospensione e cessazione dei servizi senza rimborsi o indennizzi.
-- **Art. 7.7** — Manleva per l’uso professionale vietato.
-- **Art. 7.9, lettera b)** — Nessuna garanzia di esattezza dei risultati dei componenti di terzi.
-- **Art. 7.11** — Registrazioni e diritti di terzi, con regresso.
-- **Art. 7.14** — Estensione delle esclusioni ad amministratori, collaboratori e volontari.
-- **Art. 7.15, secondo comma** — Mancata installazione degli aggiornamenti.
-- **Art. 8** — Modifica, limitazione e sospensione delle funzioni, sospensione o revoca della licenza e continuità del servizio licenze.
-- **Art. 10, «Legge applicabile e foro»** — Foro esclusivo di Pavia per chi non è consumatore.
-- **Art. 10, «Cessione e trasferimento»** — Cessione della licenza o del contratto soggetta ad autorizzazione.
-- **Art. 11** — Requisiti territoriali di rilascio e uso della licenza.
-- **Art. 7 delle Regole d’uso responsabile** — Misure individuali, sospensione e revoca.
+- **Art. 7.1** — Garanzie
+- **Art. 7.4** — Uso del programma e servizi esterni
+- **Art. 7.5** — Responsabilità
+- **Art. 7.6** — Disponibilità del servizio
+- **Art. 7.7** — Uso professionale vietato
+- **Art. 7.9** — Componenti di terzi
+- **Art. 7.11** — Registrazioni e diritti di terzi
+- **Art. 7.14** — Collaboratori e volontari
+- **Art. 7.15** — Aggiornamenti
+- **Art. 8** — Modifiche, sospensione e revoca
+- **Art. 10** — Foro
+- **Art. 10** — Cessione della licenza
+- **Art. 11** — Paesi ammessi
+- **Art. 7 delle Regole d’uso responsabile** — Misure individuali
 
 **Prova delle accettazioni.** L’Associazione registra in modo distinto l’accettazione generale, la presa d’atto dei limiti noti e l’approvazione specifica. Il registro associa alla licenza la versione, l’impronta e la lingua dei documenti, il testo presentato, le dichiarazioni rese, il recapito verificato, l’identificativo dell’operazione e la data e l’ora di emissione e convalida del codice. Il registro è protetto da alterazioni, il codice non è conservato in chiaro e l’utente riceve una ricevuta con copia dei testi accettati. L’indirizzo IP non è registrato sistematicamente come prova dell’accettazione. I consensi facoltativi, incluso quello all’invio dei rapporti tecnici se richiesto, sono raccolti con una scelta separata.
 
