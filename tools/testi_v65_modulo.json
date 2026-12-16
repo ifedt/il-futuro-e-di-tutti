@@ -2,14 +2,14 @@
  "it": {
   "nonprof": "Userò DonorScribe solo per uso non professionale.",
   "nonprof_err": "Spunta la casella per dichiarare che userai DonorScribe solo per uso non professionale.",
-  "limits_h": "Cosa sapere prima di iniziare",
-  "limits_intro": "DonorScribe è gratuito e fornito «così com’è». In breve:",
+  "limits_h": "Limiti noti di questa versione",
+  "limits_intro": "Rispetto a quanto ci si aspetta di solito da un programma di questo tipo, in questa versione:",
   "limits_items": [
-   "le trascrizioni automatiche possono contenere errori: controllale sempre sull’originale;",
-   "le funzioni che usano siti e servizi di terzi possono smettere di funzionare quando questi cambiano;",
-   "conserva sempre i file originali e una copia di quelli importanti."
+   "le trascrizioni automatiche possono contenere errori, omissioni, parole travisate o frasi non presenti nell’audio, e dipendono dal modello e dal computer;",
+   "le funzioni che usano siti o servizi di terzi possono funzionare solo in parte o smettere di funzionare quando questi cambiano;",
+   "ci sono altri limiti noti di questa versione (elenco completo qui sotto)."
   ],
-  "limits_ack": "Ho letto i limiti qui sopra e li accetto come caratteristiche del programma.",
+  "limits_ack": "Ho letto i limiti qui sopra e li accetto espressamente come caratteristiche del programma.",
   "limits_err": "Spunta la casella per confermare di aver letto i limiti.",
   "spec": {
    "heading": "Alcune clausole delle Condizioni",
@@ -75,7 +75,7 @@
    "err": "Spunta la casella per confermare le clausole elencate.",
    "codenote": "Dopo aver confermato il tuo indirizzo email, riceverai allo stesso indirizzo un’altra email con un codice di 6 cifre, valido per 30 minuti, per completare l’approvazione specifica."
   },
-  "limits_more": "Tutti i limiti noti",
+  "limits_more": "Tutti i limiti noti di questa versione",
   "terms_parts": [
    "Ho letto e accetto le ",
    "Condizioni d’uso",
