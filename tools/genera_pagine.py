@@ -323,7 +323,7 @@ def specific_block(l):
         href = f'{url(l, "aup")}#art-7' if i == len(v["clauses"]) - 1 else f'{url(l, "cond")}#art-{num.replace(".", "-")}'
         items.append(f'<li><a href="{href}"><strong>{e(c["art"])}</strong></a> — {e(c["text"])}</li>')
     return (f'<fieldset class="f-row" id="row-specific" hidden><legend class="f-label">{e(v["heading"])}</legend>'
-            f'<p>{e(v["formula"])}</p><ul>{"".join(items)}</ul>'
+            + (f'<p>{e(v["formula"])}</p>' if not v65_on() else "") + f'<ul>{"".join(items)}</ul>'
             f'<label class="f-chk"><input type="checkbox" name="accept_specific"/> <span>{e(v["formula"])}</span></label>'
             f'<p class="f-err" id="err-specific" role="alert" hidden></p></fieldset>')
 
@@ -347,7 +347,8 @@ def limits_block(l):
     if not v65_on(): return "", ""
     v = V65[l]
     shown = (f'<fieldset class="f-row" id="row-limitslist"><legend class="f-label">{e(v["limits_h"])}</legend><p>{e(v["limits_intro"])}</p>'
-             f'<ul>{"".join("<li>" + e(x) + "</li>" for x in v["limits_items"])}</ul></fieldset>')
+             f'<ul>{"".join("<li>" + e(x) + "</li>" for x in v["limits_items"])}</ul>'
+             f'<p><a href="{url(l, "cond")}#art-7-1-bis">{e(v["limits_more"])}</a></p></fieldset>')
     box = (f'<fieldset class="f-row" id="row-limits"><label class="f-chk"><input type="checkbox" name="accept_limits"/> <span>{e(v["limits_ack"])}</span></label>'
            f'<p class="f-err" id="err-limits" role="alert" hidden></p></fieldset>')
     return shown, box
@@ -617,7 +618,7 @@ def md_html(src, anchors=False):
         if m:
             if not (first and len(m.group(1)) == 1):
                 n = min(max(len(m.group(1)) + 1, 2), 4)
-                am = re.match(r"^(?:[^\W\d_]+\.?\s+)?(\d+(?:-bis)?(?:\.\d+)?)(?![\d])", m.group(2)) if anchors else None   # ancora stabile per articolo: art-7-5, art-12, art-6-bis (stessa in ogni lingua)
+                am = re.match(r"^(?:[^\W\d_]+\.?\s+)?(\d+(?:-bis)?(?:\.\d+(?:-bis)?)?)(?![\d])", m.group(2)) if anchors else None   # ancora stabile per articolo: art-7-5, art-12, art-6-bis (stessa in ogni lingua)
                 aid = f' id="art-{am.group(1).replace(".", "-")}"' if am else ""
                 out.append(f"<h{n}{aid}>{_inl(m.group(2))}</h{n}>")
             first = False; i += 1; continue

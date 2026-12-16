@@ -1,86 +1,81 @@
 {
  "it": {
-  "nonprof": "Dichiaro che userò DonorScribe solo per uso non professionale (art. 6-bis delle Condizioni).",
+  "nonprof": "Userò DonorScribe solo per uso non professionale.",
   "nonprof_err": "Spunta la casella per dichiarare che userai DonorScribe solo per uso non professionale.",
-  "limits_h": "Limiti noti di DonorScribe",
-  "limits_intro": "Prima di accettare, leggi i limiti noti della versione distribuita (art. 7.1-bis delle Condizioni).",
+  "limits_h": "Prima di iniziare",
+  "limits_intro": "DonorScribe è gratuito e fornito «così com’è». In breve:",
   "limits_items": [
-   "Le trascrizioni automatiche possono contenere errori e omissioni, soprattutto con audio rumoroso, voci sovrapposte, accenti, dialetti o termini tecnici. Possono travisare termini, nomi e numeri, ripetere parti del testo e, in alcuni casi, inserire parole o frasi che non sono nell’audio.",
-   "La qualità varia secondo il modello, la lingua e l’audio. Su computer meno potenti DonorScribe può usare modelli più piccoli e meno accurati, e l’elaborazione può essere lenta o non riuscire.",
-   "DonorScribe non è adatto a un uso professionale né a decisioni cliniche, giudiziarie, legali o di sicurezza (artt. 3.1 e 7.10). Lo stesso OpenAI sconsiglia l’uso di Whisper in ambiti ad alto rischio, come i contesti decisionali.",
-   "Le funzioni che si collegano a siti, piattaforme e servizi di terzi («fonti esterne»), per esempio i collegamenti a contenuti online, i sottotitoli già pubblicati, gli elenchi e le raccolte di contenuti, i contenuti ad accesso riservato, la cattura dal browser, il recupero di modelli e componenti e i servizi di intelligenza artificiale esterni, dipendono da condizioni che l’Associazione non controlla e che cambiano nel tempo. Possono funzionare solo con alcune fonti o solo in parte, offrire risultati parziali, essere rallentate o messe in pausa dal Programma per rispettare i limiti della fonte, smettere di funzionare o non essere più consentite, anche senza preavviso e anche dopo aver funzionato a lungo. Per ciascuna funzione che ne dipende, le caratteristiche indicate per la versione distribuita dicono che cosa offre; la compatibilità con una fonte determinata e la sua continuità non sono promesse oltre quelle caratteristiche (art. 7.6-bis).",
-   "Servono i requisiti tecnici indicati per la versione distribuita.",
-   "Il programma di installazione non è firmato digitalmente: Windows può mostrare un avviso quando lo apri.",
-   "La verifica periodica della licenza richiede una connessione a Internet; è previsto un periodo di tolleranza di 14 giorni (art. 2).",
-   "Conserva sempre i file originali e fai copie di sicurezza dei contenuti importanti (art. 7.2).",
-   "Le funzioni indicate come «in fase di sviluppo» o «future» non sono disponibili nella versione distribuita, e il sito e il Programma le presentano come non disponibili: non ne sono promessi l’arrivo né la data."
+   "le trascrizioni automatiche possono contenere errori: controllale sempre sull’originale;",
+   "le funzioni che usano siti e servizi di terzi possono smettere di funzionare quando questi cambiano;",
+   "conserva sempre i file originali e una copia di quelli importanti."
   ],
-  "limits_ack": "Ho letto i limiti noti di DonorScribe indicati qui sopra: le trascrizioni possono contenere errori, omissioni, parole travisate o frasi non presenti nell’audio e dipendono dal modello e dal mio computer. Le funzioni che usano siti e servizi di terzi possono funzionare in parte o smettere di funzionare quando questi cambiano. Li accetto espressamente come caratteristiche del programma.",
-  "limits_err": "Spunta la casella per prendere atto dei limiti noti di DonorScribe.",
+  "limits_ack": "Ho letto i limiti qui sopra.",
+  "limits_err": "Spunta la casella per confermare di aver letto i limiti.",
   "spec": {
-   "heading": "Approvazione specifica",
-   "formula": "Approvo specificamente le clausole elencate qui sotto, ai sensi degli artt. 1341 e 1342 del Codice civile. Confermo questa approvazione con il codice monouso.",
+   "heading": "Alcune clausole delle Condizioni",
+   "formula": "Ho letto e approvo specificamente, ai sensi degli artt. 1341 e 1342 del Codice civile, le clausole elencate qui sopra (codice di conferma via email).",
    "clauses": [
     {
      "art": "Art. 7.1",
-     "text": "«Così com’è» e assenza di garanzie ulteriori."
+     "text": "Garanzie"
     },
     {
-     "art": "Art. 7.4, lettere b) e c)",
-     "text": "Esclusione per i danni causati dalla tua condotta o da servizi che scegli tu; concorso del danneggiato."
+     "art": "Art. 7.4",
+     "text": "Uso del programma e servizi esterni"
     },
     {
      "art": "Art. 7.5",
-     "text": "Esclusione della responsabilità per colpa lieve, per i risultati, per la perdita di dati, per i danni indiretti, per i servizi esterni, per la disponibilità e per l’uso vietato."
+     "text": "Responsabilità"
     },
     {
      "art": "Art. 7.6",
-     "text": "Modifica, sospensione e cessazione dei servizi senza rimborsi o indennizzi."
+     "text": "Disponibilità del servizio"
     },
     {
      "art": "Art. 7.7",
-     "text": "Manleva per l’uso professionale vietato."
+     "text": "Uso professionale vietato"
     },
     {
-     "art": "Art. 7.9, lettera b)",
-     "text": "Nessuna garanzia di esattezza dei risultati dei componenti di terzi."
+     "art": "Art. 7.9",
+     "text": "Componenti di terzi"
     },
     {
      "art": "Art. 7.11",
-     "text": "Registrazioni e diritti di terzi, con regresso."
+     "text": "Registrazioni e diritti di terzi"
     },
     {
      "art": "Art. 7.14",
-     "text": "Estensione delle esclusioni ad amministratori, collaboratori e volontari."
+     "text": "Collaboratori e volontari"
     },
     {
-     "art": "Art. 7.15, secondo comma",
-     "text": "Mancata installazione degli aggiornamenti."
+     "art": "Art. 7.15",
+     "text": "Aggiornamenti"
     },
     {
      "art": "Art. 8",
-     "text": "Modifica, limitazione e sospensione delle funzioni, sospensione o revoca della licenza e continuità del servizio licenze."
+     "text": "Modifiche, sospensione e revoca"
     },
     {
-     "art": "Art. 10, «Legge applicabile e foro»",
-     "text": "Foro esclusivo di Pavia per chi non è consumatore."
+     "art": "Art. 10",
+     "text": "Foro"
     },
     {
-     "art": "Art. 10, «Cessione e trasferimento»",
-     "text": "Cessione della licenza o del contratto soggetta ad autorizzazione."
+     "art": "Art. 10",
+     "text": "Cessione della licenza"
     },
     {
      "art": "Art. 11",
-     "text": "Requisiti territoriali di rilascio e uso della licenza."
+     "text": "Paesi ammessi"
     },
     {
      "art": "Art. 7 delle Regole d’uso responsabile",
-     "text": "Misure individuali, sospensione e revoca."
+     "text": "Misure individuali"
     }
    ],
-   "err": "Spunta la casella per approvare le clausole indicate.",
+   "err": "Spunta la casella per confermare le clausole elencate.",
    "codenote": "Dopo aver confermato il tuo indirizzo email, riceverai allo stesso indirizzo un’altra email con un codice di 6 cifre, valido per 30 minuti, per completare l’approvazione specifica."
-  }
+  },
+  "limits_more": "Tutti i limiti noti"
  },
  "en": {},
  "fr": {},
