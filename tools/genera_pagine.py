@@ -21,7 +21,7 @@ ROUTES = {
     "home": "", "work": "cosa-facciamo", "accanto": "accanto", "about": "chi-siamo",
     "support": "sostienici", "tax": "sostienici/benefici-fiscali",
     "ds": "software/donorscribe", "dona": "dona", "ver": "software/donorscribe/verifica",
-    "mod": "software/donorscribe/richiedi", "cond": "legale/condizioni",
+    "mod": "software/donorscribe/richiedi", "rec": "software/donorscribe/recesso", "cond": "legale/condizioni",
     "dl": "software/donorscribe/scarica", "sw": "software", "priv": "legale/privacy",
     "aup": "legale/aup", "don": "legale/donatori", "act": "attiva", "missing": "404",
 }
@@ -377,6 +377,7 @@ def page_modulo(l):
      + row("first", m["first"], inp("first", extra='maxlength="80" autocomplete="given-name"'))
      + row("last", m["last"], inp("last", extra='maxlength="80" autocomplete="family-name"'))
      + row("country", m["country"], '<select class="f-in" id="country" name="country"><option value=""></option></select>', t["terr_help"])
+     + rec_info(l)
      + usage_block(l, t)
      + f'<div id="terr-block" hidden class="f-err">{ml(t["terr_form"])}</div>'
      + row("email", m["email"], inp("email", "email", 'required autocomplete="email"'), m["emailhelp"])
@@ -397,6 +398,37 @@ def page_modulo(l):
      f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">DonorScribe</p><h1>{e(m["title"])}</h1></div></div></section>'
      f'<section class="volunteer-section"><div class="container f-wrap">{body}</div></section>'
      + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe-modulo.js"></script>'))
+
+
+REC = json.load(open(os.path.join(ROOT, "tools", "testi_recesso.json"), encoding="utf-8"))
+def rec_info(l):
+    """Blocco «Prima di accettare» (dalla v6.5): informazioni precontrattuali e recesso."""
+    if not v65_on(): return ""
+    r = REC[l]
+    if not r: raise SystemExit("Condizioni v6.5: mancano i testi del recesso in " + l + " (tools/testi_recesso.json)")
+    return (f'<div class="ds-terr-box" id="pre-info"><p>{r["info"]}</p><p><a href="{url(l,"ds")}">{e(r["info_more"])}</a> · '
+            f'<a href="{url(l,"rec")}">{e(r["link"])}</a></p></div>')
+def page_recesso(l):
+    r = REC[l]
+    if not r: raise SystemExit("Condizioni v6.5: mancano i testi del recesso in " + l + " (tools/testi_recesso.json)")
+    def row(id, label, inner): return f'<div class="f-row"><label class="f-label" for="{id}">{e(label)}</label>{inner}<p class="f-err" id="err-{id}" role="alert" hidden></p></div>'
+    def inp(id, name, typ="text", extra=""): return f'<input class="f-in" id="{id}" name="{name}" type="{typ}" {extra}/>'
+    formtxt = "".join(f"<p>{e(x)}</p>" for x in r["form"])
+    body = (f'<p>{e(r["lead"])}</p>'
+      f'<form id="recesso" novalidate data-testi="{_esc(json.dumps(r, ensure_ascii=False), quote=True)}">'
+      + row("r-name", r["f_name"], inp("r-name", "name", extra='maxlength="120" autocomplete="name"'))
+      + row("r-email", r["f_email"], inp("r-email", "email", "email", 'maxlength="200" autocomplete="email"'))
+      + row("r-ref", r["f_ref"], inp("r-ref", "ref", extra='maxlength="120"'))
+      + row("r-date", r["f_date"], inp("r-date", "date", "date"))
+      + row("r-note", r["f_note"], '<textarea class="f-in" id="r-note" name="note" rows="3" maxlength="1000"></textarea>')
+      + '<div class="f-trap" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"/></div>'
+      + f'<button class="button button-coral" type="submit">{e(r["submit"])}</button></form>'
+      + '<div id="recesso-out" class="v-out" role="status" aria-live="polite" hidden></div>'
+      + f'<p class="external-note ds-left">{e(r["note"])}</p><h2>{e(r["form_h"])}</h2><p>{e(r["form_intro"])}</p><div class="ds-terr-box">{formtxt}</div>')
+    return (head(l, r["title"], r["lead"], "rec") + header(l, "rec") +
+     f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">DonorScribe</p><h1>{e(r["title"])}</h1></div></div></section>'
+     f'<section class="volunteer-section"><div class="container f-wrap">{body}</div></section>'
+     + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe-recesso.js"></script>'))
 
 
 SCA = json.load(open(os.path.join(ROOT, "tools", "testi_scarica.json"), encoding="utf-8"))
@@ -666,6 +698,7 @@ PAGES = {
     "tax": tax_page, "missing": missing_page, "sw": page_software, "ds": page_ds, "dona": page_dona,
     "ver": page_verifica, "mod": page_modulo, "dl": page_scarica, "act": page_attiva,
 }
+if v65_on(): PAGES["rec"] = page_recesso
 EMBEDS = {"home": "home", "work": "cosa-facciamo", "accanto": "accanto", "about": "chi-siamo", "support": "sostienici"}
 
 

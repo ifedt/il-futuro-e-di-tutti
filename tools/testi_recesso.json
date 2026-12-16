@@ -1,0 +1,37 @@
+{
+ "it": {
+  "info": "<strong>Prima di accettare.</strong> DonorScribe è offerto da Il Futuro è di Tutti APS-ETS, Via Natale Riccardi 73, 27040 Pinarolo Po (PV), telefono +39 345 778 2713, email info@ilfuturoeditutti.it (PEC futuroditutti@pec.it). È un programma Windows che trascrive sul tuo computer; ogni tanto verifica la licenza via Internet. La licenza è gratuita e la ricevi subito; donare è facoltativo. Per assistenza e reclami scrivi a info@ilfuturoeditutti.it. Restano ferme le garanzie legali di conformità. Puoi recedere dal contratto senza costi e senza motivare entro 14 giorni dalla conclusione, anche dopo aver installato il programma: usa «Recedi dal contratto qui» o scrivi a info@ilfuturoeditutti.it, se vuoi con il modulo tipo. Puoi comunque smettere di usare DonorScribe quando vuoi.",
+  "info_more": "Funzioni, requisiti, compatibilità e durata",
+  "link": "Recedi dal contratto qui",
+  "title": "Recedi dal contratto",
+  "lead": "Puoi recedere senza costi e senza motivare entro 14 giorni dalla conclusione del contratto, anche se hai già installato il programma.",
+  "f_name": "Nome e cognome",
+  "f_email": "Email della licenza",
+  "f_ref": "Riferimento della licenza (facoltativo)",
+  "f_date": "Data della conclusione del contratto (facoltativa)",
+  "f_note": "Messaggio (facoltativo)",
+  "submit": "Conferma recesso",
+  "err_name": "Scrivi nome e cognome.",
+  "err_email": "Scrivi l’email della licenza.",
+  "ok": "Abbiamo registrato il tuo recesso. Ti scriviamo una conferma all’indirizzo indicato.",
+  "ok_time": "Recesso inviato il",
+  "err_send": "Non siamo riusciti a registrare il recesso. Riprova tra poco oppure scrivi a info@ilfuturoeditutti.it.",
+  "off": "La funzione di recesso non è ancora attiva: la richiesta non è stata inviata. Scrivi a info@ilfuturoeditutti.it.",
+  "note": "Per un programma gratuito il recesso significa disattivare la licenza: nessun rimborso e nessun costo. Puoi scrivere anche a info@ilfuturoeditutti.it o per PEC a futuroditutti@pec.it.",
+  "form_h": "Modulo tipo di recesso",
+  "form_intro": "Se vuoi, puoi usare questo modulo e inviarlo a info@ilfuturoeditutti.it.",
+  "form": [
+   "All’attenzione di Il Futuro è di Tutti APS-ETS, Via Natale Riccardi 73, 27040 Pinarolo Po (PV), info@ilfuturoeditutti.it:",
+   "Con la presente notifico il recesso dal mio contratto di licenza per la fornitura del seguente contenuto digitale: DonorScribe.",
+   "Contratto concluso il: ______",
+   "Nome del consumatore: ______",
+   "Indirizzo email della licenza: ______",
+   "Firma (solo se il presente modulo è notificato in versione cartacea): ______",
+   "Data: ______"
+  ]
+ },
+ "en": {},
+ "fr": {},
+ "de": {},
+ "es": {}
+}
