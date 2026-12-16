@@ -24,13 +24,15 @@
   function validate() {
     var f = form.elements, ok = true, first = null;
     function bad(id, msg) { ok = false; err(id, msg); if (!first) first = document.getElementById('row-' + id) || document.getElementById(id); }
-    ['first', 'last', 'country', 'usage', 'email', 'decl', 'minor', 'specific'].forEach(function (k) { err(k, ''); });
+    ['first', 'last', 'country', 'usage', 'nonprof', 'limits', 'email', 'decl', 'minor', 'specific'].forEach(function (k) { err(k, ''); });
     if (!f.first.value.trim()) bad('first', T.firsthelp); else if (f.first.value.length > 80) bad('first', T.max80);
     if (!f.last.value.trim()) bad('last', T.lasthelp); else if (f.last.value.length > 80) bad('last', T.max80);
     if (!f.country.value) bad('country', T.countryerror);
-    if (!f.usage_type.value) bad('usage', T.usage_err);
+    if (f.usage_type) { if (!f.usage_type.value) bad('usage', T.usage_err); }   // fino alla v6.4
+    if (f.nonprof && !f.nonprof.checked) bad('nonprof', form.getAttribute('data-errnonprof'));   // dalla v6.5: dichiarazione di uso non professionale
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email.value.trim())) bad('email', T.emailerror);
     if (!(f.age_declaration.checked && f.terms.checked && f.privacy_ack.checked && f.territory_ok.checked)) bad('decl', T.errterms);
+    if (f.accept_limits && !f.accept_limits.checked) bad('limits', form.getAttribute('data-errlimits'));   // dalla v6.5: presa d'atto dei limiti noti
     if (specificOn() && !f.accept_specific.checked) bad('specific', form.getAttribute('data-errspecific'));   // Condizioni v6.3: seconda casella, distinta dalla prima
     if (first && first.scrollIntoView) first.scrollIntoView({ block: 'center' });
     return ok;
@@ -44,8 +46,9 @@
       news: !!f.product.checked, fundraising: !!f.fundraising.checked, data_use: !!f.improve.checked, collab: !!f.collabconsent.checked,
       website: f.website.value };
     var C = CFG.conditions || {}, h = (C.sha256 || {})[lang] || '';
-    body.usage_type = f.usage_type.value; body.conditions_version = C.version || ''; body.conditions_sha256 = h;   // impronta del testo delle condizioni mostrato nella lingua scelta
+    body.usage_type = f.usage_type ? f.usage_type.value : 'personale'; body.conditions_version = C.version || ''; body.conditions_sha256 = h;   // impronta del testo delle condizioni mostrato nella lingua scelta
     if ((CFG.privacy || {}).version) body.privacy_version = CFG.privacy.version;   // versione dell'informativa (v3.2): si accende in modulo-config.js solo quando il server la accetta
+    if (f.accept_limits) body.accept_limits = !!f.accept_limits.checked;   // v6.5: atto distinto, registrato dal server
     if (specificOn()) body.accept_specific = !!f.accept_specific.checked;   // il codice monouso lo gestisce il server, con una sua pagina
     body.email = f.email.value.trim();   // il canale di conferma è solo l'email
     return body;

@@ -306,11 +306,18 @@ MOD = json.load(open(os.path.join(ROOT, "tools", "testi_modulo.json"), encoding=
 OFF = {"it": "Il modulo non è ancora attivo: la richiesta non è stata inviata.", "en": "The form is not active yet: your request has not been sent.", "fr": "Le formulaire n’est pas encore actif : votre demande n’a pas été envoyée.", "de": "Das Formular ist noch nicht aktiv: Ihre Anfrage wurde nicht gesendet.", "es": "El formulario aún no está activo: tu solicitud no se ha enviado."}
 
 V63 = json.load(open(os.path.join(ROOT, "tools", "testi_v63_modulo.json"), encoding="utf-8"))
+V65 = json.load(open(os.path.join(ROOT, "tools", "testi_v65_modulo.json"), encoding="utf-8"))
+def v65_on(): return tuple(int(x) for x in COND_VERSION[1:].split(".")) >= (6, 5)
+def spec_texts(l):
+    """Testi dell'approvazione specifica per la versione attiva. Dalla v6.5 servono tutte e 5 le lingue (ChatGPT): senza, la generazione si ferma."""
+    if not v65_on(): return V63[l]
+    if not V65[l]: raise SystemExit("Condizioni v6.5: mancano i testi del modulo in " + l + " (tools/testi_v65_modulo.json)")
+    return V65[l]["spec"]
 
 def specific_block(l):
     """Condizioni v6.3, art. 12: seconda casella (approvazione specifica ex artt. 1341-1342 c.c.). Nascosta finché modulo-config.js non porta conditions.version a v6.3
     (il server la richiede solo con v6.3). Formula e 12 clausole: testi delle Condizioni v6.3 (IT di riferimento; EN/FR/DE/ES tradotti da ChatGPT). Il codice monouso lo gestisce il server."""
-    v = V63[l]; items = []
+    v = spec_texts(l); items = []
     for i, c in enumerate(v["clauses"]):
         num = re.search(r"(\d+(?:\.\d+)?)", c["art"]).group(1)
         href = f'{url(l, "aup")}#art-7' if i == len(v["clauses"]) - 1 else f'{url(l, "cond")}#art-{num.replace(".", "-")}'
@@ -319,6 +326,31 @@ def specific_block(l):
             f'<p>{e(v["formula"])}</p><ul>{"".join(items)}</ul>'
             f'<label class="f-chk"><input type="checkbox" name="accept_specific"/> <span>{e(v["formula"])}</span></label>'
             f'<p class="f-err" id="err-specific" role="alert" hidden></p></fieldset>')
+
+def v65_attrs(l):
+    if not v65_on(): return ""
+    return f' data-errnonprof="{_esc(V65[l]["nonprof_err"])}" data-errlimits="{_esc(V65[l]["limits_err"])}"'
+
+def usage_block(l, t):
+    """Fino alla v6.4: tipo di utilizzo (3 scelte). Dalla v6.5 (art. 6-bis e 12): una sola dichiarazione di uso non professionale; il valore inviato al server resta 'personale'."""
+    if not v65_on():
+        return (f'<fieldset class="f-row" id="row-usage"><legend class="f-label">{e(t["usage_label"])}</legend>'
+          + "".join(f'<label class="f-chk"><input type="radio" name="usage_type" value="{v}"/> <span>{e(t["usage_"+v])}</span></label>' for v in ("personale","professionale","promiscuo"))
+          + f'<small class="f-help">{e(t["usage_help"])}</small><p class="f-err" id="err-usage" role="alert" hidden></p></fieldset>')
+    if not V65[l]: raise SystemExit("Condizioni v6.5: mancano i testi del modulo in " + l)
+    v = V65[l]
+    return (f'<fieldset class="f-row" id="row-nonprof"><label class="f-chk"><input type="checkbox" name="nonprof"/> <span>{e(v["nonprof"])}</span></label>'
+            f'<p class="f-err" id="err-nonprof" role="alert" hidden></p></fieldset>')
+
+def limits_block(l):
+    """Dalla v6.5, art. 12 punto 1-2: limiti noti in chiaro sopra le caselle; seconda casella = presa d'atto."""
+    if not v65_on(): return "", ""
+    v = V65[l]
+    shown = (f'<fieldset class="f-row" id="row-limitslist"><legend class="f-label">{e(v["limits_h"])}</legend><p>{e(v["limits_intro"])}</p>'
+             f'<ul>{"".join("<li>" + e(x) + "</li>" for x in v["limits_items"])}</ul></fieldset>')
+    box = (f'<fieldset class="f-row" id="row-limits"><label class="f-chk"><input type="checkbox" name="accept_limits"/> <span>{e(v["limits_ack"])}</span></label>'
+           f'<p class="f-err" id="err-limits" role="alert" hidden></p></fieldset>')
+    return shown, box
 
 def page_modulo(l):
     m = MOD[l]; t = T[l]
@@ -333,20 +365,20 @@ def page_modulo(l):
     body = (
      f'<p>{e(m["intro"])}</p><p class="external-note ds-left">{e(m["required"])}</p>'
      f'<div class="ds-terr-box">{ml(t["terr_notice"])}</div>'
-     f'<form id="modulo" novalidate data-off="{_esc(OFF[l])}" data-errspecific="{_esc(V63[l]["err"])}" data-codenote="{_esc(V63[l]["codenote"])}" data-testi="{_esc(json.dumps(dict(m, review=T[l]["review_text"], usage_err=T[l]["usage_err"]), ensure_ascii=False), quote=True)}">'
+     f'<form id="modulo" novalidate data-off="{_esc(OFF[l])}" data-errspecific="{_esc(spec_texts(l)["err"])}" data-codenote="{_esc(spec_texts(l)["codenote"])}"{v65_attrs(l)} data-testi="{_esc(json.dumps(dict(m, review=T[l]["review_text"], usage_err=T[l]["usage_err"]), ensure_ascii=False), quote=True)}">'
      + row("first", m["first"], inp("first", extra='maxlength="80" autocomplete="given-name"'))
      + row("last", m["last"], inp("last", extra='maxlength="80" autocomplete="family-name"'))
      + row("country", m["country"], '<select class="f-in" id="country" name="country"><option value=""></option></select>', t["terr_help"])
-     + f'<fieldset class="f-row" id="row-usage"><legend class="f-label">{e(t["usage_label"])}</legend>'
-       + "".join(f'<label class="f-chk"><input type="radio" name="usage_type" value="{v}"/> <span>{e(t["usage_"+v])}</span></label>' for v in ("personale","professionale","promiscuo"))
-       + f'<small class="f-help">{e(t["usage_help"])}</small><p class="f-err" id="err-usage" role="alert" hidden></p></fieldset>'
+     + usage_block(l, t)
      + f'<div id="terr-block" hidden class="f-err">{ml(t["terr_form"])}</div>'
      + row("email", m["email"], inp("email", "email", 'required autocomplete="email"'), m["emailhelp"])
      + f'<p class="external-note ds-left">{e(m["nochannel"])}</p>'
+     + limits_block(l)[0]
      + f'<fieldset class="f-row" id="row-decl"><legend class="f-label">{e(m["termslabel"])}</legend>'
        + chk("age_declaration", m["age_declaration"]) + f'<small class="f-help">{e(m["minor_help"])}</small>'
        + chk("terms", m["terms"]) + chk("privacy_ack", m["privacy_ack"]) + chk("territory_ok", t["terr_decl"])
        + f'<p class="ds-terr-box">{e(t["ip_note"])}</p><p><a href="{url(l,"cond")}">{e(t["l_terms"])}</a> <a href="{url(l,"priv")}">{e(t["l_priv"])}</a></p><p class="f-err" id="err-decl" role="alert" hidden></p></fieldset>'
+     + limits_block(l)[1]
      + specific_block(l)
      + f'<fieldset class="f-row"><legend class="f-label">{e(m["choices"])}</legend>'
        + chk("product", m["product"]) + chk("improve", m["improve"]) + chk("collabconsent", m["collabconsent"]) + chk("fundraising", m["fundraising"])
