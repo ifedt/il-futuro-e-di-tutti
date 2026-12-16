@@ -342,6 +342,13 @@ def usage_block(l, t):
     return (f'<fieldset class="f-row" id="row-nonprof"><label class="f-chk"><input type="checkbox" name="nonprof"/> <span>{e(v["nonprof"])}</span></label>'
             f'<p class="f-err" id="err-nonprof" role="alert" hidden></p></fieldset>')
 
+def terms_chk(l, m, chk):
+    """Dalla v6.5: casella 1 breve («Ho letto e accetto le Condizioni d'uso e le Regole d'uso responsabile»), con i due nomi collegati ai testi."""
+    if not v65_on(): return chk("terms", m["terms"])
+    pr = V65[l]["terms_parts"]
+    return (f'<label class="f-chk"><input type="checkbox" name="terms"/> <span>{e(pr[0])}<a href="{url(l, "cond")}">{e(pr[1])}</a>{e(pr[2])}'
+            f'<a href="{url(l, "aup")}">{e(pr[3])}</a>{e(pr[4])}</span></label>')
+
 def limits_block(l):
     """Dalla v6.5, art. 12 punto 1-2: limiti noti in chiaro sopra le caselle; seconda casella = presa d'atto."""
     if not v65_on(): return "", ""
@@ -377,7 +384,7 @@ def page_modulo(l):
      + limits_block(l)[0]
      + f'<fieldset class="f-row" id="row-decl"><legend class="f-label">{e(m["termslabel"])}</legend>'
        + chk("age_declaration", m["age_declaration"]) + f'<small class="f-help">{e(m["minor_help"])}</small>'
-       + chk("terms", m["terms"]) + chk("privacy_ack", m["privacy_ack"]) + chk("territory_ok", t["terr_decl"])
+       + terms_chk(l, m, chk) + chk("privacy_ack", m["privacy_ack"]) + chk("territory_ok", t["terr_decl"])
        + f'<p class="ds-terr-box">{e(t["ip_note"])}</p><p><a href="{url(l,"cond")}">{e(t["l_terms"])}</a> <a href="{url(l,"priv")}">{e(t["l_priv"])}</a></p><p class="f-err" id="err-decl" role="alert" hidden></p></fieldset>'
      + limits_block(l)[1]
      + specific_block(l)

@@ -273,11 +273,15 @@ Ai fini del rilascio rileva il paese dichiarato dall’utente. La stima del paes
 
 > Dichiaro che il paese indicato corrisponde alla mia residenza abituale e che ho preso visione delle condizioni di disponibilità territoriale.
 
-**1. Accettazione delle Condizioni.** Nella stessa schermata il modulo mostra, prima delle caselle, i punti essenziali dei limiti noti dell’art. 7.1-bis, con un collegamento al testo completo. Prima di accettare, puoi consultare e scaricare la versione delle Condizioni e delle Regole d’uso responsabile che ti viene sottoposta. Le caselle di questo passaggio, non preselezionate, riguardano la maggiore età e la capacità di concludere il contratto, l’accettazione delle Condizioni e delle Regole d’uso responsabile, la presa visione dell’informativa sulla privacy e la dichiarazione sul paese. Una casella distinta riporta:
+**1. Accettazione delle Condizioni.** Prima di accettare, puoi consultare e scaricare le versioni delle Condizioni d’uso e delle Regole d’uso responsabile che ti vengono sottoposte. Nella stessa schermata, i limiti noti di cui all’art. 7.1-bis sono visibili fin dall’apertura, nei loro punti essenziali e con un collegamento al testo completo, sopra la casella di accettazione generale. La casella, non preselezionata, riporta:
+
+> Ho letto e accetto le Condizioni d’uso e le Regole d’uso responsabile di DonorScribe.
+
+Il modulo raccoglie inoltre, con caselle distinte e non preselezionate, la maggiore età e la capacità di concludere il contratto, la presa visione dell’informativa sulla privacy e la dichiarazione sul paese, e una casella che riporta:
 
 > Userò DonorScribe solo per uso non professionale.
 
-**2. Presa d’atto dei limiti noti.** Prima di proseguire restano visibili, a schermo, i punti essenziali dei limiti noti dell’art. 7.1-bis, con un collegamento al testo completo. Una seconda casella, distinta e non preselezionata, riporta:
+**2. Presa d’atto dei limiti noti.** I limiti noti dell’art. 7.1-bis restano visibili a schermo, nei loro punti essenziali. Una seconda casella, distinta e non preselezionata, riporta:
 
 > Ho letto i limiti qui sopra e li accetto come caratteristiche del programma.
 

@@ -2,7 +2,7 @@
  "it": {
   "nonprof": "Userò DonorScribe solo per uso non professionale.",
   "nonprof_err": "Spunta la casella per dichiarare che userai DonorScribe solo per uso non professionale.",
-  "limits_h": "Prima di iniziare",
+  "limits_h": "Cosa sapere prima di iniziare",
   "limits_intro": "DonorScribe è gratuito e fornito «così com’è». In breve:",
   "limits_items": [
    "le trascrizioni automatiche possono contenere errori: controllale sempre sull’originale;",
@@ -75,7 +75,14 @@
    "err": "Spunta la casella per confermare le clausole elencate.",
    "codenote": "Dopo aver confermato il tuo indirizzo email, riceverai allo stesso indirizzo un’altra email con un codice di 6 cifre, valido per 30 minuti, per completare l’approvazione specifica."
   },
-  "limits_more": "Tutti i limiti noti"
+  "limits_more": "Tutti i limiti noti",
+  "terms_parts": [
+   "Ho letto e accetto le ",
+   "Condizioni d’uso",
+   " e le ",
+   "Regole d’uso responsabile",
+   " di DonorScribe."
+  ]
  },
  "en": {},
  "fr": {},
