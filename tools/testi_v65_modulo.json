@@ -6,10 +6,9 @@
   "limits_intro": "Rispetto a quanto ci si aspetta di solito da un programma di questo tipo, in questa versione:",
   "limits_items": [
    "le trascrizioni automatiche possono contenere errori, omissioni, parole travisate o frasi non presenti nell’audio, e dipendono dal modello e dal computer;",
-   "le funzioni che usano siti o servizi di terzi possono funzionare solo in parte o smettere di funzionare quando questi cambiano;",
-   "ci sono altri limiti noti di questa versione (elenco completo al collegamento qui sotto)."
+   "le funzioni che usano siti o servizi di terzi (per esempio i collegamenti a contenuti online, i sottotitoli già pubblicati, gli elenchi e le raccolte, la cattura dal browser) possono funzionare solo in parte o smettere di funzionare quando questi cambiano."
   ],
-  "limits_ack": "Ho letto i limiti indicati in questa pagina e li accetto espressamente come caratteristiche del programma.",
+  "limits_ack": "Ho letto e accetto espressamente queste differenze rispetto alle caratteristiche normalmente attese.",
   "limits_err": "Spunta la casella per confermare di aver letto i limiti.",
   "spec": {
    "heading": "Alcune clausole delle Condizioni",

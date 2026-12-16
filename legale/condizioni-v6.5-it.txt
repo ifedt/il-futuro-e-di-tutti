@@ -283,7 +283,7 @@ Il modulo raccoglie inoltre, con caselle distinte e non preselezionate, la maggi
 
 **2. Presa d’atto dei limiti noti.** I limiti noti dell’art. 7.1-bis restano visibili a schermo, nei loro punti essenziali. Una seconda casella, distinta e non preselezionata, riporta:
 
-> Ho letto i limiti indicati in questa pagina e li accetto espressamente come caratteristiche del programma.
+> Ho letto e accetto espressamente queste differenze rispetto alle caratteristiche normalmente attese.
 
 **3. Approvazione specifica.** L’approvazione delle clausole che la richiedono è raccolta separatamente mediante una terza casella non preselezionata, confermata con un codice monouso inviato al recapito verificato. Il codice è associato a quella specifica operazione e ai testi mostrati. Il modulo elenca le clausole per numero e titolo breve, ciascuna con un collegamento al testo integrale, e presenta la seguente formula:
 
