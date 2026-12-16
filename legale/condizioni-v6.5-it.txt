@@ -23,7 +23,7 @@ Per attivare il Programma e verificarne periodicamente la licenza serve una conn
 
 ## 3. Che cosa non è consentito
 
-**3.1 Uso professionale.** La licenza non consente di usare DonorScribe nello svolgimento di un’attività di lavoro, professionale, imprenditoriale o commerciale, anche occasionale o senza compenso. DonorScribe non è pensato né adatto a questi impieghi. Chi lo usa così opera fuori dalla licenza: l’Associazione può adottare le misure dell’art. 8 e si applicano gli artt. 7.5, lettera g), e 7.8.
+**3.1 Uso professionale.** La licenza non consente di usare DonorScribe nello svolgimento di un’attività di lavoro, professionale, imprenditoriale o commerciale, anche occasionale o senza compenso. DonorScribe non è pensato né adatto a questi impieghi. Chi lo usa così opera fuori dalla licenza: l’Associazione può adottare le misure dell’art. 8 e si applicano gli artt. 7.5, lettera c), e 7.8.
 
 **3.2** Salvi i diritti riconosciuti dalla legge, puoi riprodurre le componenti proprietarie di DonorScribe nei limiti necessari all’installazione e all’uso autorizzati. Per distribuirle, commercializzarle o modificarle serve l’autorizzazione del titolare dei diritti. È vietato aggirare i controlli di licenza per utilizzare il Programma oltre i limiti dell’art. 2. Ai componenti di terzi si applicano le rispettive licenze, secondo gli artt. 7.9 e 9.
 
@@ -109,29 +109,21 @@ DonorScribe è uno strumento di supporto per uso non professionale. Le trascrizi
 
 **a)** Usa il Programma nel rispetto delle Condizioni e dei diritti sui contenuti, osservando le cautele dell’art. 7.2.
 
-**b)** L’Associazione non risponde dei danni causati esclusivamente dalla condotta dell’utente, dal suo computer, dal suo sistema operativo o dai suoi programmi, né da servizi di terzi che l’utente sceglie e usa in autonomia, compresi i programmi di intelligenza artificiale esterni.
+**b)** L’Associazione non risponde dei danni causati esclusivamente dalla condotta dell’utente, dal suo dispositivo o da programmi e servizi di terzi che l’utente sceglie e usa in autonomia.
 
 **c)** Se una tua condotta colposa ha contribuito a causare il danno, o potevi evitarne una parte usando l’ordinaria diligenza, si applica l’art. 1227 del Codice civile: il risarcimento è diminuito secondo la gravità della colpa e l’entità delle conseguenze e non è dovuto per i danni evitabili.
 
 ### 7.5 Esclusione della responsabilità
 
-Ciascuna delle seguenti previsioni è autonoma e indipendente dalle altre. Si applica nei limiti consentiti dalla legge e non si applica ai casi indicati all’art. 7.8, lettera a).
+Ciascuna delle seguenti previsioni è autonoma e indipendente dalle altre. Si applica nei limiti consentiti dalla legge e non si applica ai casi indicati all’art. 7.8, lettera a). Restano integri i diritti e i rimedi che la legge ti riconosce in caso di inadempimento, di adempimento inesatto o di difetto di conformità.
 
-**a) Colpa lieve.** L’Associazione non risponde dei danni derivanti dall’uso, dal mancato uso o dal funzionamento del Programma, se causati da colpa lieve.
+**a) Risultati.** I limiti dei risultati sono descritti nell’art. 7.1-bis. Alla mancata verifica dei risultati si applica l’art. 1227 c.c.
 
-**b) Risultati.** L’Associazione non risponde dei danni derivanti dall’uso dei risultati o dall’affidamento su di essi, compresi errori, omissioni, travisamenti di termini, nomi e numeri e decisioni prese sulla base dei risultati, quando dipendono dai limiti dei modelli di terzi, dalla qualità della fonte, dalle capacità del computer o dalla mancata verifica prevista dall’art. 7.2.
+**b) Servizi scelti da te.** Si applica l’art. 7.4, lettera b).
 
-**c) Dati e contenuti.** L’Associazione non risponde della perdita, della corruzione o della mancata disponibilità di file, dati e contenuti.
+**c) Uso vietato (artt. 3.1 e 7.10).** Le conseguenze dell’uso vietato si valutano secondo le regole di legge sulla causa del danno e sul concorso dell’utente.
 
-**d) Danni indiretti.** L’Associazione non risponde del lucro cessante, della perdita di opportunità, dei danni da interruzione dell’attività e degli altri danni indiretti o consequenziali.
-
-**e) Servizi scelti da te.** L’Associazione non risponde dei danni derivanti da programmi e servizi di terzi che scegli e usi in autonomia, compresi i programmi di intelligenza artificiale esterni.
-
-**f) Disponibilità.** L’Associazione non risponde dei danni derivanti dall’indisponibilità, dalla modifica, dalla sospensione o dalla cessazione di funzioni o servizi disposte nel rispetto dell’art. 7.6.
-
-**g) Uso vietato.** L’Associazione non risponde dei danni derivanti dall’uso professionale o comunque vietato dalle Condizioni (artt. 3.1 e 7.10).
-
-**h) Fonti esterne.** Per i danni dovuti esclusivamente ai cambiamenti delle fonti esterne e alle misure che adottano si applica l’art. 7.6-bis, lettera e).
+**d) Fonti esterne.** Per i danni dovuti esclusivamente ai cambiamenti delle fonti esterne e alle misure che adottano si applica l’art. 7.6-bis, lettera e).
 
 ### 7.6 Disponibilità, sospensione e cessazione del servizio
 
@@ -187,7 +179,7 @@ Ciascuna lettera è una previsione autonoma (art. 7.8, lettera c) e si applica n
 
 **a)** DonorScribe integra componenti e modelli sviluppati da terzi, tra cui Whisper di OpenAI, che producono i risultati. Il riferimento ai loro nomi identifica i componenti utilizzati. La loro integrazione non implica affiliazione, patrocinio o rappresentanza. Ai componenti si applicano le rispettive licenze, secondo quanto indicato all’art. 9. Per i loro aggiornamenti si applica l’art. 7.6-bis, lettera g).
 
-**b)** L’impiego di componenti di terzi non comporta alcuna garanzia di esattezza o completezza dei risultati. I limiti dei modelli integrati sono descritti nell’art. 7.1-bis.
+**b)** I risultati automatici possono contenere errori o omissioni. L’art. 7.1-bis descrive i limiti dei modelli integrati. Resta ferma la garanzia legale di conformità.
 
 ### 7.10 Impieghi ad alto rischio
 
