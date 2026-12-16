@@ -77,7 +77,7 @@ L’Associazione pubblica sul sito i limiti noti della versione distribuita, con
 
 **c)** DonorScribe non è adatto a un uso professionale né a decisioni cliniche, giudiziarie, legali o di sicurezza (artt. 3.1 e 7.10). Lo stesso OpenAI sconsiglia l’uso di Whisper in ambiti ad alto rischio, come i contesti decisionali.
 
-**d)** Le funzioni che si collegano a siti, piattaforme e servizi di terzi («fonti esterne»), per esempio i collegamenti a contenuti online, i sottotitoli già pubblicati, gli elenchi e le raccolte di contenuti, i contenuti ad accesso riservato, la cattura dal browser, il recupero di modelli e componenti e i servizi di intelligenza artificiale esterni, dipendono da condizioni che l’Associazione non controlla e che cambiano nel tempo. Possono funzionare solo con alcune fonti o solo in parte, offrire risultati parziali, essere rallentate o messe in pausa dal Programma per rispettare i limiti della fonte, smettere di funzionare o non essere più consentite, anche senza preavviso e anche dopo aver funzionato a lungo. Per ciascuna funzione che ne dipende, le caratteristiche indicate per la versione distribuita dicono che cosa offre; la compatibilità con una fonte determinata e la sua continuità non sono promesse oltre quelle caratteristiche (art. 7.6-bis).
+**d)** Le funzioni che si collegano a siti, piattaforme e servizi di terzi («fonti esterne»), per esempio i collegamenti a contenuti online, i sottotitoli già pubblicati, gli elenchi e le raccolte di contenuti, i contenuti ad accesso riservato, la cattura dal browser, il recupero di modelli e componenti e i servizi di intelligenza artificiale esterni, dipendono da condizioni che l’Associazione non controlla e che cambiano nel tempo. Possono funzionare solo con alcune fonti o solo in parte, offrire risultati parziali, essere rallentate o messe in pausa dal Programma per rispettare i limiti della fonte, smettere di funzionare o non essere più consentite, anche senza preavviso e anche dopo aver funzionato a lungo. Per ciascuna funzione che ne dipende, le caratteristiche indicate per la versione distribuita dicono che cosa offre; la compatibilità con una fonte determinata, oggi e in futuro, non è promessa oltre quelle caratteristiche (art. 7.6-bis).
 
 **e)** Servono i requisiti tecnici indicati per la versione distribuita.
 
@@ -171,7 +171,7 @@ Ciascuna lettera è una previsione autonoma (art. 7.8, lettera c) e si applica n
 
 **b) Limiti consentiti dalla legge.** Le esclusioni e le limitazioni operano nei limiti consentiti dalla legge. Dove un’esclusione non opera, si applicano le regole generali di legge.
 
-**c) Autonomia delle previsioni.** Ogni lettera degli artt. 7.1-7.7 (compreso il 7.6-bis) e 7.9-7.15 è una previsione autonoma. Se una previsione è invalida o inefficace, le altre restano applicabili nella misura in cui sono autonome e il contratto può proseguire senza di essa (art. 1419 c.c.).
+**c) Autonomia delle previsioni.** Ogni lettera degli artt. 7.1-7.7 (compreso il 7.6-bis) e 7.9-7.15 è una previsione autonoma; negli articoli senza lettere lo è ogni paragrafo. Se una previsione è invalida o inefficace, le altre restano applicabili nella misura in cui sono autonome e il contratto può proseguire senza di essa (art. 1419 c.c.).
 
 **d) Prevalenza.** Questo articolo prevale sulle disposizioni incompatibili delle Condizioni e delle Regole d’uso responsabile.
 
