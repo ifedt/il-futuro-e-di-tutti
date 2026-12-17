@@ -32,7 +32,7 @@
   ]
  },
  "en": {
-  "info": "<strong>Before you accept.</strong> DonorScribe is offered by Il Futuro è di Tutti APS-ETS, Via Natale Riccardi 73, 27040 Pinarolo Po (PV), phone +39 345 778 2713, email info@ilfuturoeditutti.it (PEC futuroditutti@pec.it). It’s a Windows program that transcribes on your computer. It occasionally checks your licence over the internet. The licence is free and you receive it right away. Donating is optional. For help or to make a complaint, email info@ilfuturoeditutti.it. Your statutory guarantees of conformity still apply. You can withdraw from the contract within 14 days of entering into it, at no cost and without giving a reason, even after installing the program. Use ‘Withdraw from the contract here’ or email info@ilfuturoeditutti.it, using the model form if you wish. You can stop using DonorScribe whenever you like.",
+  "info": "<strong>Before you accept.</strong> DonorScribe is offered by Il Futuro è di Tutti APS-ETS, Via Natale Riccardi 73, 27040 Pinarolo Po (PV), telephone +39 345 778 2713, email info@ilfuturoeditutti.it (PEC: futuroditutti@pec.it). It is a Windows program that transcribes on your computer. It occasionally checks your licence over the internet. The licence is free and you receive it immediately. Donating is optional. For support and complaints, email donorscribe.licenza@ilfuturoeditutti.it. The statutory guarantees of conformity continue to apply. You can withdraw from the contract within 14 days of concluding it, at no cost and without giving a reason, even after installing the program. Use “Withdraw from the contract here” or email donorscribe.licenza@ilfuturoeditutti.it. You can use the model withdrawal form if you wish. You can stop using DonorScribe at any time.",
   "info_more": "Features, requirements, compatibility and duration",
   "link": "Withdraw from the contract here",
   "title": "Withdraw from the contract",
@@ -47,9 +47,9 @@
   "err_email": "Enter the email address for your licence.",
   "ok": "We’ve recorded your withdrawal. We’ll send you a confirmation at the email address you provided.",
   "ok_time": "Withdrawal submitted on",
-  "err_send": "We couldn’t record your withdrawal. Try again shortly or email info@ilfuturoeditutti.it.",
-  "off": "The withdrawal feature isn’t active yet. Your request hasn’t been sent. Please email info@ilfuturoeditutti.it.",
-  "note": "For a free program, withdrawing means deactivating your licence. There’s no refund and no charge. You can also email info@ilfuturoeditutti.it or send a PEC message to futuroditutti@pec.it.",
+  "err_send": "We couldn't record your withdrawal. Try again shortly or email donorscribe.licenza@ilfuturoeditutti.it.",
+  "off": "The withdrawal function is not yet available. Your request was not sent. Please email donorscribe.licenza@ilfuturoeditutti.it.",
+  "note": "When you withdraw, your licence is deactivated and you can uninstall DonorScribe. The withdrawal applies to the licence agreement. For any other questions, email donorscribe.licenza@ilfuturoeditutti.it.",
   "form_h": "Model withdrawal form",
   "form_intro": "(complete and return this form only if you wish to withdraw from the contract)",
   "form": [
@@ -64,7 +64,7 @@
   ]
  },
  "fr": {
-  "info": "<strong>Avant d’accepter.</strong> DonorScribe est proposé par Il Futuro è di Tutti APS-ETS, Via Natale Riccardi 73, 27040 Pinarolo Po (PV), téléphone +39 345 778 2713, adresse e-mail info@ilfuturoeditutti.it (PEC futuroditutti@pec.it). Ce programme pour Windows effectue la transcription sur votre ordinateur. Il vérifie de temps en temps votre licence via Internet. La licence est gratuite et vous la recevez immédiatement. Le don est facultatif. Pour obtenir de l’aide ou déposer une réclamation, écrivez à info@ilfuturoeditutti.it. Les garanties légales de conformité restent applicables. Vous pouvez vous rétracter du contrat sans frais et sans donner de motif dans les 14 jours suivant sa conclusion, même après avoir installé le programme. Cliquez sur « Rétractez-vous ici » ou écrivez à info@ilfuturoeditutti.it, en utilisant le modèle de formulaire si vous le souhaitez. Vous pouvez cesser d’utiliser DonorScribe à tout moment.",
+  "info": "<strong>Avant d’accepter.</strong> DonorScribe est proposé par Il Futuro è di Tutti APS-ETS, Via Natale Riccardi 73, 27040 Pinarolo Po (PV), téléphone +39 345 778 2713, e-mail info@ilfuturoeditutti.it (PEC : futuroditutti@pec.it). C’est un logiciel Windows qui effectue les transcriptions sur votre ordinateur. Il vérifie de temps à autre votre licence via Internet. La licence est gratuite et vous la recevez immédiatement. Les dons sont facultatifs. Pour toute demande d’assistance ou réclamation, écrivez à donorscribe.licenza@ilfuturoeditutti.it. Les garanties légales de conformité restent applicables. Vous pouvez vous rétracter du contrat sans frais et sans avoir à justifier votre décision dans les 14 jours suivant sa conclusion, même après avoir installé le logiciel. Utilisez le bouton « Se rétracter du contrat ici » ou écrivez à donorscribe.licenza@ilfuturoeditutti.it. Vous pouvez utiliser le formulaire type de rétractation si vous le souhaitez. Vous pouvez cesser d’utiliser DonorScribe à tout moment.",
   "info_more": "Fonctionnalités, configuration requise, compatibilité et durée",
   "link": "Rétractez-vous ici",
   "title": "Se rétracter du contrat",
@@ -79,9 +79,9 @@
   "err_email": "Indiquez l’adresse e-mail associée à votre licence.",
   "ok": "Nous avons enregistré votre rétractation. Nous vous enverrons une confirmation à l’adresse e-mail indiquée.",
   "ok_time": "Rétractation envoyée le",
-  "err_send": "Nous n’avons pas pu enregistrer votre rétractation. Réessayez dans un instant ou écrivez à info@ilfuturoeditutti.it.",
-  "off": "La fonction de rétractation n’est pas encore active. Votre demande n’a pas été envoyée. Écrivez à info@ilfuturoeditutti.it.",
-  "note": "Pour un programme gratuit, la rétractation entraîne la désactivation de votre licence, sans remboursement ni frais. Vous pouvez aussi écrire à info@ilfuturoeditutti.it ou envoyer un message par PEC à futuroditutti@pec.it.",
+  "err_send": "Nous n’avons pas pu enregistrer votre rétractation. Réessayez dans quelques instants ou écrivez à donorscribe.licenza@ilfuturoeditutti.it.",
+  "off": "La fonction de rétractation n’est pas encore disponible. Votre demande n’a pas été envoyée. Écrivez à donorscribe.licenza@ilfuturoeditutti.it.",
+  "note": "En cas de rétractation, votre licence est désactivée et vous pouvez désinstaller DonorScribe. La rétractation porte sur le contrat de licence. Pour toute autre question, écrivez à donorscribe.licenza@ilfuturoeditutti.it.",
   "form_h": "Modèle de formulaire de rétractation",
   "form_intro": "(Veuillez compléter et renvoyer le présent formulaire uniquement si vous souhaitez vous rétracter du contrat)",
   "form": [
@@ -96,7 +96,7 @@
   ]
  },
  "de": {
-  "info": "<strong>Bevor du zustimmst.</strong> DonorScribe wird von Il Futuro è di Tutti APS-ETS angeboten, Via Natale Riccardi 73, 27040 Pinarolo Po (PV), Telefon +39 345 778 2713, E-Mail info@ilfuturoeditutti.it (PEC futuroditutti@pec.it). Es ist ein Windows-Programm, das direkt auf deinem Computer transkribiert. Es prüft deine Lizenz gelegentlich über das Internet. Die Lizenz ist kostenlos und du erhältst sie sofort. Spenden sind freiwillig. Wenn du Hilfe brauchst oder eine Beschwerde hast, schreib an info@ilfuturoeditutti.it. Die gesetzlichen Gewährleistungsrechte bleiben unberührt. Du kannst den Vertrag innerhalb von 14 Tagen nach Vertragsschluss kostenlos und ohne Angabe von Gründen widerrufen, auch wenn du das Programm schon installiert hast. Nutze „Vertrag hier widerrufen“ oder schreib an info@ilfuturoeditutti.it. Wenn du möchtest, kannst du dafür das Musterformular verwenden. Du kannst jederzeit aufhören, DonorScribe zu nutzen.",
+  "info": "<strong>Bevor du zustimmst.</strong> DonorScribe wird von Il Futuro è di Tutti APS-ETS angeboten, Via Natale Riccardi 73, 27040 Pinarolo Po (PV), Telefon +39 345 778 2713, E-Mail info@ilfuturoeditutti.it (PEC: futuroditutti@pec.it). DonorScribe ist ein Windows-Programm, das Transkriptionen auf deinem Computer erstellt. Es überprüft gelegentlich deine Lizenz über das Internet. Die Lizenz ist kostenlos und du erhältst sie sofort. Spenden sind freiwillig. Bei Fragen zum Programm oder bei Beschwerden schreib an donorscribe.licenza@ilfuturoeditutti.it. Die gesetzlichen Gewährleistungsrechte bleiben unberührt. Du kannst den Vertrag innerhalb von 14 Tagen nach Vertragsschluss ohne Kosten und ohne Angabe von Gründen widerrufen, auch wenn du das Programm bereits installiert hast. Nutze die Schaltfläche „Vertrag hier widerrufen“ oder schreib an donorscribe.licenza@ilfuturoeditutti.it. Wenn du möchtest, kannst du dafür das Muster-Widerrufsformular verwenden. Du kannst jederzeit aufhören, DonorScribe zu nutzen.",
   "info_more": "Funktionen, Systemanforderungen, Kompatibilität und Laufzeit",
   "link": "Vertrag hier widerrufen",
   "title": "Vertrag widerrufen",
@@ -111,9 +111,9 @@
   "err_email": "Gib die E-Mail-Adresse zu deiner Lizenz ein.",
   "ok": "Wir haben deinen Widerruf erfasst. Du erhältst eine Bestätigung an die angegebene E-Mail-Adresse.",
   "ok_time": "Widerruf gesendet am",
-  "err_send": "Wir konnten deinen Widerruf nicht erfassen. Versuch es in Kürze noch einmal oder schreib an info@ilfuturoeditutti.it.",
-  "off": "Die Widerrufsfunktion ist noch nicht aktiv. Deine Anfrage wurde nicht gesendet. Schreib an info@ilfuturoeditutti.it.",
-  "note": "Bei einem kostenlosen Programm bedeutet der Widerruf, dass deine Lizenz deaktiviert wird. Es gibt keine Rückerstattung und es entstehen keine Kosten. Du kannst auch an info@ilfuturoeditutti.it oder per PEC an futuroditutti@pec.it schreiben.",
+  "err_send": "Wir konnten deinen Widerruf nicht erfassen. Versuch es in Kürze erneut oder schreib an donorscribe.licenza@ilfuturoeditutti.it.",
+  "off": "Die Widerrufsfunktion ist noch nicht verfügbar. Deine Anfrage wurde nicht gesendet. Schreib an donorscribe.licenza@ilfuturoeditutti.it.",
+  "note": "Bei einem Widerruf wird deine Lizenz deaktiviert und du kannst DonorScribe deinstallieren. Der Widerruf betrifft den Lizenzvertrag. Bei weiteren Fragen schreib an donorscribe.licenza@ilfuturoeditutti.it.",
   "form_h": "Muster-Widerrufsformular",
   "form_intro": "(Wenn Sie den Vertrag widerrufen wollen, dann füllen Sie bitte dieses Formular aus und senden Sie es zurück)",
   "form": [
@@ -128,7 +128,7 @@
   ]
  },
  "es": {
-  "info": "<strong>Antes de aceptar.</strong> Il Futuro è di Tutti APS-ETS ofrece DonorScribe. Dirección: Via Natale Riccardi 73, 27040 Pinarolo Po (PV), teléfono +39 345 778 2713, correo electrónico info@ilfuturoeditutti.it (PEC futuroditutti@pec.it). Es un programa para Windows que transcribe en tu ordenador. De vez en cuando comprueba tu licencia por Internet. La licencia es gratuita y la recibes de inmediato. Donar es opcional. Para pedir ayuda o presentar una reclamación, escribe a info@ilfuturoeditutti.it. Las garantías legales de conformidad siguen vigentes. Puedes desistir del contrato sin coste y sin dar explicaciones en los 14 días siguientes a su celebración, incluso si ya has instalado el programa. Usa «Desiste del contrato aquí» o escribe a info@ilfuturoeditutti.it. Si quieres, puedes usar el modelo de formulario. Puedes dejar de usar DonorScribe cuando quieras.",
+  "info": "<strong>Antes de aceptar.</strong> DonorScribe lo ofrece Il Futuro è di Tutti APS-ETS, Via Natale Riccardi 73, 27040 Pinarolo Po (PV), teléfono +39 345 778 2713, correo electrónico info@ilfuturoeditutti.it (PEC: futuroditutti@pec.it). Es un programa para Windows que realiza las transcripciones en tu ordenador. De vez en cuando verifica tu licencia por Internet. La licencia es gratuita y la recibes de inmediato. Donar es opcional. Para obtener ayuda o presentar una reclamación, escribe a donorscribe.licenza@ilfuturoeditutti.it. Las garantías legales de conformidad siguen siendo aplicables. Puedes desistir del contrato sin coste y sin indicar el motivo en los 14 días siguientes a su celebración, incluso si ya has instalado el programa. Usa el botón «Desistir del contrato aquí» o escribe a donorscribe.licenza@ilfuturoeditutti.it. Si quieres, puedes utilizar el modelo de formulario de desistimiento. Puedes dejar de usar DonorScribe en cualquier momento.",
   "info_more": "Funciones, requisitos, compatibilidad y duración",
   "link": "Desiste del contrato aquí",
   "title": "Desistir del contrato",
@@ -143,9 +143,9 @@
   "err_email": "Escribe el correo electrónico asociado a tu licencia.",
   "ok": "Hemos registrado tu desistimiento. Te enviaremos una confirmación a la dirección de correo electrónico que has indicado.",
   "ok_time": "Desistimiento enviado el",
-  "err_send": "No hemos podido registrar tu desistimiento. Vuelve a intentarlo en unos instantes o escribe a info@ilfuturoeditutti.it.",
-  "off": "La función de desistimiento aún no está activa. Tu solicitud no se ha enviado. Escribe a info@ilfuturoeditutti.it.",
-  "note": "En un programa gratuito, desistir significa desactivar tu licencia. No hay reembolso ni coste. También puedes escribir a info@ilfuturoeditutti.it o enviar un mensaje por PEC a futuroditutti@pec.it.",
+  "err_send": "No hemos podido registrar tu desistimiento. Vuelve a intentarlo en unos instantes o escribe a donorscribe.licenza@ilfuturoeditutti.it.",
+  "off": "La función de desistimiento aún no está disponible. Tu solicitud no se ha enviado. Escribe a donorscribe.licenza@ilfuturoeditutti.it.",
+  "note": "Si ejerces el desistimiento, tu licencia se desactiva y puedes desinstalar DonorScribe. El desistimiento se refiere al contrato de licencia. Si tienes otras preguntas, escribe a donorscribe.licenza@ilfuturoeditutti.it.",
   "form_h": "Modelo de formulario de desistimiento",
   "form_intro": "(solo debe cumplimentar y enviar el presente formulario si desea desistir del contrato)",
   "form": [
