@@ -18,17 +18,17 @@
   "err_send": "Non siamo riusciti a registrare il recesso. Riprova tra poco oppure scrivi a donorscribe.licenza@ilfuturoeditutti.it.",
   "off": "La funzione di recesso non è ancora attiva: la richiesta non è stata inviata. Scrivi a donorscribe.licenza@ilfuturoeditutti.it.",
   "note": "Con il recesso la licenza viene disattivata e puoi disinstallare DonorScribe. Il recesso riguarda il contratto di licenza. Per altre domande: donorscribe.licenza@ilfuturoeditutti.it.",
-  "form_h": "Modulo tipo di recesso",
-  "form_intro": "(Compilare e restituire il presente modulo solo se si desidera recedere dal contratto.) Puoi inviarlo a donorscribe.licenza@ilfuturoeditutti.it.",
+  "form_h": "Modulo di recesso tipo",
+  "form_intro": "(compilare e restituire il presente modulo solo se si desidera recedere dal contratto)",
   "form": [
-   "Destinatario: Il Futuro è di Tutti APS-ETS, Via Natale Riccardi 73, 27040 Pinarolo Po (PV), donorscribe.licenza@ilfuturoeditutti.it",
-   "Con la presente io/noi (*) notifico/notifichiamo (*) il recesso dal mio/nostro (*) contratto di vendita dei seguenti beni/prestazione del seguente servizio (*): Licenza di DonorScribe (contenuto digitale)",
-   "Ordinato il (*)/ricevuto il (*): ______",
-   "Nome del/dei consumatore(i): ______",
-   "Indirizzo del/dei consumatore(i): ______",
-   "Firma del/dei consumatore(i) (solo se il presente modulo è notificato in versione cartacea): ______",
-   "Data: ______",
-   "(*) Cancellare la dicitura inutile."
+   "Destinatario Il Futuro è di Tutti APS-ETS, Via Natale Riccardi 73, 27040 Pinarolo Po (PV), +39 345 778 2713, donorscribe.licenza@ilfuturoeditutti.it:",
+   "Con la presente io/noi (*1) notifichiamo il recesso dal mio/nostro (*1) contratto di vendita dei seguenti beni/servizi (*1): Licenza di DonorScribe (contenuto digitale)",
+   "Ordinato il (*1)/ricevuto il (*1)",
+   "Nome del/dei consumatore(i)",
+   "Indirizzo del/dei consumatore(i)",
+   "Firma del/dei consumatore(i) (solo se il presente modulo è notificato in versione cartacea)",
+   "Data",
+   "(*1) Cancellare la dicitura inutile."
   ]
  },
  "en": {
@@ -51,15 +51,16 @@
   "off": "The withdrawal feature isn’t active yet. Your request hasn’t been sent. Please email info@ilfuturoeditutti.it.",
   "note": "For a free program, withdrawing means deactivating your licence. There’s no refund and no charge. You can also email info@ilfuturoeditutti.it or send a PEC message to futuroditutti@pec.it.",
   "form_h": "Model withdrawal form",
-  "form_intro": "If you wish, you can use this form and send it to info@ilfuturoeditutti.it.",
+  "form_intro": "(complete and return this form only if you wish to withdraw from the contract)",
   "form": [
-   "To Il Futuro è di Tutti APS-ETS, Via Natale Riccardi 73, 27040 Pinarolo Po (PV), info@ilfuturoeditutti.it:",
-   "I hereby give notice that I withdraw from my licence contract for the supply of the following digital content: DonorScribe.",
-   "Contract entered into on: ______",
-   "Name of consumer: ______",
-   "Email address for the licence: ______",
-   "Signature (only if this form is notified on paper): ______",
-   "Date: ______"
+   "To Il Futuro è di Tutti APS-ETS, Via Natale Riccardi 73, 27040 Pinarolo Po (PV), +39 345 778 2713, donorscribe.licenza@ilfuturoeditutti.it:",
+   "I/We (*1) hereby give notice that I/We (*1) withdraw from my/our (*1) contract of sale of the following goods (*1)/for the provision of the following service (*1): DonorScribe licence (digital content)",
+   "Ordered on (*1)/received on (*1),",
+   "Name of consumer(s),",
+   "Address of consumer(s),",
+   "Signature of consumer(s) (only if this form is notified on paper),",
+   "Date",
+   "(*1) Delete as appropriate."
   ]
  },
  "fr": {
@@ -82,15 +83,16 @@
   "off": "La fonction de rétractation n’est pas encore active. Votre demande n’a pas été envoyée. Écrivez à info@ilfuturoeditutti.it.",
   "note": "Pour un programme gratuit, la rétractation entraîne la désactivation de votre licence, sans remboursement ni frais. Vous pouvez aussi écrire à info@ilfuturoeditutti.it ou envoyer un message par PEC à futuroditutti@pec.it.",
   "form_h": "Modèle de formulaire de rétractation",
-  "form_intro": "Si vous le souhaitez, vous pouvez utiliser ce formulaire et l’envoyer à info@ilfuturoeditutti.it.",
+  "form_intro": "(Veuillez compléter et renvoyer le présent formulaire uniquement si vous souhaitez vous rétracter du contrat)",
   "form": [
-   "À l’attention de Il Futuro è di Tutti APS-ETS, Via Natale Riccardi 73, 27040 Pinarolo Po (PV), info@ilfuturoeditutti.it :",
-   "Je vous notifie par la présente ma rétractation du contrat de licence pour la fourniture du contenu numérique suivant : DonorScribe.",
-   "Contrat conclu le : ______",
-   "Nom du consommateur : ______",
-   "Adresse e-mail associée à la licence : ______",
-   "Signature (uniquement si ce formulaire est envoyé sur papier) : ______",
-   "Date : ______"
+   "À l’attention de Il Futuro è di Tutti APS-ETS, Via Natale Riccardi 73, 27040 Pinarolo Po (PV), +39 345 778 2713, donorscribe.licenza@ilfuturoeditutti.it:",
+   "Je/Nous (*1) vous notifie/notifions (*1) par la présente ma/notre (*1) rétractation du contrat portant sur la vente du bien (*1)/pour la prestation de service (*1) ci-dessous: Licence de DonorScribe (contenu numérique)",
+   "Commandé le (*1)/reçu le (*1)",
+   "Nom du (des) consommateur(s)",
+   "Adresse du (des) consommateur(s)",
+   "Signature du (des) consommateur(s) (uniquement en cas de notification du présent formulaire sur papier)",
+   "Date",
+   "(*1) Biffez la mention inutile."
   ]
  },
  "de": {
@@ -113,15 +115,16 @@
   "off": "Die Widerrufsfunktion ist noch nicht aktiv. Deine Anfrage wurde nicht gesendet. Schreib an info@ilfuturoeditutti.it.",
   "note": "Bei einem kostenlosen Programm bedeutet der Widerruf, dass deine Lizenz deaktiviert wird. Es gibt keine Rückerstattung und es entstehen keine Kosten. Du kannst auch an info@ilfuturoeditutti.it oder per PEC an futuroditutti@pec.it schreiben.",
   "form_h": "Muster-Widerrufsformular",
-  "form_intro": "Wenn du möchtest, kannst du dieses Formular verwenden und an info@ilfuturoeditutti.it senden.",
+  "form_intro": "(Wenn Sie den Vertrag widerrufen wollen, dann füllen Sie bitte dieses Formular aus und senden Sie es zurück)",
   "form": [
-   "An Il Futuro è di Tutti APS-ETS, Via Natale Riccardi 73, 27040 Pinarolo Po (PV), info@ilfuturoeditutti.it:",
-   "Hiermit widerrufe ich den von mir abgeschlossenen Lizenzvertrag über die Bereitstellung des folgenden digitalen Inhalts: DonorScribe.",
-   "Vertrag geschlossen am: ______",
-   "Name des Verbrauchers: ______",
-   "E-Mail-Adresse zur Lizenz: ______",
-   "Unterschrift (nur bei Mitteilung auf Papier): ______",
-   "Datum: ______"
+   "An Il Futuro è di Tutti APS-ETS, Via Natale Riccardi 73, 27040 Pinarolo Po (PV), +39 345 778 2713, donorscribe.licenza@ilfuturoeditutti.it:",
+   "Hiermit widerrufe(n) ich/wir (*1) den von mir/uns (*1) abgeschlossenen Vertrag über den Kauf der folgenden Waren (*1)/die Erbringung der folgenden Dienstleistung (*1): DonorScribe-Lizenz (digitale Inhalte)",
+   "Bestellt am (*1)/erhalten am (*1)",
+   "Name des/der Verbraucher(s)",
+   "Anschrift des/der Verbraucher(s)",
+   "Unterschrift des/der Verbraucher(s) (nur bei Mitteilung auf Papier)",
+   "Datum",
+   "(*1) Unzutreffendes streichen."
   ]
  },
  "es": {
@@ -144,15 +147,16 @@
   "off": "La función de desistimiento aún no está activa. Tu solicitud no se ha enviado. Escribe a info@ilfuturoeditutti.it.",
   "note": "En un programa gratuito, desistir significa desactivar tu licencia. No hay reembolso ni coste. También puedes escribir a info@ilfuturoeditutti.it o enviar un mensaje por PEC a futuroditutti@pec.it.",
   "form_h": "Modelo de formulario de desistimiento",
-  "form_intro": "Si quieres, puedes usar este formulario y enviarlo a info@ilfuturoeditutti.it.",
+  "form_intro": "(solo debe cumplimentar y enviar el presente formulario si desea desistir del contrato)",
   "form": [
-   "A la atención de Il Futuro è di Tutti APS-ETS, Via Natale Riccardi 73, 27040 Pinarolo Po (PV), info@ilfuturoeditutti.it:",
-   "Por la presente le comunico que desisto de mi contrato de licencia para el suministro del siguiente contenido digital: DonorScribe.",
-   "Contrato celebrado el: ______",
-   "Nombre del consumidor: ______",
-   "Correo electrónico asociado a la licencia: ______",
-   "Firma (solo si este formulario se presenta en papel): ______",
-   "Fecha: ______"
+   "A la atención de Il Futuro è di Tutti APS-ETS, Via Natale Riccardi 73, 27040 Pinarolo Po (PV), +39 345 778 2713, donorscribe.licenza@ilfuturoeditutti.it:",
+   "Por la presente le comunico/comunicamos (*1) que desisto de mi/desistimos de nuestro (*1) contrato de venta del siguiente bien/prestación del siguiente servicio (*1): Licencia de DonorScribe (contenido digital)",
+   "Pedido el/recibido el (*1)",
+   "Nombre del consumidor o de los consumidores",
+   "Dirección del consumidor o de los consumidores",
+   "Firma del consumidor o de los consumidores (solo si el presente formulario se presenta en papel)",
+   "Fecha",
+   "(*1) Táchese lo que no proceda."
   ]
  }
 }
