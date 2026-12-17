@@ -1,5 +1,10 @@
 {
- "it": {},
+ "it": {
+  "who_p": "A chi desidera trascrivere audio e video per uso personale, per lo studio, per la ricerca non professionale o per il volontariato associativo. Prima di usare i risultati automatici, confrontali sempre con la fonte originale.",
+  "ds_old": "Per studiare, lavorare, fare ricerca e organizzare le tue informazioni.",
+  "ds_new": "Per studiare, fare ricerca al di fuori di un'attività professionale e organizzare le tue informazioni.",
+  "terr_decl": "Dichiaro che il paese indicato è quello della mia residenza abituale. Ho letto le condizioni di disponibilità territoriale. Disponibile nei 27 Stati dell'UE, in Norvegia, Islanda, Liechtenstein, Svizzera e Regno Unito. Chi risiede altrove può chiedere una valutazione senza donare."
+ },
  "en": {
   "who_p": "For anyone who wants to transcribe audio and video for personal use, study, non-professional research or volunteering with an association. Always compare automatically generated results with the original source before using them.",
   "ds_old": "For studying, working, conducting research and organising information.",
