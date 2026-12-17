@@ -411,13 +411,13 @@ def rec_info(l):
 def page_recesso(l):
     r = REC[l]
     if not r: raise SystemExit("Condizioni v6.5: mancano i testi del recesso in " + l + " (tools/testi_recesso.json)")
-    def row(id, label, inner): return f'<div class="f-row"><label class="f-label" for="{id}">{e(label)}</label>{inner}<p class="f-err" id="err-{id}" role="alert" hidden></p></div>'
+    def row(id, label, inner, help_=""): return f'<div class="f-row"><label class="f-label" for="{id}">{e(label)}</label>{inner}' + (f'<small class="f-help">{e(help_)}</small>' if help_ else "") + f'<p class="f-err" id="err-{id}" role="alert" hidden></p></div>'
     def inp(id, name, typ="text", extra=""): return f'<input class="f-in" id="{id}" name="{name}" type="{typ}" {extra}/>'
     formtxt = "".join(f"<p>{e(x)}</p>" for x in r["form"])
     body = (f'<p>{e(r["lead"])}</p>'
       f'<form id="recesso" novalidate data-testi="{_esc(json.dumps(r, ensure_ascii=False), quote=True)}">'
       + row("r-name", r["f_name"], inp("r-name", "name", extra='maxlength="120" autocomplete="name"'))
-      + row("r-email", r["f_email"], inp("r-email", "email", "email", 'maxlength="200" autocomplete="email"'))
+      + row("r-email", r["f_email"], inp("r-email", "email", "email", 'maxlength="200" autocomplete="email"'), r.get("f_email_help", ""))
       + row("r-ref", r["f_ref"], inp("r-ref", "ref", extra='maxlength="120"'))
       + row("r-date", r["f_date"], inp("r-date", "date", "date"))
       + row("r-note", r["f_note"], '<textarea class="f-in" id="r-note" name="note" rows="3" maxlength="1000"></textarea>')

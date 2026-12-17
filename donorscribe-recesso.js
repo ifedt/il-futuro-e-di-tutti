@@ -20,7 +20,7 @@
       .then(function (r) {
         if (r.s >= 200 && r.s < 300) {
           var when = r.j && (r.j.received_at || r.j.sent_at), txt = T.ok;
-          if (when) { var d = new Date(when); txt += ' ' + T.ok_time + ' ' + (isNaN(d) ? String(when) : d.toLocaleString(document.documentElement.lang || 'it', { dateStyle: 'long', timeStyle: 'short' })) + '.'; }
+          if (when) { var d = new Date(when); txt += ' ' + T.ok_time + ' ' + (isNaN(d) ? String(when) : d.toLocaleString(document.documentElement.lang || 'it', { dateStyle: 'long', timeStyle: 'short' })) + '.';  if (T.ok_help) txt += ' ' + T.ok_help; }
           form.hidden = true; show('v-ok', txt);
         } else show('v-bad', T.err_send);
       }).catch(function () { show('v-bad', T.err_send); });
