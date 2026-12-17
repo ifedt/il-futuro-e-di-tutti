@@ -9,7 +9,7 @@
    "le funzioni che usano siti o servizi di terzi (per esempio i collegamenti a contenuti online, i sottotitoli già pubblicati, gli elenchi e le raccolte, la cattura dal browser) possono funzionare solo in parte o smettere di funzionare quando questi cambiano."
   ],
   "limits_ack": "Ho letto e accetto espressamente queste differenze rispetto alle caratteristiche normalmente attese.",
-  "limits_err": "Spunta la casella per confermare di aver letto i limiti.",
+  "limits_err": "Spunta la casella per confermare di aver letto e accettato queste differenze.",
   "spec": {
    "heading": "Alcune clausole delle Condizioni",
    "formula": "Ho letto e approvo specificamente, ai sensi degli artt. 1341 e 1342 del Codice civile, le clausole elencate qui sopra (codice di conferma via email).",
