@@ -11,13 +11,13 @@ Version 6.5 · Datum des Inkrafttretens: 20/12/2026
 
 ## 1. Was ist DonorScribe?
 
-DonorScribe ist ein kostenloses Programm, das für die in Art. 6-bis vorgesehene nicht berufliche und nicht gewerbliche Nutzung bestimmt ist. Es hilft dir bei der Transkription und Verarbeitung von Audio-, Video- und Textinhalten. Für die Transkription nutzt es Modelle künstlicher Intelligenz von Drittanbietern, insbesondere Whisper von OpenAI, die in der Regel auf deinem Computer ausgeführt werden. Das Ergebnis hängt vor allem von diesen Modellen, der Qualität der Quelle und den Ressourcen deines Computers ab und kann Fehler, Auslassungen, falsch transkribierte Wörter oder Sätze enthalten, die in der Quelle nicht vorkommen. Einige Funktionen stellen eine Verbindung zu Websites, Plattformen und Diensten von Drittanbietern her, die sich im Laufe der Zeit ändern und über die der Verein keine Kontrolle hat (Art. 7.6-bis). DonorScribe ist keine professionelle Software. Die verfügbaren Funktionen und die technischen Anforderungen unterscheiden sich je nach installierter Version.
+DonorScribe ist ein kostenloses Programm, das für die in Art. 6-bis vorgesehene nicht berufliche und nicht gewerbliche Nutzung bestimmt ist. Es hilft Ihnen bei der Transkription und Verarbeitung von Audio-, Video- und Textinhalten. Für die Transkription nutzt es Modelle künstlicher Intelligenz von Drittanbietern, insbesondere Whisper von OpenAI, die in der Regel auf Ihrem Computer ausgeführt werden. Das Ergebnis hängt vor allem von diesen Modellen, der Qualität der Quelle und den Ressourcen Ihres Computers ab und kann Fehler, Auslassungen, falsch transkribierte Wörter oder Sätze enthalten, die in der Quelle nicht vorkommen. Einige Funktionen stellen eine Verbindung zu Websites, Plattformen und Diensten von Drittanbietern her, die sich im Laufe der Zeit ändern und über die der Verein keine Kontrolle hat (Art. 7.6-bis). DonorScribe ist keine professionelle Software. Die verfügbaren Funktionen und die technischen Anforderungen unterscheiden sich je nach installierter Version.
 
 ## 2. Lizenz und Übertragung
 
 Die Lizenz ist kostenlos, nicht ausschließlich und persönlich. Sie wird einer volljährigen natürlichen Person für die in Art. 6-bis definierte nicht berufliche und nicht gewerbliche Nutzung erteilt. Die berufliche oder gewerbliche Nutzung ist von der Lizenz nicht umfasst (Art. 3.1).
 
-Jede Lizenz erlaubt jeweils nur eine aktive Installation. Du kannst die Lizenz kostenlos auf einen anderen eigenen Computer übertragen, indem du die bisherige Installation deaktivierst und die neue aktivierst. Bei Bedarf kannst du den Verein um Unterstützung bitten.
+Jede Lizenz erlaubt jeweils nur eine aktive Installation. Sie können die Lizenz kostenlos auf einen anderen eigenen Computer übertragen, indem Sie die bisherige Installation deaktivieren und die neue aktivieren. Bei Bedarf können Sie den Verein um Unterstützung bitten.
 
 Für die Aktivierung des Programms und die regelmäßige Überprüfung seiner Lizenz ist eine Internetverbindung erforderlich. Kann das Programm die Online-Prüfung nicht durchführen, kann es während einer Karenzfrist von 14 Tagen weiter genutzt werden. Nach Ablauf dieser Frist bleibt das Programm gesperrt, bis die Online-Prüfung erfolgreich abgeschlossen ist. Die Regelung in Art. 8 zur Einstellung des Lizenzdienstes bleibt unberührt.
 
@@ -25,25 +25,25 @@ Für die Aktivierung des Programms und die regelmäßige Überprüfung seiner Li
 
 **3.1 Berufliche oder gewerbliche Nutzung.** Die Lizenz erlaubt es nicht, DonorScribe im Rahmen einer Arbeitstätigkeit oder einer beruflichen, unternehmerischen oder gewerblichen Tätigkeit zu nutzen, auch wenn diese nur gelegentlich oder unentgeltlich ausgeübt wird. DonorScribe ist für diese Zwecke weder vorgesehen noch geeignet. Wer es auf diese Weise nutzt, handelt außerhalb des Lizenzumfangs. Der Verein kann die in Art. 8 vorgesehenen Maßnahmen ergreifen. Art. 7.5 Buchst. c) und Art. 7.8 finden Anwendung.
 
-**3.2** Vorbehaltlich der gesetzlich gewährten Rechte darfst du die proprietären Komponenten von DonorScribe in dem Umfang vervielfältigen, der für die zulässige Installation und Nutzung erforderlich ist. Für ihre Verbreitung, Vermarktung oder Änderung ist die Genehmigung des Rechteinhabers erforderlich. Es ist untersagt, die Lizenzprüfungen zu umgehen, um das Programm über die in Art. 2 vorgesehenen Grenzen hinaus zu nutzen. Für Drittanbieterkomponenten gelten nach Art. 7.9 und 9 die jeweiligen Lizenzen.
+**3.2** Vorbehaltlich der gesetzlich gewährten Rechte dürfen Sie die proprietären Komponenten von DonorScribe in dem Umfang vervielfältigen, der für die zulässige Installation und Nutzung erforderlich ist. Für ihre Verbreitung, Vermarktung oder Änderung ist die Genehmigung des Rechteinhabers erforderlich. Es ist untersagt, die Lizenzprüfungen zu umgehen, um das Programm über die in Art. 2 vorgesehenen Grenzen hinaus zu nutzen. Für Drittanbieterkomponenten gelten nach Art. 7.9 und 9 die jeweiligen Lizenzen.
 
-**3.3** Verwende das Programm nur zum Erfassen, Verarbeiten oder Teilen von Inhalten, wenn du zu dem jeweiligen Vorgang berechtigt bist. Beachte die Rechte Dritter, den Schutz der Privatsphäre und die anwendbaren Bedingungen des Dienstes, aus dem die Inhalte stammen. Die bloße Verfügbarkeit eines Online-Links berechtigt nicht zu jeder Nutzung der Inhalte. Es ist untersagt, das Programm zur rechtswidrigen Umgehung von Zugangsbeschränkungen oder technischen Schutzmaßnahmen für Inhalte zu verwenden. Für Aufzeichnungen gilt außerdem Art. 7.11.
+**3.3** Verwenden Sie das Programm nur zum Erfassen, Verarbeiten oder Teilen von Inhalten, wenn Sie zu dem jeweiligen Vorgang berechtigt sind. Beachten Sie die Rechte Dritter, den Schutz der Privatsphäre und die anwendbaren Bedingungen des Dienstes, aus dem die Inhalte stammen. Die bloße Verfügbarkeit eines Online-Links berechtigt nicht zu jeder Nutzung der Inhalte. Es ist untersagt, das Programm zur rechtswidrigen Umgehung von Zugangsbeschränkungen oder technischen Schutzmaßnahmen für Inhalte zu verwenden. Für Aufzeichnungen gilt außerdem Art. 7.11.
 
-## 4. Deine Inhalte
+## 4. Ihre Inhalte
 
-Bei der lokalen Verarbeitung verbleiben Audio- und Videoinhalte, Dokumente und Texte auf deinem Gerät. Das Programm übermittelt sie nicht automatisch an den Verein. Funktionen, die einen externen Dienst nutzen, dürfen diesem die für den Vorgang erforderlichen Daten nur übermitteln, wenn du dich nach Erhalt der einschlägigen Informationen für die Nutzung dieser Funktionen entscheidest. Für die vom Verein durchgeführten Verarbeitungen gilt die Datenschutzerklärung.
+Bei der lokalen Verarbeitung verbleiben Audio- und Videoinhalte, Dokumente und Texte auf Ihrem Gerät. Das Programm übermittelt sie nicht automatisch an den Verein. Funktionen, die einen externen Dienst nutzen, dürfen diesem die für den Vorgang erforderlichen Daten nur übermitteln, wenn Sie sich nach Erhalt der einschlägigen Informationen für die Nutzung dieser Funktionen entscheiden. Für die vom Verein durchgeführten Verarbeitungen gilt die Datenschutzerklärung.
 
-In der vertriebenen Version werden die über Internetlinks erfassten Audio- und Videostreams als Zwischenmaterial für die Verarbeitung verwendet. Das Programm bietet keine gesonderten Funktionen zum Exportieren oder separaten Abspielen dieser Streams. Das Programm ist so konfiguriert, dass es seine eigenen Zwischendateien nach Abschluss der Vorgänge löscht, für die sie benötigt werden. Eine gewöhnliche Löschung gewährleistet nicht, dass die Dateien nicht wiederhergestellt werden können. Bewahre die Originale und die Ergebnisse, die du behalten möchtest, gemäß Art. 7.2 getrennt auf.
+In der vertriebenen Version werden die über Internetlinks erfassten Audio- und Videostreams als Zwischenmaterial für die Verarbeitung verwendet. Das Programm bietet keine gesonderten Funktionen zum Exportieren oder separaten Abspielen dieser Streams. Das Programm ist so konfiguriert, dass es seine eigenen Zwischendateien nach Abschluss der Vorgänge löscht, für die sie benötigt werden. Eine gewöhnliche Löschung gewährleistet nicht, dass die Dateien nicht wiederhergestellt werden können. Bewahren Sie die Originale und die Ergebnisse, die Sie behalten möchten, gemäß Art. 7.2 getrennt auf.
 
 ## 5. Spenden und Unentgeltlichkeit
 
-DonorScribe ist kostenlos. Der Verein bietet das Programm zur Erfüllung seiner satzungsmäßigen Zwecke an. Spenden sind freiwillig und unterstützen die satzungsmäßigen Zwecke des Vereins, einschließlich der Pflege, Aktualisierung und Entwicklung kostenloser digitaler Werkzeuge. Eine Spende ist keine Gegenleistung und keine Voraussetzung für die Erteilung, Aktivierung oder Nutzung der Lizenz. Du kannst dieselbe Lizenz mit denselben Funktionen auch ohne Spende erhalten, aktivieren und nutzen. Eine Spende schaltet keine Funktionen frei und begründet keinen Anspruch auf die Fortführung des Dienstes.
+DonorScribe ist kostenlos. Der Verein bietet das Programm zur Erfüllung seiner satzungsmäßigen Zwecke an. Spenden sind freiwillig und unterstützen die satzungsmäßigen Zwecke des Vereins, einschließlich der Pflege, Aktualisierung und Entwicklung kostenloser digitaler Werkzeuge. Eine Spende ist keine Gegenleistung und keine Voraussetzung für die Erteilung, Aktivierung oder Nutzung der Lizenz. Sie können dieselbe Lizenz mit denselben Funktionen auch ohne Spende erhalten, aktivieren und nutzen. Eine Spende schaltet keine Funktionen frei und begründet keinen Anspruch auf die Fortführung des Dienstes.
 
 ## 6. Mitteilungen
 
-Wir kontaktieren dich, wenn dies zur Verwaltung der Lizenz, zur Übermittlung des Lizenzschlüssels, zur Information über Aktualisierungen oder Sicherheitsfragen oder zur Beantwortung von Supportanfragen und Beanstandungen erforderlich ist.
+Wir kontaktieren Sie, wenn dies zur Verwaltung der Lizenz, zur Übermittlung des Lizenzschlüssels, zur Information über Aktualisierungen oder Sicherheitsfragen oder zur Beantwortung von Supportanfragen und Beanstandungen erforderlich ist.
 
-Auf der Website und in den Informationsbereichen von DonorScribe findest du gegebenenfalls Nachrichten zu den Projekten des Vereins und Einladungen, seine Initiativen zu unterstützen.
+Auf der Website und in den Informationsbereichen von DonorScribe finden Sie gegebenenfalls Nachrichten zu den Projekten des Vereins und Einladungen, seine Initiativen zu unterstützen.
 
 ## 6-bis. Nicht berufliche und nicht gewerbliche Nutzung sowie Begriffsbestimmungen
 
@@ -51,7 +51,7 @@ Als „nicht berufliche und nicht gewerbliche Nutzung“ gilt die Nutzung für p
 
 „Verbraucher“ ist eine natürliche Person, die den Vertrag zu Zwecken abschließt, die außerhalb ihrer kaufmännischen, unternehmerischen, handwerklichen oder beruflichen Tätigkeit liegen. Die Verbrauchereigenschaft richtet sich nach den gesetzlichen Vorschriften unter Berücksichtigung des Zwecks, zu dem der Vertrag geschlossen wird.
 
-Im Formular erklärst du, dass du DonorScribe ausschließlich für nicht berufliche und nicht gewerbliche Zwecke nutzen wirst. Bei gleicher Version hängen die Funktionen des Programms nicht von der angegebenen Nutzereigenschaft ab.
+Im Formular erklären Sie, dass Sie DonorScribe ausschließlich für nicht berufliche und nicht gewerbliche Zwecke nutzen werden. Bei gleicher Version hängen die Funktionen des Programms nicht von der angegebenen Nutzereigenschaft ab.
 
 ## 7. Ergebnisse und Haftung
 
@@ -59,9 +59,9 @@ Im Formular erklärst du, dass du DonorScribe ausschließlich für nicht berufli
 
 **a)** DonorScribe wird kostenlos „wie besehen“ mit den für die vertriebene Version beschriebenen Funktionen und Einschränkungen zur Nutzung überlassen. Der Verein verspricht weder, dass die Ergebnisse richtig, vollständig, aktuell oder für einen bestimmten Zweck geeignet sind, noch dass das Programm mit jedem Computer kompatibel ist oder sämtliche Funktionen durchgehend verfügbar sind.
 
-**b)** Die Ergebnisse werden von Modellen künstlicher Intelligenz von Drittanbietern erzeugt, insbesondere von Whisper von OpenAI. Sie hängen von diesen Modellen, der Qualität der Audioaufnahmen und der Inhalte, der Sprache sowie von der Leistung und Konfiguration deines Computers ab. Sie können ungenau, unvollständig oder falsch sein. Begriffe, Namen und Zahlen können falsch wiedergegeben werden. Es können auch Wörter oder Sätze erscheinen, die in der Quelle nicht vorkommen. Diese Einschränkungen gehören zur angebotenen Leistung und stellen für sich genommen keine Pflichtverletzung des Vereins dar.
+**b)** Die Ergebnisse werden von Modellen künstlicher Intelligenz von Drittanbietern erzeugt, insbesondere von Whisper von OpenAI. Sie hängen von diesen Modellen, der Qualität der Audioaufnahmen und der Inhalte, der Sprache sowie von der Leistung und Konfiguration Ihres Computers ab. Sie können ungenau, unvollständig oder falsch sein. Begriffe, Namen und Zahlen können falsch wiedergegeben werden. Es können auch Wörter oder Sätze erscheinen, die in der Quelle nicht vorkommen. Diese Einschränkungen gehören zur angebotenen Leistung und stellen für sich genommen keine Pflichtverletzung des Vereins dar.
 
-**c)** Du hast die in Art. 7.1-bis und im Hinweis nach Art. 7.13 genannten Einschränkungen zur Kenntnis genommen und mit der gesonderten Erklärung nach Art. 12 akzeptiert. Nach der Überprüfung entscheidest du selbst, ob und wie du die Ergebnisse verwendest (Art. 7.2).
+**c)** Sie haben die in Art. 7.1-bis und im Hinweis nach Art. 7.13 genannten Einschränkungen zur Kenntnis genommen und mit der gesonderten Erklärung nach Art. 12 akzeptiert. Nach der Überprüfung entscheiden Sie selbst, ob und wie Sie die Ergebnisse verwenden (Art. 7.2).
 
 **d)** Da das Lizenzverhältnis unentgeltlich ist, stellt der Verein das Programm und die Lizenz in der beschriebenen Version und zu den beschriebenen Bedingungen mit den Hinweisen nach Art. 7.1-bis und 7.13 bereit.
 
@@ -85,19 +85,19 @@ Der Verein veröffentlicht die bekannten Einschränkungen der vertriebenen Versi
 
 **g)** Die regelmäßige Überprüfung der Lizenz erfordert eine Internetverbindung. Es gilt eine Karenzfrist von 14 Tagen (Art. 2).
 
-**h)** Bewahre stets die Originaldateien auf und erstelle Sicherungskopien wichtiger Inhalte (Art. 7.2).
+**h)** Bewahren Sie stets die Originaldateien auf und erstellen Sie Sicherungskopien wichtiger Inhalte (Art. 7.2).
 
 **i)** Funktionen, die als „in Entwicklung“ oder „künftig“ bezeichnet werden, sind in der vertriebenen Version nicht verfügbar. Die Website und das Programm weisen sie als nicht verfügbar aus. Weder ihre Bereitstellung noch ein Zeitpunkt dafür werden zugesagt.
 
 ### 7.2 Überprüfung der Ergebnisse, Rekonstruktion des Kontexts und Sicherungskopien
 
-**a)** Bevor du ein Ergebnis verwendest, teilst, veröffentlichst oder einer Entscheidung zugrunde legst, musst du es mit der Originalquelle abgleichen und prüfen, ob es für die beabsichtigte Nutzung richtig und vollständig ist. Ohne diese Überprüfung darfst du dich nicht auf das Ergebnis verlassen.
+**a)** Bevor Sie ein Ergebnis verwenden, teilen, veröffentlichen oder einer Entscheidung zugrunde legen, müssen Sie es mit der Originalquelle abgleichen und prüfen, ob es für die beabsichtigte Nutzung richtig und vollständig ist. Ohne diese Überprüfung dürfen Sie sich nicht auf das Ergebnis verlassen.
 
-**b)** Bewahre die Originaldateien getrennt auf und erstelle Sicherungskopien der Daten und Ergebnisse, die du behalten möchtest.
+**b)** Bewahren Sie die Originaldateien getrennt auf und erstellen Sie Sicherungskopien der Daten und Ergebnisse, die Sie behalten möchten.
 
-**c)** Diese Vorkehrungen gehören zur gewöhnlichen Sorgfalt, die von dir erwartet wird. Gemäß Art. 1227 Abs. 2 des italienischen Zivilgesetzbuchs ist für Schäden, die du bei Anwendung dieser Sorgfalt hättest vermeiden können, kein Schadensersatz geschuldet.
+**c)** Diese Vorkehrungen gehören zur gewöhnlichen Sorgfalt, die von Ihnen erwartet wird. Gemäß Art. 1227 Abs. 2 des italienischen Zivilgesetzbuchs ist für Schäden, die Sie bei Anwendung dieser Sorgfalt hätten vermeiden können, kein Schadensersatz geschuldet.
 
-**d)** Um den Kontext besser zu verstehen und falsch wiedergegebene Begriffe zu korrigieren, kann es hilfreich sein, die Transkription von einem externen Programm für künstliche Intelligenz deiner Wahl überprüfen zu lassen. Der Verein stellt solche Programme weder bereit noch kontrolliert er sie. Er empfiehlt kein bestimmtes Programm und haftet nicht für deren Funktionsweise. Solche Programme können neue Fehler verursachen. Überprüfe das Ergebnis in jedem Fall anhand der Quelle. Prüfe vor der Übermittlung von Inhalten, ob du diese unter Beachtung des Gesetzes und der Rechte Dritter, insbesondere des Schutzes der Privatsphäre und personenbezogener Daten (Art. 7.11), übermitteln darfst und wie die Inhalte verarbeitet werden. Übermittle nur das unbedingt Erforderliche und bevorzuge Auszüge ohne personenbezogene Daten.
+**d)** Um den Kontext besser zu verstehen und falsch wiedergegebene Begriffe zu korrigieren, kann es hilfreich sein, die Transkription von einem externen Programm für künstliche Intelligenz Ihrer Wahl überprüfen zu lassen. Der Verein stellt solche Programme weder bereit noch kontrolliert er sie. Er empfiehlt kein bestimmtes Programm und haftet nicht für deren Funktionsweise. Solche Programme können neue Fehler verursachen. Überprüfen Sie das Ergebnis in jedem Fall anhand der Quelle. Prüfen Sie vor der Übermittlung von Inhalten, ob Sie diese unter Beachtung des Gesetzes und der Rechte Dritter, insbesondere des Schutzes der Privatsphäre und personenbezogener Daten (Art. 7.11), übermitteln dürfen und wie die Inhalte verarbeitet werden. Übermitteln Sie nur das unbedingt Erforderliche und bevorzugen Sie Auszüge ohne personenbezogene Daten.
 
 **e)** Für Anwendungen mit hohem Risiko gilt außerdem Art. 7.10.
 
@@ -107,19 +107,19 @@ DonorScribe ist ein Hilfsmittel für die nicht berufliche und nicht gewerbliche 
 
 ### 7.4 Nutzung des Programms, externe Dienste und Mitverursachung des Schadens durch den Geschädigten
 
-**a)** Verwende das Programm unter Beachtung der Nutzungsbedingungen und der Rechte an den Inhalten sowie der in Art. 7.2 vorgesehenen Vorkehrungen.
+**a)** Verwenden Sie das Programm unter Beachtung der Nutzungsbedingungen und der Rechte an den Inhalten sowie der in Art. 7.2 vorgesehenen Vorkehrungen.
 
 **b)** Der Verein haftet nicht für Schäden, die ausschließlich durch das Verhalten des Nutzers, sein Gerät oder durch Programme und Dienste Dritter verursacht werden, die der Nutzer eigenständig auswählt und nutzt.
 
-**c)** Hat dein schuldhaftes Verhalten zur Entstehung des Schadens beigetragen oder hättest du bei Anwendung der gewöhnlichen Sorgfalt einen Teil des Schadens vermeiden können, gilt Art. 1227 des italienischen Zivilgesetzbuchs. Der Schadensersatz mindert sich nach der Schwere des Verschuldens und dem Ausmaß der Folgen. Für vermeidbare Schäden ist kein Schadensersatz geschuldet.
+**c)** Hat Ihr schuldhaftes Verhalten zur Entstehung des Schadens beigetragen oder hätten Sie bei Anwendung der gewöhnlichen Sorgfalt einen Teil des Schadens vermeiden können, gilt Art. 1227 des italienischen Zivilgesetzbuchs. Der Schadensersatz mindert sich nach der Schwere des Verschuldens und dem Ausmaß der Folgen. Für vermeidbare Schäden ist kein Schadensersatz geschuldet.
 
 ### 7.5 Haftungsausschluss
 
-Jede der folgenden Bestimmungen ist eigenständig und von den übrigen unabhängig. Sie gilt im gesetzlich zulässigen Umfang und findet auf die in Art. 7.8 Buchst. a) genannten Fälle keine Anwendung. Die Rechte und Rechtsbehelfe, die dir das Gesetz bei Nichterfüllung, nicht ordnungsgemäßer Erfüllung oder fehlender Vertragsmäßigkeit gewährt, bleiben unberührt.
+Jede der folgenden Bestimmungen ist eigenständig und von den übrigen unabhängig. Sie gilt im gesetzlich zulässigen Umfang und findet auf die in Art. 7.8 Buchst. a) genannten Fälle keine Anwendung. Die Rechte und Rechtsbehelfe, die Ihnen das Gesetz bei Nichterfüllung, nicht ordnungsgemäßer Erfüllung oder fehlender Vertragsmäßigkeit gewährt, bleiben unberührt.
 
 **a) Ergebnisse.** Die Einschränkungen der Ergebnisse sind in Art. 7.1-bis beschrieben. Bei unterlassener Überprüfung der Ergebnisse gilt Art. 1227 des italienischen Zivilgesetzbuchs.
 
-**b) Von dir ausgewählte Dienste.** Art. 7.4 Buchst. b) gilt.
+**b) Von Ihnen ausgewählte Dienste.** Art. 7.4 Buchst. b) gilt.
 
 **c) Verbotene Nutzung (Art. 3.1 und 7.10).** Die Folgen der verbotenen Nutzung beurteilen sich nach den gesetzlichen Vorschriften über die Verursachung des Schadens und die Mitverursachung durch den Nutzer.
 
@@ -137,9 +137,9 @@ Eine rechtmäßig vorgenommene Änderung, Aussetzung oder Einstellung begründet
 
 Die Bestimmungen unter den einzelnen Buchstaben sind jeweils eigenständig im Sinne von Art. 7.8 Buchst. c) und gelten im gesetzlich zulässigen Umfang.
 
-**a) Externe Quellen und integrierte Komponenten.** Einige Funktionen von DonorScribe stellen eine Verbindung zu Websites, Plattformen und Diensten Dritter her, die hier als „externe Quellen“ bezeichnet werden. Beispiele sind die Verarbeitung von Inhalten, die über eine Online-Adresse erreichbar sind, das Lesen bereits veröffentlichter Untertitel, der Zugriff auf Listen und Sammlungen von Inhalten, die Nutzung einer Sitzung, in der du dich zuvor selbst angemeldet hast, um auf zugangsbeschränkte Inhalte zuzugreifen, die Erfassung von Inhalten aus dem Browser, der Abruf von Modellen und Komponenten aus Repositorien Dritter sowie die Nutzung externer Dienste für künstliche Intelligenz deiner Wahl. Der Verein kontrolliert die externen Quellen nicht. DonorScribe integriert außerdem von Dritten entwickelte Komponenten und Modelle, die hier als „integrierte Komponenten“ bezeichnet werden, beispielsweise das Modul zur Verarbeitung von Links, FFmpeg und die Erkennungsmodelle (Art. 7.9 und Art. 7.6-bis Buchst. g)).
+**a) Externe Quellen und integrierte Komponenten.** Einige Funktionen von DonorScribe stellen eine Verbindung zu Websites, Plattformen und Diensten Dritter her, die hier als „externe Quellen“ bezeichnet werden. Beispiele sind die Verarbeitung von Inhalten, die über eine Online-Adresse erreichbar sind, das Lesen bereits veröffentlichter Untertitel, der Zugriff auf Listen und Sammlungen von Inhalten, die Nutzung einer Sitzung, in der Sie sich zuvor selbst angemeldet haben, um auf zugangsbeschränkte Inhalte zuzugreifen, die Erfassung von Inhalten aus dem Browser, der Abruf von Modellen und Komponenten aus Repositorien Dritter sowie die Nutzung externer Dienste für künstliche Intelligenz Ihrer Wahl. Der Verein kontrolliert die externen Quellen nicht. DonorScribe integriert außerdem von Dritten entwickelte Komponenten und Modelle, die hier als „integrierte Komponenten“ bezeichnet werden, beispielsweise das Modul zur Verarbeitung von Links, FFmpeg und die Erkennungsmodelle (Art. 7.9 und Art. 7.6-bis Buchst. g)).
 
-**b) Quellen ändern sich.** Externe Quellen können sich jederzeit ändern, auch ohne Vorankündigung und selbst wenn sie lange funktioniert haben. Änderungen können die Nutzungsregeln, Richtlinien, Zugangsbedingungen, Formate, technischen Systeme, Schutzmaßnahmen, Begrenzungen für Anfragen, Preise, die Verfügbarkeit von Inhalten, Beschränkungen nach Land oder Netzwerk oder gesetzlich oder behördlich angeordnete Maßnahmen betreffen. Die davon abhängigen Funktionen können nur mit bestimmten Quellen funktionieren, Teilergebnisse liefern, nur für begrenzte Zeit funktionieren oder nicht mehr verfügbar sein. Beachte die Angaben zur vertriebenen Version (Art. 7.1-bis Buchst. d)).
+**b) Quellen ändern sich.** Externe Quellen können sich jederzeit ändern, auch ohne Vorankündigung und selbst wenn sie lange funktioniert haben. Änderungen können die Nutzungsregeln, Richtlinien, Zugangsbedingungen, Formate, technischen Systeme, Schutzmaßnahmen, Begrenzungen für Anfragen, Preise, die Verfügbarkeit von Inhalten, Beschränkungen nach Land oder Netzwerk oder gesetzlich oder behördlich angeordnete Maßnahmen betreffen. Die davon abhängigen Funktionen können nur mit bestimmten Quellen funktionieren, Teilergebnisse liefern, nur für begrenzte Zeit funktionieren oder nicht mehr verfügbar sein. Beachten Sie die Angaben zur vertriebenen Version (Art. 7.1-bis Buchst. d)).
 
 **c) Inhalte und Daten der Quellen.** Die Inhalte, Untertitel, Texte und Daten aus den Quellen stammen von Dritten. Der Verein prüft sie nicht auf Richtigkeit, Vollständigkeit, Rechtmäßigkeit oder Verfügbarkeit.
 
@@ -147,17 +147,17 @@ Die Bestimmungen unter den einzelnen Buchstaben sind jeweils eigenständig im Si
 
 **e) Dem Verein nicht zurechenbare Ursachen.** Änderungen der Quellen und von ihnen ergriffene Maßnahmen gehen von Dritten aus. Der Verein kann sie nicht verhindern. Verhindert eine Änderung oder Maßnahme die Erbringung einer geschuldeten Leistung, haftet der Verein nicht für Schäden, die ausschließlich darauf beruhen, sofern er nachweist, dass die Leistung aus einem ihm nicht zurechenbaren Grund unmöglich geworden ist (Art. 1218 und 1256 des italienischen Zivilgesetzbuchs). Die gesetzlichen Beweisregeln und Rechtsbehelfe bleiben unberührt.
 
-**f) Maßnahmen der Quellen dir gegenüber.** Eine Quelle kann dein Konto oder den Zugriff von einem Gerät oder Netzwerk einschränken, sperren oder vorübergehend aussetzen. Der Verein ist nicht Partei des Rechtsverhältnisses zwischen dir und der Quelle. Beachte die Nutzungsbedingungen der Quelle, auch wenn sie sich ändern (Art. 3.3). Um das Risiko zu verringern, kann das Programm den Versand von Anfragen verlangsamen oder vorübergehend anhalten (Art. 6 der Regeln zur verantwortungsvollen Nutzung). Für Schäden gilt Buchst. e).
+**f) Maßnahmen der Quellen Ihnen gegenüber.** Eine Quelle kann Ihr Konto oder den Zugriff von einem Gerät oder Netzwerk einschränken, sperren oder vorübergehend aussetzen. Der Verein ist nicht Partei des Rechtsverhältnisses zwischen Ihnen und der Quelle. Beachten Sie die Nutzungsbedingungen der Quelle, auch wenn sie sich ändern (Art. 3.3). Um das Risiko zu verringern, kann das Programm den Versand von Anfragen verlangsamen oder vorübergehend anhalten (Art. 6 der Regeln zur verantwortungsvollen Nutzung). Für Schäden gilt Buchst. e).
 
-**g) Integrierte Komponenten.** Der Verein kann integrierte Komponenten aktualisieren oder ersetzen. Für ihre Entfernung gilt Art. 8, wenn sie sich auf die angebotenen Funktionen auswirkt. Aus Vorsicht werden Aktualisierungen des Moduls zur Verarbeitung von Links erst nach einer Wartezeit ab Veröffentlichung der jeweiligen Version bereitgestellt. Die Wartezeit beträgt derzeit mindestens sieben Tage. Sie verzögert keine gesetzlich oder vertraglich geschuldeten Aktualisierungen (Art. 7.15). Die Erkennungsmodelle werden nach deiner Einwilligung aus einem externen Repositorium bezogen.
+**g) Integrierte Komponenten.** Der Verein kann integrierte Komponenten aktualisieren oder ersetzen. Für ihre Entfernung gilt Art. 8, wenn sie sich auf die angebotenen Funktionen auswirkt. Aus Vorsicht werden Aktualisierungen des Moduls zur Verarbeitung von Links erst nach einer Wartezeit ab Veröffentlichung der jeweiligen Version bereitgestellt. Die Wartezeit beträgt derzeit mindestens sieben Tage. Sie verzögert keine gesetzlich oder vertraglich geschuldeten Aktualisierungen (Art. 7.15). Die Erkennungsmodelle werden nach Ihrer Einwilligung aus einem externen Repositorium bezogen.
 
-**h) Umgebung deines Computers.** Das Betriebssystem, die Treiber, die Audiogeräte, die Antivirensoftware, die Programme, in die du diktierten Text einfügst, und die übrigen Programme auf deinem Computer können sich ändern. Solche Änderungen können einzelne Funktionen außer Betrieb setzen oder deren Funktionsweise verändern. Die für die vertriebene Version angegebenen technischen Anforderungen müssen erfüllt sein (Art. 7.1-bis Buchst. e)). Art. 7.4 gilt ebenfalls.
+**h) Umgebung Ihres Computers.** Das Betriebssystem, die Treiber, die Audiogeräte, die Antivirensoftware, die Programme, in die Sie diktierten Text einfügen, und die übrigen Programme auf Ihrem Computer können sich ändern. Solche Änderungen können einzelne Funktionen außer Betrieb setzen oder deren Funktionsweise verändern. Die für die vertriebene Version angegebenen technischen Anforderungen müssen erfüllt sein (Art. 7.1-bis Buchst. e)). Art. 7.4 gilt ebenfalls.
 
 **i) Hinweise.** Zusätzlich zu den gesetzlich oder nach den Nutzungsbedingungen vorgeschriebenen Mitteilungen (Art. 7.15 und 8) weist der Verein, soweit ihm dies möglich ist, im Programm oder auf der Website auf bekannte Änderungen der Quellen hin. Fehlt ein freiwilliger Hinweis, bedeutet dies nicht, dass eine Funktion verfügbar oder mit einer Quelle kompatibel ist.
 
 ### 7.7 Freistellung bei verbotener beruflicher oder gewerblicher Nutzung
 
-**a)** Wenn du das Programm entgegen Art. 3.1 für berufliche oder gewerbliche Zwecke nutzt, stellst du den Verein im gesetzlich zulässigen Umfang von den finanziellen Folgen begründeter Ansprüche Dritter frei, soweit diese unmittelbar aus dieser Nutzung entstehen und dir zuzurechnen sind.
+**a)** Wenn Sie das Programm entgegen Art. 3.1 für berufliche oder gewerbliche Zwecke nutzen, stellen Sie den Verein im gesetzlich zulässigen Umfang von den finanziellen Folgen begründeter Ansprüche Dritter frei, soweit diese unmittelbar aus dieser Nutzung entstehen und Ihnen zuzurechnen sind.
 
 **b)** In diesem Umfang umfasst die Freistellung die Beträge, die Dritten aufgrund einer vollstreckbaren Entscheidung oder eines angemessenen Vergleichs geschuldet werden, sowie die Erstattung angemessener und nachgewiesener rechtlicher und technischer Kosten der gerichtlichen und außergerichtlichen Rechtsverteidigung.
 
@@ -191,7 +191,7 @@ Die Bestimmungen unter den einzelnen Buchstaben sind jeweils eigenständig im Si
 
 ### 7.11 Aufzeichnungen und Rechte Dritter
 
-Bevor du Inhalte aufzeichnest, erfasst, verarbeitest oder teilst, prüfe, ob du die einzelnen Vorgänge im Einklang mit dem Gesetz und den Rechten Dritter vornehmen darfst. Dazu gehören der Schutz der Privatsphäre, das Urheberrecht und die anwendbaren Geheimhaltungspflichten. Soweit erforderlich, erteile die vorgeschriebenen Informationen, bestimme eine geeignete Rechtsgrundlage und hole die erforderlichen Einwilligungen oder Genehmigungen ein.
+Bevor Sie Inhalte aufzeichnen, erfassen, verarbeiten oder teilen, prüfen Sie, ob Sie die einzelnen Vorgänge im Einklang mit dem Gesetz und den Rechten Dritter vornehmen dürfen. Dazu gehören der Schutz der Privatsphäre, das Urheberrecht und die anwendbaren Geheimhaltungspflichten. Soweit erforderlich, erteilen Sie die vorgeschriebenen Informationen, bestimmen Sie eine geeignete Rechtsgrundlage und holen Sie die erforderlichen Einwilligungen oder Genehmigungen ein.
 
 Es ist untersagt, DonorScribe zum rechtswidrigen Abhören oder Abfangen von Kommunikation oder zum Erfassen, Verarbeiten oder Verbreiten von Inhalten unter Verstoß gegen das Gesetz oder die Rechte Dritter zu verwenden. Der Verein behält im gesetzlich zulässigen Umfang seine Rückgriffsrechte gegenüber Personen, die gegen diesen Artikel verstoßen. Für die nach Art. 3.1 verbotene berufliche oder gewerbliche Nutzung gilt außerdem Art. 7.7.
 
@@ -205,7 +205,7 @@ Die bloße Nichtausübung oder verspätete Ausübung eines Rechts begründet auc
 
 Vor dem ersten Verarbeitungsvorgang zeigt DonorScribe in der Benutzeroberfläche den folgenden Hinweis an. Der vollständige Text bleibt während der Nutzung leicht zugänglich und wird in die exportierten Dateien aufgenommen, soweit das Dateiformat dies zulässt.
 
-> Automatische Transkription möglicherweise fehlerhaft oder unvollständig: Überprüfe den Inhalt vor der Verwendung stets anhand der Originalquelle.
+> Automatische Transkription möglicherweise fehlerhaft oder unvollständig: Überprüfen Sie den Inhalt vor der Verwendung stets anhand der Originalquelle.
 
 ### 7.14 Vorstandsmitglieder, Mitarbeitende und Ehrenamtliche
 
@@ -217,17 +217,17 @@ Der Verein informiert den Nutzer über erforderliche Aktualisierungen, einschlie
 
 Soweit gesetzlich zulässig, haftet der Verein nicht für einen Mangel, der ausschließlich darauf zurückzuführen ist, dass eine Aktualisierung nicht innerhalb einer angemessenen Frist installiert wurde, sofern er den Nutzer über die Verfügbarkeit der Aktualisierung und die Folgen einer unterlassenen Installation informiert hat und die unterlassene oder fehlerhafte Installation nicht auf Mängel der bereitgestellten Anweisungen zurückzuführen ist.
 
-Du kannst die Nutzung der Lizenz jederzeit beenden, indem du DonorScribe deinstallierst.
+Sie können die Nutzung der Lizenz jederzeit beenden, indem Sie DonorScribe deinstallieren.
 
 ### 7.16 Meldungen und Beschwerden
 
-Um ein Problem zu melden oder eine schriftliche Beschwerde einzureichen, schreibe an **donorscribe.licenza@ilfuturoeditutti.it**. Gib zur leichteren Prüfung die Version des Programms, die betroffene Funktion und, sofern verfügbar, die Lizenzreferenz an. Übermittle nur die Informationen, die zur Beschreibung des Problems erforderlich sind. Der Verein prüft die Meldung kostenlos und antwortet innerhalb einer angemessenen Frist. Die Unterstützung begründet keine Pflicht, einen bestimmten Erfolg zu erzielen. Die gesetzlichen Rechtsbehelfe bleiben unberührt. Wenn du Verbraucher bist, steht dir weiterhin der Rechtsweg offen. Du kannst auch verfügbare Verfahren der alternativen Streitbeilegung nutzen. Der Verein prüft im Einzelfall nach dem anwendbaren Recht, ob er an solchen Verfahren teilnimmt.
+Um ein Problem zu melden oder eine schriftliche Beschwerde einzureichen, schreiben Sie an **donorscribe.licenza@ilfuturoeditutti.it**. Geben Sie zur leichteren Prüfung die Version des Programms, die betroffene Funktion und, sofern verfügbar, die Lizenzreferenz an. Übermitteln Sie nur die Informationen, die zur Beschreibung des Problems erforderlich sind. Der Verein prüft die Meldung kostenlos und antwortet innerhalb einer angemessenen Frist. Die Unterstützung begründet keine Pflicht, einen bestimmten Erfolg zu erzielen. Die gesetzlichen Rechtsbehelfe bleiben unberührt. Wenn Sie Verbraucher sind, steht Ihnen weiterhin der Rechtsweg offen. Sie können auch verfügbare Verfahren der alternativen Streitbeilegung nutzen. Der Verein prüft im Einzelfall nach dem anwendbaren Recht, ob er an solchen Verfahren teilnimmt.
 
 ## 8. Änderungen von Funktionen, Aussetzung und Widerruf der Lizenz
 
 Der Verein kann die betroffenen Funktionen ändern, beschränken oder aussetzen, um gesetzliche Pflichten oder behördliche Anordnungen zu erfüllen, konkreten Risiken für die Sicherheit oder Integrität des Programms zu begegnen, bei einer konkret begründeten Beanstandung die Rechte des Vereins, der Nutzer oder Dritter zu schützen oder auf technische Änderungen, Änderungen der Vertragsbedingungen oder Richtlinien einer externen Quelle oder auf deren Einstellung oder Nichtverfügbarkeit zu reagieren, wenn die Funktion von dieser Quelle abhängt und diese Umstände den Betrieb der Funktion verhindern oder einschränken. Die Maßnahme steht in einem angemessenen Verhältnis zu dem Grund, der sie rechtfertigt, verursacht für den Nutzer keine zusätzlichen Kosten und lässt die übrigen Funktionen unberührt, soweit dies vernünftigerweise möglich ist. Der Verein teilt wesentliche Änderungen mit und informiert dabei über die Art und den Zeitpunkt der Änderung sowie über das Recht, den Vertrag zu beenden, oder über die Möglichkeit, die vertragsgemäße Version beizubehalten. In den gesetzlich vorgesehenen Fällen erfolgt die Mitteilung mit angemessenem Vorlauf auf einem dauerhaften Datenträger. Ist eine Maßnahme aufgrund einer plötzlichen Änderung einer Quelle, eines dringenden Sicherheitsproblems oder einer gesetzlichen Pflicht eilbedürftig, informiert der Verein den Nutzer so bald wie möglich. Gesetzlich vorgeschriebene Ankündigungsfristen sind dabei einzuhalten.
 
-Liegen konkrete Anhaltspunkte für einen Missbrauch der Lizenz, eine nach Art. 3.1 verbotene Nutzung, eine Manipulation der Prüfmechanismen oder ein schwerwiegender Verstoß gegen die Nutzungsbedingungen oder die Regeln zur verantwortungsvollen Nutzung vor, kann der Verein eine vorübergehende und verhältnismäßige Aussetzung vornehmen. Der Widerruf bleibt festgestellten Verstößen vorbehalten, bei denen eine weniger einschneidende Maßnahme nicht ausreichen würde.
+Liegen konkrete Anhaltspunkte für einen Missbrauch der Lizenz, eine nach Art. 3.1 verbotene Nutzung, eine Manipulation der Prüfmechanismen oder einen schwerwiegenden Verstoß gegen die Nutzungsbedingungen oder die Regeln zur verantwortungsvollen Nutzung vor, kann der Verein eine vorübergehende und verhältnismäßige Aussetzung vornehmen. Der Widerruf bleibt festgestellten Verstößen vorbehalten, bei denen eine weniger einschneidende Maßnahme nicht ausreichen würde.
 
 Individuelle Maßnahmen werden von einer damit betrauten Person getroffen, begründet und dem Nutzer mitgeteilt. Sofern nicht aus Sicherheitsgründen oder zur Erfüllung einer gesetzlichen Pflicht ein sofortiges Eingreifen erforderlich ist, benachrichtigt der Verein den Nutzer vor der Entscheidung und gibt ihm Gelegenheit zur Stellungnahme. Der Nutzer kann gemäß Art. 7 und 8 der Regeln zur verantwortungsvollen Nutzung eine Überprüfung beantragen, indem er an **donorscribe.licenza@ilfuturoeditutti.it** schreibt. Muss das Programm die Maßnahme ohne Verbindung zum Server umsetzen, kann der Verein sie auch mittels eines unterzeichneten Dokuments mitteilen, das offline überprüfbar ist.
 
@@ -261,15 +261,15 @@ Für die Erteilung der Lizenz ist das vom Nutzer angegebene Land maßgeblich. Da
 
 ## 12. Volljährigkeit, Zustimmung und gesonderte Genehmigung
 
-**Geschäftsfähigkeit und Erklärungen.** Du erklärst, dass du mindestens 18 Jahre alt und zum Abschluss des Vertrags geschäftsfähig bist. Du erklärst außerdem, dass du DonorScribe ausschließlich für nicht berufliche und nicht gewerbliche Zwecke nutzen wirst (Art. 6-bis). Die Erklärung zum Land wird gesondert mit folgendem Wortlaut eingeholt:
+**Geschäftsfähigkeit und Erklärungen.** Sie erklären, dass Sie mindestens 18 Jahre alt und zum Abschluss des Vertrags geschäftsfähig sind. Sie erklären außerdem, dass Sie DonorScribe ausschließlich für nicht berufliche und nicht gewerbliche Zwecke nutzen werden (Art. 6-bis). Die Erklärung zum Land wird gesondert mit folgendem Wortlaut eingeholt:
 
 > Ich erkläre, dass das angegebene Land dem Land meines gewöhnlichen Aufenthalts entspricht und dass ich die Bedingungen der territorialen Verfügbarkeit zur Kenntnis genommen habe.
 
-**1. Zustimmung zu den Nutzungsbedingungen.** Vor deiner Zustimmung kannst du die dir vorgelegten Fassungen der Nutzungsbedingungen und der Regeln zur verantwortungsvollen Nutzung einsehen und herunterladen. Sobald derselbe Bildschirm geöffnet wird, sind die wesentlichen Punkte der bekannten Einschränkungen nach Art. 7.1-bis zusammen mit einem Link zum vollständigen Text oberhalb des Kontrollkästchens für die allgemeine Zustimmung sichtbar. Das Kontrollkästchen ist nicht vorausgewählt und enthält folgenden Wortlaut:
+**1. Zustimmung zu den Nutzungsbedingungen.** Vor Ihrer Zustimmung können Sie die Ihnen vorgelegten Fassungen der Nutzungsbedingungen und der Regeln zur verantwortungsvollen Nutzung einsehen und herunterladen. Sobald derselbe Bildschirm geöffnet wird, sind die wesentlichen Punkte der bekannten Einschränkungen nach Art. 7.1-bis zusammen mit einem Link zum vollständigen Text oberhalb des Kontrollkästchens für die allgemeine Zustimmung sichtbar. Das Kontrollkästchen ist nicht vorausgewählt und enthält folgenden Wortlaut:
 
 > Ich habe die Nutzungsbedingungen und die Regeln zur verantwortungsvollen Nutzung von DonorScribe gelesen und stimme ihnen zu.
 
-Das Formular erfasst außerdem über gesonderte, nicht vorausgewählte Kontrollkästchen deine Bestätigung, dass du volljährig und zum Abschluss des Vertrags geschäftsfähig bist, deine Kenntnisnahme der Datenschutzerklärung und deine Erklärung zum Land. Ein weiteres Kontrollkästchen enthält folgenden Wortlaut:
+Das Formular erfasst außerdem über gesonderte, nicht vorausgewählte Kontrollkästchen Ihre Bestätigung, dass Sie volljährig und zum Abschluss des Vertrags geschäftsfähig sind, Ihre Kenntnisnahme der Datenschutzerklärung und Ihre Erklärung zum Land. Ein weiteres Kontrollkästchen enthält folgenden Wortlaut:
 
 > Ich werde DonorScribe ausschließlich für nicht berufliche und nicht gewerbliche Zwecke nutzen.
 
@@ -300,4 +300,4 @@ Das Formular erfasst außerdem über gesonderte, nicht vorausgewählte Kontrollk
 
 **Kurztext für den Bildschirm**
 
-> DonorScribe ist kostenlos, ausschließlich für die nicht berufliche und nicht gewerbliche Nutzung bestimmt und wird „wie besehen“ bereitgestellt. Automatische Transkriptionen können Wörter auslassen, hinzufügen oder falsch wiedergeben. Überprüfe das Ergebnis vor der Verwendung stets anhand der Originalquelle und bewahre eine Kopie wichtiger Dateien auf. Ein anderes KI-Tool kann dir helfen, den Kontext zu rekonstruieren. Überprüfe auch dessen Korrekturen anhand der Quelle. Funktionen, die Websites und Dienste Dritter nutzen, können ausfallen, wenn sich diese ändern. Deine gesetzlichen Rechte bleiben unberührt.
+> DonorScribe ist kostenlos, ausschließlich für die nicht berufliche und nicht gewerbliche Nutzung bestimmt und wird „wie besehen“ bereitgestellt. Automatische Transkriptionen können Wörter auslassen, hinzufügen oder falsch wiedergeben. Überprüfen Sie das Ergebnis vor der Verwendung stets anhand der Originalquelle und bewahren Sie eine Kopie wichtiger Dateien auf. Ein anderes KI-Tool kann Ihnen helfen, den Kontext zu rekonstruieren. Überprüfen Sie auch dessen Korrekturen anhand der Quelle. Funktionen, die Websites und Dienste Dritter nutzen, können ausfallen, wenn sich diese ändern. Ihre gesetzlichen Rechte bleiben unberührt.
