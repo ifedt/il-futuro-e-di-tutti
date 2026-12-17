@@ -703,7 +703,18 @@ if v65_on(): PAGES["rec"] = page_recesso
 EMBEDS = {"home": "home", "work": "cosa-facciamo", "accanto": "accanto", "about": "chi-siamo", "support": "sostienici"}
 
 
+V65P = json.load(open(os.path.join(ROOT, "tools", "testi_v65_pubblici.json"), encoding="utf-8"))
+def apply_v65_public():
+    """Dalla v6.5: testi pubblici senza uso professionale (approvati da Rosa il 17/12). Con v6.4 attiva non cambia nulla."""
+    if not v65_on(): return
+    for l, p in V65P.items():
+        if not p: raise SystemExit("Condizioni v6.5: mancano i testi pubblici in " + l + " (tools/testi_v65_pubblici.json)")
+        T[l]["who_p"] = p["who_p"]; T[l]["terr_decl"] = p["terr_decl"]
+        assert p["ds_old"] in T[l]["ds_lead"], l
+        T[l]["ds_lead"] = T[l]["ds_lead"].replace(p["ds_old"], p["ds_new"])
+
 def generate():
+    apply_v65_public()
     for l in LANGS:
         for route, render in PAGES.items():
             page = render(l)
