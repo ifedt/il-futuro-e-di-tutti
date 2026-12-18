@@ -5,7 +5,9 @@
   "t1b": "Registrati gratis",
   "t2h": "Collegamento di download scaduto",
   "t2p": "Nessun problema! Per la tua sicurezza, i collegamenti di download hanno una validità limitata. Puoi richiederne uno nuovo.",
-  "t2b": "Richiedi nuovo collegamento"
+  "t2b": "Richiedi nuovo collegamento",
+  "key_label": "Hai già una chiave di licenza? Incollala qui per scaricare DonorScribe.",
+  "key_err": "La chiave non è valida o non è attiva. Controlla di averla copiata per intero."
  },
  "en": {
   "t1h": "Welcome to DonorScribe!",
@@ -13,7 +15,9 @@
   "t1b": "Register for free",
   "t2h": "Your download link has expired",
   "t2p": "No worries! For your security, download links are only valid for a limited time. You can request a new one.",
-  "t2b": "Request a new link"
+  "t2b": "Request a new link",
+  "key_label": "Already have a licence key? Paste it here to download DonorScribe.",
+  "key_err": "The key is invalid or inactive. Check that you copied the whole key."
  },
  "fr": {
   "t1h": "Bienvenue sur DonorScribe !",
@@ -21,7 +25,9 @@
   "t1b": "Inscrivez-vous gratuitement",
   "t2h": "Lien de téléchargement expiré",
   "t2p": "Aucun souci ! Pour votre sécurité, les liens de téléchargement ont une durée de validité limitée. Vous pouvez en demander un nouveau.",
-  "t2b": "Demander un nouveau lien"
+  "t2b": "Demander un nouveau lien",
+  "key_label": "Vous avez déjà une clé de licence ? Collez-la ici pour télécharger DonorScribe.",
+  "key_err": "La clé est invalide ou inactive. Vérifiez que vous l’avez copiée en entier."
  },
  "de": {
   "t1h": "Willkommen bei DonorScribe!",
@@ -29,7 +35,9 @@
   "t1b": "Kostenlos registrieren",
   "t2h": "Ihr Download-Link ist abgelaufen",
   "t2p": "Kein Problem! Zu Ihrer Sicherheit sind Download-Links nur begrenzte Zeit gültig. Sie können einen neuen Link anfordern.",
-  "t2b": "Neuen Link anfordern"
+  "t2b": "Neuen Link anfordern",
+  "key_label": "Haben Sie bereits einen Lizenzschlüssel? Fügen Sie ihn hier ein, um DonorScribe herunterzuladen.",
+  "key_err": "Der Schlüssel ist ungültig oder inaktiv. Prüfen Sie, ob Sie ihn vollständig kopiert haben."
  },
  "es": {
   "t1h": "¡Te damos la bienvenida a DonorScribe!",
@@ -37,6 +45,8 @@
   "t1b": "Regístrate gratis",
   "t2h": "Enlace de descarga caducado",
   "t2p": "¡No te preocupes! Por tu seguridad, los enlaces de descarga tienen una validez limitada. Puedes solicitar uno nuevo.",
-  "t2b": "Solicitar un nuevo enlace"
+  "t2b": "Solicitar un nuevo enlace",
+  "key_label": "¿Ya tienes una clave de licencia? Pégala aquí para descargar DonorScribe.",
+  "key_err": "La clave no es válida o no está activa. Comprueba que la has copiado entera."
  }
 }
