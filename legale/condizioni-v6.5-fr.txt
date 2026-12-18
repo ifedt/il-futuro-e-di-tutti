@@ -275,7 +275,7 @@ Le formulaire recueille également, au moyen de cases distinctes et non précoch
 
 **2. Prise de connaissance des limites connues.** Les points essentiels des limites connues visées à l’art. 7.1-bis restent visibles à l’écran. Une deuxième case, distincte et non précochée, comporte la formule suivante :
 
-> J’ai lu et j’accepte expressément ces différences par rapport aux caractéristiques normalement attendues.
+> J’ai lu et compris ces limites, communes aux logiciels de transcription automatique, et je les accepte expressément en cochant cette case.
 
 **3. Approbation spécifique.** L’approbation des clauses qui l’exigent est recueillie séparément au moyen d’une troisième case non précochée et confirmée par un code à usage unique envoyé aux coordonnées vérifiées. Le code est associé à cette opération précise et aux textes affichés. Le formulaire énumère les clauses par numéro et par titre court, avec pour chacune un lien vers son texte intégral, et présente la formule suivante :
 

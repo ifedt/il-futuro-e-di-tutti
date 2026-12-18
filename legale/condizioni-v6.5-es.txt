@@ -275,7 +275,7 @@ El formulario recoge también, mediante casillas separadas y no preseleccionadas
 
 **2. Toma de conocimiento de las limitaciones conocidas.** Los puntos esenciales de las limitaciones conocidas del art. 7.1-bis siguen visibles en pantalla. Una segunda casilla, separada y no preseleccionada, contiene la siguiente fórmula:
 
-> He leído y acepto expresamente estas diferencias con respecto a las características que normalmente cabe esperar.
+> He leído y entendido estas limitaciones, comunes en los programas de transcripción automática, y las acepto expresamente al marcar esta casilla.
 
 **3. Aprobación específica.** La aprobación de las cláusulas que la requieren se recoge por separado mediante una tercera casilla no preseleccionada y se confirma con un código de un solo uso enviado a los datos de contacto verificados. El código queda asociado a esa operación concreta y a los textos mostrados. El formulario enumera las cláusulas por número y título breve, cada una con un enlace a su texto íntegro, y presenta la siguiente fórmula:
 

@@ -275,7 +275,7 @@ The form also uses separate, non-pre-ticked checkboxes to record your confirmati
 
 **2. Acknowledgement of the known limitations.** The key points of the known limitations set out in art. 7.1-bis remain visible on screen. A second, separate checkbox, which is not pre-ticked, reads:
 
-> I have read and expressly accept these differences from the characteristics normally expected.
+> I’ve read and understood these limitations, which are common to automatic transcription software, and I expressly accept them by ticking this box.
 
 **3. Specific approval.** Approval of the clauses that require it is obtained separately through a third checkbox that is not pre-ticked and is confirmed with a one-time code sent to the verified contact details. The code is associated with that specific transaction and the texts displayed. The form lists the clauses by number and short title, each with a link to the full text, and displays the following wording:
 
