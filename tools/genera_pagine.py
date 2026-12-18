@@ -411,7 +411,7 @@ def page_attiva(l):
      f'<p><button type="button" class="button button-coral" id="att-open">{e(a["open_btn"])}</button> '
      f'<button type="button" class="button button-secondary-dark" id="att-copy" data-done="{_esc(a["copied"])}">{e(a["copy"])}</button></p>'
      f'<p>{e(a["fallback"])}</p><p>{e(a["nodl"])} <a class="text-link" href="{url(l,"dl")}">{e(a["download"])}</a></p></div>'
-     f'<div id="att-no" class="ds-terr-box" hidden><h2>{e(a["nokey_h"])}</h2><p>{e(a["nokey_p"])}</p><p><a class="button button-coral" href="{url(l,"mod")}">{e(a["request"])}</a></p></div>'
+     f'<div id="att-no" class="ds-terr-box" hidden><h2>{e(a["nokey_h"])}</h2><p>{e(a["nokey_p"])}</p><p><a class="button button-coral" href="{url(l,"mod")}">{e(a["request"])}</a></p><p>{e(a["nodl"])} <a class="text-link" href="{url(l,"dl")}">{e(a["download"])}</a></p></div>'
      f'<noscript><p>{e(a["noscript"])}</p></noscript></div></div></section>'
      + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/donorscribe-attiva.js" defer></script>'))
 
