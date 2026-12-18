@@ -21,6 +21,24 @@ for _l, _x in TPC.items():
         _t["what_items"] = [(_t["what_items"][0][0], _x["what_first"])] + list(_t["what_items"][1:])
     REV[_l]["tool"] = _x["sw_lead"]
     _RS.setdefault("do_story_p", {})[_l] = _x["do_story"]
+# Revisione dal file Word di Rosa (18/12/2026): schede approvate; testi ChatGPT Sol in 5 lingue
+REV18 = json.load(open(os.path.join(ROOT, "tools", "testi_revisione_18_12.json"), encoding="utf-8"))
+def _cap(x): return x[:1].upper() + x[1:]
+for _l, _x in REV18.items():
+    _t = T[_l]
+    TPC[_l]["h3_p"] = _x["h3_p"]
+    _link = [ln for ln in _t["content_p"].split("\n") if ln.startswith("[LINK: ")]   # niente frase sull'IP: resta il link all'informativa
+    _t["content_p"] = _x["content_p"] + "".join("\n" + ln for ln in _link)
+    _t["who_p2"] = _x["why_personal"]
+    for _k in ("sup_note_emo", "bank_eyebrow", "bank_p", "imp_note", "imp_note_short"): _t[_k] = _x[_k]
+    for _k in ("imp_items", "imp_items_ds"):
+        if _t.get(_k): _t[_k] = list(_t[_k][:-1]) + [_x["imp_tech"]]
+    _fa = list(_t["first_about"])
+    _fa[2] = (_fa[2][0], _x["inst"]); _fa[3] = (_fa[3][0], _x["rights"]); _fa[4] = (_fa[4][0], _x["comm"])
+    _t["first_about"] = _fa; _t["first_work"] = _fa[1:]
+    for _k, _v in (("c6_desc", "tech_home"), ("work_s3_p", "work_s3_p"), ("acc_guide", "acc_guide"), ("dn_p1", "dn_p1"), ("acc_contact_p", "acc_contact_p"), ("acc_support_p", "acc_support_p")):
+        if _x.get(_v): _RS.setdefault(_k, {})[_l] = _x[_v]
+    _t["_site_tech"], _t["_companies"] = _x["site_tech"], _x["companies"]
 def tutto_pc(l):
     x = TPC[l]
     cards = "".join(f'<article class="ds-hl-card"><h3>{e(x[a])}</h3><p>{e(x[b])}</p></article>' for a, b in (("h1_t", "h1_p"), ("h2_t", "h2_p"), ("h3_t", "h3_p")))
@@ -164,7 +182,7 @@ def payments(l, tax=False, emo=False):
         more = f'<details class="ifedt-more"><summary>{e(t["emo_more"])}</summary><div class="donation-grid ds-grid">{mc}</div></details>'
     banksec = (
      f'<section class="bank-section" id="bonifico"><div class="container bank-grid"><div><p class="eyebrow dark">{e(t["bank_eyebrow"])}</p><h2>{e(t["bank_h"])}</h2><p>{e(t["bank_p"])}</p>'
-     f'<p><strong>{e(t["reason"])}:</strong> {e(t["reason_v"]).replace(" - [RIFERIMENTO]", "")}</p><p class="external-note ds-left">{e(t["bank_note"])}</p>' + (f'<p class="ds-left"><strong>{e(RS(l, "bank_zero"))}</strong></p>' if emo and RS(l, "bank_zero") else '') + f'</div>'
+     f'<p><strong>{e(t["reason"])}:</strong> {e(t["reason_v"]).replace(" - [RIFERIMENTO]", "")}</p><p class="external-note ds-left">{e(t["bank_note"])}</p>' + f'</div>'
      f'<div class="iban-box ds-iban"><div><small>{e(t["holder"])}</small><strong>{HOLDER}</strong></div>'
      f'<div><small>{e(t["iban"])}</small><strong id="iban-val">{IBAN_SP}</strong></div>'
      f'<div><small>{e(t["cf"])}</small><strong>{CF}</strong></div>'
@@ -201,11 +219,12 @@ def impact(l, variant=None):
             ph = RS(l, f"c{i+1}_phrase"); ds = RS(l, f"c{i+1}_desc") if use_desc else None
             return (f'<article class="ifedt-card" data-tone="{tone}"><div class="ifedt-row">{icon(ic, tone)}<h3>{e(ti)}</h3></div>'
                     + (f'<p class="ifedt-phrase">{e(ph)}</p>' if ph else '') + (f'<p class="ifedt-copy">{e(ds or de)}</p>' if (ds or de) else '') + '</article>')
+        if variant == "work" and t.get("_site_tech"): cards[-1] = (cards[-1][0], _cap(t["_site_tech"]))   # «per lo studio, la ricerca non professionale e le attività personali»
         grid = "".join(card_html(i, ti, de, ic, tone) for i, ((ti, de), (ic, tone)) in enumerate(zip(cards, PROJECT_ICONS)))
         more = f'<p><a class="text-link" href="{url(l, "work")}">{e(RS(l, "sup_see_work"))}</a></p>' if variant == "support" and RS(l, "sup_see_work") else ""
         return (f'<section class="volunteer-section ifedt-impact" id="impatto"><div class="container"><p class="eyebrow dark">{e(t["imp_eyebrow"])}</p><h2>{e(title_h)}</h2>'
                 + (f'<p class="ifedt-lead">{e(lead)}</p>' if lead else '') + f'<div class="ifedt-grid">{grid}</div>'
-                + (f'<p><strong>{e(bold)}</strong></p>' if bold else '') + (f'<p>{e(close)}</p>' if close else '') + (f'<p>{e(report)}</p>' if report else '')
+                + (f'<p><strong>{e(bold)}</strong></p>' if bold else '') + (f'<p>{e(close)}</p>' if close else '') + (f'<p>{e(report)}</p>' if report else '') + (f'<p>{e(t["_companies"])}</p>' if variant in ("work", "support") and t.get("_companies") else '')
                 + (f'<p>{e(t["imp_note"])}</p>' if not x else '') + more + fiscal + '</div></section>')
     if variant == "dona" and RS(l, "imp_h_dona"):
         head_ = head_.replace(e(t["imp_h"]), e(RS(l, "imp_h_dona")))
@@ -236,8 +255,7 @@ def page_ds(l):
     extra = ""
     if t.get("what_items"):
         items = "".join(f"<li><strong>{e(a)}</strong>: {e(b)}</li>" for a, b in t["what_items"])
-        extra = (f'<ul class="ds-list">{items}</ul><h3>{e(t["who_h"])}</h3><p>{e(t["who_p"])}</p>'
-                 f'<h3>{e(t["content_h"])}</h3>' + "".join((f'<p><a class="text-link" href="{url(l,"priv")}">{e(x[7:-1])}</a></p>' if x.startswith("[LINK: ") else f'<p><span class="todo">{e(x)}</span></p>' if x.startswith("[") else f"<p>{e(x)}</p>") for x in t["content_p"].split("\n")))
+        extra = (f'<ul class="ds-list">{items}</ul><h3>{e(t["who_h"])}</h3><p>{e(t["who_p"])}</p>' + (f'<p>{e(t["who_p2"])}</p>' if t.get("who_p2") else '') + f'<h3>{e(t["content_h"])}</h3>' + "".join((f'<p><a class="text-link" href="{url(l,"priv")}">{e(x[7:-1])}</a></p>' if x.startswith("[LINK: ") else f'<p><span class="todo">{e(x)}</span></p>' if x.startswith("[") else f"<p>{e(x)}</p>") for x in t["content_p"].split("\n")))
     what = f'<p>{e(t["what_p1"])}</p>' if t.get("what_p1") else ""
     free_line = f'<p><strong>{e(t["lic_free_line"])}</strong></p>' if t.get("lic_free_line") else ""
     free_line += f'<div class="ds-terr">{ml(t.get("terr_notice_ds", t["terr_notice"]))}</div>'
@@ -290,7 +308,7 @@ def page_dona(l):
         req = (f'<section class="bank-section" id="hai-richiesto"><div class="container volunteer-grid"><div><h2>{e(t["dn_h"])}</h2></div><div><p>{e(RS(l, "dn_p1"))}</p></div></div></section>')
     story = ""
     if RS(l, "do_story_h"):
-        story = (f'<section class="volunteer-section" id="prima-di-iniziare"><div class="container volunteer-grid"><div><h2>{e(RS(l, "do_story_h"))}</h2></div><div><p>{e(RS(l, "do_story_p"))}</p></div></div></section>')
+        story = (f'<section class="volunteer-section ifedt-callout-section" id="prima-di-iniziare"><div class="container"><aside class="ifedt-callout"><h2>{e(RS(l, "do_story_h"))}</h2><p>{e(RS(l, "do_story_p"))}</p></aside></div></section>')
     else:
         story = before(l)
     thanks = (f'<section class="volunteer-section" id="grazie"><div class="container"><p class="ds-free"><strong>{e(RS(l, "do_thanks"))}</strong></p></div></section>' if RS(l, "do_thanks") else "")
@@ -422,7 +440,7 @@ def page_software(l):
     x, r = SWT[l], REV[l]
     return (head(l, x["title"], x["desc"], "sw") + header(l, "sw")
         + f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><h1>{e(x["h1"])}</h1><p class="page-lead">{e(x["lead"])}</p></div>'
-          f'<article class="support-trust-card"><h2>DonorScribe</h2><p>{e(r["tool"])}</p><p class="donor-emphasis">{e(r["gift"])}</p>'
+          f'<article class="support-trust-card sw-card"><h2>DonorScribe</h2><p>{e(r["tool"])}</p><p class="donor-emphasis">{e(r["gift"])}</p>'
           f'<div class="ds-cta"><a class="button button-coral" href="{url(l,"dona")}">{e(T[l]["cta_don"])}</a><a class="plain-cta" href="{url(l,"ds")}">{e(x["b1"])}</a></div></article></div></section>\n'
         + footer(l))
 
