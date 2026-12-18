@@ -77,7 +77,7 @@
   "errsend": "Non siamo riusciti a inviare la richiesta. Riprova.",
   "almost": "Ci siamo quasi!",
   "sent": "Abbiamo ricevuto i tuoi dati.",
-  "sentemail": "Ti abbiamo inviato un messaggio. Aprilo e conferma il tuo recapito. Controlla anche la cartella della posta indesiderata.",
+  "sentemail": "Ti abbiamo inviato un messaggio. Aprilo e conferma il tuo recapito. Se non trovi l’email, controlla anche le cartelle Promozioni e Spam.",
   "agehelp": ""
  },
  "en": {
@@ -163,7 +163,7 @@
   "errsend": "We could not submit your request. Please try again.",
   "almost": "Nearly there!",
   "sent": "We have received your details.",
-  "sentemail": "We have sent you a message. Open it to verify your email address. Check your junk mail folder if necessary.",
+  "sentemail": "We have sent you a message. Open it to verify your email address. If you can’t find the email, check Promotions and Spam too.",
   "senttg": "Complete verification via Telegram.",
   "agehelp": "Select your age group if you wish."
  },
@@ -250,7 +250,7 @@
   "errsend": "Votre demande n’a pas pu être envoyée. Réessayez.",
   "almost": "Vous y êtes presque !",
   "sent": "Nous avons reçu vos informations.",
-  "sentemail": "Nous vous avons envoyé un message. Ouvrez-le pour confirmer votre adresse e-mail. Vérifiez également vos courriers indésirables.",
+  "sentemail": "Nous vous avons envoyé un message. Ouvrez-le pour confirmer votre adresse e-mail. Si vous ne trouvez pas l’e-mail, vérifiez aussi les rubriques Promotions et Spam.",
   "senttg": "Terminez la vérification de vos coordonnées via Telegram.",
   "agehelp": ""
  },
@@ -337,7 +337,7 @@
   "errsend": "Ihr Antrag konnte nicht übermittelt werden. Versuchen Sie es erneut.",
   "almost": "Fast geschafft!",
   "sent": "Wir haben Ihre Angaben erhalten.",
-  "sentemail": "Wir haben Ihnen eine Nachricht gesendet. Öffnen Sie diese, um Ihre E-Mail-Adresse zu bestätigen. Überprüfen Sie auch Ihren Spam-Ordner.",
+  "sentemail": "Wir haben Ihnen eine Nachricht gesendet. Öffnen Sie diese, um Ihre E-Mail-Adresse zu bestätigen. Wenn Sie die E-Mail nicht finden, schauen Sie auch unter „Werbung“ und „Spam“ nach.",
   "senttg": "Schließen Sie die Bestätigung Ihrer Kontaktdaten über Telegram ab.",
   "agehelp": ""
  },
@@ -424,7 +424,7 @@
   "errsend": "No hemos podido enviar tu solicitud. Inténtalo de nuevo.",
   "almost": "¡Ya casi está!",
   "sent": "Hemos recibido tus datos.",
-  "sentemail": "Te hemos enviado un mensaje. Ábrelo para verificar tu correo electrónico. Revisa también la carpeta de correo no deseado.",
+  "sentemail": "Te hemos enviado un mensaje. Ábrelo para verificar tu correo electrónico. Si no encuentras el correo, revisa también las secciones Promociones y Spam.",
   "senttg": "Completa la verificación de tus datos de contacto mediante Telegram.",
   "agehelp": ""
  }
