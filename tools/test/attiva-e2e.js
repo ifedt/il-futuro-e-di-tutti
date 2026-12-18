@@ -7,7 +7,7 @@ const html=await p.content();const keyShown=await p.isVisible('#att-key')?await 
 const fragLeft=new URL(p.url()).hash;const leak=reqs.concat(fails).some(u=>!u.startsWith('donorscribe://')&&/OMNI-/i.test(decodeURIComponent(u)));
 const tried=fails.concat(reqs).some(u=>u.startsWith('donorscribe://attiva?k='+(expectKey||'@@')));
 const okNo=await p.isVisible('#att-no');
-const good=(keyShown===expectKey)&&!fragLeft&&!leak&&(expectKey?tried:!tried)&&(expectKey?!okNo:okNo)&&!errs.length;if(!good)bad++;
+const good=(keyShown===expectKey)&&!fragLeft&&!leak&&!tried&&!(await p.isVisible("#att-open"))&&(expectKey?!okNo:okNo)&&!errs.length;if(!good)bad++;
 console.log(good?'OK  ':'FALLITA',name,'| chiave mostrata:',keyShown,'| frammento rimasto:',fragLeft||'(nessuno)','| chiave in richieste di rete:',leak,'| apertura donorscribe://:',tried,'| avviso senza chiave:',okNo,'| errori pagina',errs);
 if(expectKey){await p.click('#att-copy');await p.waitForTimeout(200)}
 await p.close()}

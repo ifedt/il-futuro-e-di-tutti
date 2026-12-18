@@ -424,7 +424,7 @@ def page_modulo(l):
      + limits_block(l)[1]
      + specific_block(l)
      + f'<fieldset class="f-row"><legend class="f-label">{e(m["choices"])}</legend>'
-       + chk("product", m["product"]) + chk("improve", m["improve"]) + chk("collabconsent", m["collabconsent"]) + chk("fundraising", m["fundraising"])
+       + chk("fundraising", m["fundraising"]) + chk("product", m["product"]) + chk("improve", m["improve"]) + chk("collabconsent", m["collabconsent"])
        + f'<small class="f-help">{e(m["revoke"])} {e(m["nopenalty"])}</small></fieldset>'
      + f'<div class="f-trap" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"/></div>'
      + f'<button class="button button-coral" type="submit">{e(m["submit"])}</button></form><div id="modulo-out" class="v-out" role="status" aria-live="polite" hidden></div>')
@@ -482,9 +482,9 @@ def page_scarica(l):
      f'<section class="volunteer-section"><div class="container"><div id="dl-box" data-lang="{l}">'
      f'<div id="dl-need" class="ds-terr-box" hidden><h2>{e(SCA[l]["t1h"])}</h2><p>{e(SCA[l]["t1p"])}</p><p><a class="button button-coral" href="{url(l,"mod")}">{e(SCA[l]["t1b"])}</a></p></div>'
      f'<p id="dl-ready" hidden><button type="button" class="button button-coral" id="dl-btn">{e(t["dl_btn"])}</button><br/>{e(t["dl_micro"])}</p>'
-     + source_line(l) +
      f'<div id="dl-err" class="v-out v-bad" role="alert" hidden><h2>{e(SCA[l]["t2h"])}</h2><p>{e(SCA[l]["t2p"])}</p><p><a class="button button-coral" href="{url(l,"mod")}">{e(SCA[l]["t2b"])}</a></p></div></div></div></section>'
      + payments(l) + avviso(l)
+     + f'<section class="volunteer-section"><div class="container">{source_line(l)}</div></section>'
      + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script><script src="/donorscribe-scarica.js" defer></script>'))
 
 ATT = json.load(open(os.path.join(ROOT, "tools", "testi_attiva.json"), encoding="utf-8"))
@@ -499,8 +499,7 @@ def page_attiva(l):
      f'<section class="volunteer-section"><div class="container"><div id="att-box" data-lang="{l}">'
      f'<div id="att-ok" hidden><p>{e(a["lead"])}</p><p><strong>{e(a["key_label"])}</strong></p>'
      f'<p><code id="att-key" class="ds-key"></code></p>'
-     f'<p><button type="button" class="button button-coral" id="att-open">{e(a["open_btn"])}</button> '
-     f'<button type="button" class="button button-secondary-dark" id="att-copy" data-done="{_esc(a["copied"])}">{e(a["copy"])}</button></p>'
+     f'<p><button type="button" class="button button-coral" id="att-copy" data-done="{_esc(a["copied"])}">{e(a["copy"])}</button></p>'
      f'<p>{e(a["fallback"])}</p><p>{e(a["nodl"])} <a class="text-link" href="{url(l,"dl")}">{e(a["download"])}</a></p></div>'
      f'<div id="att-no" class="ds-terr-box" hidden><h2>{e(a["nokey_h"])}</h2><p>{e(a["nokey_p"])}</p><p><a class="button button-coral" href="{url(l,"mod")}">{e(a["request"])}</a></p><p>{e(a["nodl"])} <a class="text-link" href="{url(l,"dl")}">{e(a["download"])}</a></p></div>'
      f'<noscript><p>{e(a["noscript"])}</p></noscript></div></div></section>'
