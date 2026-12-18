@@ -275,7 +275,7 @@ Das Formular erfasst außerdem über gesonderte, nicht vorausgewählte Kontrollk
 
 **2. Kenntnisnahme der bekannten Einschränkungen.** Die wesentlichen Punkte der bekannten Einschränkungen nach Art. 7.1-bis bleiben auf dem Bildschirm sichtbar. Ein zweites, gesondertes und nicht vorausgewähltes Kontrollkästchen enthält folgenden Wortlaut:
 
-> Ich habe die Angaben zu diesen Abweichungen von den üblicherweise zu erwartenden Merkmalen gelesen und akzeptiere diese Abweichungen ausdrücklich.
+> Ich habe diese Einschränkungen, die bei Programmen zur automatischen Transkription üblich sind, gelesen und verstanden und akzeptiere sie ausdrücklich, indem ich dieses Kästchen ankreuze.
 
 **3. Gesonderte Genehmigung.** Die Genehmigung der Klauseln, für die sie erforderlich ist, wird gesondert über ein drittes, nicht vorausgewähltes Kontrollkästchen eingeholt und mit einem Einmalcode bestätigt, der an die verifizierten Kontaktdaten gesendet wird. Der Code ist diesem konkreten Vorgang und den angezeigten Texten zugeordnet. Das Formular führt die Klauseln mit Nummer, Kurztitel und einem Link zum jeweiligen vollständigen Wortlaut auf und zeigt folgende Erklärung an:
 
