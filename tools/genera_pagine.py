@@ -480,7 +480,9 @@ def page_scarica(l):
     return (head(l, t["dl_btn"], t["dl_btn"], "dl") + header(l, "dl") +
      f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">DonorScribe</p><h1>{e(t["dl_btn"])}</h1></div></div></section>'
      f'<section class="volunteer-section"><div class="container"><div id="dl-box" data-lang="{l}">'
-     f'<div id="dl-need" class="ds-terr-box" hidden><h2>{e(SCA[l]["t1h"])}</h2><p>{e(SCA[l]["t1p"])}</p><p><a class="button button-coral" href="{url(l,"mod")}">{e(SCA[l]["t1b"])}</a></p></div>'
+     f'<div id="dl-need" class="ds-terr-box" hidden><h2>{e(SCA[l]["t1h"])}</h2><p>{e(SCA[l]["t1p"])}</p><p><a class="button button-coral" href="{url(l,"mod")}">{e(SCA[l]["t1b"])}</a></p>'
+     f'<form id="dl-keyform" novalidate><p><label for="dl-key">{e(SCA[l]["key_label"])}</label><br/><input class="f-in" id="dl-key" name="key" type="text" placeholder="OMNI-XXXX-XXXX-XXXX-XXXX" autocomplete="off" maxlength="40"/></p>'
+     f'<p><button class="button button-secondary-dark" type="submit" id="dl-keybtn">{e(t["dl_btn"])}</button></p><p id="dl-keyerr" class="f-err" role="alert" hidden>{e(SCA[l]["key_err"])}</p></form></div>'
      f'<p id="dl-ready" hidden><button type="button" class="button button-coral" id="dl-btn">{e(t["dl_btn"])}</button><br/>{e(t["dl_micro"])}</p>'
      f'<div id="dl-err" class="v-out v-bad" role="alert" hidden><h2>{e(SCA[l]["t2h"])}</h2><p>{e(SCA[l]["t2p"])}</p><p><a class="button button-coral" href="{url(l,"mod")}">{e(SCA[l]["t2b"])}</a></p></div></div></div></section>'
      + payments(l) + avviso(l)
@@ -500,10 +502,10 @@ def page_attiva(l):
      f'<div id="att-ok" hidden><p>{e(a["lead"])}</p><p><strong>{e(a["key_label"])}</strong></p>'
      f'<p><code id="att-key" class="ds-key"></code></p>'
      f'<p><button type="button" class="button button-coral" id="att-copy" data-done="{_esc(a["copied"])}">{e(a["copy"])}</button></p>'
-     f'<p>{e(a["fallback"])}</p><p>{e(a["nodl"])} <a class="text-link" href="{url(l,"dl")}">{e(a["download"])}</a></p></div>'
+     f'<p>{e(a["fallback"])}</p><p>{e(a["nodl"])}</p><p><button type="button" class="button button-coral" id="att-dl">{e(a["download"])}</button></p><p id="att-dlerr" class="f-err" role="alert" hidden>{e(SCA[l]["key_err"])}</p></div>'
      f'<div id="att-no" class="ds-terr-box" hidden><h2>{e(a["nokey_h"])}</h2><p>{e(a["nokey_p"])}</p><p><a class="button button-coral" href="{url(l,"mod")}">{e(a["request"])}</a></p><p>{e(a["nodl"])} <a class="text-link" href="{url(l,"dl")}">{e(a["download"])}</a></p></div>'
      f'<noscript><p>{e(a["noscript"])}</p></noscript></div></div></section>'
-     + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/donorscribe-attiva.js" defer></script>'))
+     + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe-attiva.js" defer></script>'))
 
 SWT = json.load(open(os.path.join(ROOT, "tools", "testi_software_sites.json"), encoding="utf-8"))
 
