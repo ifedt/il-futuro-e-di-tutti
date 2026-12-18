@@ -11,6 +11,20 @@ _RS = json.load(open(os.path.join(ROOT, "tools", "testi_restyling.json"), encodi
 def RS(l, key, default=None):
     """Testo della revisione per lingua; se manca in quella lingua torna il valore di prima (nessun buco)."""
     return _RS.get(key, {}).get(l) or default
+# «Tutto sul PC, senza abbonamenti» + uso non professionale (Rosa 18/12/2026, testi ChatGPT): sovrascrive i testi precedenti in 5 lingue
+TPC = json.load(open(os.path.join(ROOT, "tools", "testi_tutto_sul_pc.json"), encoding="utf-8"))
+for _l, _x in TPC.items():
+    _t = T[_l]
+    _t["ds_lead"], _t["lic_free_line"], _t["ds_desc"], _t["who_p"], _t["terr_decl"] = _x["lead"], _x["free_line"], _x["ds_desc"], _x["who_p"], _x["terr_decl"]
+    _t["content_p"] = _x["content_p"] + "\n" + "\n".join(_t["content_p"].split("\n")[1:])
+    if _x.get("what_first"):
+        _t["what_items"] = [(_t["what_items"][0][0], _x["what_first"])] + list(_t["what_items"][1:])
+    REV[_l]["tool"] = _x["sw_lead"]
+    _RS.setdefault("do_story_p", {})[_l] = _x["do_story"]
+def tutto_pc(l):
+    x = TPC[l]
+    cards = "".join(f'<article class="ds-hl-card"><h3>{e(x[a])}</h3><p>{e(x[b])}</p></article>' for a, b in (("h1_t", "h1_p"), ("h2_t", "h2_p"), ("h3_t", "h3_p")))
+    return f'<section class="ds-highlight" id="sul-pc"><div class="container"><h2>{e(x["h_title"])}</h2><div class="ds-hl-grid">{cards}</div><p class="ds-hl-note">{e(x["h_note"])}</p></div></section>'
 CSS = "/donorscribe-base.css"  # copia del foglio di stile del sito, indipendente dal nome (con hash) che cambia a ogni esportazione di ChatGPT Sites
 _esc = html.escape
 def e(x, quote=True):
@@ -230,6 +244,7 @@ def page_ds(l):
     return (head(l, t["ds_title"], t["ds_desc"], "ds") + header(l, "ds") +
      f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">{e(t["ds_eyebrow"])}</p><h1>{e(t["ds_h1"])}</h1><p class="page-lead">{e(t["ds_lead"])}</p>'
      f'<p class="ds-cta"><a class="button button-coral" href="#licenza">{e(t["cta_lic"])}</a> <a class="button button-secondary-dark" href="#dona">{e(t["cta_don"])}</a></p>{free_line}</div></div></section>'
+     + tutto_pc(l) +
      f'<section class="volunteer-section" id="cose"><div class="container volunteer-grid"><div><h2>{e(t["what_h"])}</h2></div><div>{what}{extra}</div></div></section>'
      f'<section class="bank-section" id="licenza"><div class="container volunteer-grid"><div><h2>{e(t["lic_h"])}</h2><{lt} class="ds-list">{li}</{lt}></div>'
      f'<div><h3>{e(t["lic_how"])}</h3><p>{e(t["lic_how_p"])}</p>{send}'

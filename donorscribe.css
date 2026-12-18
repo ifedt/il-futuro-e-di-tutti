@@ -83,3 +83,11 @@
   overflow-wrap: anywhere;
 }
 .ds-off{opacity:.45;cursor:not-allowed;pointer-events:none}
+
+.ds-highlight{padding:40px 0;background:#eef6f4}
+.ds-highlight h2{margin:0 0 20px}
+.ds-hl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:16px}
+.ds-hl-card{background:#fff;border:1px solid #dce5e2;border-radius:16px;padding:20px;overflow-wrap:anywhere}
+.ds-hl-card h3{margin:0 0 8px;color:#205c57}
+.ds-hl-card p{margin:0}
+.ds-hl-note{margin:18px 0 0;font-size:.95rem;color:#52615e}
