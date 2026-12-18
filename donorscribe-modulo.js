@@ -24,13 +24,15 @@
   function validate() {
     var f = form.elements, ok = true, first = null;
     function bad(id, msg) { ok = false; err(id, msg); if (!first) first = document.getElementById('row-' + id) || document.getElementById(id); }
-    ['first', 'last', 'country', 'usage', 'email', 'decl', 'minor', 'specific'].forEach(function (k) { err(k, ''); });
+    ['first', 'last', 'country', 'usage', 'nonprof', 'limits', 'email', 'decl', 'minor', 'specific'].forEach(function (k) { err(k, ''); });
     if (!f.first.value.trim()) bad('first', T.firsthelp); else if (f.first.value.length > 80) bad('first', T.max80);
     if (!f.last.value.trim()) bad('last', T.lasthelp); else if (f.last.value.length > 80) bad('last', T.max80);
     if (!f.country.value) bad('country', T.countryerror);
-    if (!f.usage_type.value) bad('usage', T.usage_err);
+    if (f.usage_type) { if (!f.usage_type.value) bad('usage', T.usage_err); }   // fino alla v6.4
+    if (f.nonprof && !f.nonprof.checked) bad('nonprof', form.getAttribute('data-errnonprof'));   // dalla v6.5: dichiarazione di uso non professionale
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email.value.trim())) bad('email', T.emailerror);
     if (!(f.age_declaration.checked && f.terms.checked && f.privacy_ack.checked && f.territory_ok.checked)) bad('decl', T.errterms);
+    if (f.accept_limits && !f.accept_limits.checked) bad('limits', form.getAttribute('data-errlimits'));   // dalla v6.5: presa d'atto dei limiti noti
     if (specificOn() && !f.accept_specific.checked) bad('specific', form.getAttribute('data-errspecific'));   // Condizioni v6.3: seconda casella, distinta dalla prima
     if (first && first.scrollIntoView) first.scrollIntoView({ block: 'center' });
     return ok;
@@ -44,8 +46,9 @@
       news: !!f.product.checked, fundraising: !!f.fundraising.checked, data_use: !!f.improve.checked, collab: !!f.collabconsent.checked,
       website: f.website.value };
     var C = CFG.conditions || {}, h = (C.sha256 || {})[lang] || '';
-    body.usage_type = f.usage_type.value; body.conditions_version = C.version || ''; body.conditions_sha256 = h;   // impronta del testo delle condizioni mostrato nella lingua scelta
+    body.usage_type = f.usage_type ? f.usage_type.value : 'personale'; body.conditions_version = C.version || ''; body.conditions_sha256 = h;   // impronta del testo delle condizioni mostrato nella lingua scelta
     if ((CFG.privacy || {}).version) body.privacy_version = CFG.privacy.version;   // versione dell'informativa (v3.2): si accende in modulo-config.js solo quando il server la accetta
+    if (f.accept_limits) body.accept_limits = !!f.accept_limits.checked;   // v6.5: atto distinto, registrato dal server
     if (specificOn()) body.accept_specific = !!f.accept_specific.checked;   // il codice monouso lo gestisce il server, con una sua pagina
     body.email = f.email.value.trim();   // il canale di conferma è solo l'email
     return body;
@@ -56,6 +59,10 @@
     var out = document.getElementById('modulo-out'); out.hidden = false;
     if (CFG.enabled && !/^[0-9a-f]{64}$/.test(payload().conditions_sha256)) { out.textContent = T.errsend; out.className = 'v-out v-bad'; return; }   // senza impronta delle condizioni il server rifiuterebbe
     if (!CFG.enabled) { out.textContent = form.getAttribute('data-off'); out.className = 'v-out v-warn'; return; }
+    if (form.getAttribute('data-sending') === '1') return;   // un solo invio alla volta: un clic ripetuto (o Invio + clic) non crea più richieste
+    var sendBtn = form.querySelector('button[type=submit]');
+    var unlock = function () { form.removeAttribute('data-sending'); if (sendBtn) { sendBtn.disabled = false; sendBtn.removeAttribute('aria-busy'); } };
+    form.setAttribute('data-sending', '1'); if (sendBtn) { sendBtn.disabled = true; sendBtn.setAttribute('aria-busy', 'true'); }
     fetch(CFG.apiBase + '/api/v1/public/license-requests', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload()) })
       .then(function (r) { return r.json().then(function (j) { return { s: r.status, j: j }; }); })
       .then(function (r) {
@@ -69,12 +76,13 @@
           else p.textContent = T.almost + ' ' + T.sent + ' ' + T.sentemail;
           out.appendChild(p);
           if (specificOn() && r.j.review !== 'pending') { var q = document.createElement('p'); q.textContent = form.getAttribute('data-codenote'); out.appendChild(q); }   // v6.3: avviso del codice monouso (email separata)
-          form.hidden = true; form.parentNode.appendChild(out);
+          form.hidden = true; form.parentNode.appendChild(out);   // inviato: il modulo resta bloccato
         } else {
+          unlock();
           out.className = 'v-out v-bad';
           var d = r.j && r.j.detail; out.textContent = (d && d.message) || T.errsend;   // 403 territory_excluded: messaggio nella lingua scelta
         }
-      }).catch(function () { out.className = 'v-out v-bad'; out.textContent = T.errnetwork; });
+      }).catch(function () { unlock(); out.className = 'v-out v-bad'; out.textContent = T.errnetwork; });
   });
   window.DSModulo = { validate: validate, payload: payload };
 })();

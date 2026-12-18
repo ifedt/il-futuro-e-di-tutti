@@ -11,6 +11,38 @@ _RS = json.load(open(os.path.join(ROOT, "tools", "testi_restyling.json"), encodi
 def RS(l, key, default=None):
     """Testo della revisione per lingua; se manca in quella lingua torna il valore di prima (nessun buco)."""
     return _RS.get(key, {}).get(l) or default
+# «Tutto sul PC, senza abbonamenti» + uso non professionale (Rosa 18/12/2026, testi ChatGPT): sovrascrive i testi precedenti in 5 lingue
+TPC = json.load(open(os.path.join(ROOT, "tools", "testi_tutto_sul_pc.json"), encoding="utf-8"))
+for _l, _x in TPC.items():
+    _t = T[_l]
+    _t["ds_lead"], _t["lic_free_line"], _t["ds_desc"], _t["who_p"], _t["terr_decl"] = _x["lead"], _x["free_line"], _x["ds_desc"], _x["who_p"], _x["terr_decl"]
+    _t["content_p"] = _x["content_p"] + "\n" + "\n".join(_t["content_p"].split("\n")[1:])
+    if _x.get("what_first"):
+        _t["what_items"] = [(_t["what_items"][0][0], _x["what_first"])] + list(_t["what_items"][1:])
+    REV[_l]["tool"] = _x["sw_lead"]
+    _RS.setdefault("do_story_p", {})[_l] = _x["do_story"]
+# Revisione dal file Word di Rosa (18/12/2026): schede approvate; testi ChatGPT Sol in 5 lingue
+REV18 = json.load(open(os.path.join(ROOT, "tools", "testi_revisione_18_12.json"), encoding="utf-8"))
+def _cap(x): return x[:1].upper() + x[1:]
+for _l, _x in REV18.items():
+    _t = T[_l]
+    TPC[_l]["h3_p"] = _x["h3_p"]
+    _link = [ln for ln in _t["content_p"].split("\n") if ln.startswith("[LINK: ")]   # niente frase sull'IP: resta il link all'informativa
+    _t["content_p"] = _x["content_p"] + "".join("\n" + ln for ln in _link)
+    _t["who_p2"] = _x["why_personal"]
+    for _k in ("sup_note_emo", "bank_eyebrow", "bank_p", "imp_note", "imp_note_short"): _t[_k] = _x[_k]
+    for _k in ("imp_items", "imp_items_ds"):
+        if _t.get(_k): _t[_k] = list(_t[_k][:-1]) + [_x["imp_tech"]]
+    _fa = list(_t["first_about"])
+    _fa[2] = (_fa[2][0], _x["inst"]); _fa[3] = (_fa[3][0], _x["rights"]); _fa[4] = (_fa[4][0], _x["comm"])
+    _t["first_about"] = _fa; _t["first_work"] = _fa[1:]
+    for _k, _v in (("c6_desc", "tech_home"), ("work_s3_p", "work_s3_p"), ("acc_guide", "acc_guide"), ("dn_p1", "dn_p1"), ("acc_contact_p", "acc_contact_p"), ("acc_support_p", "acc_support_p")):
+        if _x.get(_v): _RS.setdefault(_k, {})[_l] = _x[_v]
+    _t["_site_tech"], _t["_companies"] = _x["site_tech"], _x["companies"]
+def tutto_pc(l):
+    x = TPC[l]
+    cards = "".join(f'<article class="ds-hl-card"><h3>{e(x[a])}</h3><p>{e(x[b])}</p></article>' for a, b in (("h1_t", "h1_p"), ("h2_t", "h2_p"), ("h3_t", "h3_p")))
+    return f'<section class="ds-highlight" id="sul-pc"><div class="container"><h2>{e(x["h_title"])}</h2><div class="ds-hl-grid">{cards}</div><p class="ds-hl-note">{e(x["h_note"])}</p></div></section>'
 CSS = "/donorscribe-base.css"  # copia del foglio di stile del sito, indipendente dal nome (con hash) che cambia a ogni esportazione di ChatGPT Sites
 _esc = html.escape
 def e(x, quote=True):
@@ -21,7 +53,7 @@ ROUTES = {
     "home": "", "work": "cosa-facciamo", "accanto": "accanto", "about": "chi-siamo",
     "support": "sostienici", "tax": "sostienici/benefici-fiscali",
     "ds": "software/donorscribe", "dona": "dona", "ver": "software/donorscribe/verifica",
-    "mod": "software/donorscribe/richiedi", "cond": "legale/condizioni",
+    "mod": "software/donorscribe/richiedi", "rec": "software/donorscribe/recesso", "cond": "legale/condizioni",
     "dl": "software/donorscribe/scarica", "sw": "software", "priv": "legale/privacy",
     "aup": "legale/aup", "don": "legale/donatori", "act": "attiva", "missing": "404",
 }
@@ -53,7 +85,8 @@ def ml(x):
 
 
 COND_VERSION = open(os.path.join(ROOT, "tools", "versione_condizioni.txt")).read().strip()   # v6.2 (pubblicata) o v6.3: si cambia solo con tools/imposta_condizioni.py
-DOCS = {"cond": "condizioni-" + COND_VERSION, "priv": "informativa-privacy-v3.2", "aup": "aup-v1.0", "don": "informativa-donatori-v1"}
+_V65 = tuple(int(x) for x in COND_VERSION[1:].split(".")) >= (6, 5)   # dalla v6.5: informativa v3.3 e AUP v1.1
+DOCS = {"cond": "condizioni-" + COND_VERSION, "priv": "informativa-privacy-v3.3" if _V65 else "informativa-privacy-v3.2", "aup": "aup-v1.1" if _V65 else "aup-v1.0", "don": "informativa-donatori-v1"}
 
 def doc_title(key, l):
     first = open(os.path.join(ROOT, "legale", f"{DOCS[key]}-{l}.txt"), encoding="utf-8").readline().lstrip("# ").strip()
@@ -150,7 +183,7 @@ def payments(l, tax=False, emo=False):
         more = f'<details class="ifedt-more"><summary>{e(t["emo_more"])}</summary><div class="donation-grid ds-grid">{mc}</div></details>'
     banksec = (
      f'<section class="bank-section" id="bonifico"><div class="container bank-grid"><div><p class="eyebrow dark">{e(t["bank_eyebrow"])}</p><h2>{e(t["bank_h"])}</h2><p>{e(t["bank_p"])}</p>'
-     f'<p><strong>{e(t["reason"])}:</strong> {e(t["reason_v"]).replace(" - [RIFERIMENTO]", "")}</p><p class="external-note ds-left">{e(t["bank_note"])}</p>' + (f'<p class="ds-left"><strong>{e(RS(l, "bank_zero"))}</strong></p>' if emo and RS(l, "bank_zero") else '') + f'</div>'
+     f'<p><strong>{e(t["reason"])}:</strong> {e(t["reason_v"]).replace(" - [RIFERIMENTO]", "")}</p><p class="external-note ds-left">{e(t["bank_note"])}</p>' + f'</div>'
      f'<div class="iban-box ds-iban"><div><small>{e(t["holder"])}</small><strong>{HOLDER}</strong></div>'
      f'<div><small>{e(t["iban"])}</small><strong id="iban-val">{IBAN_SP}</strong></div>'
      f'<div><small>{e(t["cf"])}</small><strong>{CF}</strong></div>'
@@ -187,11 +220,12 @@ def impact(l, variant=None):
             ph = RS(l, f"c{i+1}_phrase"); ds = RS(l, f"c{i+1}_desc") if use_desc else None
             return (f'<article class="ifedt-card" data-tone="{tone}"><div class="ifedt-row">{icon(ic, tone)}<h3>{e(ti)}</h3></div>'
                     + (f'<p class="ifedt-phrase">{e(ph)}</p>' if ph else '') + (f'<p class="ifedt-copy">{e(ds or de)}</p>' if (ds or de) else '') + '</article>')
+        if variant == "work" and t.get("_site_tech"): cards[-1] = (cards[-1][0], _cap(t["_site_tech"]))   # «per lo studio, la ricerca non professionale e le attività personali»
         grid = "".join(card_html(i, ti, de, ic, tone) for i, ((ti, de), (ic, tone)) in enumerate(zip(cards, PROJECT_ICONS)))
         more = f'<p><a class="text-link" href="{url(l, "work")}">{e(RS(l, "sup_see_work"))}</a></p>' if variant == "support" and RS(l, "sup_see_work") else ""
         return (f'<section class="volunteer-section ifedt-impact" id="impatto"><div class="container"><p class="eyebrow dark">{e(t["imp_eyebrow"])}</p><h2>{e(title_h)}</h2>'
                 + (f'<p class="ifedt-lead">{e(lead)}</p>' if lead else '') + f'<div class="ifedt-grid">{grid}</div>'
-                + (f'<p><strong>{e(bold)}</strong></p>' if bold else '') + (f'<p>{e(close)}</p>' if close else '') + (f'<p>{e(report)}</p>' if report else '')
+                + (f'<p><strong>{e(bold)}</strong></p>' if bold else '') + (f'<p>{e(close)}</p>' if close else '') + (f'<p>{e(report)}</p>' if report else '') + (f'<p>{e(t["_companies"])}</p>' if variant in ("work", "support") and t.get("_companies") else '')
                 + (f'<p>{e(t["imp_note"])}</p>' if not x else '') + more + fiscal + '</div></section>')
     if variant == "dona" and RS(l, "imp_h_dona"):
         head_ = head_.replace(e(t["imp_h"]), e(RS(l, "imp_h_dona")))
@@ -222,14 +256,14 @@ def page_ds(l):
     extra = ""
     if t.get("what_items"):
         items = "".join(f"<li><strong>{e(a)}</strong>: {e(b)}</li>" for a, b in t["what_items"])
-        extra = (f'<ul class="ds-list">{items}</ul><h3>{e(t["who_h"])}</h3><p>{e(t["who_p"])}</p>'
-                 f'<h3>{e(t["content_h"])}</h3>' + "".join((f'<p><a class="text-link" href="{url(l,"priv")}">{e(x[7:-1])}</a></p>' if x.startswith("[LINK: ") else f'<p><span class="todo">{e(x)}</span></p>' if x.startswith("[") else f"<p>{e(x)}</p>") for x in t["content_p"].split("\n")))
+        extra = (f'<ul class="ds-list">{items}</ul><h3>{e(t["who_h"])}</h3><p>{e(t["who_p"])}</p>' + (f'<p>{e(t["who_p2"])}</p>' if t.get("who_p2") else '') + f'<h3>{e(t["content_h"])}</h3>' + "".join((f'<p><a class="text-link" href="{url(l,"priv")}">{e(x[7:-1])}</a></p>' if x.startswith("[LINK: ") else f'<p><span class="todo">{e(x)}</span></p>' if x.startswith("[") else f"<p>{e(x)}</p>") for x in t["content_p"].split("\n")))
     what = f'<p>{e(t["what_p1"])}</p>' if t.get("what_p1") else ""
     free_line = f'<p><strong>{e(t["lic_free_line"])}</strong></p>' if t.get("lic_free_line") else ""
     free_line += f'<div class="ds-terr">{ml(t.get("terr_notice_ds", t["terr_notice"]))}</div>'
     return (head(l, t["ds_title"], t["ds_desc"], "ds") + header(l, "ds") +
      f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">{e(t["ds_eyebrow"])}</p><h1>{e(t["ds_h1"])}</h1><p class="page-lead">{e(t["ds_lead"])}</p>'
      f'<p class="ds-cta"><a class="button button-coral" href="#licenza">{e(t["cta_lic"])}</a> <a class="button button-secondary-dark" href="#dona">{e(t["cta_don"])}</a></p>{free_line}</div></div></section>'
+     + tutto_pc(l) +
      f'<section class="volunteer-section" id="cose"><div class="container volunteer-grid"><div><h2>{e(t["what_h"])}</h2></div><div>{what}{extra}</div></div></section>'
      f'<section class="bank-section" id="licenza"><div class="container volunteer-grid"><div><h2>{e(t["lic_h"])}</h2><{lt} class="ds-list">{li}</{lt}></div>'
      f'<div><h3>{e(t["lic_how"])}</h3><p>{e(t["lic_how_p"])}</p>{send}'
@@ -275,7 +309,7 @@ def page_dona(l):
         req = (f'<section class="bank-section" id="hai-richiesto"><div class="container volunteer-grid"><div><h2>{e(t["dn_h"])}</h2></div><div><p>{e(RS(l, "dn_p1"))}</p></div></div></section>')
     story = ""
     if RS(l, "do_story_h"):
-        story = (f'<section class="volunteer-section" id="prima-di-iniziare"><div class="container volunteer-grid"><div><h2>{e(RS(l, "do_story_h"))}</h2></div><div><p>{e(RS(l, "do_story_p"))}</p></div></div></section>')
+        story = (f'<section class="volunteer-section ifedt-callout-section" id="prima-di-iniziare"><div class="container"><aside class="ifedt-callout"><h2>{e(RS(l, "do_story_h"))}</h2><p>{e(RS(l, "do_story_p"))}</p></aside></div></section>')
     else:
         story = before(l)
     thanks = (f'<section class="volunteer-section" id="grazie"><div class="container"><p class="ds-free"><strong>{e(RS(l, "do_thanks"))}</strong></p></div></section>' if RS(l, "do_thanks") else "")
@@ -306,19 +340,59 @@ MOD = json.load(open(os.path.join(ROOT, "tools", "testi_modulo.json"), encoding=
 OFF = {"it": "Il modulo non è ancora attivo: la richiesta non è stata inviata.", "en": "The form is not active yet: your request has not been sent.", "fr": "Le formulaire n’est pas encore actif : votre demande n’a pas été envoyée.", "de": "Das Formular ist noch nicht aktiv: Ihre Anfrage wurde nicht gesendet.", "es": "El formulario aún no está activo: tu solicitud no se ha enviado."}
 
 V63 = json.load(open(os.path.join(ROOT, "tools", "testi_v63_modulo.json"), encoding="utf-8"))
+V65 = json.load(open(os.path.join(ROOT, "tools", "testi_v65_modulo.json"), encoding="utf-8"))
+def v65_on(): return tuple(int(x) for x in COND_VERSION[1:].split(".")) >= (6, 5)
+def spec_texts(l):
+    """Testi dell'approvazione specifica per la versione attiva. Dalla v6.5 servono tutte e 5 le lingue (ChatGPT): senza, la generazione si ferma."""
+    if not v65_on(): return V63[l]
+    if not V65[l]: raise SystemExit("Condizioni v6.5: mancano i testi del modulo in " + l + " (tools/testi_v65_modulo.json)")
+    return V65[l]["spec"]
 
 def specific_block(l):
     """Condizioni v6.3, art. 12: seconda casella (approvazione specifica ex artt. 1341-1342 c.c.). Nascosta finché modulo-config.js non porta conditions.version a v6.3
     (il server la richiede solo con v6.3). Formula e 12 clausole: testi delle Condizioni v6.3 (IT di riferimento; EN/FR/DE/ES tradotti da ChatGPT). Il codice monouso lo gestisce il server."""
-    v = V63[l]; items = []
+    v = spec_texts(l); items = []
     for i, c in enumerate(v["clauses"]):
         num = re.search(r"(\d+(?:\.\d+)?)", c["art"]).group(1)
         href = f'{url(l, "aup")}#art-7' if i == len(v["clauses"]) - 1 else f'{url(l, "cond")}#art-{num.replace(".", "-")}'
         items.append(f'<li><a href="{href}"><strong>{e(c["art"])}</strong></a> — {e(c["text"])}</li>')
     return (f'<fieldset class="f-row" id="row-specific" hidden><legend class="f-label">{e(v["heading"])}</legend>'
-            f'<p>{e(v["formula"])}</p><ul>{"".join(items)}</ul>'
+            + (f'<p>{e(v["formula"])}</p>' if not v65_on() else "") + f'<ul>{"".join(items)}</ul>'
             f'<label class="f-chk"><input type="checkbox" name="accept_specific"/> <span>{e(v["formula"])}</span></label>'
             f'<p class="f-err" id="err-specific" role="alert" hidden></p></fieldset>')
+
+def v65_attrs(l):
+    if not v65_on(): return ""
+    return f' data-errnonprof="{_esc(V65[l]["nonprof_err"])}" data-errlimits="{_esc(V65[l]["limits_err"])}"'
+
+def usage_block(l, t):
+    """Fino alla v6.4: tipo di utilizzo (3 scelte). Dalla v6.5 (art. 6-bis e 12): una sola dichiarazione di uso non professionale; il valore inviato al server resta 'personale'."""
+    if not v65_on():
+        return (f'<fieldset class="f-row" id="row-usage"><legend class="f-label">{e(t["usage_label"])}</legend>'
+          + "".join(f'<label class="f-chk"><input type="radio" name="usage_type" value="{v}"/> <span>{e(t["usage_"+v])}</span></label>' for v in ("personale","professionale","promiscuo"))
+          + f'<small class="f-help">{e(t["usage_help"])}</small><p class="f-err" id="err-usage" role="alert" hidden></p></fieldset>')
+    if not V65[l]: raise SystemExit("Condizioni v6.5: mancano i testi del modulo in " + l)
+    v = V65[l]
+    return (f'<fieldset class="f-row" id="row-nonprof"><label class="f-chk"><input type="checkbox" name="nonprof"/> <span>{e(v["nonprof"])}</span></label>'
+            f'<p class="f-err" id="err-nonprof" role="alert" hidden></p></fieldset>')
+
+def terms_chk(l, m, chk):
+    """Dalla v6.5: casella 1 breve («Ho letto e accetto le Condizioni d'uso e le Regole d'uso responsabile»), con i due nomi collegati ai testi."""
+    if not v65_on(): return chk("terms", m["terms"])
+    pr = V65[l]["terms_parts"]
+    return (f'<label class="f-chk"><input type="checkbox" name="terms"/> <span>{e(pr[0])}<a href="{url(l, "cond")}">{e(pr[1])}</a>{e(pr[2])}'
+            f'<a href="{url(l, "aup")}">{e(pr[3])}</a>{e(pr[4])}</span></label>')
+
+def limits_block(l):
+    """Dalla v6.5, art. 12 punto 1-2: limiti noti in chiaro sopra le caselle; seconda casella = presa d'atto."""
+    if not v65_on(): return "", ""
+    v = V65[l]
+    shown = (f'<fieldset class="f-row" id="row-limitslist"><legend class="f-label">{e(v["limits_h"])}</legend><p>{e(v["limits_intro"])}</p>'
+             f'<ul>{"".join("<li>" + e(x) + "</li>" for x in v["limits_items"])}</ul>'
+             f'<p><a href="{url(l, "cond")}#art-7-1-bis">{e(v["limits_more"])}</a></p></fieldset>')
+    box = (f'<fieldset class="f-row" id="row-limits"><label class="f-chk"><input type="checkbox" name="accept_limits"/> <span>{e(v["limits_ack"])}</span></label>'
+           f'<p class="f-err" id="err-limits" role="alert" hidden></p></fieldset>')
+    return shown, box
 
 def page_modulo(l):
     m = MOD[l]; t = T[l]
@@ -333,20 +407,21 @@ def page_modulo(l):
     body = (
      f'<p>{e(m["intro"])}</p><p class="external-note ds-left">{e(m["required"])}</p>'
      f'<div class="ds-terr-box">{ml(t["terr_notice"])}</div>'
-     f'<form id="modulo" novalidate data-off="{_esc(OFF[l])}" data-errspecific="{_esc(V63[l]["err"])}" data-codenote="{_esc(V63[l]["codenote"])}" data-testi="{_esc(json.dumps(dict(m, review=T[l]["review_text"], usage_err=T[l]["usage_err"]), ensure_ascii=False), quote=True)}">'
+     f'<form id="modulo" novalidate data-off="{_esc(OFF[l])}" data-errspecific="{_esc(spec_texts(l)["err"])}" data-codenote="{_esc(spec_texts(l)["codenote"])}"{v65_attrs(l)} data-testi="{_esc(json.dumps(dict(m, review=T[l]["review_text"], usage_err=T[l]["usage_err"]), ensure_ascii=False), quote=True)}">'
      + row("first", m["first"], inp("first", extra='maxlength="80" autocomplete="given-name"'))
      + row("last", m["last"], inp("last", extra='maxlength="80" autocomplete="family-name"'))
      + row("country", m["country"], '<select class="f-in" id="country" name="country"><option value=""></option></select>', t["terr_help"])
-     + f'<fieldset class="f-row" id="row-usage"><legend class="f-label">{e(t["usage_label"])}</legend>'
-       + "".join(f'<label class="f-chk"><input type="radio" name="usage_type" value="{v}"/> <span>{e(t["usage_"+v])}</span></label>' for v in ("personale","professionale","promiscuo"))
-       + f'<small class="f-help">{e(t["usage_help"])}</small><p class="f-err" id="err-usage" role="alert" hidden></p></fieldset>'
+     + rec_info(l)
+     + usage_block(l, t)
      + f'<div id="terr-block" hidden class="f-err">{ml(t["terr_form"])}</div>'
      + row("email", m["email"], inp("email", "email", 'required autocomplete="email"'), m["emailhelp"])
      + f'<p class="external-note ds-left">{e(m["nochannel"])}</p>'
+     + limits_block(l)[0]
      + f'<fieldset class="f-row" id="row-decl"><legend class="f-label">{e(m["termslabel"])}</legend>'
        + chk("age_declaration", m["age_declaration"]) + f'<small class="f-help">{e(m["minor_help"])}</small>'
-       + chk("terms", m["terms"]) + chk("privacy_ack", m["privacy_ack"]) + chk("territory_ok", t["terr_decl"])
+       + terms_chk(l, m, chk) + chk("privacy_ack", m["privacy_ack"]) + chk("territory_ok", t["terr_decl"])
        + f'<p class="ds-terr-box">{e(t["ip_note"])}</p><p><a href="{url(l,"cond")}">{e(t["l_terms"])}</a> <a href="{url(l,"priv")}">{e(t["l_priv"])}</a></p><p class="f-err" id="err-decl" role="alert" hidden></p></fieldset>'
+     + limits_block(l)[1]
      + specific_block(l)
      + f'<fieldset class="f-row"><legend class="f-label">{e(m["choices"])}</legend>'
        + chk("product", m["product"]) + chk("improve", m["improve"]) + chk("collabconsent", m["collabconsent"]) + chk("fundraising", m["fundraising"])
@@ -357,6 +432,37 @@ def page_modulo(l):
      f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">DonorScribe</p><h1>{e(m["title"])}</h1></div></div></section>'
      f'<section class="volunteer-section"><div class="container f-wrap">{body}</div></section>'
      + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe-modulo.js"></script>'))
+
+
+REC = json.load(open(os.path.join(ROOT, "tools", "testi_recesso.json"), encoding="utf-8"))
+def rec_info(l):
+    """Blocco «Prima di accettare» (dalla v6.5): informazioni precontrattuali e recesso."""
+    if not v65_on(): return ""
+    r = REC[l]
+    if not r: raise SystemExit("Condizioni v6.5: mancano i testi del recesso in " + l + " (tools/testi_recesso.json)")
+    return (f'<div class="ds-terr-box" id="pre-info"><p>{r["info"]}</p><p><a href="{url(l,"ds")}">{e(r["info_more"])}</a> · '
+            f'<a href="{url(l,"rec")}">{e(r["link"])}</a></p></div>')
+def page_recesso(l):
+    r = REC[l]
+    if not r: raise SystemExit("Condizioni v6.5: mancano i testi del recesso in " + l + " (tools/testi_recesso.json)")
+    def row(id, label, inner, help_=""): return f'<div class="f-row"><label class="f-label" for="{id}">{e(label)}</label>{inner}' + (f'<small class="f-help">{e(help_)}</small>' if help_ else "") + f'<p class="f-err" id="err-{id}" role="alert" hidden></p></div>'
+    def inp(id, name, typ="text", extra=""): return f'<input class="f-in" id="{id}" name="{name}" type="{typ}" {extra}/>'
+    formtxt = "".join(f"<p>{e(x)}</p>" for x in r["form"])
+    body = (f'<p>{e(r["lead"])}</p>'
+      f'<form id="recesso" novalidate data-testi="{_esc(json.dumps(r, ensure_ascii=False), quote=True)}">'
+      + row("r-name", r["f_name"], inp("r-name", "name", extra='maxlength="120" autocomplete="name"'))
+      + row("r-email", r["f_email"], inp("r-email", "email", "email", 'maxlength="200" autocomplete="email"'), r.get("f_email_help", ""))
+      + row("r-ref", r["f_ref"], inp("r-ref", "ref", extra='maxlength="120"'))
+      + row("r-date", r["f_date"], inp("r-date", "date", "date"))
+      + row("r-note", r["f_note"], '<textarea class="f-in" id="r-note" name="note" rows="3" maxlength="1000"></textarea>')
+      + '<div class="f-trap" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"/></div>'
+      + f'<button class="button button-coral" type="submit">{e(r["submit"])}</button></form>'
+      + '<div id="recesso-out" class="v-out" role="status" aria-live="polite" hidden></div>'
+      + f'<p class="external-note ds-left">{e(r["note"])}</p><h2>{e(r["form_h"])}</h2><p>{e(r["form_intro"])}</p><div class="ds-terr-box">{formtxt}</div>')
+    return (head(l, r["title"], r["lead"], "rec") + header(l, "rec") +
+     f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">DonorScribe</p><h1>{e(r["title"])}</h1></div></div></section>'
+     f'<section class="volunteer-section"><div class="container f-wrap">{body}</div></section>'
+     + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe-recesso.js"></script>'))
 
 
 SCA = json.load(open(os.path.join(ROOT, "tools", "testi_scarica.json"), encoding="utf-8"))
@@ -396,7 +502,7 @@ def page_attiva(l):
      f'<p><button type="button" class="button button-coral" id="att-open">{e(a["open_btn"])}</button> '
      f'<button type="button" class="button button-secondary-dark" id="att-copy" data-done="{_esc(a["copied"])}">{e(a["copy"])}</button></p>'
      f'<p>{e(a["fallback"])}</p><p>{e(a["nodl"])} <a class="text-link" href="{url(l,"dl")}">{e(a["download"])}</a></p></div>'
-     f'<div id="att-no" class="ds-terr-box" hidden><h2>{e(a["nokey_h"])}</h2><p>{e(a["nokey_p"])}</p><p><a class="button button-coral" href="{url(l,"mod")}">{e(a["request"])}</a></p></div>'
+     f'<div id="att-no" class="ds-terr-box" hidden><h2>{e(a["nokey_h"])}</h2><p>{e(a["nokey_p"])}</p><p><a class="button button-coral" href="{url(l,"mod")}">{e(a["request"])}</a></p><p>{e(a["nodl"])} <a class="text-link" href="{url(l,"dl")}">{e(a["download"])}</a></p></div>'
      f'<noscript><p>{e(a["noscript"])}</p></noscript></div></div></section>'
      + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/donorscribe-attiva.js" defer></script>'))
 
@@ -407,7 +513,7 @@ def page_software(l):
     x, r = SWT[l], REV[l]
     return (head(l, x["title"], x["desc"], "sw") + header(l, "sw")
         + f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><h1>{e(x["h1"])}</h1><p class="page-lead">{e(x["lead"])}</p></div>'
-          f'<article class="support-trust-card"><h2>DonorScribe</h2><p>{e(r["tool"])}</p><p class="donor-emphasis">{e(r["gift"])}</p>'
+          f'<article class="support-trust-card sw-card"><h2>DonorScribe</h2><p>{e(r["tool"])}</p><p class="donor-emphasis">{e(r["gift"])}</p>'
           f'<div class="ds-cta"><a class="button button-coral" href="{url(l,"dona")}">{e(T[l]["cta_don"])}</a><a class="plain-cta" href="{url(l,"ds")}">{e(x["b1"])}</a></div></article></div></section>\n'
         + footer(l))
 
@@ -585,7 +691,7 @@ def md_html(src, anchors=False):
         if m:
             if not (first and len(m.group(1)) == 1):
                 n = min(max(len(m.group(1)) + 1, 2), 4)
-                am = re.match(r"^(?:[^\W\d_]+\.?\s+)?(\d+(?:-bis)?(?:\.\d+)?)(?![\d])", m.group(2)) if anchors else None   # ancora stabile per articolo: art-7-5, art-12, art-6-bis (stessa in ogni lingua)
+                am = re.match(r"^(?:[^\W\d_]+\.?\s+)?(\d+(?:-bis)?(?:\.\d+(?:-bis)?)?)(?![\d])", m.group(2)) if anchors else None   # ancora stabile per articolo: art-7-5, art-12, art-6-bis (stessa in ogni lingua)
                 aid = f' id="art-{am.group(1).replace(".", "-")}"' if am else ""
                 out.append(f"<h{n}{aid}>{_inl(m.group(2))}</h{n}>")
             first = False; i += 1; continue
@@ -626,10 +732,21 @@ PAGES = {
     "tax": tax_page, "missing": missing_page, "sw": page_software, "ds": page_ds, "dona": page_dona,
     "ver": page_verifica, "mod": page_modulo, "dl": page_scarica, "act": page_attiva,
 }
+if v65_on(): PAGES["rec"] = page_recesso
 EMBEDS = {"home": "home", "work": "cosa-facciamo", "accanto": "accanto", "about": "chi-siamo", "support": "sostienici"}
 
 
+V65P = json.load(open(os.path.join(ROOT, "tools", "testi_v65_pubblici.json"), encoding="utf-8"))
+def apply_v65_public():
+    """I testi pubblici senza uso professionale (approvati da Rosa il 17/12) sono già in tools/testi_tutto_sul_pc.json
+    (introduzione, «A chi si rivolge», dichiarazione del paese) e valgono in ogni versione delle Condizioni: qui non c'è più nulla da sostituire.
+    Resta il controllo che i testi v6.5 del modulo esistano in tutte le lingue."""
+    if not v65_on(): return
+    for l, p in V65P.items():
+        if not p: raise SystemExit("Condizioni v6.5: mancano i testi pubblici in " + l + " (tools/testi_v65_pubblici.json)")
+
 def generate():
+    apply_v65_public()
     for l in LANGS:
         for route, render in PAGES.items():
             page = render(l)

@@ -170,3 +170,11 @@ body { font-size: clamp(1.0625rem, 0.99rem + 0.3vw, 1.1875rem); }
   .site-page .footer-top { gap: 1rem; }
   .site-page .hero-copy .ds-cta .plain-cta { flex-basis: 100%; }
 }
+
+/* Software: riquadro bianco con testo scuro (era bianco su bianco) */
+.site-page .support-trust-card.sw-card,
+.site-page .support-trust-card.sw-card p,
+.site-page .support-trust-card.sw-card h2,
+.site-page .support-page-hero .support-trust-card.sw-card .plain-cta { color: #173d3b; }
+/* Accanto: frase di presentazione leggibile */
+.site-page #presentazione p { font-size: clamp(1.25rem, 1.1rem + .6vw, 1.5rem); line-height: 1.5; }

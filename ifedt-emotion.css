@@ -46,3 +46,8 @@
 a.ifedt-mode{text-decoration:none;color:inherit;display:block}
 a.ifedt-mode:hover,a.ifedt-mode:focus-visible{box-shadow:0 6px 18px rgba(0,0,0,.12)}
 .ifedt-steps{margin:1rem 0}
+
+/* Dona: «Un regalo che può generare altre opportunità» in evidenza */
+.ifedt-callout{border:1px solid var(--ifedt-border);border-left:8px solid var(--ifedt-cta);border-radius:var(--ifedt-radius);background:#faf1df;color:var(--ifedt-ink);padding:clamp(20px,3vw,36px)}
+.ifedt-callout h2{margin:0 0 12px;color:var(--ifedt-teal)}
+.ifedt-callout p{margin:0;font-size:clamp(1.2rem,1.05rem + .5vw,1.45rem);line-height:1.55;font-weight:600;max-width:60ch}
