@@ -1,0 +1,422 @@
+{
+ "it": {
+  "nonprof": "Userò DonorScribe solo per uso non professionale.",
+  "nonprof_err": "Spunta la casella per dichiarare che userai DonorScribe solo per uso non professionale.",
+  "limits_h": "Limiti noti di questa versione",
+  "limits_intro": "Rispetto a quanto ci si aspetta di solito da un programma di questo tipo, in questa versione:",
+  "limits_items": [
+   "le trascrizioni automatiche possono contenere errori, omissioni, parole travisate o frasi non presenti nell’audio, e dipendono dal modello e dal computer;",
+   "le funzioni che usano siti o servizi di terzi (per esempio i collegamenti a contenuti online, i sottotitoli già pubblicati, gli elenchi e le raccolte, la cattura dal browser) possono funzionare solo in parte o smettere di funzionare quando questi cambiano."
+  ],
+  "limits_ack": "Ho letto e accetto espressamente queste differenze rispetto alle caratteristiche normalmente attese.",
+  "limits_err": "Spunta la casella per confermare di aver letto e accettato queste differenze.",
+  "spec": {
+   "heading": "Alcune clausole delle Condizioni",
+   "formula": "Ho letto e approvo specificamente, ai sensi degli artt. 1341 e 1342 del Codice civile, le clausole elencate qui sopra (codice di conferma via email).",
+   "clauses": [
+    {
+     "art": "Art. 7.1",
+     "text": "Garanzie"
+    },
+    {
+     "art": "Art. 7.4",
+     "text": "Uso del programma e servizi esterni"
+    },
+    {
+     "art": "Art. 7.5",
+     "text": "Responsabilità"
+    },
+    {
+     "art": "Art. 7.6",
+     "text": "Disponibilità del servizio"
+    },
+    {
+     "art": "Art. 7.7",
+     "text": "Uso professionale vietato"
+    },
+    {
+     "art": "Art. 7.9",
+     "text": "Componenti di terzi"
+    },
+    {
+     "art": "Art. 7.11",
+     "text": "Registrazioni e diritti di terzi"
+    },
+    {
+     "art": "Art. 7.14",
+     "text": "Collaboratori e volontari"
+    },
+    {
+     "art": "Art. 7.15",
+     "text": "Aggiornamenti"
+    },
+    {
+     "art": "Art. 8",
+     "text": "Modifiche, sospensione e revoca"
+    },
+    {
+     "art": "Art. 10",
+     "text": "Foro"
+    },
+    {
+     "art": "Art. 10",
+     "text": "Cessione della licenza"
+    },
+    {
+     "art": "Art. 11",
+     "text": "Paesi ammessi"
+    },
+    {
+     "art": "Art. 7 delle Regole d’uso responsabile",
+     "text": "Misure individuali"
+    }
+   ],
+   "err": "Spunta la casella per confermare le clausole elencate.",
+   "codenote": "Dopo aver confermato il tuo indirizzo email, riceverai allo stesso indirizzo un’altra email con un codice di 6 cifre, valido per 30 minuti, per completare l’approvazione specifica."
+  },
+  "limits_more": "Tutti i limiti noti di questa versione",
+  "terms_parts": [
+   "Ho letto e accetto le ",
+   "Condizioni d’uso",
+   " e le ",
+   "Regole d’uso responsabile",
+   " di DonorScribe."
+  ]
+ },
+ "en": {
+  "nonprof": "I will use DonorScribe for non-professional purposes only.",
+  "nonprof_err": "Tick the box to declare that you will use DonorScribe for non-professional purposes only.",
+  "limits_h": "Known limitations of this version",
+  "limits_intro": "Compared with what you would normally expect from a program of this kind, in this version:",
+  "limits_items": [
+   "automatic transcriptions may contain errors, omissions, misrecognised words or phrases that do not appear in the audio, and depend on the model and the computer;",
+   "features that use third-party websites or services (for example, links to online content, previously published subtitles, lists and collections, and browser capture) may work only in part or stop working when those websites or services change."
+  ],
+  "limits_ack": "I have read and expressly accept these differences from the characteristics normally expected.",
+  "limits_err": "Tick the box to confirm that you have read and accepted these differences.",
+  "spec": {
+   "heading": "Selected clauses of the Terms of Use",
+   "formula": "I have read and specifically approve, pursuant to arts. 1341 and 1342 of the Italian Civil Code, the clauses listed above (confirmation code by email).",
+   "clauses": [
+    {
+     "art": "Art. 7.1",
+     "text": "Warranties"
+    },
+    {
+     "art": "Art. 7.4",
+     "text": "Use of the Program and external services"
+    },
+    {
+     "art": "Art. 7.5",
+     "text": "Liability"
+    },
+    {
+     "art": "Art. 7.6",
+     "text": "Service availability"
+    },
+    {
+     "art": "Art. 7.7",
+     "text": "Prohibited professional use"
+    },
+    {
+     "art": "Art. 7.9",
+     "text": "Third-party components"
+    },
+    {
+     "art": "Art. 7.11",
+     "text": "Recordings and third-party rights"
+    },
+    {
+     "art": "Art. 7.14",
+     "text": "Collaborators and volunteers"
+    },
+    {
+     "art": "Art. 7.15",
+     "text": "Updates"
+    },
+    {
+     "art": "Art. 8",
+     "text": "Changes, suspension and revocation"
+    },
+    {
+     "art": "Art. 10",
+     "text": "Jurisdiction"
+    },
+    {
+     "art": "Art. 10",
+     "text": "Assignment of the licence"
+    },
+    {
+     "art": "Art. 11",
+     "text": "Eligible countries"
+    },
+    {
+     "art": "Art. 7 of the Responsible Use Rules",
+     "text": "Individual measures"
+    }
+   ],
+   "err": "Tick the box to confirm your approval of the listed clauses.",
+   "codenote": "After you confirm your email address, you will receive a separate email at the same address with a 6-digit code, valid for 30 minutes, to complete your specific approval."
+  },
+  "limits_more": "All known limitations of this version",
+  "terms_parts": [
+   "I have read and accept the ",
+   "Terms of Use",
+   " and the ",
+   "Responsible Use Rules",
+   " for DonorScribe."
+  ]
+ },
+ "fr": {
+  "nonprof": "J’utiliserai DonorScribe uniquement à des fins non professionnelles.",
+  "nonprof_err": "Cochez la case pour déclarer que vous utiliserez DonorScribe uniquement à des fins non professionnelles.",
+  "limits_h": "Limites connues de cette version",
+  "limits_intro": "Par rapport à ce que l’on attend habituellement d’un programme de ce type, dans cette version :",
+  "limits_items": [
+   "les transcriptions automatiques peuvent contenir des erreurs, des omissions, des mots mal reconnus ou des phrases absentes de l’audio, et dépendent du modèle et de l’ordinateur ;",
+   "les fonctionnalités qui utilisent des sites ou des services tiers (par exemple les liens vers des contenus en ligne, les sous-titres déjà publiés, les listes et les collections, ainsi que la capture depuis le navigateur) peuvent ne fonctionner qu’en partie ou cesser de fonctionner si ces sites ou services changent."
+  ],
+  "limits_ack": "J’ai lu et j’accepte expressément ces différences par rapport aux caractéristiques normalement attendues.",
+  "limits_err": "Cochez la case pour confirmer que vous avez lu et accepté ces différences.",
+  "spec": {
+   "heading": "Certaines clauses des Conditions d’utilisation",
+   "formula": "J’ai lu et j’approuve spécifiquement, conformément aux art. 1341 et 1342 du Code civil italien, les clauses énumérées ci-dessus (code de confirmation par e-mail).",
+   "clauses": [
+    {
+     "art": "Art. 7.1",
+     "text": "Garanties"
+    },
+    {
+     "art": "Art. 7.4",
+     "text": "Utilisation du Programme et services externes"
+    },
+    {
+     "art": "Art. 7.5",
+     "text": "Responsabilité"
+    },
+    {
+     "art": "Art. 7.6",
+     "text": "Disponibilité du service"
+    },
+    {
+     "art": "Art. 7.7",
+     "text": "Usage professionnel interdit"
+    },
+    {
+     "art": "Art. 7.9",
+     "text": "Composants tiers"
+    },
+    {
+     "art": "Art. 7.11",
+     "text": "Enregistrements et droits des tiers"
+    },
+    {
+     "art": "Art. 7.14",
+     "text": "Collaborateurs et bénévoles"
+    },
+    {
+     "art": "Art. 7.15",
+     "text": "Mises à jour"
+    },
+    {
+     "art": "Art. 8",
+     "text": "Modifications, suspension et révocation"
+    },
+    {
+     "art": "Art. 10",
+     "text": "Compétence juridictionnelle"
+    },
+    {
+     "art": "Art. 10",
+     "text": "Cession de la licence"
+    },
+    {
+     "art": "Art. 11",
+     "text": "Pays autorisés"
+    },
+    {
+     "art": "Art. 7 des Règles d’utilisation responsable",
+     "text": "Mesures individuelles"
+    }
+   ],
+   "err": "Cochez la case pour confirmer votre approbation des clauses énumérées.",
+   "codenote": "Après avoir confirmé votre adresse e-mail, vous recevrez à cette même adresse un autre e-mail contenant un code à 6 chiffres, valable 30 minutes, pour finaliser votre approbation spécifique."
+  },
+  "limits_more": "Toutes les limites connues de cette version",
+  "terms_parts": [
+   "J’ai lu et j’accepte les ",
+   "Conditions d’utilisation",
+   " et les ",
+   "Règles d’utilisation responsable",
+   " de DonorScribe."
+  ]
+ },
+ "de": {
+  "nonprof": "Ich werde DonorScribe ausschließlich für Zwecke nutzen, die weder beruflich noch gewerblich sind.",
+  "nonprof_err": "Setzen Sie das Häkchen, um zu erklären, dass Sie DonorScribe ausschließlich für Zwecke nutzen werden, die weder beruflich noch gewerblich sind.",
+  "limits_h": "Bekannte Einschränkungen dieser Version",
+  "limits_intro": "Im Vergleich zu dem, was Sie normalerweise von einem Programm dieser Art erwarten können, gilt für diese Version:",
+  "limits_items": [
+   "Automatische Transkriptionen können Fehler, Auslassungen, falsch erkannte Wörter oder Sätze enthalten, die in der Audioaufnahme nicht vorkommen. Die Transkriptionen hängen vom Modell und vom Computer ab.",
+   "Funktionen, die Websites oder Dienste Dritter nutzen (zum Beispiel Links zu Online-Inhalten, bereits veröffentlichte Untertitel, Listen und Sammlungen sowie die Erfassung von Inhalten aus dem Browser), können nur teilweise oder gar nicht mehr funktionieren, wenn sich diese Websites oder Dienste ändern."
+  ],
+  "limits_ack": "Ich habe die Angaben zu diesen Abweichungen von den üblicherweise zu erwartenden Merkmalen gelesen und akzeptiere diese Abweichungen ausdrücklich.",
+  "limits_err": "Setzen Sie das Häkchen, um zu bestätigen, dass Sie diese Abweichungen gelesen und akzeptiert haben.",
+  "spec": {
+   "heading": "Einige Klauseln der Nutzungsbedingungen",
+   "formula": "Ich habe die oben aufgeführten Klauseln gelesen und genehmige sie ausdrücklich gemäß Art. 1341 und 1342 des italienischen Zivilgesetzbuchs (Bestätigungscode per E-Mail).",
+   "clauses": [
+    {
+     "art": "Art. 7.1",
+     "text": "Garantien"
+    },
+    {
+     "art": "Art. 7.4",
+     "text": "Nutzung des Programms und externe Dienste"
+    },
+    {
+     "art": "Art. 7.5",
+     "text": "Haftung"
+    },
+    {
+     "art": "Art. 7.6",
+     "text": "Verfügbarkeit des Dienstes"
+    },
+    {
+     "art": "Art. 7.7",
+     "text": "Verbotene berufliche oder gewerbliche Nutzung"
+    },
+    {
+     "art": "Art. 7.9",
+     "text": "Drittanbieterkomponenten"
+    },
+    {
+     "art": "Art. 7.11",
+     "text": "Aufzeichnungen und Rechte Dritter"
+    },
+    {
+     "art": "Art. 7.14",
+     "text": "Mitarbeitende und Ehrenamtliche"
+    },
+    {
+     "art": "Art. 7.15",
+     "text": "Aktualisierungen"
+    },
+    {
+     "art": "Art. 8",
+     "text": "Änderungen, Aussetzung und Widerruf"
+    },
+    {
+     "art": "Art. 10",
+     "text": "Gerichtsstand"
+    },
+    {
+     "art": "Art. 10",
+     "text": "Abtretung der Lizenz"
+    },
+    {
+     "art": "Art. 11",
+     "text": "Zugelassene Länder"
+    },
+    {
+     "art": "Art. 7 der Regeln zur verantwortungsvollen Nutzung",
+     "text": "Individuelle Maßnahmen"
+    }
+   ],
+   "err": "Setzen Sie das Häkchen, um Ihre Genehmigung der aufgeführten Klauseln zu bestätigen.",
+   "codenote": "Nachdem Sie Ihre E-Mail-Adresse bestätigt haben, erhalten Sie an dieselbe Adresse eine weitere E-Mail mit einem sechsstelligen Code. Der Code ist 30 Minuten gültig und dient dazu, die gesonderte Genehmigung abzuschließen."
+  },
+  "limits_more": "Alle bekannten Einschränkungen dieser Version",
+  "terms_parts": [
+   "Ich habe die ",
+   "Nutzungsbedingungen",
+   " und die ",
+   "Regeln zur verantwortungsvollen Nutzung",
+   " von DonorScribe gelesen und stimme ihnen zu."
+  ]
+ },
+ "es": {
+  "nonprof": "Utilizaré DonorScribe solo con fines no profesionales.",
+  "nonprof_err": "Marca la casilla para declarar que utilizarás DonorScribe solo con fines no profesionales.",
+  "limits_h": "Limitaciones conocidas de esta versión",
+  "limits_intro": "Respecto a lo que normalmente cabe esperar de un programa de este tipo, en esta versión:",
+  "limits_items": [
+   "las transcripciones automáticas pueden contener errores, omisiones, palabras mal reconocidas o frases que no aparecen en el audio, y dependen del modelo y del ordenador;",
+   "las funciones que utilizan sitios web o servicios de terceros (por ejemplo, los enlaces a contenidos en línea, los subtítulos ya publicados, las listas y colecciones, así como la captura desde el navegador) pueden funcionar solo en parte o dejar de funcionar si esos sitios o servicios cambian."
+  ],
+  "limits_ack": "He leído y acepto expresamente estas diferencias con respecto a las características que normalmente cabe esperar.",
+  "limits_err": "Marca la casilla para confirmar que has leído y aceptado estas diferencias.",
+  "spec": {
+   "heading": "Algunas cláusulas de las Condiciones de uso",
+   "formula": "He leído y apruebo específicamente, de conformidad con los arts. 1341 y 1342 del Código Civil italiano, las cláusulas enumeradas arriba (código de confirmación por correo electrónico).",
+   "clauses": [
+    {
+     "art": "Art. 7.1",
+     "text": "Garantías"
+    },
+    {
+     "art": "Art. 7.4",
+     "text": "Uso del Programa y servicios externos"
+    },
+    {
+     "art": "Art. 7.5",
+     "text": "Responsabilidad"
+    },
+    {
+     "art": "Art. 7.6",
+     "text": "Disponibilidad del servicio"
+    },
+    {
+     "art": "Art. 7.7",
+     "text": "Uso profesional prohibido"
+    },
+    {
+     "art": "Art. 7.9",
+     "text": "Componentes de terceros"
+    },
+    {
+     "art": "Art. 7.11",
+     "text": "Grabaciones y derechos de terceros"
+    },
+    {
+     "art": "Art. 7.14",
+     "text": "Colaboradores y voluntarios"
+    },
+    {
+     "art": "Art. 7.15",
+     "text": "Actualizaciones"
+    },
+    {
+     "art": "Art. 8",
+     "text": "Modificaciones, suspensión y revocación"
+    },
+    {
+     "art": "Art. 10",
+     "text": "Competencia judicial"
+    },
+    {
+     "art": "Art. 10",
+     "text": "Cesión de la licencia"
+    },
+    {
+     "art": "Art. 11",
+     "text": "Países admitidos"
+    },
+    {
+     "art": "Art. 7 de las Normas de uso responsable",
+     "text": "Medidas individuales"
+    }
+   ],
+   "err": "Marca la casilla para confirmar que apruebas las cláusulas enumeradas.",
+   "codenote": "Después de confirmar tu dirección de correo electrónico, recibirás en esa misma dirección otro mensaje con un código de 6 dígitos, válido durante 30 minutos, para completar la aprobación específica."
+  },
+  "limits_more": "Todas las limitaciones conocidas de esta versión",
+  "terms_parts": [
+   "He leído y acepto las ",
+   "Condiciones de uso",
+   " y las ",
+   "Normas de uso responsable",
+   " de DonorScribe."
+  ]
+ }
+}
