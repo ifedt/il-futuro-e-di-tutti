@@ -387,7 +387,7 @@ def limits_block(l):
     """Dalla v6.5, art. 12 punto 1-2: limiti noti in chiaro sopra le caselle; seconda casella = presa d'atto."""
     if not v65_on(): return "", ""
     v = V65[l]
-    shown = (f'<fieldset class="f-row" id="row-limitslist"><legend class="f-label">{e(v["limits_h"])}</legend><p>{e(v["limits_intro"])}</p>'
+    shown = (f'<fieldset class="f-row" id="row-limitslist"><legend class="f-label">{e(v["limits_h"])}</legend>' + (f'<p>{e(v["limits_intro"])}</p>' if v["limits_intro"] else "") +
              f'<ul>{"".join("<li>" + e(x) + "</li>" for x in v["limits_items"])}</ul>'
              f'<p><a href="{url(l, "cond")}#art-7-1-bis">{e(v["limits_more"])}</a></p></fieldset>')
     box = (f'<fieldset class="f-row" id="row-limits"><label class="f-chk"><input type="checkbox" name="accept_limits"/> <span>{e(v["limits_ack"])}</span></label>'

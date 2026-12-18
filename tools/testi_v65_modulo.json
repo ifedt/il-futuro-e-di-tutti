@@ -2,11 +2,11 @@
  "it": {
   "nonprof": "Userò DonorScribe solo per uso non professionale.",
   "nonprof_err": "Spunta la casella per dichiarare che userai DonorScribe solo per uso non professionale.",
-  "limits_h": "Limiti noti di questa versione",
-  "limits_intro": "Rispetto a quanto ci si aspetta di solito da un programma di questo tipo, in questa versione:",
+  "limits_h": "Limiti noti dei programmi speech-to-text",
+  "limits_intro": "",
   "limits_items": [
    "le trascrizioni automatiche possono contenere errori, omissioni, parole travisate o frasi non presenti nell’audio, e dipendono dal modello e dal computer;",
-   "le funzioni che usano siti o servizi di terzi (per esempio i collegamenti a contenuti online, i sottotitoli già pubblicati, gli elenchi e le raccolte, la cattura dal browser) possono funzionare solo in parte o smettere di funzionare quando questi cambiano."
+   "le funzioni che usano siti o servizi di terzi (per esempio i collegamenti a contenuti online, i sottotitoli già pubblicati, gli elenchi e le raccolte, la cattura dal browser) possono funzionare solo in parte o smettere di funzionare quando questi cambiano. Cercheremo di tenerci al passo con gli aggiornamenti opportuni, quando è tecnicamente e legalmente possibile, senza poterlo garantire."
   ],
   "limits_ack": "Ho letto e capito che le trascrizioni automatiche possono contenere errori e che le funzioni che usano siti o servizi esterni possono funzionare solo in parte o smettere di funzionare se quei siti o servizi cambiano, e spuntando questa casella accetto questi limiti.",
   "limits_err": "Spunta la casella per confermare che hai letto e accetti i limiti delle trascrizioni e delle funzioni che usano siti o servizi esterni.",
@@ -86,11 +86,11 @@
  "en": {
   "nonprof": "I will use DonorScribe for non-professional purposes only.",
   "nonprof_err": "Tick the box to declare that you will use DonorScribe for non-professional purposes only.",
-  "limits_h": "Known limitations of this version",
-  "limits_intro": "Compared with what you would normally expect from a program of this kind, in this version:",
+  "limits_h": "Known limitations of speech-to-text software",
+  "limits_intro": "",
   "limits_items": [
-   "automatic transcriptions may contain errors, omissions, misrecognised words or phrases that do not appear in the audio, and depend on the model and the computer;",
-   "features that use third-party websites or services (for example, links to online content, previously published subtitles, lists and collections, and browser capture) may work only in part or stop working when those websites or services change."
+   "automatic transcripts may contain errors, omissions, misrecognised words or phrases that are not in the audio, and depend on the model and the computer;",
+   "features that use third-party websites or services (for example, links to online content, previously published subtitles, lists and collections, and browser capture) may work only in part or stop working when those websites or services change. We’ll try to keep up with relevant updates where technically and legally possible, but we can’t guarantee that we’ll be able to do so."
   ],
   "limits_ack": "I’ve read and understood that automatic transcripts may contain errors and that features that use external websites or services may work only in part or stop working if those websites or services change, and by ticking this box I accept these limits.",
   "limits_err": "Tick the box to confirm that you’ve read and accept the limits of transcripts and features that use external websites or services.",
@@ -170,11 +170,11 @@
  "fr": {
   "nonprof": "J’utiliserai DonorScribe uniquement à des fins non professionnelles.",
   "nonprof_err": "Cochez la case pour déclarer que vous utiliserez DonorScribe uniquement à des fins non professionnelles.",
-  "limits_h": "Limites connues de cette version",
-  "limits_intro": "Par rapport à ce que l’on attend habituellement d’un programme de ce type, dans cette version :",
+  "limits_h": "Limites connues des logiciels de transcription vocale",
+  "limits_intro": "",
   "limits_items": [
    "les transcriptions automatiques peuvent contenir des erreurs, des omissions, des mots mal reconnus ou des phrases absentes de l’audio, et dépendent du modèle et de l’ordinateur ;",
-   "les fonctionnalités qui utilisent des sites ou des services tiers (par exemple les liens vers des contenus en ligne, les sous-titres déjà publiés, les listes et les collections, ainsi que la capture depuis le navigateur) peuvent ne fonctionner qu’en partie ou cesser de fonctionner si ces sites ou services changent."
+   "les fonctions qui utilisent des sites ou des services tiers (par exemple, les liens vers des contenus en ligne, les sous-titres déjà publiés, les listes et les collections, ainsi que la capture depuis le navigateur) peuvent ne fonctionner qu’en partie ou cesser de fonctionner si ces sites ou services changent. Nous essaierons de suivre les mises à jour pertinentes lorsque cela sera techniquement et juridiquement possible, sans pouvoir le garantir."
   ],
   "limits_ack": "J’ai lu et compris que les transcriptions automatiques peuvent contenir des erreurs et que les fonctions qui utilisent des sites ou des services externes peuvent fonctionner en partie ou cesser de fonctionner si ces sites ou services changent, et j’accepte ces limites en cochant cette case.",
   "limits_err": "Cochez la case pour confirmer que vous avez lu et acceptez les limites des transcriptions et des fonctions qui utilisent des sites ou des services externes.",
@@ -254,11 +254,11 @@
  "de": {
   "nonprof": "Ich werde DonorScribe ausschließlich für Zwecke nutzen, die weder beruflich noch gewerblich sind.",
   "nonprof_err": "Setzen Sie das Häkchen, um zu erklären, dass Sie DonorScribe ausschließlich für Zwecke nutzen werden, die weder beruflich noch gewerblich sind.",
-  "limits_h": "Bekannte Einschränkungen dieser Version",
-  "limits_intro": "Im Vergleich zu dem, was Sie normalerweise von einem Programm dieser Art erwarten können, gilt für diese Version:",
+  "limits_h": "Bekannte Einschränkungen von Sprache-zu-Text-Programmen",
+  "limits_intro": "",
   "limits_items": [
-   "Automatische Transkriptionen können Fehler, Auslassungen, falsch erkannte Wörter oder Sätze enthalten, die in der Audioaufnahme nicht vorkommen. Die Transkriptionen hängen vom Modell und vom Computer ab.",
-   "Funktionen, die Websites oder Dienste Dritter nutzen (zum Beispiel Links zu Online-Inhalten, bereits veröffentlichte Untertitel, Listen und Sammlungen sowie die Erfassung von Inhalten aus dem Browser), können nur teilweise oder gar nicht mehr funktionieren, wenn sich diese Websites oder Dienste ändern."
+   "automatische Transkripte können Fehler, Auslassungen, falsch erkannte Wörter oder Sätze enthalten, die in der Audioaufnahme nicht vorkommen, und hängen vom verwendeten Modell und vom Computer ab;",
+   "Funktionen, die Websites oder Dienste Dritter nutzen (zum Beispiel Links zu Online-Inhalten, bereits veröffentlichte Untertitel, Listen und Sammlungen sowie die Aufnahme aus dem Browser), können nur teilweise funktionieren oder ganz ausfallen, wenn sich diese Websites oder Dienste ändern. Wir werden versuchen, mit den relevanten Aktualisierungen Schritt zu halten, soweit dies technisch und rechtlich möglich ist, können dies aber nicht garantieren."
   ],
   "limits_ack": "Ich habe gelesen und verstanden, dass automatische Transkripte Fehler enthalten können und dass Funktionen, die externe Websites oder Dienste nutzen, nur teilweise oder gar nicht mehr funktionieren können, wenn sich diese Websites oder Dienste ändern, und akzeptiere diese Einschränkungen, indem ich das Kästchen ankreuze.",
   "limits_err": "Kreuzen Sie das Kästchen an, um zu bestätigen, dass Sie die Einschränkungen bei Transkripten und bei Funktionen mit externen Websites oder Diensten gelesen haben und akzeptieren.",
@@ -338,11 +338,11 @@
  "es": {
   "nonprof": "Utilizaré DonorScribe solo con fines no profesionales.",
   "nonprof_err": "Marca la casilla para declarar que utilizarás DonorScribe solo con fines no profesionales.",
-  "limits_h": "Limitaciones conocidas de esta versión",
-  "limits_intro": "Respecto a lo que normalmente cabe esperar de un programa de este tipo, en esta versión:",
+  "limits_h": "Limitaciones conocidas de los programas de conversión de voz a texto",
+  "limits_intro": "",
   "limits_items": [
    "las transcripciones automáticas pueden contener errores, omisiones, palabras mal reconocidas o frases que no aparecen en el audio, y dependen del modelo y del ordenador;",
-   "las funciones que utilizan sitios web o servicios de terceros (por ejemplo, los enlaces a contenidos en línea, los subtítulos ya publicados, las listas y colecciones, así como la captura desde el navegador) pueden funcionar solo en parte o dejar de funcionar si esos sitios o servicios cambian."
+   "las funciones que usan sitios web o servicios de terceros (por ejemplo, los enlaces a contenidos en línea, los subtítulos ya publicados, las listas y colecciones y la captura desde el navegador) pueden funcionar solo en parte o dejar de funcionar cuando esos sitios o servicios cambian. Intentaremos seguir el ritmo de las actualizaciones pertinentes cuando sea técnica y legalmente posible, sin poder garantizarlo."
   ],
   "limits_ack": "He leído y entendido que las transcripciones automáticas pueden contener errores y que las funciones que usan sitios web o servicios externos pueden funcionar solo en parte o dejar de funcionar si esos sitios o servicios cambian, y al marcar esta casilla acepto estas limitaciones.",
   "limits_err": "Marca la casilla para confirmar que has leído y aceptas las limitaciones de las transcripciones y de las funciones que usan sitios web o servicios externos.",
