@@ -1,0 +1,32 @@
+{
+ "it": {
+  "who_p": "A chi desidera trascrivere audio e video per uso personale, per lo studio, per la ricerca non professionale o per il volontariato associativo. Prima di usare i risultati automatici, confrontali sempre con la fonte originale.",
+  "ds_old": "Per studiare, lavorare, fare ricerca e organizzare le tue informazioni.",
+  "ds_new": "Per studiare, fare ricerca al di fuori di un'attività professionale e organizzare le tue informazioni.",
+  "terr_decl": "Dichiaro che il paese indicato è quello della mia residenza abituale. Ho letto le condizioni di disponibilità territoriale. Disponibile nei 27 Stati dell'UE, in Norvegia, Islanda, Liechtenstein, Svizzera e Regno Unito. Chi risiede altrove può chiedere una valutazione senza donare."
+ },
+ "en": {
+  "who_p": "For anyone who wants to transcribe audio and video for personal use, study, non-professional research or volunteering with an association. Always compare automatically generated results with the original source before using them.",
+  "ds_old": "For studying, working, conducting research and organising information.",
+  "ds_new": "To study, do research outside a professional context and organise your information.",
+  "terr_decl": "I declare that the country indicated is my country of habitual residence. I have read the territorial availability conditions. Available in all 27 EU Member States, Norway, Iceland, Liechtenstein, Switzerland and the United Kingdom. Anyone who lives elsewhere can request a review without donating."
+ },
+ "fr": {
+  "who_p": "Pour toute personne qui souhaite transcrire des contenus audio et vidéo pour un usage personnel, pour les études, pour la recherche non professionnelle ou pour le bénévolat associatif. Avant d’utiliser les résultats automatiques, comparez-les toujours à la source originale.",
+  "ds_old": "Pour étudier, travailler, mener des recherches et organiser vos informations.",
+  "ds_new": "Pour étudier, faire de la recherche en dehors d’une activité professionnelle et organiser vos informations.",
+  "terr_decl": "Je déclare que le pays indiqué correspond à mon pays de résidence habituelle. J’ai lu les conditions de disponibilité territoriale. Disponible dans les 27 États membres de l’UE, en Norvège, en Islande, au Liechtenstein, en Suisse et au Royaume-Uni. Les personnes qui résident ailleurs peuvent demander un examen de leur situation sans faire de don."
+ },
+ "de": {
+  "who_p": "Für alle, die Audio- und Videoinhalte für den persönlichen Gebrauch, zum Lernen, für nicht berufliche Forschung oder für eine ehrenamtliche Tätigkeit in einem Verein transkribieren möchten. Vergleichen Sie automatisch erzeugte Ergebnisse vor der Verwendung immer mit der Originalquelle.",
+  "ds_old": "Zum Lernen, Arbeiten, Forschen und Organisieren Ihrer Informationen.",
+  "ds_new": "Zum Lernen, zum Forschen außerhalb einer beruflichen Tätigkeit und zum Organisieren Ihrer Informationen.",
+  "terr_decl": "Ich erkläre, dass das angegebene Land dem Land meines gewöhnlichen Aufenthalts entspricht. Ich habe die Bedingungen der territorialen Verfügbarkeit gelesen. Verfügbar in den 27 EU-Mitgliedstaaten sowie in Norwegen, Island, Liechtenstein, der Schweiz und dem Vereinigten Königreich. Wer in einem anderen Land wohnt, kann auch ohne Spende eine individuelle Prüfung beantragen."
+ },
+ "es": {
+  "who_p": "Para quienes quieran transcribir audio y vídeo para uso personal, para estudiar, para la investigación no profesional o para actividades de voluntariado en una asociación. Antes de utilizar los resultados automáticos, compáralos siempre con la fuente original.",
+  "ds_old": "Para estudiar, trabajar, investigar y organizar tu información.",
+  "ds_new": "Para estudiar, investigar fuera de una actividad profesional y organizar tu información.",
+  "terr_decl": "Declaro que el país indicado corresponde al de mi residencia habitual. He leído las condiciones de disponibilidad territorial. Disponible en los 27 Estados miembros de la UE, Noruega, Islandia, Liechtenstein, Suiza y el Reino Unido. Si resides en otro país, puedes solicitar una evaluación sin donar."
+ }
+}

@@ -1,6 +1,7 @@
 // Prova della dichiarazione di residenza (Playwright, server simulato): pagina DonorScribe e modulo, 5 lingue, desktop e mobile.
 // Avvio: python3 -m http.server 8765 dalla radice del repo, poi node tools/test/dichiarazione-e2e.js
 const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();let fail=0;
+const usage=async p=>{if(await p.$('input[name=usage_type]'))await p.check('input[name=usage_type][value=promiscuo]');else for(const n of ['nonprof','accept_limits','accept_specific'])if(await p.isVisible('input[name='+n+']'))await p.check('input[name='+n+']')};   // fino alla v6.4: tipo di uso; dalla v6.5: dichiarazione di uso non professionale e caselle dei limiti
 const ok=(c,m)=>{if(!c){fail++;console.log('FALLITO',m)}};
 for(const lang of ['','en/','fr/','de/','es/'])for(const vp of [{width:1280,height:900},{width:390,height:800}]){
  const p=await b.newPage({viewport:vp});const errs=[];p.on('pageerror',e=>errs.push(String(e)));
@@ -21,7 +22,7 @@ for(const lang of ['','en/','fr/','de/','es/'])for(const vp of [{width:1280,heig
  await p.goto(`http://127.0.0.1:8765/${lang}software/donorscribe/richiedi/`);await p.waitForTimeout(300);
  await p.fill('#first','Anna');await p.fill('#last','Verdi');await p.selectOption('#country','IT');await p.fill('#email','a@ex.it');
  for(const n of ['age_declaration','terms','privacy_ack'])await p.check('input[name='+n+']');
- await p.check('input[name=usage_type][value=promiscuo]');
+ await usage(p);
  const t=p.locator('input[name=territory_ok]');ok(await t.isEnabled(),lang+' casella del modulo non cliccabile');
  await p.click('button[type=submit]');await p.waitForTimeout(400);
  ok(sent===null,lang+' richiesta inviata SENZA dichiarazione di residenza');ok(await p.isVisible('#err-decl'),lang+' nessun errore mostrato');
