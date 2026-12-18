@@ -56,6 +56,10 @@
     var out = document.getElementById('modulo-out'); out.hidden = false;
     if (CFG.enabled && !/^[0-9a-f]{64}$/.test(payload().conditions_sha256)) { out.textContent = T.errsend; out.className = 'v-out v-bad'; return; }   // senza impronta delle condizioni il server rifiuterebbe
     if (!CFG.enabled) { out.textContent = form.getAttribute('data-off'); out.className = 'v-out v-warn'; return; }
+    if (form.getAttribute('data-sending') === '1') return;   // un solo invio alla volta: un clic ripetuto (o Invio + clic) non crea più richieste
+    var sendBtn = form.querySelector('button[type=submit]');
+    var unlock = function () { form.removeAttribute('data-sending'); if (sendBtn) { sendBtn.disabled = false; sendBtn.removeAttribute('aria-busy'); } };
+    form.setAttribute('data-sending', '1'); if (sendBtn) { sendBtn.disabled = true; sendBtn.setAttribute('aria-busy', 'true'); }
     fetch(CFG.apiBase + '/api/v1/public/license-requests', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload()) })
       .then(function (r) { return r.json().then(function (j) { return { s: r.status, j: j }; }); })
       .then(function (r) {
@@ -69,12 +73,13 @@
           else p.textContent = T.almost + ' ' + T.sent + ' ' + T.sentemail;
           out.appendChild(p);
           if (specificOn() && r.j.review !== 'pending') { var q = document.createElement('p'); q.textContent = form.getAttribute('data-codenote'); out.appendChild(q); }   // v6.3: avviso del codice monouso (email separata)
-          form.hidden = true; form.parentNode.appendChild(out);
+          form.hidden = true; form.parentNode.appendChild(out);   // inviato: il modulo resta bloccato
         } else {
+          unlock();
           out.className = 'v-out v-bad';
           var d = r.j && r.j.detail; out.textContent = (d && d.message) || T.errsend;   // 403 territory_excluded: messaggio nella lingua scelta
         }
-      }).catch(function () { out.className = 'v-out v-bad'; out.textContent = T.errnetwork; });
+      }).catch(function () { unlock(); out.className = 'v-out v-bad'; out.textContent = T.errnetwork; });
   });
   window.DSModulo = { validate: validate, payload: payload };
 })();
