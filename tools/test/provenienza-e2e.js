@@ -14,5 +14,6 @@ await run(true,'/natale/?src=intervista',{amount:'20',lang:'it',source:'intervis
 await run(false,'/natale/?src=youtube',{amount:'20',lang:'it'},'server non dichiara il supporto: niente etichetta');
 await run(null,'/natale/?src=qr',{amount:'20',lang:'it'},'config senza il campo: niente etichetta');
 await run(true,'/natale/?src=<script>',{amount:'20',lang:'it'},'etichetta non valida: scartata');
+await run(true,'/natale/?src=licenza',{amount:'20',lang:'it'},'src=licenza non è un\'etichetta');
 await run(true,'/natale/',{amount:'20',lang:'it'},'nessuna etichetta');
 await b.close();console.log(bad?'ERRORI: '+bad:'tutte le prove superate');process.exit(bad?1:0)})()

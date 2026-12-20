@@ -1,4 +1,4 @@
-// Prova di Dona e Natale (percorso del donatore): importi 10/20/50/100, 20 consigliato, riquadro DonorScribe nascosto salvo ?da=licenza, causale generica, pagamento 10 e 20 €.
+// Prova di Dona e Natale (percorso del donatore): importi 10/20/50/100, 20 consigliato, riquadro DonorScribe nascosto salvo ?src=licenza, causale generica, pagamento 10 e 20 €.
 const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();let bad=0;
 const ok=(c,m)=>{console.log(c?'OK  ':'FALLITA',m);if(!c)bad++};
 for(const l of ['','/en','/fr','/de','/es']){
@@ -25,7 +25,7 @@ for(const l of ['','/en','/fr','/de','/es']){
   await p.goto('http://127.0.0.1:8765'+l+pg);await p.waitForTimeout(300);await p.click('#carta [data-pay="20"]');await p.waitForTimeout(700);
   ok(posted.length===2&&posted[0].amount==='10'&&posted[1].amount==='20',n+' pagamenti '+JSON.stringify(posted.map(x=>x.amount)));
   ok(errs.length===0,n+' errori pagina '+errs);
-  if(pg==='/dona/'){await p.goto('http://127.0.0.1:8765'+l+pg+'?da=licenza');await p.waitForTimeout(300);ok(await p.isVisible('#hai-richiesto'),n+' riquadro visibile con ?da=licenza')}
+  if(pg==='/dona/'){await p.goto('http://127.0.0.1:8765'+l+pg+'?src=licenza');await p.waitForTimeout(300);ok(await p.isVisible('#hai-richiesto'),n+' riquadro visibile con ?src=licenza')}
   await p.close()}}
 // percorso DonorScribe: invariato (39 consigliato)
 const p=await b.newPage();await p.goto('http://127.0.0.1:8765/software/donorscribe/scarica/');const a=await p.$$eval('#carta .donation-grid [data-pay]',e=>e.slice(0,4).map(x=>x.getAttribute('data-pay')));ok(a[0]==='39',"percorso DonorScribe invariato "+a);
