@@ -115,3 +115,4 @@
 .ds-warn h3{margin:0 0 8px;color:#5c3a14;font-size:1.5rem}
 .ds-warn a{color:#5c3a14}
 .ds-warn p.ds-steps{background:#fff;color:#3d2508;border:2px solid #754b20;border-radius:10px;padding:12px 16px;font-size:1.2rem;font-weight:700;margin:12px 0}
+.ds-all{background:#edf3ef;border-left:6px solid #36564b;border-radius:12px;padding:12px 18px}.ds-all .f-chk strong{color:#184d3b}

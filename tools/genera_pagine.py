@@ -437,11 +437,12 @@ def page_modulo(l):
      + row("last", m["last"], inp("last", extra='maxlength="80" autocomplete="family-name"'))
      + row("country", m["country"], '<select class="f-in" id="country" name="country"><option value=""></option></select>', t["terr_help"])
      + rec_info(l)
-     + usage_block(l, t)
      + f'<div id="terr-block" hidden class="f-err">{ml(t["terr_form"])}</div>'
      + row("email", m["email"], inp("email", "email", 'required autocomplete="email"'), m["emailhelp"])
      + f'<p class="external-note ds-left">{e(m["nochannel"])}</p>'
      + limits_block(l)[0]
+     + (f'<div class="f-row ds-all" id="row-all"><label class="f-chk"><input type="checkbox" id="chk-all"/> <span><strong>{e(OPZ[l]["all_l"])}</strong></span></label><small class="f-help">{e(OPZ[l]["all_h"])}</small></div>' if v65_on() else "")
+     + usage_block(l, t)
      + f'<fieldset class="f-row" id="row-decl"><legend class="f-label">{e(m["termslabel"])}</legend>'
        + chk("age_declaration", m["age_declaration"]) + f'<small class="f-help">{e(m["minor_help"])}</small>'
        + terms_chk(l, m, chk) + chk("privacy_ack", m["privacy_ack"]) + chk("territory_ok", t["terr_decl"])
