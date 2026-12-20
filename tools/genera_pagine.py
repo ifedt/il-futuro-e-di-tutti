@@ -238,11 +238,11 @@ AVV = json.load(open(os.path.join(ROOT, "tools", "testi_download_avviso.json"), 
 
 
 def avviso(l):
-    a = AVV[l]; m = AVV["_meta"]
-    return (f'<div class="ds-warn"><h3>{e(a["h"])}</h3><p>{e(a["p1"])}</p><p>{e(a["p2"])}</p>'
-            f'<p><a class="text-link" href="{m["vt"]}" target="_blank" rel="noreferrer">{e(a["vt"])}</a></p>'
-            f'<details class="ds-sha"><summary>{e(a["sha"])}</summary><code>{m["sha256"]}</code></details>'
-            f'<p>{e(a["steps"])}</p></div>')
+    """Avviso SmartScreen. Tolti il dato VirusTotal del 13/12 e l'impronta SHA-256 fissa (riferiti al vecchio installer): la verifica vale con l'elenco firmato della pagina «Verifica il file»."""
+    a = AVV[l]
+    return (f'<div class="ds-warn"><h3>{e(a["h"])}</h3><p>{e(a["p1"])}</p>'
+            f'<p>{e(a["steps"])}</p>'
+            f'<p><a class="text-link" href="{url(l, "ver")}">{e(VER[l]["link_label"])}</a></p></div>')
 
 PAY_SCRIPTS = '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script>'
 
