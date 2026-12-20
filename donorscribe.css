@@ -94,3 +94,12 @@
 .ds-ffmpeg-src{font-size:.82rem;opacity:.75}
 .ds-notice{margin-bottom:20px}.ds-notice p:last-child{margin-bottom:0}
 .page-hero .external-note{color:#e6efe9}
+/* Toni per significato (emotional design, contrasto WCAG AA verificato; l'informazione non è affidata al solo colore: bordo + titolo).
+   fiducia/informazioni: verde-grigio #36564B su #EDF3EF (7,2:1) · avvisi pratici: marrone #754B20 su #FFF2DD (6,8:1) · limiti da leggere: stesso tono caldo · il corallo resta alle azioni di donazione */
+.ds-terr-box{background:#edf3ef;color:#36564b;border-left:6px solid #36564b;border-radius:12px}
+.ds-terr-box a{color:#184d3b}
+.ds-notice-av,#row-limitslist{background:#fff2dd;color:#754b20;border-left:6px solid #754b20}
+.ds-notice-av a,#row-limitslist a{color:#5c3a14}
+#row-limitslist{border-radius:12px;padding:14px 18px 6px}
+#row-limitslist .f-label{color:#5c3a14}
+#dl-notices{margin-bottom:20px}#dl-notices .ds-notice{margin-bottom:12px}
