@@ -74,6 +74,7 @@
           if (r.j.review === 'pending' && r.j.review_message) p.textContent = String(r.j.review_message);
           else if (r.j.review === 'pending') p.textContent = T.review;
           else p.textContent = T.almost + ' ' + T.sent + ' ' + T.sentemail;
+          try { sessionStorage.setItem('ds_lic', '1'); } catch (x) {}
           out.appendChild(p);
           if (specificOn() && r.j.review !== 'pending') { var q = document.createElement('p'); q.textContent = form.getAttribute('data-codenote'); out.appendChild(q); }   // v6.3: avviso del codice monouso (email separata)
           form.hidden = true; form.parentNode.appendChild(out);   // inviato: il modulo resta bloccato

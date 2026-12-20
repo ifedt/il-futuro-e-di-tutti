@@ -55,7 +55,7 @@ ROUTES = {
     "ds": "software/donorscribe", "dona": "dona", "ver": "software/donorscribe/verifica",
     "mod": "software/donorscribe/richiedi", "rec": "software/donorscribe/recesso", "cond": "legale/condizioni",
     "dl": "software/donorscribe/scarica", "sw": "software", "priv": "legale/privacy",
-    "aup": "legale/aup", "don": "legale/donatori", "act": "attiva", "missing": "404",
+    "aup": "legale/aup", "don": "legale/donatori", "act": "attiva", "nat": "natale", "missing": "404",
 }
 ORIGIN = "https://ilfuturoeditutti.it"
 
@@ -97,7 +97,7 @@ def doc_label(key, l):
     return doc_title(key, l).split(" — ")[1].strip()
 
 def head(l, title, desc, page):
-    emo = '<link rel="stylesheet" href="/ifedt-emotion.css"/>' if page in ("home", "work", "support", "dona") else ""
+    emo = '<link rel="stylesheet" href="/ifedt-emotion.css"/>' if page in ("home", "work", "support", "dona", "nat") else ""
     alts = "".join(f'<link rel="alternate" hreflang="{x}" href="{ORIGIN}{url(x,page)}"/>' for x in LANGS)
     alts += f'<link rel="alternate" hreflang="x-default" href="{ORIGIN}{url("it",page)}"/>'
     robots = '<meta name="robots" content="noindex"/>' if page in ("missing", "act") else ""
@@ -154,7 +154,9 @@ def footer(l, software=True):
             '</main><script src="/donorscribe.js" defer></script></body></html>\n')
 
 
-def payments(l, tax=False, emo=False):
+NAT = json.load(open(os.path.join(ROOT, "tools", "testi_natale_dona.json"), encoding="utf-8"))
+
+def payments(l, tax=False, emo=False, generic=False):
     # Il collegamento SumUp (checkout dal server licenze) è ancora da attivare: pulsanti disabilitati.
     # Non riusare i link SumUp della quota associativa.
     t = T[l]
@@ -165,7 +167,14 @@ def payments(l, tax=False, emo=False):
                 head_row + f'<p class="donation-amount"><span>€</span>{amt}</p>' + (f'<p class="donation-sugg"><small>{e(t["pay_sugg"])}</small></p>' if feat else '') + f'<p{" class=\"ifedt-msg\"" if emo else ""}>{e(text)}</p>'
                 f'<span class="button {"button-coral" if feat else "button-secondary-dark"}" role="button" tabindex="0" data-pay="{amt}" data-on="{e(t["pay_btn"].replace("{importo}", amt + " €"))}">{e(t["pay_btn"].replace("{importo}", amt + " €"))}</span></article>')
     fallback_tones = [("sprout", "green"), ("heart-handshake", "blue"), ("hand-heart", "purple"), ("sun", "gold")]
-    if emo and t.get("emo_tiers"):
+    N = NAT[l]
+    if generic and emo and t.get("emo_tiers"):
+        # Percorso del donatore (Dona, Natale): 10, 20 (consigliato), 50, 100; il 39 resta solo nel percorso DonorScribe, l'80 passa tra gli altri importi
+        et = t["emo_tiers"]
+        gen = [("10", N["tier10_name"], N["tier10_text"], "sprout", "green"), ("20", N["tier20_name"], N["tier20_text"], "heart-handshake", "blue"), et[1], et[3]]
+        for i, (amt, name, text, ic, tone) in enumerate(gen):
+            cards += donation_card(amt, name, text, i == 1, ic, tone)
+    elif emo and t.get("emo_tiers"):
         for i, (amt, name, text, ic, tone) in enumerate(t["emo_tiers"]):
             cards += donation_card(amt, name, text, i == 0, ic, tone)
     else:
@@ -179,11 +188,12 @@ def payments(l, tax=False, emo=False):
               f'<span class="button button-secondary-dark" role="button" tabindex="0" data-pay-other data-on="{e(t["pay_btn"])}">{e(t["pay_btn"].replace("{importo}", "… €"))}</span></article>')
     more = ""
     if emo and t.get("emo_tiers_more"):
-        mc = "".join(donation_card(a, n, m, False, ic, tone) for a, n, m, ic, tone in t["emo_tiers_more"])
+        extra_t = ([t["emo_tiers"][2]] if generic else []) + list(t["emo_tiers_more"])
+        mc = "".join(donation_card(a, n, m, False, ic, tone) for a, n, m, ic, tone in extra_t)
         more = f'<details class="ifedt-more"><summary>{e(t["emo_more"])}</summary><div class="donation-grid ds-grid">{mc}</div></details>'
     banksec = (
      f'<section class="bank-section" id="bonifico"><div class="container bank-grid"><div><p class="eyebrow dark">{e(t["bank_eyebrow"])}</p><h2>{e(t["bank_h"])}</h2><p>{e(t["bank_p"])}</p>'
-     f'<p><strong>{e(t["reason"])}:</strong> {e(t["reason_v"]).replace(" - [RIFERIMENTO]", "")}</p><p class="external-note ds-left">{e(t["bank_note"])}</p>' + f'</div>'
+     f'<p><strong>{e(t["reason"])}:</strong> {e(N["bank_reason_generic"] if generic else t["reason_v"]).replace(" - [RIFERIMENTO]", "")}</p><p class="external-note ds-left">{e(N["bank_note_generic"] if generic else t["bank_note"])}</p>' + f'</div>'
      f'<div class="iban-box ds-iban"><div><small>{e(t["holder"])}</small><strong>{HOLDER}</strong></div>'
      f'<div><small>{e(t["iban"])}</small><strong id="iban-val">{IBAN_SP}</strong></div>'
      f'<div><small>{e(t["cf"])}</small><strong>{CF}</strong></div>'
@@ -299,6 +309,12 @@ def requested(l):
 
 def vurl(l): return f"{prefix(l)}/software/donorscribe/verifica/"
 
+def q1_section(l):
+    N = NAT[l]
+    items = "".join(f"<li>{e(N['q1_i'+str(i)])}</li>" for i in range(1, 5))
+    return (f'<section class="volunteer-section" id="primi-mesi-2027"><div class="container volunteer-grid"><div><h2>{e(N["q1_h"])}</h2></div>'
+            f'<div><p>{e(N["q1_intro"])}</p><ul class="ds-list">{items}</ul><p><strong>{e(N["dona_lead_cta"])}</strong></p></div></div></section>')
+
 def page_dona(l):
     t = T[l]
     lead = RS(l, "do_lead", t["do_lead"]); slogan = RS(l, "do_slogan")
@@ -306,7 +322,7 @@ def page_dona(l):
             + (f'<p class="page-lead"><strong>{e(slogan)}</strong></p>' if slogan else '') + '</div></div></section>')
     req = requested(l)
     if RS(l, "dn_p1"):   # riquadro «Hai richiesto DonorScribe?»: licenza gratuita, chiave subito, donare facoltativo
-        req = (f'<section class="bank-section" id="hai-richiesto"><div class="container volunteer-grid"><div><h2>{e(t["dn_h"])}</h2></div><div><p>{e(RS(l, "dn_p1"))}</p></div></div></section>')
+        req = (f'<section class="bank-section" id="hai-richiesto" hidden data-ds-licenza><div class="container volunteer-grid"><div><h2>{e(t["dn_h"])}</h2></div><div><p>{e(RS(l, "dn_p1"))}</p></div></div></section>')
     story = ""
     if RS(l, "do_story_h"):
         story = (f'<section class="volunteer-section ifedt-callout-section" id="prima-di-iniziare"><div class="container"><aside class="ifedt-callout"><h2>{e(RS(l, "do_story_h"))}</h2><p>{e(RS(l, "do_story_p"))}</p></aside></div></section>')
@@ -314,7 +330,7 @@ def page_dona(l):
         story = before(l)
     thanks = (f'<section class="volunteer-section" id="grazie"><div class="container"><p class="ds-free"><strong>{e(RS(l, "do_thanks"))}</strong></p></div></section>' if RS(l, "do_thanks") else "")
     return (head(l, t["do_title"], t["do_desc"], "dona") + header(l, "dona") + hero
-     + req + payments(l, tax=True, emo=True) + impact(l, "dona") + first(l, "dona") + story +
+     + req + q1_section(l) + payments(l, tax=True, emo=True, generic=True) + impact(l, "dona") + first(l, "dona") + story +
      f'<section class="volunteer-section"><div class="container"><p><a class="text-link" href="{url(l,"ds")}">{e(t["more"])}</a></p><p class="external-note ds-left">{e(t["member_note"])}</p></div></section>' + thanks + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script>'))
 
 VER = json.load(open(os.path.join(ROOT, "tools", "testi_verifica.json"), encoding="utf-8"))
@@ -509,6 +525,21 @@ def page_attiva(l):
      f'<div id="att-no" class="ds-terr-box" hidden><h2>{e(a["nokey_h"])}</h2><p>{e(a["nokey_p"])}</p><p><a class="button button-coral" href="{url(l,"mod")}">{e(a["request"])}</a></p><p>{e(a["nodl"])} <a class="text-link" href="{url(l,"dl")}">{e(a["download"])}</a></p></div>'
      f'<noscript><p>{e(a["noscript"])}</p></noscript></div></div></section>'
      + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe-attiva.js" defer></script>'))
+
+def page_natale(l):
+    t = T[l]; N = NAT[l]
+    build = "".join(f"<li>{e(N['nat_b'+str(i)])}</li>" for i in (1, 2, 3))
+    hero = (f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><h1>{e(N["nat_h1"])}</h1>'
+            f'<p class="page-lead">{e(N["nat_l1"])}</p><p class="page-lead">{e(N["nat_l2"])}</p>'
+            f'<p class="ds-cta"><a class="button button-coral" href="#carta">{e(N["nat_cta"])}</a></p><p class="external-note">{e(N["nat_note"])}</p></div></div></section>')
+    built = (f'<section class="volunteer-section" id="costruiamo"><div class="container volunteer-grid"><div><h2>{e(N["nat_build_h"])}</h2></div><div><ul class="ds-list">{build}</ul></div></div></section>')
+    gift = (f'<section class="bank-section" id="regalo"><div class="container volunteer-grid"><div><h2>{e(N["nat_gift_h"])}</h2></div><div><p>{e(N["nat_gift_p"])}</p>'
+            f'<p><a class="button button-secondary-dark" href="{url(l,"ds")}">{e(N["nat_gift_btn"])}</a></p></div></div></section>')
+    trust = (f'<section class="volunteer-section" id="trasparenza"><div class="container"><p class="ds-free"><strong>{e(N["nat_trust"])}</strong></p>'
+             f'<p class="external-note ds-left">{e(N["nat_reg"])}</p></div></section>')
+    return (head(l, N["nat_title"], N["nat_desc"], "nat") + header(l, "nat") + hero + built + q1_section(l)
+            + payments(l, tax=True, emo=True, generic=True) + gift + trust
+            + footer(l).replace('<script src="/donorscribe.js" defer></script>', PAY_SCRIPTS))
 
 SWT = json.load(open(os.path.join(ROOT, "tools", "testi_software_sites.json"), encoding="utf-8"))
 
@@ -734,7 +765,7 @@ def page_doc(l, key):
 PAGES = {
     "home": home_page, "work": work_page, "accanto": accanto_page, "about": about_page, "support": support_page,
     "tax": tax_page, "missing": missing_page, "sw": page_software, "ds": page_ds, "dona": page_dona,
-    "ver": page_verifica, "mod": page_modulo, "dl": page_scarica, "act": page_attiva,
+    "ver": page_verifica, "mod": page_modulo, "dl": page_scarica, "act": page_attiva, "nat": page_natale,
 }
 if v65_on(): PAGES["rec"] = page_recesso
 EMBEDS = {"home": "home", "work": "cosa-facciamo", "accanto": "accanto", "about": "chi-siamo", "support": "sostienici"}

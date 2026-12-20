@@ -2,6 +2,9 @@
    Flusso: POST /api/v1/public/donations {amount, lang} -> checkout_id; SumUp Card Widget; poi stato su /donations/<reference>/status. */
 (function () {
   'use strict';
+  // Il riquadro «Hai richiesto DonorScribe?» compare solo a chi arriva dalla richiesta della licenza (?da=licenza o passaggio dal modulo, da Attiva o da Scarica).
+  var lic = document.querySelector('[data-ds-licenza]');
+  if (lic) { try { if (/[?&]da=licenza(&|$)/.test(location.search) || sessionStorage.getItem('ds_lic')) lic.hidden = false; } catch (x) {} }
   var box = document.getElementById('ds-pay'), CFG = window.DS_MODULO || {}; if (!box || !CFG.enabled || !CFG.apiBase) return;
   var lang = box.getAttribute('data-lang'), BASE = CFG.apiBase, LOC = { it: 'it-IT', en: 'en-GB', fr: 'fr-FR', de: 'de-DE', es: 'es-ES' }[lang] || 'en-GB';
   var btns = Array.prototype.slice.call(document.querySelectorAll('[data-pay]'));

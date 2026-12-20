@@ -5,6 +5,7 @@
 (function () {
   'use strict';
   var box = document.getElementById('att-box'); if (!box) return;
+  try { sessionStorage.setItem('ds_lic', '1'); } catch (x) {}
   var ok = document.getElementById('att-ok'), no = document.getElementById('att-no'), out = document.getElementById('att-key');
   var m = /[#&]k=([^&]*)/.exec(location.hash || ''), key = m ? decodeURIComponent(m[1]).trim().toUpperCase() : '';
   if (window.history && history.replaceState) history.replaceState(null, '', location.pathname + location.search);
