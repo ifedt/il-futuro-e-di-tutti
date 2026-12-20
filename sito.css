@@ -178,3 +178,10 @@ body { font-size: clamp(1.0625rem, 0.99rem + 0.3vw, 1.1875rem); }
 .site-page .support-page-hero .support-trust-card.sw-card .plain-cta { color: #173d3b; }
 /* Accanto: frase di presentazione leggibile */
 .site-page #presentazione p { font-size: clamp(1.25rem, 1.1rem + .6vw, 1.5rem); line-height: 1.5; }
+
+/* Toni per significato su tutto il sito (emotional design; contrasti WCAG AA: testo #173d3b su #f1e6d3 = 9,9:1, su #edf3ef = 10,5:1).
+   sabbia calda = invito a sostenere · verde-grigio = fiducia, trasparenza, contatti · il corallo resta solo ai pulsanti di azione. Nessuna informazione affidata al solo colore. */
+.site-page .text-section#sostienici,.site-page .text-section#sostegno,.site-page .text-section#donazione,.site-page .volunteer-section#costruiamo{background:#f1e6d3;border-top:4px solid #184d3b}
+.site-page .text-section#benefici-fiscali,.site-page .text-section#cinque-per-mille,.site-page .text-section#contatti,.site-page .volunteer-section#trasparenza{background:#edf3ef;border-top:4px solid #36564b}
+/* frase chiave di un paragrafo (solo grassetto): verde scuro, più grande, con filo laterale */
+.site-page p>strong:only-child{display:inline-block;color:#184d3b;font-size:1.12em;border-left:5px solid #184d3b;padding-left:12px}
