@@ -1,32 +1,32 @@
 {
  "it": {
-  "av_h": "Se l'antivirus controlla DonorScribe",
-  "av_p": "Un programma nuovo, come DonorScribe, viene spesso esaminato con più attenzione dall'antivirus, anche nei suoi componenti (per esempio FFmpeg). È normale: lascia che il controllo arrivi in fondo e l'installazione prosegue.",
-  "vpn_h": "Con le piattaforme, meglio senza VPN",
-  "vpn_p": "Quando scarichi da siti e piattaforme, tieni la VPN spenta: molte piattaforme limitano gli indirizzi delle VPN e, con tante richieste, possono interrompere l'accesso."
+  "av_h": "Se l’antivirus controlla DonorScribe",
+  "av_p": "Durante l’installazione, l’antivirus può effettuare controlli aggiuntivi, anche sui singoli componenti, come FFmpeg. Poiché l’installer non è ancora firmato digitalmente, possono comparire falsi allarmi. Lascia terminare il controllo e, se viene richiesta una conferma, autorizza il file solo dopo averne verificato l’autenticità.",
+  "vpn_h": "Utilizzo dei link con una VPN",
+  "vpn_p": "Quando utilizzi DonorScribe con link a siti e piattaforme, una VPN può causare limitazioni di accesso, soprattutto dopo numerose richieste. Se non hai bisogno della VPN, preferisci una connessione diretta e affidabile."
  },
  "en": {
   "av_h": "If your antivirus checks DonorScribe",
-  "av_p": "A new program like DonorScribe is often examined more carefully by antivirus software, including its components (for example FFmpeg). This is normal: let the check finish and the installation will carry on.",
-  "vpn_h": "Better without a VPN on platforms",
-  "vpn_p": "When you download from websites and platforms, keep your VPN switched off: many platforms limit VPN addresses and, after many requests, may cut off access."
+  "av_p": "During installation, your antivirus may perform additional checks, including on individual components such as FFmpeg. As the installer is not yet digitally signed, false alarms may occur. Let the scan finish and, if prompted for confirmation, allow the file only after verifying its authenticity.",
+  "vpn_h": "Using links with a VPN",
+  "vpn_p": "When using DonorScribe with links to websites and platforms, a VPN may cause access restrictions, especially after numerous requests. If you do not need a VPN, use a trusted direct connection instead."
  },
  "fr": {
-  "av_h": "Si votre antivirus analyse DonorScribe",
-  "av_p": "Un programme nouveau comme DonorScribe est souvent examiné de plus près par l'antivirus, y compris ses composants (par exemple FFmpeg). C'est normal : laissez l'analyse aller jusqu'au bout et l'installation se poursuivra.",
-  "vpn_h": "Avec les plateformes, mieux vaut sans VPN",
-  "vpn_p": "Lorsque vous téléchargez depuis des sites et des plateformes, gardez le VPN désactivé : de nombreuses plateformes limitent les adresses des VPN et, après de nombreuses requêtes, peuvent couper l'accès."
+  "av_h": "Si votre antivirus contrôle DonorScribe",
+  "av_p": "Pendant l’installation, votre antivirus peut effectuer des contrôles supplémentaires, notamment sur certains composants comme FFmpeg. Le programme d’installation n’étant pas encore signé numériquement, de fausses alertes peuvent apparaître. Laissez le contrôle se terminer et, si une confirmation vous est demandée, n’autorisez le fichier qu’après avoir vérifié son authenticité.",
+  "vpn_h": "Utilisation des liens avec un VPN",
+  "vpn_p": "Lorsque vous utilisez DonorScribe avec des liens vers des sites et des plateformes, un VPN peut entraîner des restrictions d’accès, notamment après de nombreuses requêtes. Si vous n’avez pas besoin du VPN, privilégiez une connexion directe et fiable."
  },
  "de": {
-  "av_h": "Wenn Ihr Virenscanner DonorScribe prüft",
-  "av_p": "Ein neues Programm wie DonorScribe wird vom Virenscanner oft genauer untersucht, auch in seinen Komponenten (zum Beispiel FFmpeg). Das ist normal: Lassen Sie die Prüfung bis zum Ende laufen, dann wird die Installation fortgesetzt.",
-  "vpn_h": "Bei Plattformen besser ohne VPN",
-  "vpn_p": "Wenn Sie von Websites und Plattformen herunterladen, lassen Sie das VPN ausgeschaltet: Viele Plattformen beschränken VPN-Adressen und können den Zugang nach vielen Anfragen sperren."
+  "av_h": "Wenn Ihr Virenschutz DonorScribe überprüft",
+  "av_p": "Während der Installation kann Ihr Virenschutz zusätzliche Prüfungen durchführen, auch bei einzelnen Komponenten wie FFmpeg. Da das Installationsprogramm noch nicht digital signiert ist, können Fehlalarme auftreten. Lassen Sie die Prüfung abschließen und geben Sie die Datei bei einer Rückfrage erst frei, nachdem Sie ihre Echtheit überprüft haben.",
+  "vpn_h": "Nutzung von Links mit einem VPN",
+  "vpn_p": "Wenn Sie DonorScribe mit Links zu Websites und Plattformen verwenden, kann ein VPN zu Zugriffsbeschränkungen führen, insbesondere nach zahlreichen Anfragen. Wenn Sie kein VPN benötigen, verwenden Sie vorzugsweise eine direkte, vertrauenswürdige Verbindung."
  },
  "es": {
-  "av_h": "Si tu antivirus revisa DonorScribe",
-  "av_p": "Un programa nuevo como DonorScribe suele ser examinado con más atención por el antivirus, también en sus componentes (por ejemplo, FFmpeg). Es normal: deja que la revisión llegue hasta el final y la instalación continuará.",
-  "vpn_h": "Con las plataformas, mejor sin VPN",
-  "vpn_p": "Cuando descargues desde sitios y plataformas, mantén la VPN apagada: muchas plataformas limitan las direcciones de las VPN y, con muchas solicitudes, pueden cortar el acceso."
+  "av_h": "Si tu antivirus comprueba DonorScribe",
+  "av_p": "Durante la instalación, tu antivirus puede realizar comprobaciones adicionales, incluso de componentes como FFmpeg. Como el instalador aún no está firmado digitalmente, pueden aparecer falsas alarmas. Deja que termine la comprobación y, si te pide confirmación, autoriza el archivo solo después de verificar su autenticidad.",
+  "vpn_h": "Uso de enlaces con una VPN",
+  "vpn_p": "Cuando utilizas DonorScribe con enlaces a sitios web y plataformas, una VPN puede provocar restricciones de acceso, especialmente después de numerosas solicitudes. Si no necesitas la VPN, utiliza preferiblemente una conexión directa y de confianza."
  }
 }
