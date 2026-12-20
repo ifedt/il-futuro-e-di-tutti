@@ -2,7 +2,7 @@
  "it": {
   "tier10_name": "Amico del Domani",
   "tier10_text": "Anche un piccolo gesto può dare forza al nostro impegno.",
-  "tier20_name": "Alleato del Domani",
+  "tier20_name": "Compagno di cammino",
   "tier20_text": "Costruiamo insieme nuove opportunità per le famiglie.",
   "q1_h": "Cosa faremo nei primi mesi del 2027",
   "q1_intro": "Le donazioni sostengono un piano condiviso, di cui documenteremo i costi e le attività, senza attribuire risultati specifici ai singoli importi.",
@@ -33,7 +33,7 @@
  "en": {
   "tier10_name": "Friend of Tomorrow",
   "tier10_text": "Even a small gesture can strengthen our commitment.",
-  "tier20_name": "Partner for Tomorrow",
+  "tier20_name": "Fellow Traveller",
   "tier20_text": "Together, we can create new opportunities for families.",
   "q1_h": "What we will do in the first months of 2027",
   "q1_intro": "Donations support a shared plan whose costs and activities we will document, without linking specific outcomes to individual donation amounts.",
@@ -64,7 +64,7 @@
  "fr": {
   "tier10_name": "Ami de demain",
   "tier10_text": "Même un petit geste peut renforcer notre engagement.",
-  "tier20_name": "Allié de demain",
+  "tier20_name": "Compagnon de route",
   "tier20_text": "Construisons ensemble de nouvelles possibilités pour les familles.",
   "q1_h": "Ce que nous ferons dans les premiers mois de 2027",
   "q1_intro": "Les dons soutiennent un plan commun dont nous documenterons les coûts et les activités, sans associer de résultats précis à chaque montant donné.",
@@ -95,7 +95,7 @@
  "de": {
   "tier10_name": "Freund von morgen",
   "tier10_text": "Auch eine kleine Geste kann unser Engagement stärken.",
-  "tier20_name": "Wegbegleiter von morgen",
+  "tier20_name": "Wegbegleiter",
   "tier20_text": "Gemeinsam schaffen wir neue Möglichkeiten für Familien.",
   "q1_h": "Was wir in den ersten Monaten des Jahres 2027 vorhaben",
   "q1_intro": "Die Spenden unterstützen einen gemeinsamen Plan, dessen Kosten und Aktivitäten wir dokumentieren werden, ohne einzelne Spendenbeträge mit bestimmten Ergebnissen zu verknüpfen.",
@@ -126,7 +126,7 @@
  "es": {
   "tier10_name": "Amigo del mañana",
   "tier10_text": "Incluso un pequeño gesto puede fortalecer nuestro compromiso.",
-  "tier20_name": "Aliado del mañana",
+  "tier20_name": "Compañero de camino",
   "tier20_text": "Construyamos juntos nuevas oportunidades para las familias.",
   "q1_h": "Qué haremos en los primeros meses de 2027",
   "q1_intro": "Las donaciones apoyan un plan común cuyos costes y actividades documentaremos, sin vincular resultados concretos a cada importe donado.",
