@@ -1,31 +1,31 @@
 {
  "it": {
   "av_h": "Se l’antivirus controlla DonorScribe",
-  "av_p": "Durante l’installazione, l’antivirus può effettuare controlli aggiuntivi, anche sui singoli componenti, come FFmpeg. Poiché l’installer non è ancora firmato digitalmente, possono comparire falsi allarmi. Lascia terminare il controllo e, se viene richiesta una conferma, autorizza il file solo dopo averne verificato l’autenticità.",
+  "av_p": "Durante l’installazione, l’antivirus può effettuare controlli aggiuntivi, anche su componenti come FFmpeg, e mostrare falsi allarmi perché l’installer non è ancora firmato digitalmente. Lascia terminare il controllo e, se non vengono rilevate minacce, consenti il file qualora venga richiesto. Scarica DonorScribe solo da questo sito.",
   "vpn_h": "Utilizzo dei link con una VPN",
   "vpn_p": "Quando utilizzi DonorScribe con link a siti e piattaforme, una VPN può causare limitazioni di accesso, soprattutto dopo numerose richieste. Se non hai bisogno della VPN, preferisci una connessione diretta e affidabile."
  },
  "en": {
   "av_h": "If your antivirus checks DonorScribe",
-  "av_p": "During installation, your antivirus may perform additional checks, including on individual components such as FFmpeg. As the installer is not yet digitally signed, false alarms may occur. Let the scan finish and, if prompted for confirmation, allow the file only after verifying its authenticity.",
+  "av_p": "During installation, your antivirus may perform additional checks, including on components such as FFmpeg, and display false alarms because the installer is not yet digitally signed. Let the scan finish and, if no threats are detected, allow the file if prompted. Download DonorScribe only from this website.",
   "vpn_h": "Using links with a VPN",
   "vpn_p": "When using DonorScribe with links to websites and platforms, a VPN may cause access restrictions, especially after numerous requests. If you do not need a VPN, use a trusted direct connection instead."
  },
  "fr": {
   "av_h": "Si votre antivirus contrôle DonorScribe",
-  "av_p": "Pendant l’installation, votre antivirus peut effectuer des contrôles supplémentaires, notamment sur certains composants comme FFmpeg. Le programme d’installation n’étant pas encore signé numériquement, de fausses alertes peuvent apparaître. Laissez le contrôle se terminer et, si une confirmation vous est demandée, n’autorisez le fichier qu’après avoir vérifié son authenticité.",
+  "av_p": "Pendant l’installation, votre antivirus peut effectuer des contrôles supplémentaires, notamment sur des composants comme FFmpeg, et afficher de fausses alertes, car le programme d’installation n’est pas encore signé numériquement. Laissez le contrôle se terminer et, si aucune menace n’est détectée, autorisez le fichier si cela vous est demandé. Téléchargez DonorScribe uniquement depuis ce site.",
   "vpn_h": "Utilisation des liens avec un VPN",
   "vpn_p": "Lorsque vous utilisez DonorScribe avec des liens vers des sites et des plateformes, un VPN peut entraîner des restrictions d’accès, notamment après de nombreuses requêtes. Si vous n’avez pas besoin du VPN, privilégiez une connexion directe et fiable."
  },
  "de": {
   "av_h": "Wenn Ihr Virenschutz DonorScribe überprüft",
-  "av_p": "Während der Installation kann Ihr Virenschutz zusätzliche Prüfungen durchführen, auch bei einzelnen Komponenten wie FFmpeg. Da das Installationsprogramm noch nicht digital signiert ist, können Fehlalarme auftreten. Lassen Sie die Prüfung abschließen und geben Sie die Datei bei einer Rückfrage erst frei, nachdem Sie ihre Echtheit überprüft haben.",
+  "av_p": "Während der Installation kann Ihr Virenschutz zusätzliche Prüfungen durchführen, auch bei Komponenten wie FFmpeg, und Fehlalarme anzeigen, da das Installationsprogramm noch nicht digital signiert ist. Lassen Sie die Prüfung abschließen und geben Sie die Datei bei Bedarf frei, sofern keine Bedrohungen erkannt werden. Laden Sie DonorScribe ausschließlich von dieser Website herunter.",
   "vpn_h": "Nutzung von Links mit einem VPN",
   "vpn_p": "Wenn Sie DonorScribe mit Links zu Websites und Plattformen verwenden, kann ein VPN zu Zugriffsbeschränkungen führen, insbesondere nach zahlreichen Anfragen. Wenn Sie kein VPN benötigen, verwenden Sie vorzugsweise eine direkte, vertrauenswürdige Verbindung."
  },
  "es": {
   "av_h": "Si tu antivirus comprueba DonorScribe",
-  "av_p": "Durante la instalación, tu antivirus puede realizar comprobaciones adicionales, incluso de componentes como FFmpeg. Como el instalador aún no está firmado digitalmente, pueden aparecer falsas alarmas. Deja que termine la comprobación y, si te pide confirmación, autoriza el archivo solo después de verificar su autenticidad.",
+  "av_p": "Durante la instalación, tu antivirus puede realizar comprobaciones adicionales, incluso de componentes como FFmpeg, y mostrar falsas alarmas porque el instalador aún no está firmado digitalmente. Deja que termine la comprobación y, si no se detectan amenazas, autoriza el archivo cuando se te solicite. Descarga DonorScribe únicamente desde este sitio web.",
   "vpn_h": "Uso de enlaces con una VPN",
   "vpn_p": "Cuando utilizas DonorScribe con enlaces a sitios web y plataformas, una VPN puede provocar restricciones de acceso, especialmente después de numerosas solicitudes. Si no necesitas la VPN, utiliza preferiblemente una conexión directa y de confianza."
  }
