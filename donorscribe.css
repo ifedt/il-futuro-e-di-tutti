@@ -103,3 +103,5 @@
 #row-limitslist{border-radius:12px;padding:14px 18px 6px}
 #row-limitslist .f-label{color:#5c3a14}
 #dl-notices{margin-bottom:20px}#dl-notices .ds-notice{margin-bottom:12px}
+.f-opt{background:#edf3ef;border-left:6px solid #36564b;border-radius:12px;padding:12px 18px}
+.f-opt>summary{cursor:pointer;color:#184d3b;font-weight:700;min-height:44px;display:flex;align-items:center}

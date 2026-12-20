@@ -418,6 +418,7 @@ def limits_block(l):
            f'<p class="f-err" id="err-limits" role="alert" hidden></p></fieldset>')
     return shown, box
 
+OPZ = json.load(open(os.path.join(ROOT, "tools", "testi_modulo_opz.json"), encoding="utf-8"))
 def page_modulo(l):
     m = MOD[l]; t = T[l]
     def row(id, label, inner, help_="", extra=""):
@@ -447,9 +448,9 @@ def page_modulo(l):
        + f'<p class="ds-terr-box">{e(t["ip_note"])}</p><p><a href="{url(l,"cond")}">{e(t["l_terms"])}</a> <a href="{url(l,"priv")}">{e(t["l_priv"])}</a></p><p class="f-err" id="err-decl" role="alert" hidden></p></fieldset>'
      + limits_block(l)[1]
      + specific_block(l)
-     + f'<fieldset class="f-row"><legend class="f-label">{e(m["choices"])}</legend>'
+     + f'<details class="f-row f-opt" id="row-optional"><summary class="f-label">{e(OPZ[l]["opt_h"])}</summary><p>{e(OPZ[l]["opt_p"])}</p>'
        + chk("fundraising", m["fundraising"]) + chk("product", m["product"]) + chk("improve", m["improve"]) + chk("collabconsent", m["collabconsent"])
-       + f'<small class="f-help">{e(m["revoke"])} {e(m["nopenalty"])}</small></fieldset>'
+       + f'<small class="f-help">{e(m["revoke"])} {e(m["nopenalty"])}</small></details>'
      + f'<div class="f-trap" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"/></div>'
      + f'<button class="button button-coral" type="submit">{e(m["submit"])}</button></form><div id="modulo-out" class="v-out" role="status" aria-live="polite" hidden></div>')
     return (head(l, m["title"], m["intro"], "mod") + header(l, "mod") +

@@ -12,6 +12,7 @@ await p.route('https://srv.test/api/v1/public/license-requests',r=>{sent=r.reque
 await p.goto('http://127.0.0.1:8765/software/donorscribe/richiedi/');
 await p.fill('#first','Anna');await p.fill('#last','Verdi');await p.selectOption('#country','IT');
 await p.fill('#email','a@ex.it');
+await p.evaluate(()=>{const d=document.getElementById('row-optional');if(d)d.open=true});
 for(const n of ['age_declaration','terms','privacy_ack','territory_ok','fundraising'])await p.check('input[name='+n+']');
 if(mode==='nousage'){if(!await p.$('input[name=usage_type]')){console.log('v6.5: nessuna scelta del tipo di uso, prova saltata');await p.close();return}await p.click('button[type=submit]');console.log('senza usage: errore',await p.isVisible('#err-usage'),'inviato',sent);await p.close();return}
 await usage(p);await p.click('button[type=submit]');await p.waitForSelector('#modulo-out:not([hidden])');await p.waitForTimeout(300);
