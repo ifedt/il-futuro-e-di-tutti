@@ -251,7 +251,7 @@ def avviso(l):
     """Avviso SmartScreen. Tolti il dato VirusTotal del 13/12 e l'impronta SHA-256 fissa (riferiti al vecchio installer): la verifica vale con l'elenco firmato della pagina «Verifica il file»."""
     a = AVV[l]
     return (f'<div class="ds-warn"><h3>{e(a["h"])}</h3><p>{e(a["p1"])}</p>'
-            f'<p>{e(a["steps"])}</p>'
+            f'<p class="ds-steps">{e(a["steps"])}</p>'
             f'<p><a class="text-link" href="{url(l, "ver")}">{e(VER[l]["link_label"])}</a></p></div>')
 
 PAY_SCRIPTS = '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script>'
@@ -513,7 +513,7 @@ def page_scarica(l):
      f'<p><button class="button button-secondary-dark" type="submit" id="dl-keybtn">{e(t["dl_btn"])}</button></p><p id="dl-keyerr" class="f-err" role="alert" hidden>{e(SCA[l]["key_err"])}</p></form></div>'
      f'<p id="dl-ready" hidden><button type="button" class="button button-coral" id="dl-btn">{e(t["dl_btn"])}</button><br/>{e(t["dl_micro"])}</p>'
      f'<div id="dl-err" class="v-out v-bad" role="alert" hidden><h2>{e(SCA[l]["t2h"])}</h2><p>{e(SCA[l]["t2p"])}</p><p><a class="button button-coral" href="{url(l,"mod")}">{e(SCA[l]["t2b"])}</a></p></div></div></div></section>'
-     + payments(l) + avviso(l)
+     + payments(l) + f'<section class="volunteer-section"><div class="container">{avviso(l)}</div></section>'
      + f'<section class="volunteer-section"><div class="container">{source_line(l)}</div></section>'
      + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script><script src="/donorscribe-scarica.js" defer></script>'))
 
