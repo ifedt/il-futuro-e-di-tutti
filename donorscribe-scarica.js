@@ -5,6 +5,7 @@
 (function () {
   'use strict';
   var box = document.getElementById('dl-box'), CFG = window.DS_MODULO || {}; if (!box) return;
+  try { sessionStorage.setItem('ds_lic', '1'); } catch (x) {}
   var need = document.getElementById('dl-need'), ready = document.getElementById('dl-ready'), err = document.getElementById('dl-err'), btn = document.getElementById('dl-btn');
   var m = /[#&]t=([A-Za-z0-9_-]{16,200})/.exec(location.hash || ''), token = m && m[1];
   if (token && window.history && history.replaceState) history.replaceState(null, '', location.pathname + location.search);

@@ -2,6 +2,13 @@
    Flusso: POST /api/v1/public/donations {amount, lang} -> checkout_id; SumUp Card Widget; poi stato su /donations/<reference>/status. */
 (function () {
   'use strict';
+  // Il riquadro «Hai richiesto DonorScribe?» compare solo a chi arriva dalla richiesta della licenza (?src=licenza, ?da=licenza o passaggio dal modulo, da Attiva o da Scarica).
+  var lic = document.querySelector('[data-ds-licenza]');
+  if (lic) { try { if (/[?&](da|src)=licenza(&|$)/.test(location.search) || sessionStorage.getItem('ds_lic')) lic.hidden = false; } catch (x) {} }
+  // Provenienza della visita: solo un'etichetta breve dal collegamento (?src=intervista, youtube, qr, social, ads...), nessun dato personale, nessun cookie.
+  // Si conserva per la sessione e si invia al server insieme all'importo SOLO se il server dichiara donation_source: true.
+  var SRC = '', SRC_OK = false;
+  try { var ms = /[?&]src=([a-z0-9_-]{1,24})(&|$)/.exec(location.search); if (ms && ms[1] !== 'licenza') sessionStorage.setItem('ds_src', ms[1]); SRC = sessionStorage.getItem('ds_src') || ''; if (SRC === 'licenza') SRC = ''; } catch (x) {}
   var box = document.getElementById('ds-pay'), CFG = window.DS_MODULO || {}; if (!box || !CFG.enabled || !CFG.apiBase) return;
   var lang = box.getAttribute('data-lang'), BASE = CFG.apiBase, LOC = { it: 'it-IT', en: 'en-GB', fr: 'fr-FR', de: 'de-DE', es: 'es-ES' }[lang] || 'en-GB';
   var btns = Array.prototype.slice.call(document.querySelectorAll('[data-pay]'));
@@ -23,7 +30,7 @@
     s.onerror = fail; document.head.appendChild(s);
   }
   function start(amount) {
-    fetch(BASE + '/api/v1/public/donations', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ amount: String(amount), lang: lang }) })
+    fetch(BASE + '/api/v1/public/donations', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(SRC && SRC_OK ? { amount: String(amount), lang: lang, source: SRC } : { amount: String(amount), lang: lang }) })
       .then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (co) { if (!co.checkout_id) throw 0; mountWidget(co); }).catch(fail);
   }
   // I pulsanti sono già attivi nella pagina. Solo se il server dichiara esplicitamente che i pagamenti con carta sono spenti, si disattivano.
@@ -36,6 +43,7 @@
   }
   btns.forEach(function (b) { bind(b, function () { start(b.getAttribute('data-pay')); }); });
   fetch(BASE + '/api/v1/public/config').then(function (r) { return r.json(); }).then(function (c) {
+    SRC_OK = !!(c && c.donation_source === true);
     if (c && c.card_donations_enabled === false) { btns.concat(ob ? [ob] : []).forEach(function (b) { b.classList.add('is-disabled'); b.setAttribute('aria-disabled', 'true'); b.setAttribute('role', 'link'); b.removeAttribute('tabindex'); b.replaceWith(b.cloneNode(true)); }); if (oi) oi.disabled = true; }
   }).catch(function () {});
 })();
