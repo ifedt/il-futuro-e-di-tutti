@@ -42,6 +42,9 @@
     });
     w.appendChild(sr); return w;
   }
+  // Pagina /badge/: il badge si prepara subito, senza donazione né dati inviati.
+  var host = document.getElementById('ds-badge-host');
+  if (host) { fetch('/badge-testi.json').then(function (r) { return r.json(); }).then(function (j) { T = j[lang] || j.en; var w = build(); var h = w.querySelector('h3'); if (h) h.remove(); var i = w.querySelector('p'); if (i) i.remove(); host.appendChild(w); }).catch(function () {}); }
   document.addEventListener('ds:donation-paid', function () {
     setTimeout(function () {
       if (box.querySelector('.ds-badge')) return;

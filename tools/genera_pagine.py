@@ -55,7 +55,7 @@ ROUTES = {
     "ds": "software/donorscribe", "dona": "dona", "ver": "software/donorscribe/verifica",
     "mod": "software/donorscribe/richiedi", "rec": "software/donorscribe/recesso", "cond": "legale/condizioni",
     "dl": "software/donorscribe/scarica", "sw": "software", "priv": "legale/privacy",
-    "aup": "legale/aup", "don": "legale/donatori", "act": "attiva", "nat": "natale", "missing": "404",
+    "aup": "legale/aup", "don": "legale/donatori", "act": "attiva", "nat": "natale", "badge": "badge", "missing": "404",
 }
 ORIGIN = "https://ilfuturoeditutti.it"
 
@@ -100,7 +100,7 @@ def head(l, title, desc, page):
     emo = '<link rel="stylesheet" href="/ifedt-emotion.css"/>' if page in ("home", "work", "support", "dona", "nat") else ""
     alts = "".join(f'<link rel="alternate" hreflang="{x}" href="{ORIGIN}{url(x,page)}"/>' for x in LANGS)
     alts += f'<link rel="alternate" hreflang="x-default" href="{ORIGIN}{url("it",page)}"/>'
-    robots = '<meta name="robots" content="noindex"/>' if page in ("missing", "act") else ""
+    robots = '<meta name="robots" content="noindex"/>' if page in ("missing", "act", "badge") else ""
     if page == "act": robots += '<meta name="referrer" content="no-referrer"/>'   # la chiave sta nel frammento: niente referrer, niente statistiche
     return (f'<!DOCTYPE html>\n<html lang="{l}"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>'
             f'<title>{e(title)}</title><meta name="description" content="{e(desc)}"/><link rel="stylesheet" href="{CSS}"/><link rel="stylesheet" href="/donorscribe.css"/>'
@@ -536,6 +536,15 @@ def page_attiva(l):
      f'<noscript><p>{e(a["noscript"])}</p></noscript></div></div></section>'
      + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe-attiva.js" defer></script>'))
 
+BADGE = json.load(open(os.path.join(ROOT, "tools", "testi_badge.json"), encoding="utf-8"))
+def page_badge(l):
+    """Pagina del badge «Sostengo»: lo si prepara nel browser, senza dati inviati. Serve per il link nell'email di ringraziamento."""
+    b = BADGE[l]
+    return (head(l, b["title"] + " | Il Futuro è di Tutti APS-ETS", b["intro"], "badge") + header(l, "badge") +
+     f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">Il Futuro è di Tutti APS-ETS</p><h1>{e(b["title"])}</h1><p class="page-lead">{e(b["intro"])}</p></div></div></section>'
+     f'<section class="volunteer-section"><div class="container"><div id="ds-pay" data-lang="{l}" data-badge-page hidden></div><div id="ds-badge-host"></div></div></section>'
+     + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/donorscribe-badge.js" defer></script>'))
+
 def page_natale(l):
     t = T[l]; N = NAT[l]
     build = "".join(f"<li>{e(N['nat_b'+str(i)])}</li>" for i in (1, 2, 3))
@@ -775,7 +784,7 @@ def page_doc(l, key):
 PAGES = {
     "home": home_page, "work": work_page, "accanto": accanto_page, "about": about_page, "support": support_page,
     "tax": tax_page, "missing": missing_page, "sw": page_software, "ds": page_ds, "dona": page_dona,
-    "ver": page_verifica, "mod": page_modulo, "dl": page_scarica, "act": page_attiva, "nat": page_natale,
+    "ver": page_verifica, "mod": page_modulo, "dl": page_scarica, "act": page_attiva, "nat": page_natale, "badge": page_badge,
 }
 if v65_on(): PAGES["rec"] = page_recesso
 EMBEDS = {"home": "home", "work": "cosa-facciamo", "accanto": "accanto", "about": "chi-siamo", "support": "sostienici"}
