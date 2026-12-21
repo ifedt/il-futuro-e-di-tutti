@@ -1,0 +1,32 @@
+{
+ "it": {
+  "opt_h": "Rimaniamo in contatto (facoltativo)",
+  "opt_p": "Se lo desideri, puoi aiutarci a crescere e restare aggiornato. Le tue scelte non influiscono sulla licenza gratuita e puoi modificarle in qualsiasi momento.",
+  "all_l": "Spunta tutte le dichiarazioni qui sotto",
+  "all_h": "Puoi anche spuntarle una per una. I limiti e l’approvazione specifica vanno confermati separatamente."
+ },
+ "en": {
+  "opt_h": "Let's stay in touch (optional)",
+  "opt_p": "If you wish, you can help us grow and stay informed. Your choices do not affect your free licence, and you can change them at any time.",
+  "all_l": "Select all the declarations below",
+  "all_h": "You can also select them individually. The limitations and specific approval must be confirmed separately."
+ },
+ "fr": {
+  "opt_h": "Restons en contact (facultatif)",
+  "opt_p": "Si vous le souhaitez, vous pouvez nous aider à grandir et rester informé. Vos choix n'ont aucune incidence sur votre licence gratuite et vous pouvez les modifier à tout moment.",
+  "all_l": "Cochez toutes les déclarations ci-dessous",
+  "all_h": "Vous pouvez aussi les cocher une par une. Les limites et l’approbation spécifique doivent être confirmées séparément."
+ },
+ "de": {
+  "opt_h": "Bleiben wir in Kontakt (freiwillig)",
+  "opt_p": "Wenn Sie möchten, können Sie uns helfen, zu wachsen und auf dem Laufenden zu bleiben. Ihre Entscheidungen haben keinen Einfluss auf Ihre kostenlose Lizenz und können jederzeit geändert werden.",
+  "all_l": "Alle folgenden Erklärungen auswählen",
+  "all_h": "Sie können diese auch einzeln auswählen. Die Einschränkungen und die gesonderte Genehmigung müssen separat bestätigt werden."
+ },
+ "es": {
+  "opt_h": "Sigamos en contacto (opcional)",
+  "opt_p": "Si lo deseas, puedes ayudarnos a crecer y mantenerte informado. Tus decisiones no afectan a tu licencia gratuita y puedes modificarlas en cualquier momento.",
+  "all_l": "Marca todas las declaraciones siguientes",
+  "all_h": "También puedes marcarlas una por una. Los límites y la aprobación específica deben confirmarse por separado."
+ }
+}

@@ -136,3 +136,9 @@
     drop.addEventListener('drop', function (e) { run(e.dataTransfer.files[0]); });
   });
 })(typeof window !== 'undefined' ? window : globalThis);
+
+// Chi arriva da qui (pagine della licenza) e va alla pagina delle donazioni porta l'etichetta di provenienza «licenza»: nessun dato personale, nessun cookie.
+(function () { if (typeof document === 'undefined') return;
+  function go() { var a = document.querySelectorAll('a[href]'); for (var i = 0; i < a.length; i++) { var h = a[i].getAttribute('href') || '';
+    if (/^(?:https?:\/\/[^\/]+)?(?:\/(?:en|fr|de|es))?\/dona\/?$/.test(h)) a[i].setAttribute('href', h.replace(/\/?$/, '/') + '?src=licenza'); } }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go(); })();

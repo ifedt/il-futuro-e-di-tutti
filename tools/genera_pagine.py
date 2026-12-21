@@ -251,7 +251,7 @@ def avviso(l):
     """Avviso SmartScreen. Tolti il dato VirusTotal del 13/12 e l'impronta SHA-256 fissa (riferiti al vecchio installer): la verifica vale con l'elenco firmato della pagina «Verifica il file»."""
     a = AVV[l]
     return (f'<div class="ds-warn"><h3>{e(a["h"])}</h3><p>{e(a["p1"])}</p>'
-            f'<p>{e(a["steps"])}</p>'
+            f'<p class="ds-steps">{e(a["steps"])}</p>'
             f'<p><a class="text-link" href="{url(l, "ver")}">{e(VER[l]["link_label"])}</a></p></div>')
 
 PAY_SCRIPTS = '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script>'
@@ -309,9 +309,17 @@ def requested(l):
 
 def vurl(l): return f"{prefix(l)}/software/donorscribe/verifica/"
 
+GIFT = {"it": "È il nostro regalo per tutti.", "en": "It is our gift to everyone.", "fr": "C'est notre cadeau à tous.", "de": "Es ist unser Geschenk an alle.", "es": "Es nuestro regalo para todos."}
+def gift_split(l, txt):
+    """Evidenzia la frase «regalo per tutti» (verde scuro su verde tenue): messaggio chiave della pagina, non un'azione di donazione (il corallo resta ai pulsanti)."""
+    g = GIFT[l]
+    if g not in txt: return f"<p>{e(txt)}</p>"
+    a, b = txt.split(g, 1)
+    return f'<p>{e(a.strip())}</p><p class="ifedt-gift">{e(g)}</p><p>{e(b.strip())}</p>'
+
 def q1_section(l):
     N = NAT[l]
-    items = "".join(f"<li>{e(N['q1_i'+str(i)])}</li>" for i in range(1, 5))
+    items = "".join(f"<li>{e(N['q1_i'+str(i)])}</li>" for i in range(1, 6))
     return (f'<section class="volunteer-section" id="primi-mesi-2027"><div class="container volunteer-grid"><div><h2>{e(N["q1_h"])}</h2></div>'
             f'<div><p>{e(N["q1_intro"])}</p><ul class="ds-list">{items}</ul><p><strong>{e(N["dona_lead_cta"])}</strong></p></div></div></section>')
 
@@ -325,7 +333,7 @@ def page_dona(l):
         req = (f'<section class="bank-section" id="hai-richiesto" hidden data-ds-licenza><div class="container volunteer-grid"><div><h2>{e(t["dn_h"])}</h2></div><div><p>{e(RS(l, "dn_p1"))}</p></div></div></section>')
     story = ""
     if RS(l, "do_story_h"):
-        story = (f'<section class="volunteer-section ifedt-callout-section" id="prima-di-iniziare"><div class="container"><aside class="ifedt-callout"><h2>{e(RS(l, "do_story_h"))}</h2><p>{e(RS(l, "do_story_p"))}</p></aside></div></section>')
+        story = (f'<section class="volunteer-section ifedt-callout-section" id="prima-di-iniziare"><div class="container"><aside class="ifedt-callout"><h2>{e(RS(l, "do_story_h"))}</h2>{gift_split(l, RS(l, "do_story_p"))}</aside></div></section>')
     else:
         story = before(l)
     thanks = (f'<section class="volunteer-section" id="grazie"><div class="container"><p class="ds-free"><strong>{e(RS(l, "do_thanks"))}</strong></p></div></section>' if RS(l, "do_thanks") else "")
@@ -410,6 +418,7 @@ def limits_block(l):
            f'<p class="f-err" id="err-limits" role="alert" hidden></p></fieldset>')
     return shown, box
 
+OPZ = json.load(open(os.path.join(ROOT, "tools", "testi_modulo_opz.json"), encoding="utf-8"))
 def page_modulo(l):
     m = MOD[l]; t = T[l]
     def row(id, label, inner, help_="", extra=""):
@@ -428,20 +437,21 @@ def page_modulo(l):
      + row("last", m["last"], inp("last", extra='maxlength="80" autocomplete="family-name"'))
      + row("country", m["country"], '<select class="f-in" id="country" name="country"><option value=""></option></select>', t["terr_help"])
      + rec_info(l)
-     + usage_block(l, t)
      + f'<div id="terr-block" hidden class="f-err">{ml(t["terr_form"])}</div>'
      + row("email", m["email"], inp("email", "email", 'required autocomplete="email"'), m["emailhelp"])
      + f'<p class="external-note ds-left">{e(m["nochannel"])}</p>'
      + limits_block(l)[0]
+     + (f'<div class="f-row ds-all" id="row-all"><label class="f-chk"><input type="checkbox" id="chk-all"/> <span><strong>{e(OPZ[l]["all_l"])}</strong></span></label><small class="f-help">{e(OPZ[l]["all_h"])}</small></div>' if v65_on() else "")
+     + usage_block(l, t)
      + f'<fieldset class="f-row" id="row-decl"><legend class="f-label">{e(m["termslabel"])}</legend>'
        + chk("age_declaration", m["age_declaration"]) + f'<small class="f-help">{e(m["minor_help"])}</small>'
        + terms_chk(l, m, chk) + chk("privacy_ack", m["privacy_ack"]) + chk("territory_ok", t["terr_decl"])
        + f'<p class="ds-terr-box">{e(t["ip_note"])}</p><p><a href="{url(l,"cond")}">{e(t["l_terms"])}</a> <a href="{url(l,"priv")}">{e(t["l_priv"])}</a></p><p class="f-err" id="err-decl" role="alert" hidden></p></fieldset>'
      + limits_block(l)[1]
      + specific_block(l)
-     + f'<fieldset class="f-row"><legend class="f-label">{e(m["choices"])}</legend>'
+     + f'<details class="f-row f-opt" id="row-optional"><summary class="f-label">{e(OPZ[l]["opt_h"])}</summary><p>{e(OPZ[l]["opt_p"])}</p>'
        + chk("fundraising", m["fundraising"]) + chk("product", m["product"]) + chk("improve", m["improve"]) + chk("collabconsent", m["collabconsent"])
-       + f'<small class="f-help">{e(m["revoke"])} {e(m["nopenalty"])}</small></fieldset>'
+       + f'<small class="f-help">{e(m["revoke"])} {e(m["nopenalty"])}</small></details>'
      + f'<div class="f-trap" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"/></div>'
      + f'<button class="button button-coral" type="submit">{e(m["submit"])}</button></form><div id="modulo-out" class="v-out" role="status" aria-live="polite" hidden></div>')
     return (head(l, m["title"], m["intro"], "mod") + header(l, "mod") +
@@ -498,13 +508,13 @@ def page_scarica(l):
     return (head(l, t["dl_btn"], t["dl_btn"], "dl") + header(l, "dl") +
      f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">DonorScribe</p><h1>{e(t["dl_btn"])}</h1></div></div></section>'
      f'<section class="volunteer-section"><div class="container"><div id="dl-box" data-lang="{l}">'
-     f'<div class="ds-terr-box ds-notice" id="dl-notices"><p><strong>{e(AVS[l]["av_h"])}</strong><br/>{e(AVS[l]["av_p"])}</p><p><strong>{e(AVS[l]["vpn_h"])}</strong><br/>{e(AVS[l]["vpn_p"])}</p></div>'
+     f'<div id="dl-notices"><div class="ds-terr-box ds-notice ds-notice-av"><p><strong>{e(AVS[l]["av_h"])}</strong><br/>{e(AVS[l]["av_p"])}</p></div><div class="ds-terr-box ds-notice ds-notice-vpn"><p><strong>{e(AVS[l]["vpn_h"])}</strong><br/>{e(AVS[l]["vpn_p"])}</p></div></div>'
      f'<div id="dl-need" class="ds-terr-box" hidden><h2>{e(SCA[l]["t1h"])}</h2><p>{e(SCA[l]["t1p"])}</p><p><a class="button button-coral" href="{url(l,"mod")}">{e(SCA[l]["t1b"])}</a></p>'
      f'<form id="dl-keyform" novalidate><p><label for="dl-key">{e(SCA[l]["key_label"])}</label><br/><input class="f-in" id="dl-key" name="key" type="text" placeholder="OMNI-XXXX-XXXX-XXXX-XXXX" autocomplete="off" maxlength="40"/></p>'
      f'<p><button class="button button-secondary-dark" type="submit" id="dl-keybtn">{e(t["dl_btn"])}</button></p><p id="dl-keyerr" class="f-err" role="alert" hidden>{e(SCA[l]["key_err"])}</p></form></div>'
      f'<p id="dl-ready" hidden><button type="button" class="button button-coral" id="dl-btn">{e(t["dl_btn"])}</button><br/>{e(t["dl_micro"])}</p>'
      f'<div id="dl-err" class="v-out v-bad" role="alert" hidden><h2>{e(SCA[l]["t2h"])}</h2><p>{e(SCA[l]["t2p"])}</p><p><a class="button button-coral" href="{url(l,"mod")}">{e(SCA[l]["t2b"])}</a></p></div></div></div></section>'
-     + payments(l) + avviso(l)
+     + payments(l) + f'<section class="volunteer-section"><div class="container">{avviso(l)}</div></section>'
      + f'<section class="volunteer-section"><div class="container">{source_line(l)}</div></section>'
      + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script><script src="/donorscribe-scarica.js" defer></script>'))
 
