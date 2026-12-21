@@ -26,6 +26,14 @@
   // Dalla v6.3 (art. 12) la richiesta ha DUE manifestazioni: accettazione generale e approvazione specifica (accept_specific). Con v6.2 il blocco resta nascosto.
   function specificOn() { return /^v6\.([3-9]|[1-9][0-9])$/.test((CFG.conditions || {}).version || ''); }   // v6.3 e successive: seconda casella
   var rowSpecific = document.getElementById('row-specific'); if (rowSpecific) rowSpecific.hidden = !specificOn();
+  // Comando «spunta le dichiarazioni»: spunta/toglie le 5 dichiarazioni (ognuna resta una casella distinta). Limiti noti e approvazione specifica NON sono compresi.
+  var allBox = document.getElementById('chk-all'), DECL = ['nonprof', 'age_declaration', 'terms', 'privacy_ack', 'territory_ok'];
+  function declBoxes() { return DECL.map(function (n) { return form.elements[n]; }).filter(Boolean); }
+  function syncAll() { var b = declBoxes(); if (allBox) allBox.checked = b.length > 0 && b.every(function (x) { return x.checked; }); }
+  if (allBox) {
+    allBox.addEventListener('change', function () { declBoxes().forEach(function (x) { x.checked = allBox.checked; }); });
+    declBoxes().forEach(function (x) { x.addEventListener('change', syncAll); });
+  }
   function validate() {
     var f = form.elements, ok = true, first = null;
     function bad(id, msg) { ok = false; err(id, msg); if (!first) first = document.getElementById('row-' + id) || document.getElementById(id); }
