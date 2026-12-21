@@ -16,7 +16,7 @@
     c.fillStyle = '#fce9ec'; c.beginPath(); c.arc(1180, 520, 150, 0, 7); c.fill();
     c.fillStyle = 'rgba(255,255,255,.08)'; c.beginPath(); c.arc(80, 600, 260, 0, 7); c.fill();
     c.save(); c.shadowColor = 'rgba(0,0,0,.25)'; c.shadowBlur = 18; c.fillStyle = '#fff'; c.beginPath(); c.arc(1070, 150, 112, 0, 7); c.fill(); c.restore();
-    if (LOGO.complete && LOGO.naturalWidth) { c.save(); c.beginPath(); c.arc(1070, 150, 112, 0, 7); c.clip(); c.drawImage(LOGO, 958, 38, 224, 224); c.restore(); } else { heart(c, 1070, 175, 90, '#823747'); }
+    if (LOGO.complete && LOGO.naturalWidth) { c.save(); c.beginPath(); c.arc(1070, 150, 112, 0, 7); c.clip(); c.drawImage(LOGO, 38, 38, 244, 244, 958, 38, 224, 224); c.restore(); } else { heart(c, 1070, 175, 90, '#823747'); }
     c.textBaseline = 'alphabetic'; c.fillStyle = '#fff';
     var y = 120;
     if (name) { fit(c, name, 'bold {s}px ' + F, 760, 72); c.fillText(name, 70, y); y += 70; } else { y = 150; }
