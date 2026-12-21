@@ -4,6 +4,11 @@
   'use strict';
   var CFG = window.DS_MODULO || {}, form = document.getElementById('recesso'); if (!form) return;
   var T = JSON.parse(form.getAttribute('data-testi')), out = document.getElementById('recesso-out');
+  // Trappola anti-robot: il campo di testo «website» nell'HTML lo compilano da soli i browser (autocompilazione) e la richiesta veniva scartata.
+  // Lo tolgo dal modulo appena parte la pagina e uso una casella nascosta creata qui: i browser non compilano le caselle, i robot si'.
+  (function () { var t = form.querySelector('.f-trap'); if (t && t.parentNode) t.parentNode.removeChild(t);
+    var d = document.createElement('div'); d.className = 'f-trap'; d.setAttribute('aria-hidden', 'true');
+    d.innerHTML = '<input type="checkbox" name="hp_confirm" tabindex="-1" autocomplete="off"/>'; form.appendChild(d); })();
   function show(cls, txt) { out.hidden = false; out.className = 'v-out ' + cls; out.textContent = txt; }
   function err(id, msg) { var el = document.getElementById('err-' + id); if (el) { el.textContent = msg || ''; el.hidden = !msg; } return !msg; }
   form.addEventListener('submit', function (ev) {
@@ -14,7 +19,7 @@
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email.value.trim())) { err('r-email', T.err_email); ok = false; }
     if (!ok) return;
     if (!CFG.enabled || !CFG.withdrawal) { show('v-warn', T.off); return; }   // acceso solo quando il server ha l'endpoint
-    var body = { name: f.name.value.trim(), email: f.email.value.trim(), license_ref: f.ref.value.trim(), date: f.date.value, note: f.note.value.trim(), lang: document.documentElement.lang || 'it', website: f.website.value };
+    var body = { name: f.name.value.trim(), email: f.email.value.trim(), license_ref: f.ref.value.trim(), date: f.date.value, note: f.note.value.trim(), lang: document.documentElement.lang || 'it', trap: !!(f.hp_confirm && f.hp_confirm.checked) };
     if (form.getAttribute('data-sending') === '1') return;   // un solo invio alla volta: un clic ripetuto non crea più richieste
     var sendBtn = form.querySelector('button[type=submit]');
     var unlock = function () { form.removeAttribute('data-sending'); if (sendBtn) { sendBtn.disabled = false; sendBtn.removeAttribute('aria-busy'); } };

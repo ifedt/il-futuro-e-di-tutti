@@ -5,6 +5,11 @@
   'use strict';
   var CFG = window.DS_MODULO || {}, form = document.getElementById('modulo'); if (!form) return;
   var T = JSON.parse(form.getAttribute('data-testi')), lang = document.documentElement.lang || 'it';
+  // Trappola anti-robot: il campo di testo «website» nell'HTML lo compilano da soli i browser (autocompilazione) e la richiesta veniva scartata.
+  // Lo tolgo dal modulo appena parte la pagina e uso una casella nascosta creata qui: i browser non compilano le caselle, i robot si'.
+  (function () { var t = form.querySelector('.f-trap'); if (t && t.parentNode) t.parentNode.removeChild(t);
+    var d = document.createElement('div'); d.className = 'f-trap'; d.setAttribute('aria-hidden', 'true');
+    d.innerHTML = '<input type="checkbox" name="hp_confirm" tabindex="-1" autocomplete="off"/>'; form.appendChild(d); })();
   var CODES = 'AD AE AF AG AI AL AM AO AQ AR AS AT AU AW AX AZ BA BB BD BE BF BG BH BI BJ BL BM BN BO BQ BR BS BT BV BW BY BZ CA CC CD CF CG CH CI CK CL CM CN CO CR CU CV CW CX CY CZ DE DJ DK DM DO DZ EC EE EG EH ER ES ET FI FJ FK FM FO FR GA GB GD GE GF GG GH GI GL GM GN GP GQ GR GS GT GU GW GY HK HM HN HR HT HU ID IE IL IM IN IO IQ IR IS IT JE JM JO JP KE KG KH KI KM KN KP KR KW KY KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MF MG MH MK ML MM MN MO MP MQ MR MS MT MU MV MW MX MY MZ NA NC NE NF NG NI NL NO NP NR NU NZ OM PA PE PF PG PH PK PL PM PN PR PS PT PW PY QA RE RO RS RU RW SA SB SC SD SE SG SH SI SJ SK SL SM SN SO SR SS ST SV SX SY SZ TC TD TF TG TH TJ TK TL TM TN TO TR TT TV TW TZ UA UG UM US UY UZ VA VC VE VG VI VN VU WF WS YE YT ZA ZM ZW'.split(' ');
   var allowed = (CFG.allowed || ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','NO','CH','GB','IS','LI']).slice();
   var sel = form.elements.country, names;
@@ -44,7 +49,7 @@
       territory_ok: !!f.territory_ok.checked, lang: lang,
       adult: !!f.age_declaration.checked, accept_terms: !!f.terms.checked, accept_privacy: !!f.privacy_ack.checked,
       news: !!f.product.checked, fundraising: !!f.fundraising.checked, data_use: !!f.improve.checked, collab: !!f.collabconsent.checked,
-      website: f.website.value };
+      trap: !!(f.hp_confirm && f.hp_confirm.checked) };
     var C = CFG.conditions || {}, h = (C.sha256 || {})[lang] || '';
     body.usage_type = f.usage_type ? f.usage_type.value : 'personale'; body.conditions_version = C.version || ''; body.conditions_sha256 = h;   // impronta del testo delle condizioni mostrato nella lingua scelta
     if ((CFG.privacy || {}).version) body.privacy_version = CFG.privacy.version;   // versione dell'informativa (v3.2): si accende in modulo-config.js solo quando il server la accetta
@@ -87,3 +92,9 @@
   });
   window.DSModulo = { validate: validate, payload: payload };
 })();
+
+// Chi arriva da qui (pagine della licenza) e va alla pagina delle donazioni porta l'etichetta di provenienza «licenza»: nessun dato personale, nessun cookie.
+(function () { if (typeof document === 'undefined') return;
+  function go() { var a = document.querySelectorAll('a[href]'); for (var i = 0; i < a.length; i++) { var h = a[i].getAttribute('href') || '';
+    if (/^(?:https?:\/\/[^\/]+)?(?:\/(?:en|fr|de|es))?\/dona\/?$/.test(h)) a[i].setAttribute('href', h.replace(/\/?$/, '/') + '?src=licenza'); } }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go(); })();
