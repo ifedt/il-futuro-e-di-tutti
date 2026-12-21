@@ -5,6 +5,7 @@
   var box = document.getElementById('ds-pay'); if (!box) return;
   var lang = box.getAttribute('data-lang') || 'it', T = null;
   var PAGE = 'https://ilfuturoeditutti.it' + (lang === 'it' ? '' : '/' + lang) + '/dona/', LINK = PAGE + '?src=badge', SHOW = 'ilfuturoeditutti.it' + (lang === 'it' ? '' : '/' + lang) + '/dona';
+  var LOGO = new Image(); LOGO.src = '/logo-il-futuro.jpg';
   function el(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }
   function fit(ctx, txt, font, max, size) { do { ctx.font = font.replace('{s}', size); size -= 2; } while (ctx.measureText(txt).width > max && size > 24); return txt; }
   function heart(ctx, x, y, s, col) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.beginPath(); ctx.moveTo(0, 0.3); ctx.bezierCurveTo(-1.1, -0.5, -0.5, -1.2, 0, -0.55); ctx.bezierCurveTo(0.5, -1.2, 1.1, -0.5, 0, 0.3); ctx.fillStyle = col; ctx.fill(); ctx.restore(); }
@@ -14,7 +15,8 @@
     c.fillStyle = '#e8c9a0'; c.beginPath(); c.arc(1130, 70, 230, 0, 7); c.fill();
     c.fillStyle = '#fce9ec'; c.beginPath(); c.arc(1180, 520, 150, 0, 7); c.fill();
     c.fillStyle = 'rgba(255,255,255,.08)'; c.beginPath(); c.arc(80, 600, 260, 0, 7); c.fill();
-    heart(c, 1080, 150, 150, '#823747');
+    c.save(); c.shadowColor = 'rgba(0,0,0,.25)'; c.shadowBlur = 18; c.fillStyle = '#fff'; c.beginPath(); c.arc(1070, 150, 112, 0, 7); c.fill(); c.restore();
+    if (LOGO.complete && LOGO.naturalWidth) { c.save(); c.beginPath(); c.arc(1070, 150, 100, 0, 7); c.clip(); c.drawImage(LOGO, 970, 50, 200, 200); c.restore(); } else { heart(c, 1070, 175, 90, '#823747'); }
     c.textBaseline = 'alphabetic'; c.fillStyle = '#fff';
     var y = 120;
     if (name) { fit(c, name, 'bold {s}px ' + F, 760, 72); c.fillText(name, 70, y); y += 70; } else { y = 150; }
@@ -31,7 +33,7 @@
     var lab = el('label', 'ds-badge-name', T.name_label + ' '); var inp = el('input'); inp.type = 'text'; inp.maxLength = 40; inp.autocomplete = 'off'; inp.className = 'f-in'; lab.appendChild(inp); w.appendChild(lab); w.appendChild(el('small', '', T.name_hint));
     var cv = el('canvas'); cv.width = 1200; cv.height = 630; cv.setAttribute('role', 'img'); w.appendChild(cv);
     function refresh() { var n = inp.value.trim().slice(0, 40); draw(cv, n); cv.setAttribute('aria-label', n ? T.alt.replace('{nome}', n) : T.alt0); }
-    inp.addEventListener('input', refresh); refresh();
+    inp.addEventListener('input', refresh); refresh(); if (!(LOGO.complete && LOGO.naturalWidth)) LOGO.addEventListener('load', refresh);
     var row = el('div', 'ds-badge-row'); var dl = el('button', 'button button-coral', T.download); dl.type = 'button';
     dl.addEventListener('click', function () { cv.toBlob(function (b) { if (!b) return; var a = el('a'); a.href = URL.createObjectURL(b); a.download = 'badge-futuro-di-tutti.png'; document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 4000); }, 'image/png'); });
     row.appendChild(dl); w.appendChild(row);
