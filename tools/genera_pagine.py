@@ -86,7 +86,8 @@ def ml(x):
 
 COND_VERSION = open(os.path.join(ROOT, "tools", "versione_condizioni.txt")).read().strip()   # v6.2 (pubblicata) o v6.3: si cambia solo con tools/imposta_condizioni.py
 _V65 = tuple(int(x) for x in COND_VERSION[1:].split(".")) >= (6, 5)   # dalla v6.5: informativa v3.3 e AUP v1.1
-DOCS = {"cond": "condizioni-" + COND_VERSION, "priv": "informativa-privacy-v3.3" if _V65 else "informativa-privacy-v3.2", "aup": "aup-v1.1" if _V65 else "aup-v1.0", "don": "informativa-donatori-v1"}
+_V66 = tuple(int(x) for x in COND_VERSION[1:].split(".")) >= (6, 6)   # dalla v6.6: licenza di un anno, informativa v3.4
+DOCS = {"cond": "condizioni-" + COND_VERSION, "priv": ("informativa-privacy-v3.4" if _V66 else "informativa-privacy-v3.3") if _V65 else "informativa-privacy-v3.2", "aup": "aup-v1.1" if _V65 else "aup-v1.0", "don": "informativa-donatori-v1"}
 
 def doc_title(key, l):
     first = open(os.path.join(ROOT, "legale", f"{DOCS[key]}-{l}.txt"), encoding="utf-8").readline().lstrip("# ").strip()
@@ -272,7 +273,7 @@ def page_ds(l):
     free_line += f'<div class="ds-terr">{ml(t.get("terr_notice_ds", t["terr_notice"]))}</div>'
     return (head(l, t["ds_title"], t["ds_desc"], "ds") + header(l, "ds") +
      f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">{e(t["ds_eyebrow"])}</p><h1>{e(t["ds_h1"])}</h1><p class="page-lead">{e(t["ds_lead"])}</p>'
-     f'<p class="ds-cta"><a class="button button-coral" href="#licenza">{e(t["cta_lic"])}</a> <a class="button button-secondary-dark" href="#dona">{e(t["cta_don"])}</a></p>{free_line}</div></div></section>'
+     f'<p class="ds-cta"><a class="button button-coral" href="#licenza">{e(t["cta_lic"])}</a> <a class="button button-secondary-dark" href="#dona">{e(t["cta_don"])}</a></p>{anno(l,"page_ds")}{free_line}</div></div></section>'
      + tutto_pc(l) +
      f'<section class="volunteer-section" id="cose"><div class="container volunteer-grid"><div><h2>{e(t["what_h"])}</h2></div><div>{what}{extra}</div></div></section>'
      f'<section class="bank-section" id="licenza"><div class="container volunteer-grid"><div><h2>{e(t["lic_h"])}</h2><{lt} class="ds-list">{li}</{lt}></div>'
@@ -365,6 +366,11 @@ OFF = {"it": "Il modulo non è ancora attivo: la richiesta non è stata inviata.
 
 V63 = json.load(open(os.path.join(ROOT, "tools", "testi_v63_modulo.json"), encoding="utf-8"))
 V65 = json.load(open(os.path.join(ROOT, "tools", "testi_v65_modulo.json"), encoding="utf-8"))
+ANNO = json.load(open(os.path.join(ROOT, "tools", "testi_licenza_anno.json"), encoding="utf-8"))
+def anno(l, key):
+    """Dalla v6.6: licenza gratuita per un anno, rinnovabile in base alle risorse (testi ChatGPT, 5 lingue)."""
+    if tuple(int(x) for x in COND_VERSION[1:].split(".")) < (6, 6): return ""
+    return '<p class="ds-anno">' + re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", e(ANNO[l][key])) + "</p>"
 def v65_on(): return tuple(int(x) for x in COND_VERSION[1:].split(".")) >= (6, 5)
 def spec_texts(l):
     """Testi dell'approvazione specifica per la versione attiva. Dalla v6.5 servono tutte e 5 le lingue (ChatGPT): senza, la generazione si ferma."""
@@ -431,6 +437,7 @@ def page_modulo(l):
     todo = lambda x: f'<span class="todo">{e(x)}</span>'
     body = (
      f'<p>{e(m["intro"])}</p><p class="external-note ds-left">{e(m["required"])}</p>'
+     + anno(l, "page_richiedi") +
      f'<div class="ds-terr-box">{ml(t["terr_notice"])}</div>'
      f'<form id="modulo" novalidate data-off="{_esc(OFF[l])}" data-errspecific="{_esc(spec_texts(l)["err"])}" data-codenote="{_esc(spec_texts(l)["codenote"])}"{v65_attrs(l)} data-testi="{_esc(json.dumps(dict(m, review=T[l]["review_text"], usage_err=T[l]["usage_err"]), ensure_ascii=False), quote=True)}">'
      + row("first", m["first"], inp("first", extra='maxlength="80" autocomplete="given-name"'))
@@ -441,6 +448,7 @@ def page_modulo(l):
      + row("email", m["email"], inp("email", "email", 'required autocomplete="email"'), m["emailhelp"])
      + f'<p class="external-note ds-left">{e(m["nochannel"])}</p>'
      + limits_block(l)[0]
+     + anno(l, "modulo_summary")
      + (f'<div class="f-row ds-all" id="row-all"><label class="f-chk"><input type="checkbox" id="chk-all"/> <span><strong>{e(OPZ[l]["all_l"])}</strong></span></label><small class="f-help">{e(OPZ[l]["all_h"])}</small></div>' if v65_on() else "")
      + usage_block(l, t)
      + f'<fieldset class="f-row" id="row-decl"><legend class="f-label">{e(m["termslabel"])}</legend>'
@@ -512,7 +520,7 @@ def page_scarica(l):
     t = T[l]
     return (head(l, t["dl_btn"], t["dl_btn"], "dl") + header(l, "dl") +
      f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">DonorScribe</p><h1>{e(t["dl_btn"])}</h1></div></div></section>'
-     f'<section class="volunteer-section"><div class="container"><div id="dl-box" data-lang="{l}">'
+     f'<section class="volunteer-section"><div class="container">{anno(l,"page_scarica")}<div id="dl-box" data-lang="{l}">'
      f'<div id="dl-notices"><div class="ds-terr-box ds-notice ds-notice-av"><p><strong>{e(AVS[l]["av_h"])}</strong><br/>{only_site(AVS[l]["av_p"])}</p></div><div class="ds-terr-box ds-notice ds-notice-vpn"><p><strong>{e(AVS[l]["vpn_h"])}</strong><br/>{e(AVS[l]["vpn_p"])}</p></div></div>'
      f'<div id="dl-need" class="ds-terr-box" hidden><h2>{e(SCA[l]["t1h"])}</h2><p>{e(SCA[l]["t1p"])}</p><p><a class="button button-coral" href="{url(l,"mod")}">{e(SCA[l]["t1b"])}</a></p>'
      f'<form id="dl-keyform" novalidate><p><label for="dl-key">{e(SCA[l]["key_label"])}</label><br/><input class="f-in" id="dl-key" name="key" type="text" placeholder="OMNI-XXXX-XXXX-XXXX-XXXX" autocomplete="off" maxlength="40"/></p>'
@@ -532,7 +540,7 @@ def page_attiva(l):
     a = ATT[l]
     return (head(l, a["title"], a["desc"], "act") + header(l, "act") +
      f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">DonorScribe</p><h1>{e(a["h1"])}</h1></div></div></section>'
-     f'<section class="volunteer-section"><div class="container"><div id="att-box" data-lang="{l}">'
+     f'<section class="volunteer-section"><div class="container">{anno(l,"page_attiva")}<div id="att-box" data-lang="{l}">'
      f'<div id="att-ok" hidden><p>{e(a["lead"])}</p><p><strong>{e(a["key_label"])}</strong></p>'
      f'<p><code id="att-key" class="ds-key"></code></p>'
      f'<p><button type="button" class="button button-coral" id="att-copy" data-done="{_esc(a["copied"])}">{e(a["copy"])}</button></p>'
