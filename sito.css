@@ -185,3 +185,11 @@ body { font-size: clamp(1.0625rem, 0.99rem + 0.3vw, 1.1875rem); }
 .site-page .text-section#benefici-fiscali,.site-page .text-section#cinque-per-mille,.site-page .text-section#contatti,.site-page .volunteer-section#trasparenza{background:#edf3ef;border-top:4px solid #36564b}
 /* frase chiave di un paragrafo (solo grassetto): verde scuro, più grande, con filo laterale */
 .site-page p>strong:only-child{display:inline-block;color:#184d3b;font-size:1.12em;border-left:5px solid #184d3b;padding-left:12px}
+/* La frase chiave in grassetto (regola sopra) non deve finire verde su fondo scuro: nei riquadri scuri resta chiara */
+.site-page .page-hero p>strong:only-child,.site-page .hero p>strong:only-child,.site-page .site-footer p>strong:only-child,.site-page [class*="hero"] p>strong:only-child{color:#fff;border-left-color:#e6efe9}
+/* Testo corrente nelle sezioni colorate: più scuro del grigio-verde standard, per tenere il contrasto sopra 4,5:1 sul fondo sabbia o verde tenue */
+.site-page .text-section#sostienici,.site-page .text-section#sostegno,.site-page .text-section#donazione,.site-page .volunteer-section#costruiamo,
+.site-page .text-section#benefici-fiscali,.site-page .text-section#cinque-per-mille,.site-page .text-section#contatti,.site-page .volunteer-section#trasparenza{color:#2c3f3b}
+.site-page .text-section#sostienici :is(p,li,small,.external-note),.site-page .text-section#sostegno :is(p,li,small,.external-note),.site-page .text-section#donazione :is(p,li,small,.external-note),.site-page .volunteer-section#costruiamo :is(p,li,small,.external-note),
+.site-page .text-section#benefici-fiscali :is(p,li,small,.external-note),.site-page .text-section#cinque-per-mille :is(p,li,small,.external-note),.site-page .text-section#contatti :is(p,li,small,.external-note),.site-page .volunteer-section#trasparenza :is(p,li,small,.external-note){color:#2c3f3b}
+.f-opt :is(p,small,.f-help),.ds-all .f-help{color:#2c3f3b}
