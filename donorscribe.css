@@ -135,3 +135,6 @@
 .ds-badge-row{display:flex;flex-wrap:wrap;gap:.6rem}.ds-badge-sh{font-weight:700;margin:1rem 0 .4rem}
 .ds-badge-share a{flex:1 1 8rem;text-align:center;padding:.7rem .8rem;border-radius:8px;color:#fff;font-weight:700;text-decoration:none}
 .ds-badge-whatsapp{background:#157a3c}.ds-badge-facebook{background:#3b5998}.ds-badge-linkedin{background:#0a66a3}.ds-badge-email{background:#8a3b48}
+.ds-frame-email{padding:.9rem 1.1rem 0;background:#fff8ec;border-top:3px solid #e8c9a0}.ds-frame-email strong{display:block;color:#823747}.ds-frame-email small{display:block;margin-top:.25rem;font-size:.82rem}
+.ds-frame [data-sumup-id*="email"]{border-radius:8px}
+.ds-frame input[name="email"]{border:2px solid #e8c9a0!important;background:#fffdf8!important}
