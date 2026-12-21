@@ -17,7 +17,7 @@
   function thanks(ref, n) {
     fetch(BASE + '/api/v1/public/donations/' + encodeURIComponent(ref) + '/status?lang=' + lang).then(function (r) { return r.json(); }).then(function (j) {
       if (j.status === 'pending' && n < 15) return setTimeout(function () { thanks(ref, n + 1); }, 2000);
-      if (j.status === 'paid' && j.thanks) { var d = document.createElement('div'); d.className = 'v-out v-ok'; var h = document.createElement('h3'); h.textContent = j.thanks.title; var p = document.createElement('p'); p.textContent = j.thanks.text; d.appendChild(h); d.appendChild(p); show(d); }
+      if (j.status === 'paid' && j.thanks) { try { document.dispatchEvent(new CustomEvent('ds:donation-paid')); } catch (x) {} var d = document.createElement('div'); d.className = 'v-out v-ok'; var h = document.createElement('h3'); h.textContent = j.thanks.title; var p = document.createElement('p'); p.textContent = j.thanks.text; d.appendChild(h); d.appendChild(p); show(d); }
       else fail();
     }).catch(fail);
   }
