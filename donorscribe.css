@@ -138,3 +138,8 @@
 .ds-frame-email{padding:.9rem 1.1rem 0;background:#fff8ec;border-top:3px solid #e8c9a0}.ds-frame-email strong{display:block;color:#823747}.ds-frame-email small{display:block;margin-top:.25rem;font-size:.82rem}
 .ds-frame [data-sumup-id*="email"]{border-radius:8px}
 .ds-frame input[name="email"]{border:2px solid #e8c9a0!important;background:#fffdf8!important}
+.ds-frame-email .ds-em-label{display:block;font-weight:700;color:#823747;margin-bottom:.4rem}
+.ds-frame-email input{display:block;width:100%;margin-bottom:.3rem}
+.ds-frame-email .ds-frame-go{display:block;width:100%;margin:.8rem 0 .4rem;text-align:center}
+.ds-frame-email .ds-em-skip{text-align:center;padding-bottom:.9rem}
+.ds-frame-email .f-err{margin:.4rem 0 0}

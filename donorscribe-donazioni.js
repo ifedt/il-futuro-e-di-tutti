@@ -21,25 +21,47 @@
       else fail();
     }).catch(fail);
   }
-  var FR = {"it":["La tua donazione","Importo","Il pagamento è gestito in modo sicuro da SumUp: non riceviamo i dati della tua carta.","Accettiamo le principali carte di credito e debito.","Ogni contributo fa la differenza. Grazie!","Lascia la tua email per ricevere il nostro grazie e la conferma del tuo contributo.","Useremo la tua email solo per ringraziarti e confermare il contributo. Puoi donare anche senza indicarla."],"en":["Your donation","Amount","Your payment is securely processed by SumUp: we do not receive your card details.","We accept all major credit and debit cards.","Every contribution makes a difference. Thank you!","Leave your email address so we can thank you and confirm your contribution.","We'll only use your email to thank you and confirm your contribution. You can donate without providing it."],"fr":["Votre don","Montant","Votre paiement est traité de manière sécurisée par SumUp : nous ne recevons pas les données de votre carte.","Nous acceptons les principales cartes de crédit et de débit.","Chaque don fait la différence. Merci !","Indiquez votre adresse e-mail pour recevoir nos remerciements et la confirmation de votre don.","Votre adresse e-mail servira uniquement à vous remercier et à confirmer votre don. Vous pouvez aussi faire un don sans la renseigner."],"de":["Ihre Spende","Betrag","Ihre Zahlung wird sicher über SumUp abgewickelt: Wir erhalten keine Daten Ihrer Karte.","Wir akzeptieren alle gängigen Kredit- und Debitkarten.","Jeder Beitrag zählt. Vielen Dank!","Geben Sie Ihre E-Mail-Adresse an, damit wir Ihnen danken und Ihre Spende bestätigen können.","Wir verwenden Ihre E-Mail-Adresse nur für unseren Dank und die Bestätigung Ihrer Spende. Sie können auch ohne Angabe Ihrer E-Mail-Adresse spenden."],"es":["Tu donación","Importe","Tu pago se procesa de forma segura a través de SumUp: no recibimos los datos de tu tarjeta.","Aceptamos las principales tarjetas de crédito y débito.","Cada aportación marca la diferencia. ¡Gracias!","Déjanos tu correo electrónico para recibir nuestro agradecimiento y la confirmación de tu aportación.","Solo utilizaremos tu correo electrónico para darte las gracias y confirmar tu aportación. También puedes donar sin indicarlo."]}[lang] || [];
+  var FR = {"it":["La tua donazione","Importo","Il pagamento è gestito in modo sicuro da SumUp: non riceviamo i dati della tua carta.","Accettiamo le principali carte di credito e debito.","Ogni contributo fa la differenza. Grazie!"],"en":["Your donation","Amount","Your payment is securely processed by SumUp: we do not receive your card details.","We accept all major credit and debit cards.","Every contribution makes a difference. Thank you!"],"fr":["Votre don","Montant","Votre paiement est traité de manière sécurisée par SumUp : nous ne recevons pas les données de votre carte.","Nous acceptons les principales cartes de crédit et de débit.","Chaque don fait la différence. Merci !"],"de":["Ihre Spende","Betrag","Ihre Zahlung wird sicher über SumUp abgewickelt: Wir erhalten keine Daten Ihrer Karte.","Wir akzeptieren alle gängigen Kredit- und Debitkarten.","Jeder Beitrag zählt. Vielen Dank!"],"es":["Tu donación","Importe","Tu pago se procesa de forma segura a través de SumUp: no recibimos los datos de tu tarjeta.","Aceptamos las principales tarjetas de crédito y débito.","Cada aportación marca la diferencia. ¡Gracias!"]}[lang] || [];
+  var EM = {"it": ["La tua email, se vuoi ricevere il nostro grazie", "La useremo solo per questo messaggio.", "nome@esempio.it", "L'indirizzo email non sembra corretto. Puoi controllarlo o lasciare il campo vuoto.", "Continua al pagamento", "Puoi continuare anche senza indicare la tua email."], "en": ["Your email, if you'd like to receive our thanks", "We'll only use it for this message.", "name@example.com", "The email address doesn't seem quite right. You can check it or leave the field blank.", "Continue to payment", "You can continue without providing your email address."], "fr": ["Votre adresse e-mail, si vous souhaitez recevoir nos remerciements", "Nous l'utiliserons uniquement pour ce message.", "nom@exemple.fr", "L'adresse e-mail ne semble pas correcte. Vous pouvez la vérifier ou laisser le champ vide.", "Passer au paiement", "Vous pouvez continuer sans indiquer votre adresse e-mail."], "de": ["Ihre E-Mail-Adresse, wenn Sie unseren Dank erhalten möchten", "Wir verwenden sie nur für diese Nachricht.", "name@beispiel.de", "Die E-Mail-Adresse scheint nicht ganz richtig zu sein. Sie können sie überprüfen oder das Feld leer lassen.", "Weiter zur Zahlung", "Sie können auch ohne Angabe Ihrer E-Mail-Adresse fortfahren."], "es": ["Tu correo electrónico, si quieres recibir nuestro agradecimiento", "Solo lo utilizaremos para este mensaje.", "nombre@ejemplo.es", "La dirección de correo electrónico no parece correcta. Puedes revisarla o dejar el campo vacío.", "Continuar al pago", "Puedes continuar sin indicar tu correo electrónico."]}[lang] || [];
   function el(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x) e.textContent = x; return e; }
-  function mountWidget(co, amount) {
+  function mountWidget(co, amount, em) {
     var s = document.createElement('script'); s.src = 'https://gateway.sumup.com/gateway/ecom/card/v2/sdk.js';
     s.onload = function () {
       var holder = document.createElement('div'); holder.id = 'sumup-card';
-      var fr = el('div', 'ds-frame'); fr.setAttribute('role', 'group'); fr.setAttribute('aria-label', FR[0] || '');
-      var hd = el('div', 'ds-frame-head'); hd.appendChild(el('span', 'ds-frame-lock', '🔒')); var ht = el('div'); ht.appendChild(el('strong', '', FR[0] || '')); ht.appendChild(el('span', 'ds-frame-org', 'Il Futuro è di Tutti APS-ETS')); hd.appendChild(ht);
-      var am = el('div', 'ds-frame-amount'); am.appendChild(el('span', '', FR[1] || '')); am.appendChild(el('b', '', amount + ' €')); hd.appendChild(am);
-      fr.appendChild(hd); fr.appendChild(el('p', 'ds-frame-trust', FR[2] || '')); var ei = el('div', 'ds-frame-email'); ei.appendChild(el('strong', '', FR[5] || '')); ei.appendChild(el('small', '', FR[6] || '')); fr.appendChild(ei); fr.appendChild(holder); fr.appendChild(el('p', 'ds-frame-cards', FR[3] || '')); fr.appendChild(el('p', 'ds-frame-thanks', FR[4] || ''));
+      var fr = frame(amount); fr.appendChild(holder); fr.appendChild(el('p', 'ds-frame-cards', FR[3] || '')); fr.appendChild(el('p', 'ds-frame-thanks', FR[4] || ''));
       show(fr);
-      window.SumUpCard.mount({ id: 'sumup-card', checkoutId: co.checkout_id, locale: LOC, amount: Number(amount), currency: 'EUR', showEmail: true, onResponse: function (type) { if (type === 'success') thanks(co.reference, 0); else if (type === 'error' || type === 'fail') fail(); } });
+      window.SumUpCard.mount({ id: 'sumup-card', checkoutId: co.checkout_id, locale: LOC, amount: Number(amount), currency: 'EUR', showEmail: true, email: em || undefined, onResponse: function (type) { if (type === 'success') thanks(co.reference, 0); else if (type === 'error' || type === 'fail') fail(); } });
     };
     s.onerror = fail; document.head.appendChild(s);
   }
-  function start(amount) {
-    fetch(BASE + '/api/v1/public/donations', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(SRC && SRC_OK ? { amount: String(amount), lang: lang, source: SRC } : { amount: String(amount), lang: lang }) })
-      .then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (co) { if (!co.checkout_id) throw 0; mountWidget(co, amount); }).catch(fail);
+  function frame(amount) {
+    var fr = el('div', 'ds-frame'); fr.setAttribute('role', 'group'); fr.setAttribute('aria-label', FR[0] || '');
+    var hd = el('div', 'ds-frame-head'); hd.appendChild(el('span', 'ds-frame-lock', '🔒')); var ht = el('div'); ht.appendChild(el('strong', '', FR[0] || '')); ht.appendChild(el('span', 'ds-frame-org', 'Il Futuro è di Tutti APS-ETS')); hd.appendChild(ht);
+    var am = el('div', 'ds-frame-amount'); am.appendChild(el('span', '', FR[1] || '')); am.appendChild(el('b', '', amount + ' €')); hd.appendChild(am);
+    fr.appendChild(hd); fr.appendChild(el('p', 'ds-frame-trust', FR[2] || '')); return fr;
   }
+  // Passo prima della carta: email facoltativa (solo per il nostro ringraziamento). Il campo email del modulo SumUp non arriva a noi.
+  function step(amount) {
+    var fr = frame(amount), w = el('div', 'ds-frame-email'), id = 'ds-em-' + Date.now();
+    var lb = el('label', '', EM[0] || ''); lb.setAttribute('for', id); lb.className = 'ds-em-label';
+    var inp = el('input', 'f-in'); inp.type = 'email'; inp.id = id; inp.name = 'ds_email'; inp.autocomplete = 'email'; inp.maxLength = 120; inp.placeholder = EM[2] || ''; inp.setAttribute('inputmode', 'email');
+    var er = el('p', 'f-err', EM[3] || ''); er.setAttribute('role', 'alert'); er.hidden = true;
+    var go = el('button', 'button button-coral ds-frame-go', EM[4] || ''); go.type = 'button';
+    w.appendChild(lb); w.appendChild(inp); w.appendChild(el('small', '', EM[1] || '')); w.appendChild(er); w.appendChild(go); w.appendChild(el('small', 'ds-em-skip', EM[5] || ''));
+    fr.appendChild(w); show(fr);
+    function proceed() {
+      var em = inp.value.trim();
+      if (em && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)) { er.hidden = false; inp.setAttribute('aria-invalid', 'true'); inp.focus(); return; }
+      go.disabled = true; er.hidden = true; post(amount, em);
+    }
+    go.addEventListener('click', proceed); inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); proceed(); } });
+  }
+  function post(amount, em) {
+    var body = { amount: String(amount), lang: lang }; if (SRC && SRC_OK) body.source = SRC; if (em) body.email = em;
+    fetch(BASE + '/api/v1/public/donations', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
+      .then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (co) { if (!co.checkout_id) throw 0; mountWidget(co, amount, em); }).catch(fail);
+  }
+  function start(amount) { step(amount); }
   // I pulsanti sono già attivi nella pagina. Solo se il server dichiara esplicitamente che i pagamenti con carta sono spenti, si disattivano.
   var oi = document.getElementById('pay-other'), oe = document.getElementById('pay-other-err'), ob = document.querySelector('[data-pay-other]');
   function bind(el, fn) { el.addEventListener('click', fn); el.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); fn(); } }); }

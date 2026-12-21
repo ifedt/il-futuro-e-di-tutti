@@ -8,7 +8,7 @@ await p.route('https://srv.test/api/v1/public/donations',r=>r.fulfill({headers:h
 await p.route('https://srv.test/api/v1/public/donations/REF1/status*',r=>r.fulfill({headers:h,body:'{"status":"paid","thanks":{"title":"Grazie!","text":"Testo di prova"}}'}));
 await p.route('https://gateway.sumup.com/**',r=>r.fulfill({contentType:'text/javascript',body:"window.SumUpCard={mount:function(o){setTimeout(function(){o.onResponse('success')},100)}}"}));
 await p.goto('http://127.0.0.1:8765/'+(l==='it'?'':l+'/')+'dona/');await p.waitForTimeout(400);
-await p.locator('[data-pay]').first().click();await p.waitForSelector('.ds-badge',{timeout:6000});
+await p.locator('[data-pay]').first().click();await p.click('.ds-frame-go');await p.waitForSelector('.ds-badge',{timeout:6000});
 const t0=await p.getAttribute('.ds-badge canvas','aria-label');await p.fill('.ds-badge-name input','Maria Rossi');
 const t1=await p.getAttribute('.ds-badge canvas','aria-label');
 const [d]=await Promise.all([p.waitForEvent('download'),p.click('.ds-badge button')]);const fn=d.suggestedFilename();
