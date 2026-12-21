@@ -8,7 +8,7 @@ await p.route('https://srv.test/api/v1/public/donations',r=>{if(r.request().meth
 await p.route('https://gateway.sumup.com/**',r=>r.fulfill({contentType:'text/javascript',body:"window.SumUpCard={mount:function(o){}}"}));
 await p.goto('http://127.0.0.1:8765'+url);await p.waitForTimeout(500);
 if(url.indexOf('/natale/')>=0&&url.indexOf('src=')<0){}
-await p.click('#carta [data-pay="20"]');await p.waitForTimeout(700);
+await p.click('#carta [data-pay="20"]');await p.click('.ds-frame-go');await p.waitForTimeout(700);
 const good=JSON.stringify(posted)===JSON.stringify(expectSrc);console.log(good?'OK  ':'FALLITA',name,JSON.stringify(posted));if(!good)bad++;await p.close()}
 await run(true,'/natale/?src=intervista',{amount:'20',lang:'it',source:'intervista'},'server accetta: etichetta inviata');
 await run(false,'/natale/?src=youtube',{amount:'20',lang:'it'},'server non dichiara il supporto: niente etichetta');

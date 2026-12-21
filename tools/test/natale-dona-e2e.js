@@ -21,8 +21,8 @@ for(const l of ['','/en','/fr','/de','/es']){
   ok(!/>39<\/p>|data-pay="39"/.test(html),n+' niente 39 nel percorso donatore');
   ok(!/Erogazione liberale DonorScribe|DonorScribe donation/i.test(html.replace(/<a[^>]*>.*?<\/a>/g,'')),n+' causale generica');
   if(pg==='/dona/')ok(!lic,n+' riquadro DonorScribe nascosto');
-  await p.click('#carta [data-pay="10"]');await p.waitForTimeout(700);
-  await p.goto('http://127.0.0.1:8765'+l+pg);await p.waitForTimeout(300);await p.click('#carta [data-pay="20"]');await p.waitForTimeout(700);
+  await p.click('#carta [data-pay="10"]');await p.click('.ds-frame-go');await p.waitForTimeout(700);
+  await p.goto('http://127.0.0.1:8765'+l+pg);await p.waitForTimeout(300);await p.click('#carta [data-pay="20"]');await p.click('.ds-frame-go');await p.waitForTimeout(700);
   ok(posted.length===2&&posted[0].amount==='10'&&posted[1].amount==='20',n+' pagamenti '+JSON.stringify(posted.map(x=>x.amount)));
   ok(errs.length===0,n+' errori pagina '+errs);
   if(pg==='/dona/'){await p.goto('http://127.0.0.1:8765'+l+pg+'?src=licenza');await p.waitForTimeout(300);ok(await p.isVisible('#hai-richiesto'),n+' riquadro visibile con ?src=licenza')}

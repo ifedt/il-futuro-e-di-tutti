@@ -127,3 +127,19 @@
 .ds-frame [data-sumup-id="widget_header__icon"]{display:none!important}
 .ds-frame-cards,.ds-frame-thanks{margin:0;padding:.3rem 1.1rem;font-size:.88rem;text-align:center}
 .ds-frame-thanks{padding-bottom:1rem;font-weight:600;color:#823747}
+/* Badge di sostegno (dopo il ringraziamento) */
+.ds-badge{max-width:40rem;margin:1.2rem auto;padding:1.2rem;border-radius:14px;background:#edf3ef;color:#2c3f3b;text-align:left}
+.ds-badge h3{margin:0 0 .4rem}.ds-badge canvas{display:block;width:100%;height:auto;border-radius:12px;margin:1rem 0;box-shadow:0 4px 16px rgba(24,77,59,.2)}
+.ds-badge-name{display:block;font-weight:600;margin-top:.8rem}.ds-badge-name input{display:block;width:100%;margin-top:.3rem}
+.ds-badge small{display:block;margin-top:.3rem;font-size:.85rem}
+.ds-badge-row{display:flex;flex-wrap:wrap;gap:.6rem}.ds-badge-sh{font-weight:700;margin:1rem 0 .4rem}
+.ds-badge-share a{flex:1 1 8rem;text-align:center;padding:.7rem .8rem;border-radius:8px;color:#fff;font-weight:700;text-decoration:none}
+.ds-badge-whatsapp{background:#157a3c}.ds-badge-facebook{background:#3b5998}.ds-badge-linkedin{background:#0a66a3}.ds-badge-email{background:#8a3b48}
+.ds-frame-email{padding:.9rem 1.1rem 0;background:#fff8ec;border-top:3px solid #e8c9a0}.ds-frame-email strong{display:block;color:#823747}.ds-frame-email small{display:block;margin-top:.25rem;font-size:.82rem}
+.ds-frame [data-sumup-id*="email"]{border-radius:8px}
+.ds-frame input[name="email"]{border:2px solid #e8c9a0!important;background:#fffdf8!important}
+.ds-frame-email .ds-em-label{display:block;font-weight:700;color:#823747;margin-bottom:.4rem}
+.ds-frame-email input{display:block;width:100%;margin-bottom:.3rem}
+.ds-frame-email .ds-frame-go{display:block;width:100%;margin:.8rem 0 .4rem;text-align:center}
+.ds-frame-email .ds-em-skip{text-align:center;padding-bottom:.9rem}
+.ds-frame-email .f-err{margin:.4rem 0 0}
