@@ -254,7 +254,7 @@ def avviso(l):
             f'<p class="ds-steps">{e(a["steps"])}</p>'
             f'<p><a class="text-link" href="{url(l, "ver")}">{e(VER[l]["link_label"])}</a></p></div>')
 
-PAY_SCRIPTS = '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script>'
+PAY_SCRIPTS = '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script><script src="/donorscribe-badge.js" defer></script>'
 
 
 def page_ds(l):
@@ -284,7 +284,7 @@ def page_ds(l):
      f'<p>{e(t["dl_micro"])}</p>'
      + avviso(l) +
      f'<p>{e(t["lic_mail_note"])}<br/><a class="text-link" href="mailto:{MAIL}?subject={subj}">{MAIL}</a></p></div></div></section>'
-     + payments(l) + impact(l, "ds") + f'<section class="volunteer-section"><div class="container"><p class="ds-free"><strong>{e(t["closing"])}</strong></p></div></section>' + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script>'))
+     + payments(l) + impact(l, "ds") + f'<section class="volunteer-section"><div class="container"><p class="ds-free"><strong>{e(t["closing"])}</strong></p></div></section>' + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script><script src="/donorscribe-badge.js" defer></script>'))
 
 def first(l, page=None):
     t = T[l]
@@ -339,7 +339,7 @@ def page_dona(l):
     thanks = (f'<section class="volunteer-section" id="grazie"><div class="container"><p class="ds-free"><strong>{e(RS(l, "do_thanks"))}</strong></p></div></section>' if RS(l, "do_thanks") else "")
     return (head(l, t["do_title"], t["do_desc"], "dona") + header(l, "dona") + hero
      + req + q1_section(l) + payments(l, tax=True, emo=True, generic=True) + impact(l, "dona") + first(l, "dona") + story +
-     f'<section class="volunteer-section"><div class="container"><p><a class="text-link" href="{url(l,"ds")}">{e(t["more"])}</a></p><p class="external-note ds-left">{e(t["member_note"])}</p></div></section>' + thanks + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script>'))
+     f'<section class="volunteer-section"><div class="container"><p><a class="text-link" href="{url(l,"ds")}">{e(t["more"])}</a></p><p class="external-note ds-left">{e(t["member_note"])}</p></div></section>' + thanks + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script><script src="/donorscribe-badge.js" defer></script>'))
 
 VER = json.load(open(os.path.join(ROOT, "tools", "testi_verifica.json"), encoding="utf-8"))
 
@@ -516,7 +516,7 @@ def page_scarica(l):
      f'<div id="dl-err" class="v-out v-bad" role="alert" hidden><h2>{e(SCA[l]["t2h"])}</h2><p>{e(SCA[l]["t2p"])}</p><p><a class="button button-coral" href="{url(l,"mod")}">{e(SCA[l]["t2b"])}</a></p></div></div></div></section>'
      + payments(l) + f'<section class="volunteer-section"><div class="container">{avviso(l)}</div></section>'
      + f'<section class="volunteer-section"><div class="container">{source_line(l)}</div></section>'
-     + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script><script src="/donorscribe-scarica.js" defer></script>'))
+     + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script><script src="/donorscribe-badge.js" defer></script><script src="/donorscribe-scarica.js" defer></script>'))
 
 ATT = json.load(open(os.path.join(ROOT, "tools", "testi_attiva.json"), encoding="utf-8"))
 
