@@ -21,17 +21,24 @@
       else fail();
     }).catch(fail);
   }
-  function mountWidget(co) {
+  var FR = {"it":["La tua donazione","Importo","Il pagamento è gestito in modo sicuro da SumUp: non riceviamo i dati della tua carta.","Accettiamo le principali carte di credito e debito.","Ogni contributo fa la differenza. Grazie!"],"en":["Your donation","Amount","Your payment is securely processed by SumUp: we do not receive your card details.","We accept all major credit and debit cards.","Every contribution makes a difference. Thank you!"],"fr":["Votre don","Montant","Votre paiement est traité de manière sécurisée par SumUp : nous ne recevons pas les données de votre carte.","Nous acceptons les principales cartes de crédit et de débit.","Chaque don fait la différence. Merci !"],"de":["Ihre Spende","Betrag","Ihre Zahlung wird sicher über SumUp abgewickelt: Wir erhalten keine Daten Ihrer Karte.","Wir akzeptieren alle gängigen Kredit- und Debitkarten.","Jeder Beitrag zählt. Vielen Dank!"],"es":["Tu donación","Importe","Tu pago se procesa de forma segura a través de SumUp: no recibimos los datos de tu tarjeta.","Aceptamos las principales tarjetas de crédito y débito.","Cada aportación marca la diferencia. ¡Gracias!"]}[lang] || [];
+  function el(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x) e.textContent = x; return e; }
+  function mountWidget(co, amount) {
     var s = document.createElement('script'); s.src = 'https://gateway.sumup.com/gateway/ecom/card/v2/sdk.js';
     s.onload = function () {
-      var holder = document.createElement('div'); holder.id = 'sumup-card'; show(holder);
-      window.SumUpCard.mount({ id: 'sumup-card', checkoutId: co.checkout_id, locale: LOC, onResponse: function (type) { if (type === 'success') thanks(co.reference, 0); else if (type === 'error' || type === 'fail') fail(); } });
+      var holder = document.createElement('div'); holder.id = 'sumup-card';
+      var fr = el('div', 'ds-frame'); fr.setAttribute('role', 'group'); fr.setAttribute('aria-label', FR[0] || '');
+      var hd = el('div', 'ds-frame-head'); hd.appendChild(el('span', 'ds-frame-lock', '🔒')); var ht = el('div'); ht.appendChild(el('strong', '', FR[0] || '')); ht.appendChild(el('span', 'ds-frame-org', 'Il Futuro è di Tutti APS-ETS')); hd.appendChild(ht);
+      var am = el('div', 'ds-frame-amount'); am.appendChild(el('span', '', FR[1] || '')); am.appendChild(el('b', '', amount + ' €')); hd.appendChild(am);
+      fr.appendChild(hd); fr.appendChild(el('p', 'ds-frame-trust', FR[2] || '')); fr.appendChild(holder); fr.appendChild(el('p', 'ds-frame-cards', FR[3] || '')); fr.appendChild(el('p', 'ds-frame-thanks', FR[4] || ''));
+      show(fr);
+      window.SumUpCard.mount({ id: 'sumup-card', checkoutId: co.checkout_id, locale: LOC, amount: Number(amount), currency: 'EUR', onResponse: function (type) { if (type === 'success') thanks(co.reference, 0); else if (type === 'error' || type === 'fail') fail(); } });
     };
     s.onerror = fail; document.head.appendChild(s);
   }
   function start(amount) {
     fetch(BASE + '/api/v1/public/donations', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(SRC && SRC_OK ? { amount: String(amount), lang: lang, source: SRC } : { amount: String(amount), lang: lang }) })
-      .then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (co) { if (!co.checkout_id) throw 0; mountWidget(co); }).catch(fail);
+      .then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (co) { if (!co.checkout_id) throw 0; mountWidget(co, amount); }).catch(fail);
   }
   // I pulsanti sono già attivi nella pagina. Solo se il server dichiara esplicitamente che i pagamenti con carta sono spenti, si disattivano.
   var oi = document.getElementById('pay-other'), oe = document.getElementById('pay-other-err'), ob = document.querySelector('[data-pay-other]');
