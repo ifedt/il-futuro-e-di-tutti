@@ -11,7 +11,7 @@
   "choose_general_p": "La tua donazione sostiene le finalità dell'associazione e viene utilizzata dove c'è più bisogno. Puoi donare liberamente con carta o bonifico. Pubblichiamo periodicamente quanto abbiamo raccolto e speso.",
   "choose_general_cta": "Sostieni l'associazione",
   "choose_project_h": "Sostieni un progetto specifico",
-  "choose_project_p": "Scegli il progetto a cui destinare la tua donazione, libera e volontaria, con carta o bonifico. Se l'obiettivo non viene raggiunto, realizzeremo altri interventi con le stesse finalità dell'associazione. Pubblichiamo periodicamente quanto abbiamo raccolto e speso per ogni progetto.",
+  "choose_project_p": "Scegli il progetto a cui destinare la tua donazione, libera e volontaria, con carta o bonifico. Pubblichiamo periodicamente quanto abbiamo raccolto e speso per ogni progetto.",
   "choose_project_cta": "Scegli un progetto"
  },
  "en": {
@@ -26,7 +26,7 @@
   "choose_general_p": "Your donation supports the association's aims and is used where it is needed most. You can donate voluntarily by card or bank transfer. We regularly publish how much we have raised and spent.",
   "choose_general_cta": "Support the association",
   "choose_project_h": "Support a specific project",
-  "choose_project_p": "Choose the project you would like your voluntary donation to support, by card or bank transfer. If the fundraising goal is not reached, we will carry out other activities in line with the association's aims. We regularly publish how much we have raised and spent for each project.",
+  "choose_project_p": "Choose the project you would like your voluntary donation to support, by card or bank transfer. We regularly publish how much we have raised and spent for each project.",
   "choose_project_cta": "Choose a project"
  },
  "fr": {
@@ -41,7 +41,7 @@
   "choose_general_p": "Votre don soutient les objectifs de l'association et est utilisé là où les besoins sont les plus importants. Vous pouvez faire un don librement, par carte ou par virement bancaire. Nous publions régulièrement les montants collectés et dépensés.",
   "choose_general_cta": "Soutenez l'association",
   "choose_project_h": "Soutenez un projet précis",
-  "choose_project_p": "Choisissez le projet auquel vous souhaitez consacrer votre don libre et volontaire, par carte ou par virement bancaire. Si l'objectif de collecte n'est pas atteint, nous mènerons d'autres actions répondant aux mêmes objectifs de l'association. Nous publions régulièrement les montants collectés et dépensés pour chaque projet.",
+  "choose_project_p": "Choisissez le projet auquel vous souhaitez consacrer votre don libre et volontaire, par carte ou par virement bancaire. Nous publions régulièrement les montants collectés et dépensés pour chaque projet.",
   "choose_project_cta": "Choisissez un projet"
  },
  "de": {
@@ -56,7 +56,7 @@
   "choose_general_p": "Ihre Spende unterstützt die Ziele des Vereins und wird dort eingesetzt, wo sie am dringendsten gebraucht wird. Sie können freiwillig per Karte oder Banküberweisung spenden. Wir veröffentlichen regelmäßig, wie viel wir gesammelt und ausgegeben haben.",
   "choose_general_cta": "Unterstützen Sie den Verein",
   "choose_project_h": "Ein bestimmtes Projekt unterstützen",
-  "choose_project_p": "Wählen Sie, welches Projekt Sie mit Ihrer freiwilligen Spende per Karte oder Banküberweisung unterstützen möchten. Wird das Spendenziel nicht erreicht, werden wir andere Maßnahmen im Sinne derselben Vereinsziele umsetzen. Wir veröffentlichen regelmäßig, wie viel wir für jedes Projekt gesammelt und ausgegeben haben.",
+  "choose_project_p": "Wählen Sie, welches Projekt Sie mit Ihrer freiwilligen Spende per Karte oder Banküberweisung unterstützen möchten. Wir veröffentlichen regelmäßig, wie viel wir für jedes Projekt gesammelt und ausgegeben haben.",
   "choose_project_cta": "Wählen Sie ein Projekt"
  },
  "es": {
@@ -71,7 +71,7 @@
   "choose_general_p": "Tu donación apoya los fines de la asociación y se utiliza donde más se necesita. Puedes donar libremente con tarjeta o mediante transferencia bancaria. Publicamos periódicamente cuánto hemos recaudado y gastado.",
   "choose_general_cta": "Apoya a la asociación",
   "choose_project_h": "Apoya un proyecto específico",
-  "choose_project_p": "Elige el proyecto al que deseas destinar tu donación libre y voluntaria, con tarjeta o mediante transferencia bancaria. Si no se alcanza el objetivo de recaudación, llevaremos a cabo otras acciones con los mismos fines de la asociación. Publicamos periódicamente cuánto hemos recaudado y gastado en cada proyecto.",
+  "choose_project_p": "Elige el proyecto al que deseas destinar tu donación libre y voluntaria, con tarjeta o mediante transferencia bancaria. Publicamos periódicamente cuánto hemos recaudado y gastado en cada proyecto.",
   "choose_project_cta": "Elige un proyecto"
  }
 }
