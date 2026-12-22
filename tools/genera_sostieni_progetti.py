@@ -154,7 +154,8 @@ def pagina_fonti():
     cartella = RADICE / (LINGUA if LINGUA != "it" else ".") / "sostieni-progetti" / "fonti-scientifiche"
     cartella.mkdir(parents=True, exist_ok=True)
     t2 = _re.sub(r"<title>[^<]*</title>", f"<title>{html.escape(UI['title_fonti'])} | Il Futuro è di Tutti APS-ETS</title>", testa, count=1)
-    t2 = t2.replace("/sostieni-progetti/", "/sostieni-progetti/fonti-scientifiche/")
+    _i = t2.find('<header class="site-header')   # la barra delle lingue e i meta stanno prima del menu: il menu resta com'è
+    t2 = t2[:_i].replace("/sostieni-progetti/", "/sostieni-progetti/fonti-scientifiche/") + t2[_i:]
     (cartella / "index.html").write_text(t2 + hero + corpo + piede, encoding="utf8")
     print("scritto", cartella / "index.html")
 
