@@ -1,0 +1,7 @@
+{
+ "it": {"cta_scegli": "Scegli un progetto", "cta_libera": "Dona liberamente", "nav_aria": "Vai al progetto", "breve": ["Genitori", "ACCANTO", "Autonomia", "Benessere", "Accademia"]},
+ "en": {"cta_scegli": "Choose a project", "cta_libera": "Donate freely", "nav_aria": "Go to project", "breve": ["Parents", "ACCANTO", "Independence", "Wellbeing", "Academy"]},
+ "fr": {"cta_scegli": "Choisir un projet", "cta_libera": "Donner librement", "nav_aria": "Aller au projet", "breve": ["Parents", "ACCANTO", "Autonomie", "Bien-être", "Académie"]},
+ "de": {"cta_scegli": "Projekt wählen", "cta_libera": "Frei spenden", "nav_aria": "Zum Projekt", "breve": ["Eltern", "ACCANTO", "Selbstständigkeit", "Wohlbefinden", "Akademie"]},
+ "es": {"cta_scegli": "Elegir un proyecto", "cta_libera": "Donar libremente", "nav_aria": "Ir al proyecto", "breve": ["Familias", "ACCANTO", "Autonomía", "Bienestar", "Academia"]}
+}

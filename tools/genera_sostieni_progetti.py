@@ -60,26 +60,45 @@ def cifre(importo):
     return "".join(ch for ch in importo if ch.isdigit())
 
 
-def caso(c):
+ACC = ["genitori", "accanto", "neurosviluppo", "casco", "accademia"]
+DES = json.loads((RADICE / "tools" / "testi_sostieni_progetti_design.json").read_text(encoding="utf8"))[LINGUA]
+_CHECK = '<svg class="spx-ck" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+
+
+def obiettivo(txt):
+    """Divide «Obiettivo: 4.200 €» in etichetta e importo (se non c'è il due punti resta intero)."""
+    if ":" in txt:
+        et, imp = txt.rsplit(":", 1)
+        return et.strip(), imp.strip()
+    return "", txt
+
+
+def caso(c, n):
     cid = e(c["id"])
     opz = "".join(
-        f'<li><label><input type="radio" name="{cid}" value="a{i}" data-amount="{cifre(o["importo"])}"/> <strong>{e(o["importo"])}</strong>{(" · " + e(o["testo"])) if o["testo"] else ""}</label></li>'
+        f'<li><label class="spx-tile"><input class="spx-r" type="radio" name="{cid}" value="a{i}" data-amount="{cifre(o["importo"])}"/>'
+        f'<span class="spx-v">{e(o["importo"])}</span>{("<span class=spx-t>" + e(o["testo"]) + "</span>") if o["testo"] else ""}{_CHECK}</label></li>'
         for i, o in enumerate(c["opzioni"])
     )
     note = f'<p class="sp-nota">{e(c["nota"])}</p>' if c.get("nota") else ""
     extra = c.get("extra_html", "").replace('href="/sostieni-progetti', f'href="{PRE}/sostieni-progetti')
+    et, imp = obiettivo(c["obiettivo"])
+    img = f"/immagini/sostieni/{c['id']}"
     return (
-        f'<article class="sp-caso" id="{cid}">'
-        f'<p class="eyebrow dark">{e(c["numero"])}</p><h3>{e(c["titolo"])}</h3>'
+        f'<article class="sp-caso spx-caso spx-{c["id"]}" id="{cid}"><div class="container spx-grid">'
+        f'<figure class="spx-fig"><img src="{img}-640.webp" srcset="{img}-640.webp 640w, {img}-1000.webp 1000w" sizes="(min-width:900px) 40vw, 92vw" width="1000" height="750" alt="" loading="lazy" decoding="async"/></figure>'
+        f'<div class="spx-body"><span class="spx-num" aria-hidden="true">{n:02d}</span>'
+        f'<p class="eyebrow dark spx-eyebrow">{e(c["numero"])}</p><h3>{e(c["titolo"])}</h3>'
         f'<p class="sp-sotto">{e(c["sottotitolo"])}</p>'
-        f'<p class="sp-obiettivo"><strong>{e(c["obiettivo"])}</strong></p>'
+        f'<p class="sp-obiettivo spx-goal"><span class="spx-goal-l">{e(et)}</span><strong>{e(imp)}</strong></p>'
         f'{paragrafi(c["paragrafi"])}{extra}{note}'
-        f'<p><strong>{e(c["intro_opzioni"])}</strong></p><ul class="sp-opzioni">{opz}'
-        f'<li><label><input type="radio" name="{cid}" value="other"/> {e(UI["altro_importo"])} '
-        f'<input class="f-in sp-other" type="number" inputmode="numeric" min="5" max="10000" step="1" placeholder="{OTHER_PH}" aria-label="{OTHER_ARIA}"/> €</label></li></ul>'
+        f'<p class="spx-pick"><strong>{e(c["intro_opzioni"])}</strong></p><ul class="sp-opzioni spx-tiles">{opz}'
+        f'<li class="spx-other"><label class="spx-tile spx-tile-o"><input class="spx-r" type="radio" name="{cid}" value="other"/>'
+        f'<span class="spx-t">{e(UI["altro_importo"])}</span>'
+        f'<span class="spx-in"><input class="f-in sp-other" type="number" inputmode="numeric" min="5" max="10000" step="1" placeholder="{OTHER_PH}" aria-label="{OTHER_ARIA}"/> €</span>{_CHECK}</label></li></ul>'
         f'<p class="f-err sp-msg" hidden></p>'
-        f'<span class="button button-coral sp-bottone" role="button" tabindex="0" data-sp-go data-project="{e(c["codice"])}" data-title="{e(c["titolo"])}" data-err-amount="{e(PAG["errore_scelta"])}" data-bank-only="{e(PAG["solo_bonifico"])}">{e(c["bottone"])}</span>'
-        f"</article>"
+        f'<span class="button button-coral sp-bottone spx-go" role="button" tabindex="0" data-sp-go data-project="{e(c["codice"])}" data-title="{e(c["titolo"])}" data-err-amount="{e(PAG["errore_scelta"])}" data-bank-only="{e(PAG["solo_bonifico"])}">{e(c["bottone"])}</span>'
+        f'<div class="spx-pay"></div></div></div></article>'
     )
 
 
@@ -107,22 +126,33 @@ def bonifico():
     return _re.sub(r'<p class="external-note ds-left">.*?</p>', lambda m: extra, out, count=1, flags=_re.S)
 
 
+_FILO = '<svg class="spx-filo" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 30 C150 -5 300 65 450 30 S750 -5 900 30 S1100 55 1200 28" fill="none" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/><defs><linearGradient id="g"><stop offset="0" stop-color="#7B3A58"/><stop offset=".25" stop-color="#24675D"/><stop offset=".5" stop-color="#C98A2B"/><stop offset=".75" stop-color="#465584"/><stop offset="1" stop-color="#8A7F4A"/></linearGradient></defs></svg>'
+_nav = "".join(
+    f'<li><a href="#{e(c["id"])}" style="--acc:var(--spx-{i + 1})"><span class="spx-dot" aria-hidden="true"></span>{e(DES["breve"][i])}</a></li>'
+    for i, c in enumerate(testi["casi"])
+)
 contenuto = (
-    stile
-    + '<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div>'
-    + f'<p class="eyebrow light">{e(testi["eyebrow"])}</p><h1>{e(testi["titolo"])}</h1>'
-    + "".join(f'<p class="page-lead">{e(p)}</p>' for p in testi["introduzione"])
-    + "</div></div></section>"
-    + '<section class="volunteer-section" id="casi"><div class="container">'
-    + f'<div class="section-heading donation-heading"><h2>{e(testi["titolo_casi"])}</h2>'
+    '<link rel="preload" as="image" href="/immagini/sostieni/hero-1000.webp" imagesrcset="/immagini/sostieni/hero-640.webp 640w, /immagini/sostieni/hero-1000.webp 1000w" imagesizes="(min-width:900px) 46vw, 92vw"/>'
+    '<link rel="stylesheet" href="/sostieni-progetti.css"/>'
+    + '<section class="spx-hero" id="contenuto"><div class="container spx-hero-grid"><div class="spx-hero-txt">'
+    + f'<p class="spx-eyebrow-hero">{e(testi["eyebrow"])}</p><h1>{e(testi["titolo"])}</h1>'
+    + "".join(f'<p class="spx-lead">{e(p)}</p>' for p in testi["introduzione"])
+    + f'<div class="spx-cta"><a class="button button-coral" href="#casi">{e(DES["cta_scegli"])}</a>'
+    + f'<a class="button spx-ghost" href="{PRE}/dona/">{e(DES["cta_libera"])}</a></div></div>'
+    + '<figure class="spx-hero-fig"><img src="/immagini/sostieni/hero-1000.webp" srcset="/immagini/sostieni/hero-640.webp 640w, /immagini/sostieni/hero-1000.webp 1000w" sizes="(min-width:900px) 46vw, 92vw" width="1000" height="667" alt="" fetchpriority="high" decoding="async"/></figure>'
+    + "</div></section>"
+    + f'<nav class="spx-chips" aria-label="{e(DES["nav_aria"])}"><div class="container"><ul>{_nav}</ul></div></nav>'
+    + _FILO
+    + '<section class="spx-casi-sez" id="casi"><div class="container spx-intro">'
+    + f'<h2>{e(testi["titolo_casi"])}</h2>'
     + "".join(f"<p>{e(p)}</p>" for p in testi["intro_casi"])
     + '</div><div class="sp-casi">'
-    + "".join(caso(c) for c in testi["casi"])
-    + "</div></div></section>"
-    + '<section class="donation-section" id="regole"><div class="container"><div class="section-heading donation-heading">'
-    + f'<h2>{e(testi["titolo_regole"])}</h2></div>'
-    + "".join(f"<p>{e(p)}</p>" for p in testi["regole"])
+    + "".join(caso(c, i + 1) for i, c in enumerate(testi["casi"]))
     + "</div></section>"
+    + '<section class="spx-regole" id="regole"><div class="container spx-regole-in">'
+    + f'<h2>{e(testi["titolo_regole"])}</h2><div>'
+    + "".join(f"<p>{e(p)}</p>" for p in testi["regole"])
+    + "</div></div></section>"
     + f'<div class="container"><p id="sp-sostieni" class="sp-sostieni" role="status" data-label="{e(PAG.get("sostieni_label", ""))}" hidden></p></div>'
     + f'<div id="ds-pay" data-lang="{LINGUA}" data-err="{DONA_ERR}" hidden></div>'
     + bonifico()

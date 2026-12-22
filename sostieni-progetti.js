@@ -88,7 +88,7 @@
         if (!CARD || PROJ_OK.indexOf(project) < 0) { var l0 = document.getElementById('sp-sostieni'); if (l0) l0.hidden = true; msg(art, go.getAttribute('data-bank-only'), false); var b = document.getElementById('bonifico'); if (b) b.scrollIntoView({ block: 'start' }); return; }
         var lab = document.getElementById('sp-sostieni'), pay = document.getElementById('ds-pay');
         // Il riquadro del pagamento si apre subito sotto la scheda del progetto scelto.
-        if (lab && pay) { art.parentNode.insertBefore(lab, art.nextSibling); art.parentNode.insertBefore(pay, lab.nextSibling); }
+        var host = art.querySelector('.spx-pay'); if (lab && pay) { if (host) { host.appendChild(lab); host.appendChild(pay); } else { art.parentNode.insertBefore(lab, art.nextSibling); art.parentNode.insertBefore(pay, lab.nextSibling); } }
         if (lab && lab.getAttribute('data-label')) { lab.textContent = lab.getAttribute('data-label') + ' ' + go.getAttribute('data-title'); lab.hidden = false; }
         start(n, project);
       });
