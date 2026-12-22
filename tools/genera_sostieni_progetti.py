@@ -31,6 +31,11 @@ testa = _re.sub(r'(href="(?:https://ilfuturoeditutti\.it)?(?:/(?:en|fr|de|es))?)
 testa = _re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m.group(1) + html.escape(UI["title_pagina"]) + " | Il Futuro è di Tutti APS-ETS", testa)
 piede = piede.replace('<script src="/donorscribe-donazioni.js" defer></script>', '<script src="/sostieni-progetti.js" defer></script>')
 piede = piede.replace('<script src="/donorscribe-badge.js" defer></script>', "")
+# Piè di pagina dell'associazione (info@ e telefono), non quello del programma con l'indirizzo delle licenze.
+sys.path.insert(0, str(RADICE / "tools"))
+import genera_pagine as _G
+_f = _G.footer(LINGUA, software=False)
+piede = _f[:_f.index("</footer>") + 9] + piede[piede.index("</footer>") + 9:]
 
 e = html.escape
 
@@ -87,7 +92,7 @@ stile = (
     ".sp-opzioni li{border-top:1px solid var(--border);padding:10px 0}.sp-opzioni label{display:flex;gap:10px;align-items:baseline}"
     ".sp-nota{color:var(--muted);font-size:.88rem;border-left:3px solid var(--coral);padding-left:14px}"
     ".sp-limiti{background:var(--cream);border-radius:14px;padding:12px 16px;font-size:.92rem}.sp-fonti{font-size:.82rem;color:var(--muted)}"
-    ".sp-fonti li{margin:4px 0}.sp-bottone{cursor:pointer}.sp-opzioni label{cursor:pointer}.sp-opzioni strong{white-space:nowrap}.sp-other{width:6.5em;padding:6px 8px;margin:0 4px;font-size:16px}.sp-opzioni li:last-child label{flex-wrap:wrap;align-items:center}.sp-msg{margin:8px 0}.sp-sostieni{text-align:center;margin:18px 0 0;font-weight:800;color:#173d3b;font-size:1.1rem}.sp-codici{margin-top:14px}.sp-codici ul{margin:6px 0 0;padding-left:1.1em}</style>"
+    ".sp-fonti li{margin:4px 0}.sp-bottone{cursor:pointer}.sp-opzioni label{cursor:pointer}.sp-opzioni strong{white-space:nowrap}.sp-other{width:9.5em;padding:6px 8px;margin:0 4px;font-size:16px}.sp-opzioni li:last-child label{flex-wrap:wrap;align-items:center}.sp-msg{margin:8px 0}.sp-sostieni{text-align:center;margin:18px 0 0;font-weight:800;color:#173d3b;font-size:1.1rem}.sp-codici{margin-top:14px}.sp-codici ul{margin:6px 0 0;padding-left:1.1em}</style>"
 )
 
 def bonifico():
