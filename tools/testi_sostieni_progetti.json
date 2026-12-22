@@ -84,39 +84,40 @@
    "id": "neurosviluppo",
    "numero": "Progetto 3",
    "titolo": "Un passo verso l'autonomia",
-   "sottotitolo": "Un percorso personalizzato, costruito intorno a ogni ragazzo",
-   "obiettivo": "Obiettivo: 5.200 €",
+   "sottotitolo": "Ogni persona ha il diritto di costruire il proprio futuro, con il sostegno di cui ha bisogno.",
+   "obiettivo": "Obiettivo: 10.000 €",
    "paragrafi": [
-    "Ogni ragazzo merita attenzione, tempo e opportunità per costruire il proprio percorso di autonomia.",
-    "Vogliamo finanziare percorsi educativi personalizzati dedicati alla comunicazione, all'autonomia e alle attività della vita quotidiana, dando priorità alle famiglie che ne hanno maggiore necessità.",
-    "Ogni percorso comprende una valutazione iniziale, un piano individuale, incontri con un tecnico del comportamento e la supervisione di un analista del comportamento. Gli interventi si ispirano ai principi dell'analisi applicata del comportamento (ABA) e vengono illustrati in modo completo alla famiglia prima dell'inizio delle attività."
+    "Vogliamo aiutare bambini, ragazzi e adulti nello spettro autistico ad accedere a percorsi personalizzati dedicati all'autonomia, alla comunicazione, alle relazioni e alla vita quotidiana.",
+    "Il progetto finanzia valutazioni individuali, attività educative e comportamentali, interventi a sostegno della comunicazione e incontri di formazione per genitori e caregiver.",
+    "I percorsi vengono definiti dai professionisti insieme alla persona e alla famiglia, scegliendo tra gli interventi indicati dalle linee guida dell'Istituto Superiore di Sanità, compresa l'analisi applicata del comportamento (ABA).",
+    "Il Futuro è di Tutti APS-ETS sostiene il costo delle attività svolte da professionisti qualificati, dando priorità alle famiglie che ne hanno maggiore necessità."
    ],
-   "nota": "Gli importi rappresentano i costi indicativi delle attività. Ogni donazione è libera e contribuisce alla realizzazione del progetto.",
+   "nota": "Gli importi rappresentano i costi indicativi delle attività. Ogni donazione è libera e contribuisce alla realizzazione del progetto. Le prestazioni sanitarie sono svolte da professionisti esterni abilitati, sotto la loro responsabilità professionale.",
    "intro_opzioni": "Scegli come contribuire",
    "opzioni": [
     {
+     "importo": "20 €",
+     "testo": "un incontro di gruppo sulle abilità sociali"
+    },
+    {
      "importo": "35 €",
-     "testo": "un'ora con il tecnico del comportamento"
+     "testo": "un'ora di attività educativa individuale"
+    },
+    {
+     "importo": "60 €",
+     "testo": "un incontro dedicato alla comunicazione"
+    },
+    {
+     "importo": "70 €",
+     "testo": "un incontro di formazione per i genitori"
     },
     {
      "importo": "90 €",
      "testo": "un'ora di supervisione specialistica"
     },
     {
-     "importo": "125 €",
-     "testo": "un'ora di lavoro congiunto dei due professionisti"
-    },
-    {
      "importo": "300 €",
-     "testo": "una valutazione iniziale"
-    },
-    {
-     "importo": "460 €",
-     "testo": "un mese di percorso personalizzato"
-    },
-    {
-     "importo": "1.680 €",
-     "testo": "tre mesi di percorso, compresa la valutazione iniziale"
+     "testo": "una valutazione iniziale personalizzata"
     }
    ],
    "bottone": "Sostieni un percorso di autonomia"
