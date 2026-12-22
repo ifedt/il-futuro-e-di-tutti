@@ -14,7 +14,7 @@
 .spx-ghost{background:transparent;color:#0F2F2D;border:2px solid #0F2F2D}.spx-ghost:hover{background:#0F2F2D;color:#fff}
 .spx-hero-fig{margin:0;position:relative}
 .spx-hero-fig::before{content:"";position:absolute;inset:6% -4% -6% 6%;border-radius:40px 40px 140px 40px;background:#e5d6bd;z-index:0}
-.spx-hero-fig img{position:relative;z-index:1;display:block;width:100%;height:auto;border-radius:40px 40px 140px 40px;box-shadow:0 24px 60px #0f2f2d33}
+.spx-hero-fig img{position:relative;z-index:1;display:block;width:100%;height:auto;aspect-ratio:5/4;object-fit:cover;object-position:82% 50%;border-radius:40px 40px 140px 40px;box-shadow:0 24px 60px #0f2f2d33}
 /* Scorrimento rapido */
 .spx-chips{background:#fdf8f0;border-bottom:1px solid #eadfcc}
 .spx-chips ul{list-style:none;margin:0;padding:14px 0;display:flex;gap:10px;overflow-x:auto;scrollbar-width:none}
