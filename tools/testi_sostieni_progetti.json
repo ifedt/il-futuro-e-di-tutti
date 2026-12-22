@@ -3,7 +3,7 @@
  "titolo": "Scegli tu dove far arrivare il tuo aiuto.",
  "introduzione": [
   "Ogni famiglia dovrebbe poter affrontare le difficoltà della vita senza sentirsi sola. Con il tuo aiuto possiamo realizzare interventi concreti: sostenere i genitori, accompagnare le famiglie, favorire l'autonomia delle persone con disabilità.",
-  "Nel 2027 partiamo con quattro progetti. Per ognuno trovi quanto costa un'ora o un incontro e cosa renderà possibile la tua donazione."
+  "Nel 2027 partiamo con cinque progetti. Per ognuno trovi i costi indicativi delle attività e scopri che cosa puoi contribuire a finanziare con la tua donazione."
  ],
  "titolo_casi": "I nostri progetti del 2027",
  "intro_casi": [
@@ -160,6 +160,49 @@
    "extra_html": "<p><a class=\"text-link\" href=\"/sostieni-progetti/fonti-scientifiche/\">Approfondisci la letteratura</a></p>",
    "nota": "Se l'acquisto non fosse possibile, la tua donazione sosterrà gli altri progetti dedicati alle famiglie.",
    "codice": "P4"
+  },
+  {
+   "id": "accademia",
+   "numero": "Progetto 5",
+   "titolo": "Accademia dei Genitori",
+   "sottotitolo": "Conoscere, comprendere e affrontare insieme le sfide della vita quotidiana",
+   "obiettivo": "Obiettivo: 7.500 €",
+   "paragrafi": [
+    "Essere genitori significa anche imparare ogni giorno. Vogliamo creare uno spazio di formazione permanente, gratuito e aperto a tutti, dove trovare informazioni chiare e strumenti per comprendere meglio le esigenze dei propri figli.",
+    "Il nostro obiettivo per il 2027 è realizzare un primo percorso di 40 lezioni video, accompagnate da brevi approfondimenti, podcast e dispense, accessibili progressivamente in cinque lingue. Partiremo con tre lezioni pilota nel primo trimestre del 2027 e proseguiremo con le altre in base ai fondi raccolti.",
+    "I contenuti saranno basati sulla letteratura scientifica, sugli interventi indicati dalle linee guida dell'Istituto Superiore di Sanità e sui riferimenti scientifici internazionali. Saranno realizzati con il supporto di strumenti di intelligenza artificiale e sottoposti a revisione scientifica da parte di esperti di ambito universitario con competenze specifiche nelle discipline trattate, che saranno individuati e incaricati per il progetto.",
+    "Con la tua donazione contribuirai all'acquisto dei testi scientifici e alla revisione professionale delle lezioni."
+   ],
+   "intro_opzioni": "Con la tua donazione puoi contribuire a finanziare:",
+   "opzioni": [
+    {
+     "importo": "20 €",
+     "testo": "un contributo all'acquisto dei testi scientifici"
+    },
+    {
+     "importo": "50 €",
+     "testo": "un libro della biblioteca scientifica"
+    },
+    {
+     "importo": "150 €",
+     "testo": "la revisione scientifica di una lezione"
+    },
+    {
+     "importo": "300 €",
+     "testo": "la revisione scientifica di due lezioni"
+    },
+    {
+     "importo": "900 €",
+     "testo": "l'intera biblioteca scientifica prevista"
+    },
+    {
+     "importo": "1.500 €",
+     "testo": "la revisione scientifica di dieci lezioni"
+    }
+   ],
+   "bottone": "Sostieni la formazione dei genitori",
+   "nota": "Le lezioni sono gratuite e accessibili a tutti, senza vantaggi per chi dona. Gli importi rappresentano i costi indicativi delle attività. I contenuti hanno finalità informative e formative: non costituiscono una terapia e non sostituiscono il supporto dei professionisti.",
+   "codice": "P5"
   }
  ],
  "titolo_regole": "Come usiamo le donazioni",

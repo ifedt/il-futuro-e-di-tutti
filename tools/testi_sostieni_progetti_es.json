@@ -3,7 +3,7 @@
  "titolo": "Tú eliges dónde llega tu ayuda.",
  "introduzione": [
   "Cada familia debería poder afrontar las dificultades de la vida sin sentirse sola. Con tu ayuda podemos llevar a cabo acciones concretas: apoyar a los padres, acompañar a las familias y fomentar la autonomía de las personas con discapacidad.",
-  "En 2027 ponemos en marcha cuatro proyectos. En cada uno encontrarás cuánto cuesta una hora o una sesión y qué hará posible tu donación."
+  "En 2027 ponemos en marcha cinco proyectos. En cada uno encontrarás los costes orientativos de las actividades y descubrirás qué puedes contribuir a financiar con tu donación."
  ],
  "titolo_casi": "Nuestros proyectos de 2027",
  "intro_casi": [
@@ -160,6 +160,49 @@
    "extra_html": "<p><a class=\"text-link\" href=\"/sostieni-progetti/fonti-scientifiche/\">Consulta la literatura científica</a></p>",
    "nota": "Si la adquisición no fuera posible, tu donación apoyará nuestros otros proyectos dedicados a las familias.",
    "codice": "P4"
+  },
+  {
+   "id": "accademia",
+   "numero": "Proyecto 5",
+   "titolo": "Academia de Padres",
+   "sottotitolo": "Aprender, comprender y afrontar juntos los retos de la vida cotidiana",
+   "obiettivo": "Objetivo: 7.500 €",
+   "paragrafi": [
+    "Ser padre o madre también significa aprender cada día. Queremos crear un espacio de formación permanente, gratuito y abierto a todos, donde encontrar información clara y herramientas para comprender mejor las necesidades de los hijos.",
+    "Nuestro objetivo para 2027 es realizar un primer programa de 40 lecciones en vídeo, acompañadas de breves contenidos complementarios, pódcast y materiales didácticos, accesibles progresivamente en cinco idiomas. Comenzaremos con tres lecciones piloto en el primer trimestre de 2027 y continuaremos con las demás en función de los fondos recaudados.",
+    "Los contenidos se basarán en la literatura científica, las intervenciones indicadas en las guías de práctica clínica del Istituto Superiore di Sanità (Instituto Nacional de Salud de Italia) y las referencias científicas internacionales. Se elaborarán con el apoyo de herramientas de inteligencia artificial y serán sometidos a una revisión científica por parte de expertos del ámbito universitario con competencias específicas en las disciplinas abordadas, que serán seleccionados y contratados para el proyecto.",
+    "Con tu donación contribuirás a la adquisición de los libros científicos y a la revisión profesional de las lecciones."
+   ],
+   "intro_opzioni": "Con tu donación puedes contribuir a financiar:",
+   "opzioni": [
+    {
+     "importo": "20 €",
+     "testo": "una contribución a la adquisición de los libros científicos"
+    },
+    {
+     "importo": "50 €",
+     "testo": "un libro de la biblioteca científica"
+    },
+    {
+     "importo": "150 €",
+     "testo": "la revisión científica de una lección"
+    },
+    {
+     "importo": "300 €",
+     "testo": "la revisión científica de dos lecciones"
+    },
+    {
+     "importo": "900 €",
+     "testo": "toda la biblioteca científica prevista"
+    },
+    {
+     "importo": "1.500 €",
+     "testo": "la revisión científica de diez lecciones"
+    }
+   ],
+   "bottone": "Apoya la formación de los padres",
+   "nota": "Las lecciones son gratuitas y accesibles para todos, sin ventajas para quienes donan. Los importes representan los costes orientativos de las actividades. Los contenidos tienen fines informativos y formativos: no constituyen una terapia ni sustituyen el apoyo de los profesionales.",
+   "codice": "P5"
   }
  ],
  "titolo_regole": "Cómo utilizamos las donaciones",

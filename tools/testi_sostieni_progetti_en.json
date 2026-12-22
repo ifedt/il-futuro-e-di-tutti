@@ -3,7 +3,7 @@
  "titolo": "You choose where your help goes.",
  "introduzione": [
   "Every family should be able to face life's difficulties without feeling alone. With your help, we can take concrete action: supporting parents, guiding families and fostering independence for people with disabilities.",
-  "In 2027, we are launching four projects. For each one, you can see how much an hour or a session costs and what your donation will make possible."
+  "In 2027, we are launching five projects. For each one, you can see the estimated costs of the activities and discover what your donation can help fund."
  ],
  "titolo_casi": "Our 2027 projects",
  "intro_casi": [
@@ -160,6 +160,49 @@
    "extra_html": "<p><a class=\"text-link\" href=\"/sostieni-progetti/fonti-scientifiche/\">Explore the scientific literature</a></p>",
    "nota": "If the purchase is not possible, your donation will support our other projects dedicated to families.",
    "codice": "P4"
+  },
+  {
+   "id": "accademia",
+   "numero": "Project 5",
+   "titolo": "Parents' Academy",
+   "sottotitolo": "Learning, understanding and facing the challenges of everyday life together",
+   "obiettivo": "Goal: €7,500",
+   "paragrafi": [
+    "Being a parent also means learning every day. We want to create a space for ongoing learning, free and open to everyone, where parents can find clear information and tools to better understand their children's needs.",
+    "Our goal for 2027 is to create an initial programme of 40 video lessons, accompanied by short supplementary materials, podcasts and handouts, gradually made available in five languages. We will start with three pilot lessons in the first quarter of 2027 and continue with the remaining lessons according to the funds raised.",
+    "The content will draw on scientific literature, interventions indicated in the guidelines of the Istituto Superiore di Sanità (Italy's National Institute of Health), and international scientific references. It will be produced with the support of artificial intelligence tools and scientifically reviewed by academic experts with specialised knowledge of the subjects covered, who will be selected and appointed for the project.",
+    "Your donation will contribute to the purchase of scientific textbooks and the professional review of the lessons."
+   ],
+   "intro_opzioni": "Your donation can help fund:",
+   "opzioni": [
+    {
+     "importo": "€20",
+     "testo": "a contribution towards the purchase of scientific textbooks"
+    },
+    {
+     "importo": "€50",
+     "testo": "one book for the scientific library"
+    },
+    {
+     "importo": "€150",
+     "testo": "the scientific review of one lesson"
+    },
+    {
+     "importo": "€300",
+     "testo": "the scientific review of two lessons"
+    },
+    {
+     "importo": "€900",
+     "testo": "the entire planned scientific library"
+    },
+    {
+     "importo": "€1,500",
+     "testo": "the scientific review of ten lessons"
+    }
+   ],
+   "bottone": "Support education for parents",
+   "nota": "The lessons are free and accessible to everyone, with no advantages for donors. The amounts represent the estimated costs of the activities. The content is for informational and educational purposes: it does not constitute therapy or replace professional support.",
+   "codice": "P5"
   }
  ],
  "titolo_regole": "How we use donations",
