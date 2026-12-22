@@ -26,37 +26,54 @@ testa, piede = modello[:a], modello[b:]
 # La bozza non deve essere indicizzata né attivare pagamenti.
 import re as _re
 testa = _re.sub(r"<title>[^<]*</title>", f"<title>{html.escape(UI['title_pagina'])} | Il Futuro è di Tutti APS-ETS</title>", testa, count=1)
-testa = testa.replace("<head>", '<head><meta name="robots" content="noindex,nofollow"/>', 1)
 # Barra lingue, canonical e alternate puntano alle pagine omologhe.
 testa = _re.sub(r'(href="(?:https://ilfuturoeditutti\.it)?(?:/(?:en|fr|de|es))?)/dona/("(?: hreflang|/>))', r'\1/sostieni-progetti/\2', testa)
 testa = _re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m.group(1) + html.escape(UI["title_pagina"]) + " | Il Futuro è di Tutti APS-ETS", testa)
-piede = piede.replace('<script src="/donorscribe-donazioni.js" defer></script>', "")
+piede = piede.replace('<script src="/donorscribe-donazioni.js" defer></script>', '<script src="/sostieni-progetti.js" defer></script>')
 piede = piede.replace('<script src="/donorscribe-badge.js" defer></script>', "")
 
 e = html.escape
+
+
+def _estrai(rx, testo=modello, g=1):
+    m = _re.search(rx, testo, _re.S)
+    return m.group(g) if m else ""
+
+
+DONA_ERR = _estrai(r'<div id="ds-pay" data-lang="[a-z]+" data-err="([^"]*)"')
+OTHER_PH = _estrai(r'<input class="f-in ds-other"[^>]*placeholder="([^"]*)"')
+OTHER_ARIA = _estrai(r'<input class="f-in ds-other"[^>]*aria-label="([^"]*)"')
+BANCA = _estrai(r'(<section class="bank-section" id="bonifico">.*?</section>)', modello, 1)
+PAG = json.loads((RADICE / "tools" / "testi_sostieni_progetti_pagamento.json").read_text(encoding="utf8"))[LINGUA]
 
 
 def paragrafi(lista):
     return "".join(f"<p>{e(p)}</p>" for p in lista)
 
 
+def cifre(importo):
+    return "".join(ch for ch in importo if ch.isdigit())
+
+
 def caso(c):
+    cid = e(c["id"])
     opz = "".join(
-        f'<li><label><input type="radio" name="{e(c["id"])}" disabled/> <strong>{e(o["importo"])}</strong>{(" · " + e(o["testo"])) if o["testo"] else ""}</label></li>'
-        for o in c["opzioni"]
+        f'<li><label><input type="radio" name="{cid}" value="a{i}" data-amount="{cifre(o["importo"])}"/> <strong>{e(o["importo"])}</strong>{(" · " + e(o["testo"])) if o["testo"] else ""}</label></li>'
+        for i, o in enumerate(c["opzioni"])
     )
     note = f'<p class="sp-nota">{e(c["nota"])}</p>' if c.get("nota") else ""
-    stato = f'<p class="sp-stato">{e(c["stato"])}</p>' if c.get("stato") else ""
     extra = c.get("extra_html", "").replace('href="/sostieni-progetti', f'href="{PRE}/sostieni-progetti')
     return (
-        f'<article class="sp-caso" id="{e(c["id"])}">'
+        f'<article class="sp-caso" id="{cid}">'
         f'<p class="eyebrow dark">{e(c["numero"])}</p><h3>{e(c["titolo"])}</h3>'
         f'<p class="sp-sotto">{e(c["sottotitolo"])}</p>'
         f'<p class="sp-obiettivo"><strong>{e(c["obiettivo"])}</strong></p>'
-        f'{stato}{paragrafi(c["paragrafi"])}{extra}{note}'
+        f'{paragrafi(c["paragrafi"])}{extra}{note}'
         f'<p><strong>{e(c["intro_opzioni"])}</strong></p><ul class="sp-opzioni">{opz}'
-        f'<li><label><input type="radio" name="{e(c["id"])}" disabled/> {e(UI["altro_importo"])}</label></li></ul>'
-        f'<span class="button button-coral sp-bottone" aria-disabled="true">{e(c["bottone"])} {e(UI["bozza_non_attivo"])}</span>'
+        f'<li><label><input type="radio" name="{cid}" value="other"/> {e(UI["altro_importo"])} '
+        f'<input class="f-in sp-other" type="number" inputmode="numeric" min="5" max="10000" step="1" placeholder="{OTHER_PH}" aria-label="{OTHER_ARIA}"/> €</label></li></ul>'
+        f'<p class="f-err sp-msg" hidden></p>'
+        f'<span class="button button-coral sp-bottone" role="button" tabindex="0" data-sp-go data-project="{e(c["codice"])}" data-err-amount="{e(PAG["errore_scelta"])}" data-bank-only="{e(PAG["solo_bonifico"])}">{e(c["bottone"])}</span>'
         f"</article>"
     )
 
@@ -67,15 +84,26 @@ stile = (
     ".sp-caso h3{margin:4px 0 6px}.sp-sotto{color:var(--muted);margin:0 0 14px}.sp-obiettivo{font-size:1.2rem;margin:6px 0 14px}"
     ".sp-prov{background:#f7d7ca;border-radius:999px;font-size:.7rem;font-weight:850;padding:3px 9px;letter-spacing:.04em;text-transform:uppercase;vertical-align:middle}"
     ".sp-stato{background:#dbe9ef;border-radius:12px;padding:8px 14px;font-weight:800}.sp-opzioni{list-style:none;padding:0;margin:12px 0 22px}"
-    ".sp-opzioni li{border-top:1px solid var(--border);padding:10px 0}.sp-opzioni label{display:flex;gap:10px;align-items:baseline;cursor:not-allowed}"
+    ".sp-opzioni li{border-top:1px solid var(--border);padding:10px 0}.sp-opzioni label{display:flex;gap:10px;align-items:baseline}"
     ".sp-nota{color:var(--muted);font-size:.88rem;border-left:3px solid var(--coral);padding-left:14px}"
     ".sp-limiti{background:var(--cream);border-radius:14px;padding:12px 16px;font-size:.92rem}.sp-fonti{font-size:.82rem;color:var(--muted)}"
-    ".sp-fonti li{margin:4px 0}.sp-bottone{opacity:.55;cursor:not-allowed}</style>"
+    ".sp-fonti li{margin:4px 0}.sp-bottone{cursor:pointer}.sp-opzioni label{cursor:pointer}.sp-opzioni strong{white-space:nowrap}.sp-other{width:6.5em;padding:6px 8px;margin:0 4px;font-size:16px}.sp-opzioni li:last-child label{flex-wrap:wrap;align-items:center}.sp-msg{margin:8px 0}.sp-codici{margin-top:14px}.sp-codici ul{margin:6px 0 0;padding-left:1.1em}</style>"
 )
+
+def bonifico():
+    """Sezione bonifico della pagina /dona/ della stessa lingua, con l'indicazione del codice progetto nella causale."""
+    if not BANCA:
+        return ""
+    termine = _estrai(r"<strong>[^<]*:</strong> ([^<]+)</p>", BANCA)
+    codici = "".join(f'<li><strong>{e(c["codice"])}</strong> · {e(c["titolo"])}</li>' for c in testi["casi"])
+    hint = e(PAG["causale_hint"])
+    extra = f'<p class="external-note ds-left">{hint}</p><div class="sp-codici"><p><strong>{e(PAG["codici_titolo"])}</strong></p><ul>{codici}</ul></div>'
+    out = BANCA.replace(f"</strong> {termine}</p>", f"</strong> {termine} P1-P4</p>", 1)
+    return _re.sub(r'<p class="external-note ds-left">.*?</p>', lambda m: extra, out, count=1, flags=_re.S)
+
 
 contenuto = (
     stile
-    + f'<div class="sp-bozza">{e(UI["banner_pagina"])}</div>'
     + '<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div>'
     + f'<p class="eyebrow light">{e(testi["eyebrow"])}</p><h1>{e(testi["titolo"])}</h1>'
     + "".join(f'<p class="page-lead">{e(p)}</p>' for p in testi["introduzione"])
@@ -89,8 +117,9 @@ contenuto = (
     + '<section class="donation-section" id="regole"><div class="container"><div class="section-heading donation-heading">'
     + f'<h2>{e(testi["titolo_regole"])}</h2></div>'
     + "".join(f"<p>{e(p)}</p>" for p in testi["regole"])
-    + (f'<p class="external-note">{e(testi["nota_bozza"])}</p>' if testi.get("nota_bozza") else "")
     + "</div></section>"
+    + f'<div id="ds-pay" data-lang="{LINGUA}" data-err="{DONA_ERR}" hidden></div>'
+    + bonifico()
 )
 
 def voce(v):
@@ -109,7 +138,6 @@ def pagina_fonti():
     sez += f'<h2 id="linee-guida">{e(f["titolo_lg"])}</h2><p>{e(f["intro_lg"])}</p>' + blocco(f["sezioni_lg"])
     hero = (
         stile
-        + f'<div class="sp-bozza">{e(UI["banner_fonti"])}</div>'
         + '<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div>'
         + f'<p class="eyebrow light">{e(UI["eyebrow_fonti"])}</p><h1>{e(f["titolo"])}</h1>'
         + "".join(f'<p class="page-lead">{e(p)}</p>' for p in f["intro"])
