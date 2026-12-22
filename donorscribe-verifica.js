@@ -91,6 +91,9 @@
         (data.files || []).forEach(function (f) { if (String(f.sha256).toLowerCase() === hash) found = f; });
         // formato dell'elenco firmato dal PC: un solo file con sha256 al livello principale
         if (!found && data.sha256 && String(data.sha256).toLowerCase() === hash) found = { name: data.file, sha256: data.sha256, size: data.dimensione_byte };
+        // voce separata della versione portatile: file_portatile {file, sha256, dimensione_byte}; se manca (elenco attuale) si ignora
+        var fp = data.file_portatile;
+        if (!found && fp && fp.sha256 && String(fp.sha256).toLowerCase() === hash) found = { name: fp.file, sha256: fp.sha256, size: fp.dimensione_byte };
         if (!found) return { status: 'bad', hash: hash };
         return { status: sig === 'ok' ? 'ok' : 'notsigned', version: data.version || data.versione, name: found.name, hash: hash };
       });
