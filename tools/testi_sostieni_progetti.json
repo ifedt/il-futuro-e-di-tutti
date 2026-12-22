@@ -1,0 +1,167 @@
+{
+ "eyebrow": "Sostieni un progetto",
+ "titolo": "Scegli tu dove far arrivare il tuo aiuto.",
+ "introduzione": [
+  "Ogni famiglia dovrebbe poter affrontare le difficoltà della vita senza sentirsi sola. Con il tuo aiuto possiamo realizzare interventi concreti: sostenere i genitori, accompagnare le famiglie, favorire l'autonomia delle persone con disabilità.",
+  "Nel 2027 partiamo con quattro progetti. Per ognuno trovi quanto costa un'ora o un incontro e cosa renderà possibile la tua donazione."
+ ],
+ "titolo_casi": "I nostri progetti del 2027",
+ "intro_casi": [
+  "Le donazioni sono libere e volontarie. Gli importi indicati sono i costi delle attività che vogliamo finanziare, non il prezzo di un servizio. Puoi anche donare senza scegliere un progetto: la useremo dove c'è più bisogno."
+ ],
+ "casi": [
+  {
+   "id": "genitori",
+   "numero": "Progetto 1",
+   "titolo": "Prendiamoci cura anche di chi si prende cura",
+   "sottotitolo": "Sostegno psicologico ai genitori",
+   "obiettivo": "Obiettivo: 4.200 €",
+   "paragrafi": [
+    "Crescere un figlio con una disabilità richiede energie, tempo e una grande forza interiore. Anche i genitori hanno bisogno di essere ascoltati, accompagnati e sostenuti.",
+    "Vogliamo offrire incontri individuali e di gruppo con psicologi iscritti all'albo, dando la precedenza alle famiglie che ne hanno più bisogno."
+   ],
+   "intro_opzioni": "Con la tua donazione puoi contribuire a finanziare:",
+   "opzioni": [
+    {
+     "importo": "20 €",
+     "testo": "la partecipazione di un genitore a un incontro di gruppo"
+    },
+    {
+     "importo": "70 €",
+     "testo": "un incontro individuale"
+    },
+    {
+     "importo": "160 €",
+     "testo": "un incontro per un gruppo di otto genitori"
+    },
+    {
+     "importo": "560 €",
+     "testo": "un ciclo di otto incontri individuali"
+    },
+    {
+     "importo": "1.280 €",
+     "testo": "un percorso di gruppo completo"
+    }
+   ],
+   "bottone": "Dona un momento di ascolto"
+  },
+  {
+   "id": "accanto",
+   "numero": "Progetto 2",
+   "titolo": "ACCANTO: nessuna famiglia lasciata sola",
+   "sottotitolo": "Accompagnamento e strumenti per l'autonomia",
+   "obiettivo": "Obiettivo: 9.250 €",
+   "paragrafi": [
+    "Orientarsi tra servizi, diritti, opportunità e procedure può diventare un percorso difficile per una famiglia.",
+    "Con ACCANTO vogliamo mettere a disposizione persone dedicate, capaci di accompagnare le famiglie nelle loro scelte, e sviluppare un'applicazione web che renda le informazioni più semplici e aiuti ciascuno a orientarsi anche in autonomia."
+   ],
+   "intro_opzioni": "Con la tua donazione puoi contribuire a finanziare:",
+   "opzioni": [
+    {
+     "importo": "30 €",
+     "testo": "un'ora di accompagnamento a una famiglia"
+    },
+    {
+     "importo": "60 €",
+     "testo": "un'ora di sviluppo dell'applicazione web"
+    },
+    {
+     "importo": "300 €",
+     "testo": "dieci ore di accompagnamento"
+    },
+    {
+     "importo": "1.800 €",
+     "testo": "lo sviluppo di una prima funzione dell'applicazione"
+    },
+    {
+     "importo": "2.400 €",
+     "testo": "ottanta ore di accompagnamento"
+    }
+   ],
+   "bottone": "Dona per stare accanto alle famiglie"
+  },
+  {
+   "id": "neurosviluppo",
+   "numero": "Progetto 3",
+   "titolo": "Un passo avanti verso l'autonomia",
+   "sottotitolo": "Valutazione e interventi per ragazzi con difficoltà del neurosviluppo",
+   "obiettivo": "Obiettivo: 5.200 €",
+   "paragrafi": [
+    "Ogni ragazzo ha capacità, bisogni e potenzialità diversi. Un percorso costruito su misura può aiutarlo a sviluppare competenze utili nella comunicazione, nelle relazioni e nella vita quotidiana.",
+    "Vogliamo sostenere le famiglie nell'accesso a una valutazione professionale e a interventi basati sui principi dell'analisi applicata del comportamento (ABA), svolti da professionisti qualificati."
+   ],
+   "nota": "Per l'autismo le linee guida dell'Istituto Superiore di Sanità (2023) indicano questi interventi con raccomandazioni condizionate e prove di efficacia ancora molto incerte. Per questo ogni percorso è personalizzato, seguito e verificato dai professionisti insieme alla famiglia.",
+   "intro_opzioni": "Con la tua donazione puoi contribuire a finanziare:",
+   "opzioni": [
+    {
+     "importo": "35 €",
+     "testo": "un'ora di intervento con il terapista"
+    },
+    {
+     "importo": "90 €",
+     "testo": "un'ora di supervisione dell'analista del comportamento"
+    },
+    {
+     "importo": "125 €",
+     "testo": "un'ora con entrambi i professionisti"
+    },
+    {
+     "importo": "300 €",
+     "testo": "una valutazione iniziale"
+    },
+    {
+     "importo": "460 €",
+     "testo": "un mese di intervento e supervisione"
+    },
+    {
+     "importo": "1.680 €",
+     "testo": "un percorso di tre mesi, con la valutazione iniziale"
+    }
+   ],
+   "bottone": "Dona per un percorso su misura"
+  },
+  {
+   "id": "casco",
+   "numero": "Progetto 4",
+   "titolo": "Innovazione al servizio del benessere",
+   "sottotitolo": "Un casco a luce nel vicino infrarosso per il benessere personale",
+   "obiettivo": "Costo dell'apparecchio: circa 5.400 € (preventivo da confermare)",
+   "stato": "Progetto in valutazione: l'acquisto e l'avvio del servizio dipendono dalle verifiche di conformità e sicurezza. Se non sarà possibile realizzarlo, le donazioni sosterranno gli altri progetti di questa pagina.",
+   "paragrafi": [
+    "Vogliamo mettere a disposizione, presso la nostra sede, gratuitamente, su prenotazione e solo per persone adulte, un'apparecchiatura per il benessere personale: il Vielight Neuro Pro 2. Prima di ogni seduta ci sarà una scheda informativa, una breve verifica dell'idoneità e il tuo consenso.",
+    "Non è una terapia e non è un dispositivo medico: il produttore lo presenta come prodotto per il benessere (concentrazione, rilassamento, riposo, creatività).",
+    "Una tecnologia studiata dalla ricerca. La fotobiomodulazione transcranica usa luce nel vicino infrarosso e ha dietro di sé una letteratura scientifica pubblicata, non improvvisata: oltre 240 pubblicazioni su PubMed, 12 revisioni sistematiche o metanalisi, 30 studi randomizzati e controllati, condotti in università e centri di ricerca in diversi Paesi.",
+    "Una metanalisi del 2025 su 24 studi randomizzati e 820 partecipanti ha trovato effetti favorevoli sulla cognizione globale e sulla memoria di lavoro. Le revisioni descrivono una tecnica in genere ben tollerata, con effetti collaterali lievi o moderati, e un meccanismo biologico plausibile legato alla produzione di energia nelle cellule.",
+    "Per il Neuro Pro 2 e per altri apparecchi della stessa famiglia esistono studi universitari su persone sane e su atleti, e uno studio sulla trasmissione della luce attraverso i tessuti; i risultati sulla tecnica in generale non sono prove sul singolo apparecchio."
+   ],
+   "extra_html": "<p class=\"sp-limiti\"><strong>Limiti, in una frase:</strong> molti studi sono piccoli e con metodi diversi, alcuni non hanno trovato differenze e alcuni sono sostenuti dal produttore, quindi non promettiamo alcun beneficio individuale.</p><div class=\"sp-fonti\"><p><strong>Fonti e approfondimenti</strong> (aperte e lette il 22/12/2026)</p><ul><li><a href=\"https://pubmed.ncbi.nlm.nih.gov/40394373/\" rel=\"noopener\">Revisione sistematica e metanalisi, Lasers in Medical Science 2025</a>: 24 studi randomizzati, 820 partecipanti (fotobiomodulazione in generale).</li><li><a href=\"https://www.degruyterbrill.com/document/doi/10.1515/revneuro-2023-0003/html\" rel=\"noopener\">Revisione sistematica, Reviews in the Neurosciences 2023</a>: effetti su flusso ematico e connettività cerebrale.</li><li><a href=\"https://www.frontiersin.org/journals/behavioral-neuroscience/articles/10.3389/fnbeh.2025.1542462/full\" rel=\"noopener\">Revisione sistematica, Frontiers in Behavioral Neuroscience 2025</a>: 17 studi; in generale ben tollerata, con effetti lievi o moderati.</li><li><a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC11171912/\" rel=\"noopener\">Revisione sui meccanismi proposti</a>: citocromo c ossidasi, ossido nitrico, produzione di energia cellulare.</li><li><a href=\"https://pubmed.ncbi.nlm.nih.gov/40485299/\" rel=\"noopener\">Studio randomizzato con trattamento simulato, Journal of Neurotrauma 2025</a>: 17 persone.</li><li>Ricerca su PubMed del 22/12/2026: oltre 240 pubblicazioni sulla fotobiomodulazione transcranica, 12 revisioni sistematiche o metanalisi, 30 studi classificati come randomizzati controllati.</li></ul><p>Alcuni studi sul Neuro Pro 2 e sulla stessa famiglia di apparecchi sono stati sostenuti in tutto o in parte dal produttore; l&#x27;elenco completo, con i finanziamenti, sarà pubblicato qui prima dell&#x27;apertura della raccolta.</p></div>",
+   "intro_opzioni": "Quando la raccolta sarà aperta potrai contribuire con:",
+   "opzioni": [
+    {
+     "importo": "20 €",
+     "testo": ""
+    },
+    {
+     "importo": "50 €",
+     "testo": ""
+    },
+    {
+     "importo": "100 €",
+     "testo": ""
+    },
+    {
+     "importo": "250 €",
+     "testo": ""
+    }
+   ],
+   "bottone": "Non ancora attivo"
+  }
+ ],
+ "titolo_regole": "Come usiamo le donazioni",
+ "regole": [
+  "Le donazioni sono libere e volontarie. Se l'obiettivo di un progetto non viene raggiunto, realizzeremo le attività che le somme raccolte permettono di finanziare. Se un progetto non può essere realizzato, le somme saranno destinate ad altri interventi con le stesse finalità dell'associazione. Le eventuali eccedenze sosterranno prima di tutto la prosecuzione dello stesso progetto.",
+  "Pubblicheremo periodicamente quanto è stato raccolto e speso per ogni progetto e le attività realizzate. Potrai donare con carta o con bonifico e chiedere la quietanza per gli eventuali benefici fiscali previsti dalla legge.",
+  "L'accesso ai percorsi dei progetti 1 e 3 segue criteri uguali per tutti (urgenza, gravità, assenza di altri servizi, difficoltà economica), valutati da professionisti e incaricati dell'associazione. Chi dona non ottiene alcun vantaggio nell'accesso."
+ ],
+ "nota_bozza": "Bozza: importi, obiettivi e testi sono provvisori e in attesa di approvazione; nessun contatore attivo."
+}
