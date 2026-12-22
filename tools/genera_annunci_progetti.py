@@ -8,7 +8,14 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import genera_pagine as G
 import genera_annunci as A
 
-TRE = {"it": ("quattro", "tre"), "en": ("four", "three"), "fr": ("quatre", "trois"), "de": ("vier", "drei"), "es": ("cuatro", "tres")}
+# Frase d'apertura: nella pagina annunci i progetti sono tre su quattro (il casco non c'è), quindi non si dice «partiamo con tre progetti».
+FRASE = {
+    "it": ("Nel 2027 partiamo con quattro progetti.", "Qui trovi tre dei nostri progetti per il 2027."),
+    "en": ("In 2027, we are launching four projects.", "Here you can find three of our projects for 2027."),
+    "fr": ("En 2027, nous lançons quatre projets.", "Vous trouverez ici trois de nos projets pour 2027."),
+    "de": ("2027 starten wir mit vier Projekten.", "Hier finden Sie drei unserer Projekte für 2027."),
+    "es": ("En 2027 ponemos en marcha cuatro proyectos.", "Aquí encontrarás tres de nuestros proyectos para 2027."),
+}
 
 
 def base(l):
@@ -22,8 +29,9 @@ def build(l):
     assert n_prima == 4 and k == 1 and page.count('<article class="sp-caso"') == 3, "struttura della pagina cambiata"
     testo = re.sub(r"<script.*?</script>|<style.*?</style>", "", page, flags=re.S).lower()
     assert "vielight" not in testo and "casco" not in testo and "helmet" not in testo, "resta un riferimento al casco"
-    a, b = TRE[l]
-    page = page.replace(a, b, 1) if a in page else page
+    a, b = FRASE[l]
+    assert page.count(a) == 1, "frase d'apertura non trovata"
+    page = page.replace(a, b, 1)
     marker = '<section class="volunteer-section" id="casi">'
     assert page.count(marker) == 1
     page = page.replace(marker, A.consent_block(l) + marker)
