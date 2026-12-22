@@ -246,5 +246,16 @@
     ]
    }
   ]
+ },
+ "ui": {
+  "altro_importo": "Altro importo",
+  "bozza_non_attivo": "(bozza: non attivo)",
+  "banner_pagina": "BOZZA per revisione: nessun pagamento attivo, pagina non indicizzata.",
+  "banner_fonti": "BOZZA per revisione: pagina non indicizzata.",
+  "eyebrow_fonti": "Approfondimento",
+  "titolo_fotobiomodulazione": "La ricerca sulla fotobiomodulazione transcranica",
+  "torna_ai_progetti": "Torna ai progetti",
+  "title_pagina": "Sostieni un progetto (BOZZA)",
+  "title_fonti": "Fonti e riferimenti scientifici (BOZZA)"
  }
 }
