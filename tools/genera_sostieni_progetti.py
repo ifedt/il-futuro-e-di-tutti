@@ -60,6 +60,9 @@ def cifre(importo):
     return "".join(ch for ch in importo if ch.isdigit())
 
 
+import csv as _csv
+_ALT = {r["id"]: r for r in _csv.DictReader(open(RADICE / "tools" / "testi_sostieni_progetti_alt.csv", encoding="utf8"))}
+ALT = {k: v[LINGUA] for k, v in _ALT.items()}
 ACC = ["genitori", "accanto", "neurosviluppo", "casco", "accademia"]
 DES = json.loads((RADICE / "tools" / "testi_sostieni_progetti_design.json").read_text(encoding="utf8"))[LINGUA]
 _CHECK = '<svg class="spx-ck" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>'
@@ -84,9 +87,10 @@ def caso(c, n):
     extra = c.get("extra_html", "").replace('href="/sostieni-progetti', f'href="{PRE}/sostieni-progetti')
     et, imp = obiettivo(c["obiettivo"])
     img = f"/immagini/sostieni/{c['id']}"
+    alt = e(ALT.get(c["id"], ""))
     return (
         f'<article class="sp-caso spx-caso spx-{c["id"]}" id="{cid}"><div class="container spx-grid">'
-        f'<figure class="spx-fig"><img src="{img}-640.webp" srcset="{img}-640.webp 640w, {img}-1000.webp 1000w" sizes="(min-width:900px) 40vw, 92vw" width="1000" height="750" alt="" loading="lazy" decoding="async"/></figure>'
+        f'<figure class="spx-fig"><img src="{img}-600.webp" srcset="{img}-600.webp 600w, {img}-960.webp 960w" sizes="(min-width:900px) 40vw, 92vw" width="960" height="720" alt="{alt}" loading="lazy" decoding="async"/></figure>'
         f'<div class="spx-body"><span class="spx-num" aria-hidden="true">{n:02d}</span>'
         f'<p class="eyebrow dark spx-eyebrow">{e(c["numero"])}</p><h3>{e(c["titolo"])}</h3>'
         f'<p class="sp-sotto">{e(c["sottotitolo"])}</p>'
@@ -132,14 +136,14 @@ _nav = "".join(
     for i, c in enumerate(testi["casi"])
 )
 contenuto = (
-    '<link rel="preload" as="image" href="/immagini/sostieni/hero-1000.webp" imagesrcset="/immagini/sostieni/hero-640.webp 640w, /immagini/sostieni/hero-1000.webp 1000w" imagesizes="(min-width:900px) 46vw, 92vw"/>'
+    '<link rel="preload" as="image" href="/immagini/sostieni/hero-1500.webp" imagesrcset="/immagini/sostieni/hero-600.webp 600w, /immagini/sostieni/hero-1500.webp 1500w" imagesizes="(min-width:900px) 46vw, 92vw"/>'
     '<link rel="stylesheet" href="/sostieni-progetti.css"/>'
     + '<section class="spx-hero" id="contenuto"><div class="container spx-hero-grid"><div class="spx-hero-txt">'
     + f'<p class="spx-eyebrow-hero">{e(testi["eyebrow"])}</p><h1>{e(testi["titolo"])}</h1>'
     + "".join(f'<p class="spx-lead">{e(p)}</p>' for p in testi["introduzione"])
     + f'<div class="spx-cta"><a class="button button-coral" href="#casi">{e(DES["cta_scegli"])}</a>'
     + f'<a class="button spx-ghost" href="{PRE}/dona/">{e(DES["cta_libera"])}</a></div></div>'
-    + '<figure class="spx-hero-fig"><img src="/immagini/sostieni/hero-1000.webp" srcset="/immagini/sostieni/hero-640.webp 640w, /immagini/sostieni/hero-1000.webp 1000w" sizes="(min-width:900px) 46vw, 92vw" width="1000" height="667" alt="" fetchpriority="high" decoding="async"/></figure>'
+    + f'<figure class="spx-hero-fig"><img src="/immagini/sostieni/hero-1500.webp" srcset="/immagini/sostieni/hero-600.webp 600w, /immagini/sostieni/hero-1500.webp 1500w" sizes="(min-width:900px) 46vw, 92vw" width="1500" height="1000" alt="{e(ALT["hero"])}" fetchpriority="high" decoding="async"/></figure>'
     + "</div></section>"
     + f'<nav class="spx-chips" aria-label="{e(DES["nav_aria"])}"><div class="container"><ul>{_nav}</ul></div></nav>'
     + _FILO
