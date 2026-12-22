@@ -84,6 +84,40 @@ contenuto = (
     + f'<p class="external-note">{e(testi["nota_bozza"])}</p></div></section>'
 )
 
+def voce(v):
+    return f"<li>{v if '<a ' in v else e(v)}</li>" if "<a " in v else f"<li>{e(v)}</li>"
+
+
+def pagina_fonti():
+    f = testi["fonti_pagina"]
+    sez = "".join(
+        f'<h3>{e(s["titolo"])}</h3><ul class="sp-fonti-lista">{"".join(voce(v) for v in s["voci"])}</ul>'
+        for s in f["sezioni"]
+    )
+    hero = (
+        stile
+        + '<div class="sp-bozza">BOZZA per revisione: pagina non indicizzata.</div>'
+        + '<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div>'
+        + f'<p class="eyebrow light">Approfondimento</p><h1>{e(f["titolo"])}</h1>'
+        + "".join(f'<p class="page-lead">{e(p)}</p>' for p in f["intro"])
+        + "</div></div></section>"
+    )
+    corpo = (
+        '<section class="volunteer-section"><div class="container sp-fonti-pagina">'
+        + sez
+        + f'<p class="external-note">{e(f["nota"])}</p>'
+        + '<p><a class="text-link" href="/sostieni-progetti/#casco">Torna ai progetti</a></p></div></section>'
+        + "<style>.sp-fonti-pagina h3{margin:34px 0 10px}.sp-fonti-lista li{margin:10px 0;color:var(--text)}</style>"
+    )
+    cartella = RADICE / "sostieni-progetti" / "fonti-scientifiche"
+    cartella.mkdir(parents=True, exist_ok=True)
+    t2 = testa.replace("Sostieni un progetto (BOZZA)", "La ricerca sulla fotobiomodulazione transcranica (BOZZA)")
+    t2 = t2.replace("https://ilfuturoeditutti.it/sostieni-progetti/", "https://ilfuturoeditutti.it/sostieni-progetti/fonti-scientifiche/")
+    (cartella / "index.html").write_text(t2 + hero + corpo + piede, encoding="utf8")
+    print("scritto", cartella / "index.html")
+
+
+pagina_fonti()
 destinazione = RADICE / "sostieni-progetti"
 destinazione.mkdir(exist_ok=True)
 (destinazione / "index.html").write_text(testa + contenuto + piede, encoding="utf8")
