@@ -1,0 +1,261 @@
+{
+ "eyebrow": "Soutenez un projet",
+ "titolo": "C'est vous qui choisissez où va votre aide.",
+ "introduzione": [
+  "Chaque famille devrait pouvoir affronter les difficultés de la vie sans se sentir seule. Grâce à votre aide, nous pouvons mener des actions concrètes : soutenir les parents, accompagner les familles et favoriser l'autonomie des personnes en situation de handicap.",
+  "En 2027, nous lançons quatre projets. Pour chacun, vous trouverez le coût d'une heure ou d'une séance et ce que votre don rendra possible."
+ ],
+ "titolo_casi": "Nos projets pour 2027",
+ "intro_casi": [
+  "Les dons sont libres et volontaires. Les montants indiqués correspondent au coût des activités que nous souhaitons financer, et non au prix d'un service. Vous pouvez aussi faire un don sans choisir de projet : nous l'utiliserons là où les besoins sont les plus importants."
+ ],
+ "casi": [
+  {
+   "id": "genitori",
+   "numero": "Projet 1",
+   "titolo": "Prenons aussi soin de ceux qui prennent soin des autres",
+   "sottotitolo": "Soutien psychologique aux parents",
+   "obiettivo": "Objectif : 4 200 €",
+   "paragrafi": [
+    "Élever un enfant en situation de handicap demande de l'énergie, du temps et une grande force intérieure. Les parents aussi ont besoin d'être écoutés, accompagnés et soutenus.",
+    "Nous souhaitons proposer des séances individuelles et collectives avec des psychologues inscrits au registre professionnel, en donnant la priorité aux familles qui en ont le plus besoin."
+   ],
+   "intro_opzioni": "Votre don peut contribuer à financer :",
+   "opzioni": [
+    {
+     "importo": "20 €",
+     "testo": "la participation d'un parent à une séance de groupe"
+    },
+    {
+     "importo": "70 €",
+     "testo": "une séance individuelle"
+    },
+    {
+     "importo": "160 €",
+     "testo": "une séance pour un groupe de huit parents"
+    },
+    {
+     "importo": "560 €",
+     "testo": "un cycle de huit séances individuelles"
+    },
+    {
+     "importo": "1 280 €",
+     "testo": "un parcours collectif complet"
+    }
+   ],
+   "bottone": "Offrez un moment d'écoute",
+   "codice": "P1"
+  },
+  {
+   "id": "accanto",
+   "numero": "Projet 2",
+   "titolo": "ACCANTO : aucune famille laissée seule",
+   "sottotitolo": "Accompagnement et outils pour l'autonomie",
+   "obiettivo": "Objectif : 9 250 €",
+   "paragrafi": [
+    "S'orienter parmi les services, les droits, les possibilités et les démarches peut devenir un parcours difficile pour une famille.",
+    "Avec ACCANTO, nous souhaitons mettre à disposition des personnes dédiées à l'accompagnement des familles dans leurs choix et développer une application web qui rende les informations plus simples et aide chacun à s'orienter aussi de manière autonome."
+   ],
+   "intro_opzioni": "Votre don peut contribuer à financer :",
+   "opzioni": [
+    {
+     "importo": "30 €",
+     "testo": "une heure d'accompagnement d'une famille"
+    },
+    {
+     "importo": "60 €",
+     "testo": "une heure de développement de l'application web"
+    },
+    {
+     "importo": "300 €",
+     "testo": "dix heures d'accompagnement"
+    },
+    {
+     "importo": "1 800 €",
+     "testo": "le développement d'une première fonctionnalité de l'application"
+    },
+    {
+     "importo": "2 400 €",
+     "testo": "quatre-vingts heures d'accompagnement"
+    }
+   ],
+   "bottone": "Faites un don pour être aux côtés des familles",
+   "codice": "P2"
+  },
+  {
+   "id": "neurosviluppo",
+   "numero": "Projet 3",
+   "titolo": "Un pas vers l'autonomie",
+   "sottotitolo": "Chaque personne a le droit de construire son propre avenir, avec le soutien dont elle a besoin.",
+   "obiettivo": "Objectif : 10 000 €",
+   "paragrafi": [
+    "Nous souhaitons aider les enfants, les jeunes et les adultes sur le spectre de l'autisme à accéder à des parcours personnalisés consacrés à l'autonomie, à la communication, aux relations et à la vie quotidienne.",
+    "Le projet finance des évaluations individuelles, des activités éducatives et comportementales, des interventions de soutien à la communication et des séances de formation pour les parents et les aidants.",
+    "Les parcours sont définis par les professionnels avec la personne et sa famille, en choisissant parmi les interventions indiquées dans les lignes directrices de l'Istituto Superiore di Sanità (Institut national de la santé italien), dont l'analyse appliquée du comportement (ABA).",
+    "Il Futuro è di Tutti APS-ETS prend en charge le coût des activités réalisées par des professionnels qualifiés, en donnant la priorité aux familles qui en ont le plus besoin."
+   ],
+   "nota": "Les montants représentent les coûts indicatifs des activités. Chaque don est libre et contribue à la réalisation du projet. Les prestations de santé sont assurées par des professionnels de santé externes habilités, sous leur propre responsabilité professionnelle.",
+   "intro_opzioni": "Choisissez comment contribuer",
+   "opzioni": [
+    {
+     "importo": "20 €",
+     "testo": "une séance de groupe consacrée aux habiletés sociales"
+    },
+    {
+     "importo": "35 €",
+     "testo": "une heure d'activité éducative individuelle"
+    },
+    {
+     "importo": "60 €",
+     "testo": "une séance consacrée à la communication"
+    },
+    {
+     "importo": "70 €",
+     "testo": "une séance de formation pour les parents"
+    },
+    {
+     "importo": "90 €",
+     "testo": "une heure de supervision spécialisée"
+    },
+    {
+     "importo": "300 €",
+     "testo": "une évaluation initiale personnalisée"
+    }
+   ],
+   "bottone": "Soutenez un parcours vers l'autonomie",
+   "extra_html": "<p><a class=\"text-link\" href=\"/sostieni-progetti/fonti-scientifiche/#linee-guida\">En savoir plus sur les lignes directrices</a></p>",
+   "codice": "P3"
+  },
+  {
+   "id": "casco",
+   "numero": "Projet 4",
+   "titolo": "L'innovation au service du bien-être",
+   "sottotitolo": "Un moment de bien-être pour ceux qui partagent la vie de leur famille et prennent soin de leurs proches",
+   "obiettivo": "Objectif : 5 400 €",
+   "paragrafi": [
+    "Nous souhaitons rendre les nouvelles technologies consacrées au bien-être personnel accessibles aux familles et à ceux qui prennent soin de leurs proches.",
+    "Notre objectif est d'acquérir le Vielight Neuro Pro 2, le modèle phare de la gamme Vielight, conçu par le fabricant pour le bien-être personnel et destiné à un usage non médical. L'appareil sera mis à disposition sous forme de prêt gratuit, pour une utilisation autonome selon les indications du fabricant.",
+    "La technologie utilisée, appelée photobiomodulation transcrânienne, utilise la lumière proche infrarouge et fait l'objet de recherches scientifiques internationales. Une recherche bibliographique sur PubMed du 22 décembre 2026 a recensé plus de 240 publications, plus de 10 revues systématiques ou méta-analyses et environ 30 publications classées comme essais contrôlés randomisés. Ces publications concernent la technique et différents appareils."
+   ],
+   "intro_opzioni": "Choisissez comment contribuer",
+   "opzioni": [
+    {
+     "importo": "20 €",
+     "testo": ""
+    },
+    {
+     "importo": "50 €",
+     "testo": ""
+    },
+    {
+     "importo": "100 €",
+     "testo": ""
+    },
+    {
+     "importo": "250 €",
+     "testo": ""
+    }
+   ],
+   "bottone": "Soutenez le bien-être des familles",
+   "extra_html": "<p><a class=\"text-link\" href=\"/sostieni-progetti/fonti-scientifiche/\">Découvrir la littérature scientifique</a></p>",
+   "nota": "Si l'achat n'est pas possible, votre don soutiendra nos autres projets consacrés aux familles.",
+   "codice": "P4"
+  }
+ ],
+ "titolo_regole": "Comment nous utilisons les dons",
+ "regole": [
+  "Les dons sont libres et volontaires. Si l'objectif financier d'un projet n'est pas atteint, nous réaliserons les activités que les sommes collectées permettront de financer. Si un projet ne peut pas être réalisé, les sommes seront affectées à d'autres interventions répondant aux mêmes objectifs de l'association. Les éventuels excédents serviront en priorité à poursuivre le même projet.",
+  "Nous publierons régulièrement les montants collectés et dépensés pour chaque projet ainsi que les activités réalisées. Vous pourrez faire un don par carte ou par virement bancaire et demander un reçu de don pour les éventuels avantages fiscaux prévus par la loi.",
+  "L'accès aux parcours des projets 1 et 3 repose sur les mêmes critères pour tous (urgence, gravité, absence d'autres services, difficultés financières), évalués par des professionnels et des personnes mandatées par l'association. Faire un don ne donne aucun avantage pour accéder aux parcours."
+ ],
+ "fonti_pagina": {
+  "titolo": "Sources et références scientifiques",
+  "intro": [
+   "Cette page rassemble les références utilisées pour deux projets : la recherche sur la photobiomodulation transcrânienne (projet « L'innovation au service du bien-être ») et les lignes directrices relatives aux interventions du projet « Un pas vers l'autonomie ».",
+   "Pour chaque source, nous indiquons ce qu'elle présente et qui l'a financée, dans la mesure où ces informations ont été vérifiées. Il ne s'agit pas de promesses de résultats."
+  ],
+  "sezioni": [
+   {
+    "titolo": "Comment nous avons effectué nos recherches",
+    "voci": [
+     "Recherche sur PubMed du 22 décembre 2026 avec l'expression « transcranial photobiomodulation » dans le titre ou le résumé : 246 publications. Avec le filtre des revues systématiques et des méta-analyses : 12. Avec le type de publication « randomized controlled trial » : 30. Il s'agit de résultats de recherche bibliographique, et non d'une sélection manuelle ou d'une revue systématique réalisée par nos soins."
+    ]
+   },
+   {
+    "titolo": "Revues et méta-analyses",
+    "voci": [
+     "<a href=\"https://pubmed.ncbi.nlm.nih.gov/40394373/\" rel=\"noopener\">Zhu et ses collègues, Lasers in Medical Science 2025</a> : méta-analyse de 24 études randomisées portant sur 820 participants, comprenant des personnes en bonne santé et des personnes présentant des troubles cognitifs ; photobiomodulation en général.",
+     "<a href=\"https://www.degruyterbrill.com/document/doi/10.1515/revneuro-2023-0003/html\" rel=\"noopener\">Revue systématique, Reviews in the Neurosciences 2023</a> : effets de la photobiomodulation transcrânienne sur l'activité cérébrale humaine.",
+     "<a href=\"https://www.frontiersin.org/journals/behavioral-neuroscience/articles/10.3389/fnbeh.2025.1542462/full\" rel=\"noopener\">Gaggi et ses collègues, Frontiers in Behavioral Neuroscience 2025</a> : revue systématique de 17 études ; les effets secondaires légers ou modérés signalés sont également décrits.",
+     "<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC11171912/\" rel=\"noopener\">Revue narrative des mécanismes proposés</a> : cytochrome c oxydase, monoxyde d'azote, production d'énergie cellulaire ; décrit également des essais portant sur d'autres appareils."
+    ]
+   },
+   {
+    "titolo": "Études contrôlées",
+    "voci": [
+     "<a href=\"https://pubmed.ncbi.nlm.nih.gov/40485299/\" rel=\"noopener\">Lee et ses collègues, Journal of Neurotrauma 2025</a> : étude randomisée croisée avec traitement simulé, portant sur 17 personnes présentant un traumatisme crânien léger.",
+     "<a href=\"https://pubmed.ncbi.nlm.nih.gov/43113608/\" rel=\"noopener\">Wheeler et ses collègues, Psychophysiology, décembre 2026</a> : étude randomisée portant sur 142 adultes en bonne santé, une séance de 10 minutes ; aucune différence par rapport au traitement simulé n'a été observée dans les résultats comportementaux et neuronaux mesurés. L'appareil n'est pas précisé dans le résumé."
+    ]
+   },
+   {
+    "titolo": "Quels appareils ont été étudiés",
+    "voci": [
+     "Les études menées chez l'être humain avec des appareils Vielight concernent des modèles antérieurs de la gamme (par exemple, le Neuro Gamma), auprès de personnes en bonne santé et d'athlètes universitaires ; la liste figure dans la <a href=\"https://www.vielight.com/research/\" rel=\"noopener\">bibliothèque d'études du fabricant</a>.",
+     "Pour le Neuro Pro 2, le modèle phare de la gamme, nous avons identifié une étude sur la quantité de lumière traversant la peau, le crâne et les liquides (Scientific Reports, Université de l'Illinois à Chicago) ; elle ne concerne pas les effets sur les personnes.",
+     "Les autres études citées concernent la technique avec des appareils autres que ceux de Vielight, ou ne précisent pas l'appareil utilisé."
+    ]
+   },
+   {
+    "titolo": "Financements",
+    "voci": [
+     "Zhu et ses collègues 2025 : financements publics chinois (Capital's Funds for Health Improvement and Research, National Key R&D Program of China, fondations nationales et municipales de sciences naturelles).",
+     "Revue systématique de 2023 (Reviews in the Neurosciences) : soutenue par Covea, selon les données bibliographiques.",
+     "Gaggi et ses collègues 2025 : bourse de l'American Academy of Sleep Medicine ; trois auteurs déclarent des liens de conseil ou de financement avec des entreprises pharmaceutiques et des fabricants de dispositifs, les autres ne déclarent aucun lien commercial.",
+     "Wheeler et ses collègues 2026 : Brigham Young University.",
+     "Revue narrative de 2024 (PMC11171912) : financements publics coréens ; les auteurs déclarent l'absence de conflits d'intérêts.",
+     "Lee et ses collègues 2025 : aucun financement n'est mentionné dans les données bibliographiques ; la déclaration complète figure dans l'article.",
+     "Études figurant dans la bibliothèque du fabricant : la bibliothèque est tenue par le fabricant ; les financements et les conflits d'intérêts doivent être consultés dans chaque publication."
+    ]
+   }
+  ],
+  "nota": "Données relatives aux financements extraites d'Europe PMC et des articles, consultés le 22 décembre 2026.",
+  "titolo_lg": "Lignes directrices pour le projet « Un pas vers l'autonomie »",
+  "intro_lg": "Les interventions financées sont choisies par les professionnels avec la personne et sa famille parmi celles indiquées dans les lignes directrices de l'Istituto Superiore di Sanità (Institut national de la santé italien, ISS). Toutes les recommandations relatives aux interventions sont « conditionnelles » : elles nécessitent une évaluation au cas par cas, selon l'âge et le profil de la personne.",
+  "sezioni_lg": [
+   {
+    "titolo": "Enfants et adolescents (ISS, mise à jour du 29 octobre 2025)",
+    "voci": [
+     "Interventions globales et ciblées fondées sur l'analyse appliquée du comportement (ABA) (recommandations 3 et 4).",
+     "Interventions comportementales développementales naturalistes (recommandations 5 et 6).",
+     "Interventions éducatives et développementales (recommandations 7 et 8).",
+     "Thérapie cognitivo-comportementale pour l'anxiété, entre 9 et 17 ans et en l'absence d'altération cognitive significative (recommandation 9).",
+     "Information, soutien et formation des parents et des aidants (indication 10.1 et recommandations 10.2–10.4).",
+     "Communication et interaction sociale : système PECS, dispositifs de synthèse vocale, groupes d'habiletés sociales (recommandations 11.1–11.3)."
+    ]
+   },
+   {
+    "titolo": "Adultes (ISS, mise à jour 2025)",
+    "voci": [
+     "Interventions psychoéducatives comportementales et cognitivo-comportementales, comprenant la communication alternative et améliorée, les habiletés sociales et l'analyse appliquée du comportement (recommandation 8.1).",
+     "Information, soutien et formation des membres de la famille et des aidants (recommandations 9.1–9.3)."
+    ]
+   },
+   {
+    "titolo": "Comment lire les recommandations",
+    "voci": [
+     "Il s'agit de recommandations « conditionnelles » (« le groupe d'experts suggère ») : les données probantes disponibles sont en grande partie de qualité faible ou très faible, et le choix revient aux professionnels avec la famille.",
+     "Les interventions indiquées doivent être réalisées par des professionnels formés à la méthode spécifique et peuvent être combinées dans un parcours personnalisé.",
+     "Documents : <a href=\"https://www.iss.it/en/-/raccomandazioni-lg-diagnosi-trattamento-di-bambini-adolescenti-con-asd\" rel=\"noopener\">lignes directrices de l'ISS pour les enfants et les adolescents</a> et lignes directrices de l'ISS pour les adultes sur le site du Système national de lignes directrices. Référence internationale : <a href=\"https://www.nice.org.uk/guidance/cg170\" rel=\"noopener\">NICE CG170</a>."
+    ]
+   }
+  ]
+ },
+ "ui": {
+  "altro_importo": "Autre montant",
+  "eyebrow_fonti": "Pour en savoir plus",
+  "titolo_fotobiomodulazione": "La recherche sur la photobiomodulation transcrânienne",
+  "torna_ai_progetti": "Retour aux projets",
+  "title_pagina": "Soutenez un projet",
+  "title_fonti": "Sources et références scientifiques"
+ }
+}
