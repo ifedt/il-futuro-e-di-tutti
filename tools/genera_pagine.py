@@ -51,7 +51,7 @@ def e(x, quote=True):
 
 ROUTES = {
     "home": "", "work": "cosa-facciamo", "accanto": "accanto", "about": "chi-siamo",
-    "support": "sostienici", "tax": "sostienici/benefici-fiscali",
+    "support": "sostienici", "prog": "sostieni-progetti", "tax": "sostienici/benefici-fiscali",
     "ds": "software/donorscribe", "dona": "dona", "ver": "software/donorscribe/verifica",
     "mod": "software/donorscribe/richiedi", "rec": "software/donorscribe/recesso", "cond": "legale/condizioni",
     "dl": "software/donorscribe/scarica", "sw": "software", "priv": "legale/privacy",
@@ -110,6 +110,35 @@ def head(l, title, desc, page):
             '</head><body>\n')
 
 
+COLL = json.load(open(os.path.join(ROOT, "tools", "testi_progetti_collegamenti.json"), encoding="utf-8"))
+
+
+def _progetti(l):
+    f = "testi_sostieni_progetti.json" if l == "it" else f"testi_sostieni_progetti_{l}.json"
+    return json.load(open(os.path.join(ROOT, "tools", f), encoding="utf-8"))["casi"]
+
+
+def home_projects(l):
+    """Sezione della home con i cinque progetti: titolo, obiettivo e pulsante verso la pagina del progetto."""
+    c = COLL[l]; page = url(l, "prog")
+    cards = "".join(
+        f'<article class="ifedt-card"><p class="eyebrow dark">{e(x["numero"])}</p><h3>{e(x["titolo"])}</h3><p><strong>{e(x["obiettivo"])}</strong></p>'
+        f'<a class="button button-coral" href="{page}#{e(x["id"])}">{e(c["home_card_cta"])}</a></article>'
+        for x in _progetti(l))
+    return (f'<section class="volunteer-section ifedt-impact" id="progetti"><div class="container"><p class="eyebrow dark">{e(c["home_eyebrow"])}</p>'
+            f'<h2>{e(c["home_h"])}</h2><p>{e(c["home_intro"])}</p><div class="ifedt-grid">{cards}</div>'
+            f'<p><a class="text-link" href="{page}">{e(c["home_all"])}</a></p></div></section>\n')
+
+
+def choose_block(l, general_href):
+    """Scelta tra sostegno generale e progetto specifico, con la spiegazione di dove vanno i soldi."""
+    c = COLL[l]
+    return (f'<section class="volunteer-section ifedt-impact" id="scegli"><div class="container"><h2>{e(c["choose_h"])}</h2><div class="ifedt-grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr))">'
+            f'<article class="ifedt-card"><h3>{e(c["choose_general_h"])}</h3><p>{e(c["choose_general_p"])}</p><a class="button button-coral" href="{general_href}">{e(c["choose_general_cta"])}</a></article>'
+            f'<article class="ifedt-card"><h3>{e(c["choose_project_h"])}</h3><p>{e(c["choose_project_p"])}</p><a class="button button-coral" href="{url(l, "prog")}">{e(c["choose_project_cta"])}</a></article>'
+            f'</div></div></section>\n')
+
+
 def header(l, page, home=False):
     t = T[l]
     n = SITE[l]["nav"]
@@ -117,7 +146,7 @@ def header(l, page, home=False):
     sw = "".join(f'<a href="{url(x,page)}" hreflang="{x}" lang="{x}"' + (' aria-current="true" class="on"' if x == l else '') + f'>{NAMES[x]}</a>' for x in LANGS)
     links = (
         ("work", n[1]), ("accanto", n[2]), ("about", n[3]),
-        ("support", n[4]), ("sw", n[6]), ("dona", n[5]),
+        ("support", n[4]), ("prog", COLL[l]["menu_label"]), ("sw", n[6]), ("dona", n[5]),
     )
     def item(target, text, desktop=False):
         current = ' aria-current="page"' if page == target else ""
@@ -337,7 +366,7 @@ def page_dona(l):
     else:
         story = before(l)
     thanks = (f'<section class="volunteer-section" id="grazie"><div class="container"><p class="ds-free"><strong>{e(RS(l, "do_thanks"))}</strong></p></div></section>' if RS(l, "do_thanks") else "")
-    return (head(l, t["do_title"], t["do_desc"], "dona") + header(l, "dona") + hero
+    return (head(l, t["do_title"], t["do_desc"], "dona") + header(l, "dona") + hero + choose_block(l, "#dona")
      + req + q1_section(l) + payments(l, tax=True, emo=True, generic=True) + impact(l, "dona") + first(l, "dona") + story +
      f'<section class="volunteer-section"><div class="container"><p><a class="text-link" href="{url(l,"ds")}">{e(t["more"])}</a></p><p class="external-note ds-left">{e(t["member_note"])}</p></div></section>' + thanks + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script><script src="/donorscribe-badge.js" defer></script>'))
 
@@ -650,9 +679,9 @@ def home_page(l):
             + f'<section class="hero" id="inizio"><img class="hero-image" src="/hero-community.jpg" fetchpriority="high" width="1674" height="940" alt="{e(alt)}"/>'
               f'<div class="hero-shade"></div><div class="container hero-inner" id="contenuto"><div class="hero-copy">'
             + (f'<p class="eyebrow">{e(area)}</p>' if area else '') + f'<h1>{e(title)}</h1><p class="hero-lead">{e(lead)}</p>'
-            + actions(link(url(l, "dona"), n[5], True), link(url(l, "sw"), n[6]), link(url(l, "work") + "#orientamento", ask, text=True))
+            + actions(link(url(l, "dona"), n[5], True), link(url(l, "prog"), COLL[l]["menu_label"]), link(url(l, "sw"), n[6]), link(url(l, "work") + "#orientamento", ask, text=True))
             + '</div></div></section>\n'
-            + impact(l, "home") + accanto + about + support + text_section(RS(l, "home_contact_h", s["ui"][2]), [RS(l, "home_contact_p")] if RS(l, "home_contact_p") else [], "contatti", contacts(l, "info@ilfuturoeditutti.it"))
+            + impact(l, "home") + home_projects(l) + accanto + about + support + text_section(RS(l, "home_contact_h", s["ui"][2]), [RS(l, "home_contact_p")] if RS(l, "home_contact_p") else [], "contatti", contacts(l, "info@ilfuturoeditutti.it"))
             + footer(l, software=False))
 
 
@@ -710,6 +739,7 @@ def support_page(l):
         cards_ = "".join(f'<a class="ifedt-card ifedt-mode" data-tone="{ic[i][1]}" href="{tgt[i]}"><div class="ifedt-row">{icon(ic[i][0], ic[i][1])}<h3>{e(RS(l, f"sup_m{i}_h"))}</h3></div><p class="ifedt-copy">{e(RS(l, f"sup_m{i}_p"))}</p></a>' for i in (1, 2, 3, 4))
         modes = f'<section class="volunteer-section ifedt-impact" id="modi"><div class="container"><h2>{e(RS(l, "sup_modes_h"))}</h2><div class="ifedt-grid ifedt-grid-4">{cards_}</div></div></section>\n'
     body = modes
+    body += choose_block(l, url(l, "dona"))
     body += text_section(RS(l, "sup_donate_h", donate), [RS(l, "sup_donate_p", donate_p)] + ([RS(l, "sup_costr")] if RS(l, "sup_costr") else []), "donazione", actions(link(url(l, "dona"), donate, True)))
     body += '<div id="come-usiamo-i-contributi">' + impact(l, "support") + '</div>'
     body += text_section(tax, [], "benefici-fiscali", actions(link(url(l, "tax"), REV[l]["tax"], text=True)))
@@ -825,6 +855,9 @@ def generate():
             for route in (*PAGES, *DOCS):
                 if route not in ("missing", "act"):
                     file.write(f"  <url><loc>{ORIGIN}{url(l, route)}</loc></url>\n")
+        for l in LANGS:
+            for sub in ("", "fonti-scientifiche/"):
+                file.write(f"  <url><loc>{ORIGIN}{url(l, 'prog')}{sub}</loc></url>\n")
         file.write("</urlset>\n")
     print("ok", len(LANGS) * len(PAGES), "pagine generate in 5 lingue")
 
