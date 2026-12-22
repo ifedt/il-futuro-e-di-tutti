@@ -17,7 +17,9 @@ def ads_url(l):
 
 def consent_block(l):
     x = TXT[l]
-    info = "".join(f"<p>{e(x['info_' + str(i)])}</p>" for i in range(1, 6))
+    def link(t):
+        return re.sub(r"(https://[^\s<)]+)", r'<a href="\1" rel="noopener" target="_blank">\1</a>', e(t))
+    info = "".join(f"<p>{link(x['info_' + str(i)])}</p>" for i in range(1, 6))
     box = (f'<section class="volunteer-section" id="misurazione"><div class="container">'
            f'<div id="ads-consent" class="ds-terr-box" data-saved-yes="{G._esc(x["cm_saved_yes"])}" data-saved-no="{G._esc(x["cm_saved_no"])}">'
            f'<div data-ask><h2>{e(x["cm_h"])}</h2><p>{e(x["cm_p"])}</p>'
