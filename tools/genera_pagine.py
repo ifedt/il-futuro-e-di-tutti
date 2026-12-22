@@ -273,7 +273,7 @@ def page_ds(l):
     free_line += f'<div class="ds-terr">{ml(t.get("terr_notice_ds", t["terr_notice"]))}</div>'
     return (head(l, t["ds_title"], t["ds_desc"], "ds") + header(l, "ds") +
      f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">{e(t["ds_eyebrow"])}</p><h1>{e(t["ds_h1"])}</h1><p class="page-lead">{e(t["ds_lead"])}</p>'
-     f'<p class="ds-cta"><a class="button button-coral" href="#licenza">{e(t["cta_lic"])}</a> <a class="button button-secondary-dark" href="#dona">{e(t["cta_don"])}</a></p>{anno(l,"page_ds")}{free_line}</div></div></section>'
+     f'<p class="ds-cta"><a class="button button-coral" href="#licenza">{e(t["cta_lic"])}</a> <a class="button button-secondary-dark" href="#dona">{e(t["cta_don"])}</a></p>{anno(l,"page_ds")}{anno(l,"page_miglioramento")}{free_line}</div></div></section>'
      + tutto_pc(l) +
      f'<section class="volunteer-section" id="cose"><div class="container volunteer-grid"><div><h2>{e(t["what_h"])}</h2></div><div>{what}{extra}</div></div></section>'
      f'<section class="bank-section" id="licenza"><div class="container volunteer-grid"><div><h2>{e(t["lic_h"])}</h2><{lt} class="ds-list">{li}</{lt}></div>'
@@ -516,6 +516,12 @@ def only_site(txt):
     head, _, last = txt.rstrip().rpartition(". ")
     return e(head + ". ") + '<strong class="ds-only">' + e(last) + '</strong>' if head else e(txt)
 
+PORT = json.load(open(os.path.join(ROOT, "tools", "testi_portable.json"), encoding="utf-8"))
+def portable_block(l):
+    """Versione portatile: stesso percorso protetto dell'installatore (POST /downloads con variant=portable)."""
+    q = PORT[l]
+    return (f'<div id="dl-portable" class="ds-terr-box" hidden><p><button type="button" class="button button-secondary-dark" id="dl-pbtn">{e(q["portable_btn"])}</button></p>'
+            f'<p>{e(q["portable_desc"])}</p><p><strong>{e(q["portable_tip"])}</strong></p><p id="dl-perr" class="f-err" role="alert" hidden>{e(q["portable_err"])}</p></div>')
 def page_scarica(l):
     t = T[l]
     return (head(l, t["dl_btn"], t["dl_btn"], "dl") + header(l, "dl") +
@@ -526,6 +532,7 @@ def page_scarica(l):
      f'<form id="dl-keyform" novalidate><p><label for="dl-key">{e(SCA[l]["key_label"])}</label><br/><input class="f-in" id="dl-key" name="key" type="text" placeholder="OMNI-XXXX-XXXX-XXXX-XXXX" autocomplete="off" maxlength="40"/></p>'
      f'<p><button class="button button-secondary-dark" type="submit" id="dl-keybtn">{e(t["dl_btn"])}</button></p><p id="dl-keyerr" class="f-err" role="alert" hidden>{e(SCA[l]["key_err"])}</p></form></div>'
      f'<p id="dl-ready" hidden><button type="button" class="button button-coral" id="dl-btn">{e(t["dl_btn"])}</button><br/>{e(t["dl_micro"])}</p>'
+     + portable_block(l) +
      f'<div id="dl-err" class="v-out v-bad" role="alert" hidden><h2>{e(SCA[l]["t2h"])}</h2><p>{e(SCA[l]["t2p"])}</p><p><a class="button button-coral" href="{url(l,"mod")}">{e(SCA[l]["t2b"])}</a></p></div></div></div></section>'
      + payments(l) + f'<section class="volunteer-section"><div class="container">{avviso(l)}</div></section>'
      + f'<section class="volunteer-section"><div class="container">{source_line(l)}</div></section>'
