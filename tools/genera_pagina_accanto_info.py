@@ -11,7 +11,8 @@ e = html.escape
 FONTI = {
     "gazzetta_dlgs62": "https://www.normattiva.it/eli/id/2024/05/14/24G00079/ORIGINAL",
     "manuale_progetto_vita": "https://disabilita.governo.it/media/vvap4roe/manuale-il-progetto-di-vita_vb.pdf",
-    "inps_riforma": "https://www.inps.it/it/it/inps-comunica/dossier/riforma-della-disabilita/fase-sperimentale.html",
+    "inps_comunicato": "https://www.inps.it/content/dam/inps-site/it/scorporati/comunicati-stampa/2026/12/15/Comunicato_53071/Allegati/62446_cs-riforma-disabilita.pdf",
+    "gazzetta_l112": "https://www.gazzettaufficiale.it/eli/id/2016/06/24/16G00125/sg",
     "lavoro_dopo_di_noi": "https://lavoro.gov.it/temi-e-priorita/disabilita-e-non-autosufficienza/focus-on/Dopo-di-noi/Pagine/default",
 }
 CSS = "<style>.ai-avviso{background:#fff8ec;border-left:4px solid #c8553d;padding:12px 16px;margin:0 0 8px}.ai-sez ul{padding-left:1.2em}.ai-fonti a{overflow-wrap:anywhere}</style>"
