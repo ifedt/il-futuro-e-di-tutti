@@ -44,7 +44,7 @@ def caso(c):
         f'<article class="sp-caso" id="{e(c["id"])}">'
         f'<p class="eyebrow dark">{e(c["numero"])}</p><h3>{e(c["titolo"])}</h3>'
         f'<p class="sp-sotto">{e(c["sottotitolo"])}</p>'
-        f'<p class="sp-obiettivo"><strong>{e(c["obiettivo"])}</strong> <span class="sp-prov">provvisorio</span></p>'
+        f'<p class="sp-obiettivo"><strong>{e(c["obiettivo"])}</strong></p>'
         f'{stato}{paragrafi(c["paragrafi"])}{extra}{note}'
         f'<p><strong>{e(c["intro_opzioni"])}</strong></p><ul class="sp-opzioni">{opz}'
         f'<li><label><input type="radio" name="{e(c["id"])}" disabled/> Altro importo</label></li></ul>'
@@ -67,7 +67,7 @@ stile = (
 
 contenuto = (
     stile
-    + '<div class="sp-bozza">BOZZA per revisione: testi e importi provvisori, nessun pagamento attivo, pagina non indicizzata.</div>'
+    + '<div class="sp-bozza">BOZZA per revisione: nessun pagamento attivo, pagina non indicizzata.</div>'
     + '<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div>'
     + f'<p class="eyebrow light">{e(testi["eyebrow"])}</p><h1>{e(testi["titolo"])}</h1>'
     + "".join(f'<p class="page-lead">{e(p)}</p>' for p in testi["introduzione"])
@@ -90,10 +90,14 @@ def voce(v):
 
 def pagina_fonti():
     f = testi["fonti_pagina"]
-    sez = "".join(
-        f'<h3>{e(s["titolo"])}</h3><ul class="sp-fonti-lista">{"".join(voce(v) for v in s["voci"])}</ul>'
-        for s in f["sezioni"]
-    )
+    def blocco(lista):
+        return "".join(
+            f'<h3>{e(s["titolo"])}</h3><ul class="sp-fonti-lista">{"".join(voce(v) for v in s["voci"])}</ul>'
+            for s in lista
+        )
+
+    sez = '<h2 id="fotobiomodulazione">La ricerca sulla fotobiomodulazione transcranica</h2>' + blocco(f["sezioni"])
+    sez += f'<h2 id="linee-guida">{e(f["titolo_lg"])}</h2><p>{e(f["intro_lg"])}</p>' + blocco(f["sezioni_lg"])
     hero = (
         stile
         + '<div class="sp-bozza">BOZZA per revisione: pagina non indicizzata.</div>'
@@ -111,7 +115,7 @@ def pagina_fonti():
     )
     cartella = RADICE / "sostieni-progetti" / "fonti-scientifiche"
     cartella.mkdir(parents=True, exist_ok=True)
-    t2 = testa.replace("Sostieni un progetto (BOZZA)", "La ricerca sulla fotobiomodulazione transcranica (BOZZA)")
+    t2 = testa.replace("Sostieni un progetto (BOZZA)", "Fonti e riferimenti scientifici (BOZZA)")
     t2 = t2.replace("https://ilfuturoeditutti.it/sostieni-progetti/", "https://ilfuturoeditutti.it/sostieni-progetti/fonti-scientifiche/")
     (cartella / "index.html").write_text(t2 + hero + corpo + piede, encoding="utf8")
     print("scritto", cartella / "index.html")
