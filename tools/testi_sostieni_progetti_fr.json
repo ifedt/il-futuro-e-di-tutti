@@ -3,7 +3,7 @@
  "titolo": "C'est vous qui choisissez où va votre aide.",
  "introduzione": [
   "Chaque famille devrait pouvoir affronter les difficultés de la vie sans se sentir seule. Grâce à votre aide, nous pouvons mener des actions concrètes : soutenir les parents, accompagner les familles et favoriser l'autonomie des personnes en situation de handicap.",
-  "En 2027, nous lançons quatre projets. Pour chacun, vous trouverez le coût d'une heure ou d'une séance et ce que votre don rendra possible."
+  "En 2027, nous lançons cinq projets. Pour chacun, vous trouverez les coûts indicatifs des activités et découvrirez ce que votre don peut contribuer à financer."
  ],
  "titolo_casi": "Nos projets pour 2027",
  "intro_casi": [
@@ -160,6 +160,49 @@
    "extra_html": "<p><a class=\"text-link\" href=\"/sostieni-progetti/fonti-scientifiche/\">Découvrir la littérature scientifique</a></p>",
    "nota": "Si l'achat n'est pas possible, votre don soutiendra nos autres projets consacrés aux familles.",
    "codice": "P4"
+  },
+  {
+   "id": "accademia",
+   "numero": "Projet 5",
+   "titolo": "Académie des parents",
+   "sottotitolo": "Apprendre, comprendre et relever ensemble les défis de la vie quotidienne",
+   "obiettivo": "Objectif : 7 500 €",
+   "paragrafi": [
+    "Être parent, c'est aussi apprendre chaque jour. Nous souhaitons créer un espace de formation permanente, gratuit et ouvert à tous, où trouver des informations claires et des outils pour mieux comprendre les besoins de ses enfants.",
+    "Notre objectif pour 2027 est de réaliser un premier parcours de 40 leçons vidéo, accompagnées de courts approfondissements, de podcasts et de supports pédagogiques, progressivement accessibles en cinq langues. Nous commencerons par trois leçons pilotes au premier trimestre 2027 et poursuivrons avec les autres leçons en fonction des fonds collectés.",
+    "Les contenus s'appuieront sur la littérature scientifique, les interventions indiquées dans les lignes directrices de l'Istituto Superiore di Sanità (Institut national de la santé italien) et les références scientifiques internationales. Ils seront réalisés à l'aide d'outils d'intelligence artificielle et feront l'objet d'une relecture scientifique par des experts du milieu universitaire possédant des compétences spécifiques dans les disciplines abordées, qui seront sélectionnés et missionnés pour le projet.",
+    "Votre don contribuera à l'achat des ouvrages scientifiques et à la relecture professionnelle des leçons."
+   ],
+   "intro_opzioni": "Votre don peut contribuer à financer :",
+   "opzioni": [
+    {
+     "importo": "20 €",
+     "testo": "une contribution à l'achat des ouvrages scientifiques"
+    },
+    {
+     "importo": "50 €",
+     "testo": "un ouvrage de la bibliothèque scientifique"
+    },
+    {
+     "importo": "150 €",
+     "testo": "la relecture scientifique d'une leçon"
+    },
+    {
+     "importo": "300 €",
+     "testo": "la relecture scientifique de deux leçons"
+    },
+    {
+     "importo": "900 €",
+     "testo": "l'ensemble de la bibliothèque scientifique prévue"
+    },
+    {
+     "importo": "1 500 €",
+     "testo": "la relecture scientifique de dix leçons"
+    }
+   ],
+   "bottone": "Soutenez la formation des parents",
+   "nota": "Les leçons sont gratuites et accessibles à tous, sans avantage pour les donateurs. Les montants représentent les coûts indicatifs des activités. Les contenus ont une finalité informative et pédagogique : ils ne constituent pas une thérapie et ne remplacent pas l'accompagnement des professionnels.",
+   "codice": "P5"
   }
  ],
  "titolo_regole": "Comment nous utilisons les dons",

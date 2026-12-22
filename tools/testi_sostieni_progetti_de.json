@@ -3,7 +3,7 @@
  "titolo": "Sie entscheiden, wo Ihre Hilfe ankommt.",
  "introduzione": [
   "Jede Familie sollte die Herausforderungen des Lebens meistern können, ohne sich allein zu fühlen. Mit Ihrer Hilfe können wir konkrete Maßnahmen umsetzen: Eltern unterstützen, Familien begleiten und die Selbstständigkeit von Menschen mit Behinderungen fördern.",
-  "2027 starten wir mit vier Projekten. Bei jedem Projekt erfahren Sie, was eine Stunde oder ein Termin kostet und was Ihre Spende möglich macht."
+  "2027 starten wir mit fünf Projekten. Bei jedem Projekt erfahren Sie, welche Kosten für die Aktivitäten veranschlagt werden und was Sie mit Ihrer Spende mitfinanzieren können."
  ],
  "titolo_casi": "Unsere Projekte für 2027",
  "intro_casi": [
@@ -160,6 +160,49 @@
    "extra_html": "<p><a class=\"text-link\" href=\"/sostieni-progetti/fonti-scientifiche/\">Mehr über die wissenschaftliche Literatur erfahren</a></p>",
    "nota": "Falls die Anschaffung nicht möglich ist, unterstützt Ihre Spende unsere anderen Projekte für Familien.",
    "codice": "P4"
+  },
+  {
+   "id": "accademia",
+   "numero": "Projekt 5",
+   "titolo": "Elternakademie",
+   "sottotitolo": "Lernen, verstehen und gemeinsam die Herausforderungen des Alltags meistern",
+   "obiettivo": "Ziel: 7.500 €",
+   "paragrafi": [
+    "Eltern zu sein bedeutet auch, jeden Tag dazuzulernen. Wir möchten ein dauerhaftes, kostenloses und für alle zugängliches Bildungsangebot schaffen, das verständliche Informationen und Hilfsmittel bietet, um die Bedürfnisse der eigenen Kinder besser zu verstehen.",
+    "Unser Ziel für 2027 ist ein erstes Bildungsprogramm mit 40 Videolektionen, ergänzt durch kurze Vertiefungsbeiträge, Podcasts und Lernunterlagen, die nach und nach in fünf Sprachen verfügbar sein sollen. Wir beginnen im ersten Quartal 2027 mit drei Pilotlektionen und setzen das Programm je nach eingeworbenen Mitteln mit den weiteren Lektionen fort.",
+    "Die Inhalte werden auf wissenschaftlicher Fachliteratur, den in den Leitlinien des Istituto Superiore di Sanità (Italiens nationales Gesundheitsinstitut) genannten Maßnahmen und internationalen wissenschaftlichen Quellen basieren. Sie werden mithilfe von KI-Werkzeugen erstellt und von Fachleuten aus dem Hochschulbereich mit spezifischer Expertise in den behandelten Fachgebieten wissenschaftlich geprüft, die für das Projekt ausgewählt und beauftragt werden.",
+    "Mit Ihrer Spende tragen Sie zum Kauf wissenschaftlicher Fachbücher und zur fachlichen Überprüfung der Lektionen bei."
+   ],
+   "intro_opzioni": "Mit Ihrer Spende können Sie dazu beitragen, Folgendes zu finanzieren:",
+   "opzioni": [
+    {
+     "importo": "20 €",
+     "testo": "einen Beitrag zum Kauf wissenschaftlicher Fachbücher"
+    },
+    {
+     "importo": "50 €",
+     "testo": "ein Buch für die wissenschaftliche Fachbibliothek"
+    },
+    {
+     "importo": "150 €",
+     "testo": "die wissenschaftliche Überprüfung einer Lektion"
+    },
+    {
+     "importo": "300 €",
+     "testo": "die wissenschaftliche Überprüfung von zwei Lektionen"
+    },
+    {
+     "importo": "900 €",
+     "testo": "die gesamte geplante wissenschaftliche Fachbibliothek"
+    },
+    {
+     "importo": "1.500 €",
+     "testo": "die wissenschaftliche Überprüfung von zehn Lektionen"
+    }
+   ],
+   "bottone": "Unterstützen Sie die Elternbildung",
+   "nota": "Die Lektionen sind kostenlos und für alle zugänglich. Wer spendet, erhält keine Vorteile. Die Beträge entsprechen den geschätzten Kosten der Aktivitäten. Die Inhalte dienen der Information und Bildung: Sie stellen keine Therapie dar und ersetzen keine professionelle Unterstützung.",
+   "codice": "P5"
   }
  ],
  "titolo_regole": "Wie wir Spenden verwenden",

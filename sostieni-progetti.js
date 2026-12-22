@@ -1,6 +1,6 @@
 /* Sostieni un progetto — donazione con carta (SumUp) per progetto, tramite il server licenze.
-   Deriva da donorscribe-donazioni.js. Il campo project (P1..P4) si invia SOLO se GET /api/v1/public/config dichiara donation_project: true;
-   altrimenti la carta resta spenta e la pagina rimanda al bonifico (con causale P1..P4). */
+   Deriva da donorscribe-donazioni.js. Il campo project (P1..P5) si invia SOLO se GET /api/v1/public/config dichiara donation_project: true;
+   altrimenti la carta resta spenta e la pagina rimanda al bonifico (con causale P1..P5). */
 (function () {
   'use strict';
   // Provenienza della visita: solo un'etichetta breve dal collegamento (?src=intervista, youtube, qr, social, ads...), nessun dato personale, nessun cookie.
@@ -62,10 +62,13 @@
   function start(amount, project) { step(amount, project); }
   function bind(el, fn) { el.addEventListener('click', fn); el.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); fn(); } }); }
   // Ogni progetto ha le sue caselle (data-amount), «Altro importo» e un pulsante (data-project).
+  var PROJ_OK = ['P1', 'P2', 'P3', 'P4'];
   var CARD = null; // null = config non ancora letta
   var cfgP = fetch(BASE + '/api/v1/public/config').then(function (r) { return r.json(); }).then(function (c) {
     SRC_OK = !!(c && c.donation_source === true);
     CARD = !!(c && c.card_donations_enabled !== false && c.donation_project === true);
+    // Elenco dei codici accettati dal server; se manca, valgono solo i primi quattro (P5 resta a bonifico finché il server non lo dichiara).
+    PROJ_OK = (c && Array.isArray(c.donation_projects)) ? c.donation_projects : ['P1', 'P2', 'P3', 'P4'];
   }).catch(function () { CARD = false; });
   function msg(art, text, ok) { var p = art.querySelector('.sp-msg'); if (!p) return; p.textContent = text; p.hidden = !text; p.setAttribute('role', 'alert'); }
   Array.prototype.forEach.call(document.querySelectorAll('.sp-caso'), function (art) {
@@ -82,7 +85,7 @@
       if (!n || n < 5 || n > 10000) { msg(art, go.getAttribute('data-err-amount'), false); return; }
       msg(art, '', true);
       cfgP.then(function () {
-        if (!CARD) { msg(art, go.getAttribute('data-bank-only'), false); var b = document.getElementById('bonifico'); if (b) b.scrollIntoView({ block: 'start' }); return; }
+        if (!CARD || PROJ_OK.indexOf(project) < 0) { msg(art, go.getAttribute('data-bank-only'), false); var b = document.getElementById('bonifico'); if (b) b.scrollIntoView({ block: 'start' }); return; }
         start(n, project);
       });
     }

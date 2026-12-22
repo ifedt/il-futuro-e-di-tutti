@@ -98,7 +98,7 @@ def bonifico():
     codici = "".join(f'<li><strong>{e(c["codice"])}</strong> · {e(c["titolo"])}</li>' for c in testi["casi"])
     hint = e(PAG["causale_hint"])
     extra = f'<p class="external-note ds-left">{hint}</p><div class="sp-codici"><p><strong>{e(PAG["codici_titolo"])}</strong></p><ul>{codici}</ul></div>'
-    out = BANCA.replace(f"</strong> {termine}</p>", f"</strong> {termine} P1-P4</p>", 1)
+    out = BANCA.replace(f"</strong> {termine}</p>", f"</strong> {termine} P1-P5</p>", 1)
     return _re.sub(r'<p class="external-note ds-left">.*?</p>', lambda m: extra, out, count=1, flags=_re.S)
 
 
