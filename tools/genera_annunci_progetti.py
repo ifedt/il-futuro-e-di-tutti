@@ -22,11 +22,11 @@ UI_ = lambda l: json.load(open(os.path.join(G.ROOT, "tools", "testi_sostieni_pro
 e = html.escape
 
 CSS = ("<style>"
-       "#ads-consent{box-sizing:border-box;width:100%;max-height:45vh;overflow:auto;position:fixed;left:0;right:0;bottom:0;z-index:60;margin:0;background:#fff;border-top:3px solid #173d3b;box-shadow:0 -4px 18px rgba(0,0,0,.14);padding:10px 16px;font-size:.82rem;line-height:1.3}"
-       "#ads-consent p{margin:0 0 6px}#ads-consent .sp-band-bt{display:flex;gap:10px;flex-wrap:wrap}"
+       "#ads-consent .sp-band{box-sizing:border-box;width:100%;max-height:45vh;overflow:auto;position:fixed;left:0;right:0;bottom:0;z-index:60;margin:0;background:#fff;border-top:3px solid #173d3b;box-shadow:0 -4px 18px rgba(0,0,0,.14);padding:10px 16px;font-size:.82rem;line-height:1.3}"
+       "#ads-consent .sp-band[hidden]{display:none}#ads-consent p{margin:0 0 6px}#ads-consent .sp-band-bt{display:flex;gap:10px;flex-wrap:wrap}"
        "#ads-consent .sp-band-bt .button{flex:1 1 0;min-width:0;min-height:40px;padding:6px 8px;font-size:.8rem;line-height:1.2;white-space:normal;box-sizing:border-box}#ads-consent a{overflow-wrap:anywhere}"
-       "#ads-consent [data-done]{display:flex;gap:12px;align-items:center;flex-wrap:wrap}#ads-consent [data-done] p{margin:0}"
-       "body{padding-bottom:170px}#informativa-misurazione{overflow-wrap:anywhere}"
+       "#ads-consent [data-done]{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:14px}#ads-consent [data-done][hidden]{display:none}"
+       "body:has(#ads-consent .sp-band:not([hidden])){padding-bottom:170px}#informativa-misurazione{overflow-wrap:anywhere}"
        ".sp-fiducia{display:flex;gap:10px;align-items:center;margin:0 0 10px;font-size:.9rem;color:#173d3b}.sp-fiducia img{border-radius:50%;flex:none}"
        ".sp-torna{background:#fff8ec;padding:12px 0;border-bottom:1px solid #eadfc9}.sp-torna .button{white-space:normal}"
        "</style>")
@@ -43,7 +43,7 @@ def pre(l):
 def band(l):
     x, a = TXT[l], A.TXT[l]
     return (f'<div id="ads-consent" role="region" aria-label="{e(a["cm_h"])}" data-saved-yes="{e(a["cm_saved_yes"])}" data-saved-no="{e(a["cm_saved_no"])}">'
-            f'<div data-ask><p>{e(x["band_testo"])} <a href="#informativa-misurazione">{e(x["band_info"])}</a></p>'
+            f'<div class="sp-band" data-ask><p>{e(x["band_testo"])} <a href="#informativa-misurazione">{e(x["band_info"])}</a></p>'
             f'<div class="sp-band-bt"><button type="button" class="button button-secondary-dark" data-yes>{e(a["cm_yes"])}</button>'
             f'<button type="button" class="button button-secondary-dark" data-no>{e(a["cm_no"])}</button></div></div>'
             f'<div data-done hidden><p data-msg role="status"></p><button type="button" class="plain-cta" data-change>{e(a["cm_change"])}</button></div></div>')
@@ -53,7 +53,7 @@ def informativa(l):
     a = A.TXT[l]
     link = lambda t: re.sub(r"(https://[^\s<)]+)", r'<a href="\1" rel="noopener" target="_blank">\1</a>', e(t))
     info = "".join(f"<p>{link(a['info_' + str(i)])}</p>" for i in range(1, 6))
-    return f'<section class="volunteer-section" id="informativa-misurazione"><div class="container"><h2>{e(a["info_h"])}</h2>{info}</div></section>'
+    return f'<section class="volunteer-section" id="informativa-misurazione"><div class="container"><h2>{e(a["info_h"])}</h2>{info}{band(l)}</div></section>'
 
 
 def riordina(art, l):
@@ -90,7 +90,6 @@ def build(l):
     page = re.sub(r'<article class="sp-caso" id="[^"]+">.*?</article>', lambda mm: riordina(mm.group(0), l), page, flags=re.S)
     # fascia del consenso sempre visibile + informativa completa in fondo
     page = re.sub(r"(<footer class=\"site-footer\")", lambda mm: informativa(l) + mm.group(1), page, count=1)
-    page = page.replace("</main>", "</main>" + band(l), 1) if "</main>" in page else page.replace("</body>", band(l) + "</body>", 1)
     page = page.replace("</head>", CSS + '<meta name="robots" content="noindex"/></head>', 1)
     for x in G.LANGS:
         page = page.replace(f'href="{pre(x)}/sostieni-progetti/" hreflang="{x}"', f'href="{pre(x)}/sostieni-progetti/annunci/" hreflang="{x}"')
