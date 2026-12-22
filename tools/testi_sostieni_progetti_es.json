@@ -215,9 +215,35 @@
   "titolo": "Fuentes y referencias científicas",
   "intro": [
    "Esta página reúne las referencias utilizadas para dos proyectos: la investigación sobre la fotobiomodulación transcraneal (proyecto «Innovación al servicio del bienestar») y las guías de práctica clínica para las intervenciones del proyecto «Un paso hacia la autonomía».",
-   "Para cada fuente indicamos qué dice y quién la ha financiado, en la medida en que se ha verificado esta información. No son promesas de resultados."
+   "Para cada fuente indicamos qué dice y quién la ha financiado, en la medida en que se ha verificado esta información. No son promesas de resultados.",
+   "El Vielight Neuro Pro 2 es un producto para el bienestar personal y no es un producto sanitario."
   ],
   "sezioni": [
+   {
+    "titolo": "Un campo de investigación joven y en crecimiento",
+    "voci": [
+     "La fotobiomodulación transcraneal, es decir, la aplicación de luz del infrarrojo cercano sobre la cabeza, es un campo de investigación reciente que crece año tras año: con la búsqueda descrita más abajo, las publicaciones pasan de 4 en 2018 a 45 en 2025.",
+     "En total hay 246 publicaciones, entre ellas 12 revisiones sistemáticas y metaanálisis y 30 ensayos aleatorizados controlados. El metaanálisis más reciente reúne 24 estudios aleatorizados con 820 participantes.",
+     "Se ocupan de ello universidades y hospitales de muchos países, entre ellos la Universidad de California en San Francisco, la Boston University, la Universidad de Utah, la Chinese University of Hong Kong, la Universidad de Sídney, la Capital Medical University de Pekín y la Brigham Young University."
+    ]
+   },
+   {
+    "titolo": "Dónde se ha estudiado la técnica: estudios con dispositivos Vielight",
+    "voci": [
+     "<a href=\"https://pubmed.ncbi.nlm.nih.gov/31050950/\" rel=\"noopener\">Chao y colaboradores, Photobiomodulation, Photomedicine, and Laser Surgery 2019</a>: <strong>personas con demencia</strong> (Universidad de California en San Francisco). Estudio aleatorizado con 8 personas: 12 semanas de tratamiento en casa con el Vielight Neuro Gamma o atención habitual. Se observó una mejora en las puntuaciones cognitivas y conductuales y una mayor perfusión cerebral.",
+     "<a href=\"https://pubmed.ncbi.nlm.nih.gov/34215216/\" rel=\"noopener\">Liebert y colaboradores, BMC Neurology 2021</a>: <strong>enfermedad de Parkinson</strong> (Universidad de Sídney y otras universidades australianas). Estudio con 12 personas, 12 semanas de tratamiento con el Vielight Neuro Gamma y otros dispositivos. Se observó una mejora en la movilidad, la cognición, el equilibrio dinámico y la motricidad fina.",
+     "<a href=\"https://pubmed.ncbi.nlm.nih.gov/35626932/\" rel=\"noopener\">Pallanti y colaboradores, Children 2022</a>: <strong>niños con trastorno del espectro autista</strong>. Estudio retrospectivo con 21 niños de entre 5 y 15 años, seis meses de tratamiento en casa con el Vielight Neuro Alpha/Gamma. Se observó una reducción de la puntuación de gravedad (CARS), con menos dificultades de colaboración, menos estrés para los padres y mejoras en la atención y el sueño.",
+     "<a href=\"https://pubmed.ncbi.nlm.nih.gov/41768981/\" rel=\"noopener\">Lim y colaboradores, eClinicalMedicine 2026</a>: <strong>niebla mental tras la COVID-19 (COVID persistente)</strong>. Estudio aleatorizado con 43 adultos, tratamiento activo o simulado en casa con un dispositivo Vielight. Se observó una mejora constante en las pruebas de atención y, en los participantes menores de 45 años, en las puntuaciones cognitivas globales. Estudio patrocinado por el fabricante.",
+     "<a href=\"https://pubmed.ncbi.nlm.nih.gov/31004126/\" rel=\"noopener\">Zomorrodi y colaboradores, Scientific Reports 2019</a>: <strong>personas sanas</strong>. Estudio aleatorizado con 20 adultos y el Vielight Neuro Gamma: tras una sola sesión se observó una modificación de la actividad eléctrica cerebral (EEG) en comparación con el tratamiento simulado. Autores vinculados al fabricante."
+    ]
+   },
+   {
+    "titolo": "Dónde se ha estudiado la técnica: otros estudios",
+    "voci": [
+     "<a href=\"https://pubmed.ncbi.nlm.nih.gov/40485299/\" rel=\"noopener\">Lee y colaboradores, Journal of Neurotrauma 2025</a>: <strong>traumatismo craneoencefálico leve</strong> (Chinese University of Hong Kong). Estudio aleatorizado con 17 personas, con tratamiento activo y simulado en orden alterno. Tras el tratamiento activo se observó una mejora en la memoria de trabajo visual, el aprendizaje verbal, el sueño referido, los síntomas posconmocionales, el dolor y los síntomas de estrés postraumático.",
+     "<a href=\"https://pubmed.ncbi.nlm.nih.gov/40719008/\" rel=\"noopener\">Tate y colaboradores, Photobiomodulation, Photomedicine, and Laser Surgery 2025</a>: <strong>estrés y bienestar en bomberos</strong> (Universidad de Utah). Estudio piloto con 16 personas, 8 semanas de tratamiento. Se observó una mejora del estado de ánimo, de los síntomas de estrés postraumático, de la interferencia del dolor y de las funciones cognitivas."
+    ]
+   },
    {
     "titolo": "Cómo hemos realizado la búsqueda",
     "voci": [
@@ -227,7 +253,7 @@
    {
     "titolo": "Revisiones y metaanálisis",
     "voci": [
-     "<a href=\"https://pubmed.ncbi.nlm.nih.gov/40394373/\" rel=\"noopener\">Zhu y colaboradores, Lasers in Medical Science 2025</a>: metaanálisis de 24 estudios aleatorizados con 820 participantes, entre personas sanas y personas con deterioro cognitivo; fotobiomodulación en general.",
+     "<a href=\"https://pubmed.ncbi.nlm.nih.gov/40394373/\" rel=\"noopener\">Zhu y colaboradores, Lasers in Medical Science 2025</a>: metaanálisis de 24 estudios aleatorizados con 820 participantes, entre personas sanas y personas con deterioro cognitivo; fotobiomodulación en general. Se observaron mejoras en la función cognitiva global, la memoria de trabajo, la atención y los tiempos de reacción de las funciones ejecutivas.",
      "<a href=\"https://www.degruyterbrill.com/document/doi/10.1515/revneuro-2023-0003/html\" rel=\"noopener\">Dole y colaboradores, Reviews in the Neurosciences 2023</a>: revisión sistemática de los efectos de la fotobiomodulación transcraneal sobre la actividad cerebral humana.",
      "<a href=\"https://www.frontiersin.org/journals/behavioral-neuroscience/articles/10.3389/fnbeh.2025.1542462/full\" rel=\"noopener\">Gaggi y colaboradores, Frontiers in Behavioral Neuroscience 2025</a>: revisión sistemática de 17 estudios sobre el sueño, la vigilia y las funciones cognitivas; también se describen los efectos secundarios leves o moderados notificados.",
      "<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC11171912/\" rel=\"noopener\">Revisión narrativa sobre los mecanismos propuestos</a>: citocromo c oxidasa, óxido nítrico, producción de energía celular; también describe ensayos con otros dispositivos."
@@ -236,16 +262,15 @@
    {
     "titolo": "Estudios controlados",
     "voci": [
-     "<a href=\"https://pubmed.ncbi.nlm.nih.gov/40485299/\" rel=\"noopener\">Lee y colaboradores, Journal of Neurotrauma 2025</a>: estudio aleatorizado cruzado con tratamiento simulado, con 17 personas que presentaban un traumatismo craneoencefálico leve.",
-     "<a href=\"https://pubmed.ncbi.nlm.nih.gov/43113608/\" rel=\"noopener\">Wheeler y colaboradores, Psychophysiology, diciembre de 2026</a>: estudio aleatorizado con 142 adultos sanos, una sesión de 10 minutos; no se observaron diferencias respecto al tratamiento simulado en los resultados conductuales y neuronales medidos. El dispositivo no se indica en el resumen."
+     "<a href=\"https://pubmed.ncbi.nlm.nih.gov/43113608/\" rel=\"noopener\">Wheeler y colaboradores, Psychophysiology, diciembre de 2026</a>: estudio aleatorizado con 142 adultos sanos, una sesión de 10 minutos."
     ]
    },
    {
     "titolo": "Qué dispositivos se han estudiado",
     "voci": [
-     "Los estudios en personas realizados con dispositivos Vielight se refieren a varios modelos de la familia (por ejemplo, el Neuro Gamma), con personas sanas, deportistas universitarios y otros grupos de participantes, en estudios de tamaño y diseño muy diversos; la lista figura en la <a href=\"https://www.vielight.com/research/\" rel=\"noopener\">biblioteca de estudios del fabricante</a>.",
+     "Los estudios en personas realizados con dispositivos Vielight se refieren a varios modelos de la familia (por ejemplo, el Neuro Gamma), con personas sanas, deportistas universitarios y grupos con distintas condiciones; la lista figura en la <a href=\"https://www.vielight.com/research/\" rel=\"noopener\">biblioteca de estudios del fabricante</a>.",
      "En cuanto al Neuro Pro 2, que el fabricante presenta como el modelo insignia de la gama, hemos encontrado un estudio sobre la cantidad de luz que atraviesa la piel, el cráneo y los líquidos (Scientific Reports, Universidad de Illinois en Chicago); no se refiere a los efectos en las personas.",
-     "Las revisiones citadas reúnen estudios con dispositivos de varios fabricantes, también de Vielight (la revisión de Gaggi, por ejemplo, incluye un pequeño estudio con el Neuro Alpha). En los dos estudios controlados citados, el dispositivo no se indica en el resumen."
+     "Las revisiones citadas reúnen estudios con dispositivos de varios fabricantes, también de Vielight."
     ]
    },
    {
@@ -257,6 +282,10 @@
      "Wheeler y colaboradores 2026: Brigham Young University.",
      "Revisión narrativa de 2024 (PMC11171912): financiación pública coreana; los autores declaran la ausencia de conflictos de intereses.",
      "Lee y colaboradores 2025: en los datos bibliográficos no consta ninguna financiación; la declaración completa figura en el artículo.",
+     "Chao y colaboradores 2019 y Tate y colaboradores 2025: no consta ninguna financiación en los datos bibliográficos; la declaración completa figura en el artículo.",
+     "Liebert y colaboradores 2021: Parkinson's South Australia, San Foundation, Cardiac Health Institute y donaciones; dos autores son cofundadores de una empresa biomédica.",
+     "Pallanti y colaboradores 2022: sin financiación externa; los autores declaran no tener conflictos de intereses.",
+     "Lim y colaboradores 2026: financiado por Vielight; los autores son empleados o consultores del fabricante. Zomorrodi y colaboradores 2019: autores empleados, fundador o consultores del fabricante.",
      "Estudios en la biblioteca del fabricante: la biblioteca está gestionada por el fabricante; la financiación y los conflictos de intereses deben consultarse en cada publicación."
     ]
    }
