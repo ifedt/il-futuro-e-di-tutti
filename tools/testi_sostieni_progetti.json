@@ -229,8 +229,8 @@
     "titolo": "Revisioni e metanalisi",
     "voci": [
      "<a href=\"https://pubmed.ncbi.nlm.nih.gov/40394373/\" rel=\"noopener\">Zhu e colleghi, Lasers in Medical Science 2025</a>: metanalisi di 24 studi randomizzati con 820 partecipanti, persone sane e con deficit cognitivo; fotobiomodulazione in generale.",
-     "<a href=\"https://www.degruyterbrill.com/document/doi/10.1515/revneuro-2023-0003/html\" rel=\"noopener\">Revisione sistematica, Reviews in the Neurosciences 2023</a>: effetti della fotobiomodulazione transcranica sull'attività cerebrale nell'uomo.",
-     "<a href=\"https://www.frontiersin.org/journals/behavioral-neuroscience/articles/10.3389/fnbeh.2025.1542462/full\" rel=\"noopener\">Gaggi e colleghi, Frontiers in Behavioral Neuroscience 2025</a>: revisione sistematica di 17 studi; sono descritti anche gli effetti collaterali lievi o moderati riportati.",
+     "<a href=\"https://www.degruyterbrill.com/document/doi/10.1515/revneuro-2023-0003/html\" rel=\"noopener\">Dole e colleghi, Reviews in the Neurosciences 2023</a>: revisione sistematica degli effetti della fotobiomodulazione transcranica sull'attività cerebrale nell'uomo.",
+     "<a href=\"https://www.frontiersin.org/journals/behavioral-neuroscience/articles/10.3389/fnbeh.2025.1542462/full\" rel=\"noopener\">Gaggi e colleghi, Frontiers in Behavioral Neuroscience 2025</a>: revisione sistematica di 17 studi sul sonno, la veglia e le funzioni cognitive; sono descritti anche gli effetti collaterali lievi o moderati riportati.",
      "<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC11171912/\" rel=\"noopener\">Revisione narrativa sui meccanismi proposti</a>: citocromo c ossidasi, ossido nitrico, produzione di energia cellulare; descrive anche trial su altri apparecchi."
     ]
    },
@@ -244,16 +244,16 @@
    {
     "titolo": "Quali apparecchi sono stati studiati",
     "voci": [
-     "Gli studi su persone condotti con apparecchi Vielight riguardano modelli precedenti della famiglia (per esempio il Neuro Gamma), su persone sane e su atleti universitari; l'elenco è nella <a href=\"https://www.vielight.com/research/\" rel=\"noopener\">biblioteca di studi del produttore</a>.",
-     "Per il Neuro Pro 2, il modello di punta della gamma, per quanto abbiamo trovato esiste uno studio sulla quantità di luce che attraversa pelle, cranio e liquidi (Scientific Reports, Università dell'Illinois a Chicago); non riguarda gli effetti sulle persone.",
-     "Gli altri studi citati riguardano la tecnica con apparecchi diversi da quelli Vielight oppure non indicano l'apparecchio."
+     "Gli studi su persone condotti con apparecchi Vielight riguardano diversi modelli della famiglia (per esempio il Neuro Gamma), con persone sane, atleti universitari e altri gruppi di partecipanti, in studi di dimensioni e impostazione molto diverse; l'elenco è nella <a href=\"https://www.vielight.com/research/\" rel=\"noopener\">biblioteca di studi del produttore</a>.",
+     "Per il Neuro Pro 2, che il produttore presenta come il modello di punta della gamma, per quanto abbiamo trovato esiste uno studio sulla quantità di luce che attraversa pelle, cranio e liquidi (Scientific Reports, Università dell'Illinois a Chicago); non riguarda gli effetti sulle persone.",
+     "Le revisioni citate raccolgono studi con apparecchi di vari produttori, anche Vielight (la revisione di Gaggi, per esempio, include un piccolo studio con il Neuro Alpha). Per i due studi controllati citati l'apparecchio non è indicato nel riassunto."
     ]
    },
    {
     "titolo": "Finanziamenti",
     "voci": [
      "Zhu e colleghi 2025: fondi pubblici cinesi (Capital's Funds for Health Improvement and Research, National Key R&D Program of China, fondazioni nazionali e municipali di scienze naturali).",
-     "Revisione sistematica 2023 (Reviews in the Neurosciences): sostenuta da Covea, secondo i dati bibliografici.",
+     "Dole e colleghi 2023 (Reviews in the Neurosciences): sostenuta da Covea, secondo i dati bibliografici.",
      "Gaggi e colleghi 2025: borsa dell'American Academy of Sleep Medicine; tre autori dichiarano rapporti di consulenza o finanziamento con aziende farmaceutiche e di dispositivi, gli altri nessun rapporto commerciale.",
      "Wheeler e colleghi 2026: Brigham Young University.",
      "Revisione narrativa 2024 (PMC11171912): finanziamenti pubblici coreani; gli autori dichiarano assenza di conflitti di interesse.",
@@ -289,7 +289,7 @@
     "voci": [
      "Sono raccomandazioni «condizionate» («il Panel suggerisce»): la scelta spetta ai professionisti con la famiglia.",
      "Gli interventi indicati devono essere svolti da professionisti formati nel metodo specifico e possono essere combinati in un percorso personalizzato.",
-     "Testi: <a href=\"https://www.iss.it/en/-/raccomandazioni-lg-diagnosi-trattamento-di-bambini-adolescenti-con-asd\" rel=\"noopener\">linea guida ISS per bambini e adolescenti</a> e linea guida ISS per gli adulti sul sito del Sistema nazionale linee guida. Riferimento internazionale: <a href=\"https://www.nice.org.uk/guidance/cg170\" rel=\"noopener\">NICE CG170</a>."
+     "Testi: <a href=\"https://www.iss.it/en/-/raccomandazioni-lg-diagnosi-trattamento-di-bambini-adolescenti-con-asd\" rel=\"noopener\">linea guida ISS per bambini e adolescenti</a> e <a href=\"https://www.iss.it/documents/20126/8968214/Linea_Guida_ASD_adulti_agg2025.pdf/cd6edd99-cbf6-9cda-1ae7-a920e532f947\" rel=\"noopener\">linea guida ISS per gli adulti</a> (PDF). Riferimento internazionale: <a href=\"https://www.nice.org.uk/guidance/cg170\" rel=\"noopener\">NICE CG170</a>."
     ]
    }
   ]
