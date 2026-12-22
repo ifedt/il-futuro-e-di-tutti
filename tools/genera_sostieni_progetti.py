@@ -89,7 +89,8 @@ contenuto = (
     + '<section class="donation-section" id="regole"><div class="container"><div class="section-heading donation-heading">'
     + f'<h2>{e(testi["titolo_regole"])}</h2></div>'
     + "".join(f"<p>{e(p)}</p>" for p in testi["regole"])
-    + f'<p class="external-note">{e(testi["nota_bozza"])}</p></div></section>'
+    + (f'<p class="external-note">{e(testi["nota_bozza"])}</p>' if testi.get("nota_bozza") else "")
+    + "</div></section>"
 )
 
 def voce(v):
