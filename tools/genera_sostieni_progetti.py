@@ -73,7 +73,7 @@ def caso(c):
         f'<li><label><input type="radio" name="{cid}" value="other"/> {e(UI["altro_importo"])} '
         f'<input class="f-in sp-other" type="number" inputmode="numeric" min="5" max="10000" step="1" placeholder="{OTHER_PH}" aria-label="{OTHER_ARIA}"/> €</label></li></ul>'
         f'<p class="f-err sp-msg" hidden></p>'
-        f'<span class="button button-coral sp-bottone" role="button" tabindex="0" data-sp-go data-project="{e(c["codice"])}" data-err-amount="{e(PAG["errore_scelta"])}" data-bank-only="{e(PAG["solo_bonifico"])}">{e(c["bottone"])}</span>'
+        f'<span class="button button-coral sp-bottone" role="button" tabindex="0" data-sp-go data-project="{e(c["codice"])}" data-title="{e(c["titolo"])}" data-err-amount="{e(PAG["errore_scelta"])}" data-bank-only="{e(PAG["solo_bonifico"])}">{e(c["bottone"])}</span>'
         f"</article>"
     )
 
@@ -87,7 +87,7 @@ stile = (
     ".sp-opzioni li{border-top:1px solid var(--border);padding:10px 0}.sp-opzioni label{display:flex;gap:10px;align-items:baseline}"
     ".sp-nota{color:var(--muted);font-size:.88rem;border-left:3px solid var(--coral);padding-left:14px}"
     ".sp-limiti{background:var(--cream);border-radius:14px;padding:12px 16px;font-size:.92rem}.sp-fonti{font-size:.82rem;color:var(--muted)}"
-    ".sp-fonti li{margin:4px 0}.sp-bottone{cursor:pointer}.sp-opzioni label{cursor:pointer}.sp-opzioni strong{white-space:nowrap}.sp-other{width:6.5em;padding:6px 8px;margin:0 4px;font-size:16px}.sp-opzioni li:last-child label{flex-wrap:wrap;align-items:center}.sp-msg{margin:8px 0}.sp-codici{margin-top:14px}.sp-codici ul{margin:6px 0 0;padding-left:1.1em}</style>"
+    ".sp-fonti li{margin:4px 0}.sp-bottone{cursor:pointer}.sp-opzioni label{cursor:pointer}.sp-opzioni strong{white-space:nowrap}.sp-other{width:6.5em;padding:6px 8px;margin:0 4px;font-size:16px}.sp-opzioni li:last-child label{flex-wrap:wrap;align-items:center}.sp-msg{margin:8px 0}.sp-sostieni{text-align:center;margin:18px 0 0;font-weight:800;color:#173d3b;font-size:1.1rem}.sp-codici{margin-top:14px}.sp-codici ul{margin:6px 0 0;padding-left:1.1em}</style>"
 )
 
 def bonifico():
@@ -118,6 +118,7 @@ contenuto = (
     + f'<h2>{e(testi["titolo_regole"])}</h2></div>'
     + "".join(f"<p>{e(p)}</p>" for p in testi["regole"])
     + "</div></section>"
+    + f'<div class="container"><p id="sp-sostieni" class="sp-sostieni" role="status" data-label="{e(PAG.get("sostieni_label", ""))}" hidden></p></div>'
     + f'<div id="ds-pay" data-lang="{LINGUA}" data-err="{DONA_ERR}" hidden></div>'
     + bonifico()
 )

@@ -85,7 +85,9 @@
       if (!n || n < 5 || n > 10000) { msg(art, go.getAttribute('data-err-amount'), false); return; }
       msg(art, '', true);
       cfgP.then(function () {
-        if (!CARD || PROJ_OK.indexOf(project) < 0) { msg(art, go.getAttribute('data-bank-only'), false); var b = document.getElementById('bonifico'); if (b) b.scrollIntoView({ block: 'start' }); return; }
+        if (!CARD || PROJ_OK.indexOf(project) < 0) { var l0 = document.getElementById('sp-sostieni'); if (l0) l0.hidden = true; msg(art, go.getAttribute('data-bank-only'), false); var b = document.getElementById('bonifico'); if (b) b.scrollIntoView({ block: 'start' }); return; }
+        var lab = document.getElementById('sp-sostieni');
+        if (lab && lab.getAttribute('data-label')) { lab.textContent = lab.getAttribute('data-label') + ' ' + go.getAttribute('data-title'); lab.hidden = false; }
         start(n, project);
       });
     }
