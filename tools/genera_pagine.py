@@ -556,7 +556,7 @@ def page_scarica(l):
     return (head(l, t["dl_btn"], t["dl_btn"], "dl") + header(l, "dl") +
      f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">DonorScribe</p><h1>{e(t["dl_btn"])}</h1></div></div></section>'
      f'<section class="volunteer-section"><div class="container">{anno(l,"page_scarica")}<div id="dl-box" data-lang="{l}">'
-     f'<div id="dl-notices"><div class="ds-terr-box ds-notice ds-notice-av"><p><strong>{e(AVS[l]["av_h"])}</strong><br/>{only_site(AVS[l]["av_p"])}</p></div><div class="ds-terr-box ds-notice ds-notice-vpn"><p><strong>{e(AVS[l]["vpn_h"])}</strong><br/>{e(AVS[l]["vpn_p"])}</p></div></div>'
+     f'<div id="dl-notices"><div class="ds-terr-box ds-notice ds-notice-av"><p><strong>{e(AVS[l]["av_h"])}</strong><br/>{only_site(AVS[l]["av_p"])}</p></div><div class="ds-terr-box ds-notice ds-notice-vpn"><p><strong>{e(AVS[l]["vpn_h"])}</strong><br/>{e(AVS[l]["vpn_p"])}</p></div><div class="ds-terr-box ds-notice ds-notice-upd"><p><strong>{e(AVS[l]["up_h"])}</strong><br/>{e(AVS[l]["up_p"])}</p></div></div>'
      f'<div id="dl-need" class="ds-terr-box" hidden><h2>{e(SCA[l]["t1h"])}</h2><p>{e(SCA[l]["t1p"])}</p><p><a class="button button-coral" href="{url(l,"mod")}">{e(SCA[l]["t1b"])}</a></p>'
      f'<form id="dl-keyform" novalidate><p><label for="dl-key">{e(SCA[l]["key_label"])}</label><br/><input class="f-in" id="dl-key" name="key" type="text" placeholder="OMNI-XXXX-XXXX-XXXX-XXXX" autocomplete="off" maxlength="40"/></p>'
      f'<p><button class="button button-secondary-dark" type="submit" id="dl-keybtn">{e(t["dl_btn"])}</button></p><p id="dl-keyerr" class="f-err" role="alert" hidden>{e(SCA[l]["key_err"])}</p></form></div>'
