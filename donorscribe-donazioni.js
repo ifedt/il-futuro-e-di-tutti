@@ -8,6 +8,15 @@
   // Provenienza della visita: solo un'etichetta breve dal collegamento (?src=intervista, youtube, qr, social, ads...), nessun dato personale, nessun cookie.
   // Si conserva per la sessione e si invia al server insieme all'importo SOLO se il server dichiara donation_source: true.
   var SRC = '', SRC_OK = false;
+  // Origine della donazione per il server: 'donorscribe' se la pagina è di DonorScribe o se la persona arriva dalla richiesta della licenza (riquadro «Hai richiesto DonorScribe?» visibile), altrimenti 'general'.
+  // Si invia SOLO se il server dichiara donation_flow: true (e, se c'è l'elenco donation_flows, solo un valore che l'elenco contiene). Nessun dato personale in più.
+  var FLOW_OK = false, FLOW_LIST = null;
+  function flow() {
+    var ds = /\/software\/donorscribe\//.test(location.pathname) || !!(lic && !lic.hidden);
+    try { if (/[?&](da|src)=licenza(&|$)/.test(location.search) || sessionStorage.getItem('ds_lic')) ds = true; } catch (x) {}
+    var v = ds ? 'donorscribe' : 'general';
+    return (!FLOW_LIST || FLOW_LIST.indexOf(v) >= 0) ? v : '';
+  }
   try { var ms = /[?&]src=([a-z0-9_-]{1,24})(&|$)/.exec(location.search); if (ms && ms[1] !== 'licenza') sessionStorage.setItem('ds_src', ms[1]); SRC = sessionStorage.getItem('ds_src') || ''; if (SRC === 'licenza') SRC = ''; } catch (x) {}
   var box = document.getElementById('ds-pay'), CFG = window.DS_MODULO || {}; if (!box || !CFG.enabled || !CFG.apiBase) return;
   var lang = box.getAttribute('data-lang'), BASE = CFG.apiBase, LOC = { it: 'it-IT', en: 'en-GB', fr: 'fr-FR', de: 'de-DE', es: 'es-ES' }[lang] || 'en-GB';
@@ -61,6 +70,7 @@
   }
   function post(amount, em) {
     var body = { amount: String(amount), lang: lang }; if (SRC && SRC_OK) body.source = SRC; if (em) body.email = em;
+    if (FLOW_OK) { var fl = flow(); if (fl) body.flow = fl; }
     fetch(BASE + '/api/v1/public/donations', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
       .then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (co) { if (!co.checkout_id) throw 0; mountWidget(co, amount, em); }).catch(fail);
   }
@@ -76,6 +86,7 @@
   btns.forEach(function (b) { bind(b, function () { start(b.getAttribute('data-pay')); }); });
   fetch(BASE + '/api/v1/public/config').then(function (r) { return r.json(); }).then(function (c) {
     SRC_OK = !!(c && c.donation_source === true);
+    FLOW_OK = !!(c && c.donation_flow === true); FLOW_LIST = (c && Array.isArray(c.donation_flows)) ? c.donation_flows : null;
     if (c && c.card_donations_enabled === false) { btns.concat(ob ? [ob] : []).forEach(function (b) { b.classList.add('is-disabled'); b.setAttribute('aria-disabled', 'true'); b.setAttribute('role', 'link'); b.removeAttribute('tabindex'); b.replaceWith(b.cloneNode(true)); }); if (oi) oi.disabled = true; }
   }).catch(function () {});
 })();
