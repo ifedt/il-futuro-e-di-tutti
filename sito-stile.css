@@ -88,3 +88,5 @@ body:has([data-sx]) .ds-list:has(li:nth-child(4))>li::marker{content:""}
 body:has([data-sx]) .feature-card .ifedt-icon{display:grid;place-items:center;border-radius:14px;flex:0 0 auto}
 body:has([data-sx]) .feature-card .ifedt-icon svg{width:27px;height:27px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
 body:has([data-sx]) .feature-card h2::before{display:none!important}
+
+.volunteer-grid.no-h2{display:block;max-width:820px}

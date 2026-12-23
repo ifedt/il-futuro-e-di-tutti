@@ -673,8 +673,10 @@ def institutional(l, page, title, lead, content, hero_extra=""):
 def text_section(title, paragraphs, section_id="", links=""):
     anchor = f' id="{section_id}"' if section_id else ""
     body = "".join(f"<p>{e(line)}</p>" for line in paragraphs)
-    return (f'<section class="section text-section"{anchor}><div class="container volunteer-grid">'
-            f'<h2>{e(title)}</h2><div>{body}{links}</div></div></section>\n')
+    h2 = f'<h2>{e(title)}</h2>' if title else ""
+    cls = "" if title else " no-h2"
+    return (f'<section class="section text-section"{anchor}><div class="container volunteer-grid{cls}">'
+            f'{h2}<div>{body}{links}</div></div></section>\n')
 
 
 def link(href, label, emphasis=False, text=False):
@@ -742,7 +744,7 @@ def accanto_page(l):
                     for k, (title, body) in enumerate([(listen, listen_p), (guide, guide_p), (connect, connect_p)]))
     body = f'<section class="section pale-section"><div class="container feature-grid">{cards}</div></section>\n'
     if RS(l, "acc_intro"):
-        body = text_section(heading, [RS(l, "acc_intro")], "presentazione") + body
+        body = text_section("", [RS(l, "acc_intro")], "presentazione") + body
         body += text_section(RS(l, "acc_for_h"), [RS(l, "acc_for_p")], "destinatari")
     body += text_section(RS(l, "acc_contact_h", contact), [RS(l, "acc_contact_p")] if RS(l, "acc_contact_p") else [], "contatti", contacts(l, mailbox=INFO + "?subject=ACCANTO"))
     if RS(l, "acc_support_p"):
@@ -791,7 +793,7 @@ def support_page(l):
 def tax_page(l):
     heading, rules, receipt, international, request, article = SITE[l]["tax"]
     return institutional(l, "tax", heading, international, text_section(
-        heading, [rules, receipt], "ricevuta",
+        "", [rules, receipt], "ricevuta",
         actions(link(INFO + "?subject=Attestazione%20donazione", request, True), link(TAX_SOURCE, article, text=True))))
 
 
