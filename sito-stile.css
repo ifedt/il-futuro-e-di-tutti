@@ -36,3 +36,20 @@
   html:not([lang=it]) .site-page .sx-hero-home .sx-bg{width:62%}
 }
 .sx-has-fig .external-note{text-align:left;margin:14px 0 0}
+
+/* ---- Sezioni sotto l'apertura: stesso linguaggio (filo rosato, fasce tenui, riquadri morbidi, accento per tema) ---- */
+body:has([data-sx=nat]){--sx-acc:#7B3A58;--sx-tint:#F2DCE2;--sx-soft:#FBF1F3}
+body:has([data-sx=home]){--sx-acc:#24675D;--sx-tint:#D8E9E5;--sx-soft:#F0F7F5}
+body:has([data-sx=support]){--sx-acc:#B03A2E;--sx-tint:#F5D9D3;--sx-soft:#FCF0ED}
+body:has([data-sx]) .sx-has-fig,body:has([data-sx]) .sx-hero-home{position:relative}
+body:has([data-sx]) .sx-has-fig::after,body:has([data-sx]) .sx-hero-home::after{content:"";position:absolute;left:0;right:0;bottom:-24px;height:48px;z-index:3;pointer-events:none;
+  background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 60' preserveAspectRatio='none'><defs><linearGradient id='g'><stop offset='0' stop-color='%237B3A58'/><stop offset='.3' stop-color='%2324675D'/><stop offset='.6' stop-color='%23C98A2B'/><stop offset='1' stop-color='%23B03A2E'/></linearGradient></defs><path d='M0 30 C150 -5 300 65 450 30 S750 -5 900 30 S1100 55 1200 28' fill='none' stroke='url(%23g)' stroke-width='3' stroke-linecap='round'/></svg>") center/100% 100% no-repeat}
+body:has([data-sx]) main>section:not(.page-hero):not(.hero) h2{position:relative;letter-spacing:-.01em}
+body:has([data-sx]) main>section:not(.page-hero):not(.hero) h2::before{content:"";display:block;width:44px;height:5px;border-radius:5px;background:var(--sx-acc);margin-bottom:14px}
+body:has([data-sx]) .volunteer-section:nth-of-type(even),body:has([data-sx]) .text-section:nth-of-type(even){background:var(--sx-soft)}
+body:has([data-sx]) .volunteer-section#costruiamo,body:has([data-sx]) .volunteer-section#impatto{background:var(--sx-tint)}
+body:has([data-sx]) .ifedt-card,body:has([data-sx]) .ds-card,body:has([data-sx]) [class*="donation-card"]{border-radius:24px;box-shadow:0 14px 34px rgba(15,47,45,.10);border:1px solid rgba(15,47,45,.06)}
+body:has([data-sx]) .ds-list li::marker{color:var(--sx-acc)}
+body:has([data-sx]) .ds-free,body:has([data-sx]) main blockquote{border-left-color:var(--sx-acc)}
+.sx-pcard{overflow:hidden;padding-top:0!important}
+.sx-pcard .sx-thumb{display:block;width:calc(100% + 2*var(--sx-pad,28px));margin:0 calc(-1*var(--sx-pad,28px)) 14px;aspect-ratio:3/2;object-fit:cover;max-width:none}

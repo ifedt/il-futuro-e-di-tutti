@@ -135,7 +135,7 @@ def home_projects(l):
     """Sezione della home con i cinque progetti: titolo, obiettivo e pulsante verso la pagina del progetto."""
     c = COLL[l]; page = url(l, "prog")
     cards = "".join(
-        f'<article class="ifedt-card"><p class="eyebrow dark">{e(x["numero"])}</p><h3>{e(x["titolo"])}</h3><p><strong>{e(x["obiettivo"])}</strong></p>'
+        f'<article class="ifedt-card{" sx-pcard" if sx_on("home") else ""}">' + (f'<img class="sx-thumb" src="/immagini/sostieni/{x["id"]}-600.webp" width="600" height="400" alt="" loading="lazy" decoding="async"/>' if sx_on("home") else '') + f'<p class="eyebrow dark">{e(x["numero"])}</p><h3>{e(x["titolo"])}</h3><p><strong>{e(x["obiettivo"])}</strong></p>'
         f'<a class="button button-coral" href="{page}#{e(x["id"])}">{e(c["home_card_cta"])}</a></article>'
         for x in _progetti(l))
     return (f'<section class="volunteer-section ifedt-impact" id="progetti"><div class="container"><p class="eyebrow dark">{e(c["home_eyebrow"])}</p>'
@@ -705,7 +705,7 @@ def home_page(l):
     support = text_section(RS(l, "home_support_h", s["support"][0]), [s["support"][1]], "sostienici",
                            actions(link(url(l, "dona"), n[5], True), link(url(l, "support"), n[4], text=True)))
     return (head(l, f"{HOLDER} | {title}", lead, "home") + header(l, "home", home=True)
-            + (f'<section class="hero sx-hero-home" id="inizio"><picture><source media="(max-width:899px)" srcset="/immagini/sito/home-m-600.webp 600w, /immagini/sito/home-m-960.webp 960w" sizes="100vw"/>'
+            + (f'<section class="hero sx-hero-home" id="inizio" data-sx="home"><picture><source media="(max-width:899px)" srcset="/immagini/sito/home-m-600.webp 600w, /immagini/sito/home-m-960.webp 960w" sizes="100vw"/>'
                f'<img class="hero-image sx-bg" src="/immagini/sito/home-1500.webp" fetchpriority="high" width="1500" height="1000" alt="{e(SX_ALT.get("home", {}).get(l, alt))}"/></picture>'
                f'<div class="container hero-inner" id="contenuto"><div class="hero-copy">'
                if sx_on("home") else
