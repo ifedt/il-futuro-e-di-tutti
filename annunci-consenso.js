@@ -1,4 +1,4 @@
-/* Misurazione facoltativa delle donazioni provenienti dagli annunci (Google Ads / Ad Grants). Solo su /natale/annunci/.
+/* Misurazione facoltativa delle donazioni provenienti dagli annunci (Google Ads / Ad Grants). Su /natale/annunci/ e sulle pagine /sostieni-progetti/annunci/ (progetti, ACCANTO informativa, associazione, come donare).
    Regole: nulla di Google viene caricato prima del «sì»; nessun remarketing né personalizzazione; si conta solo che una donazione con carta è andata a buon fine (senza importo);
    la scelta resta solo per la sessione del browser ed è modificabile in ogni momento. Il resto del sito non usa questo file. */
 (function () {
@@ -43,6 +43,15 @@
   });
   document.addEventListener('ds:donation-paid', function () {
     if (get() === 'yes' && window.gtag && CFG.label) gtag('event', 'conversion', { send_to: CFG.tagId + '/' + CFG.label });
+  });
+  // Bonifico: se il visitatore ha detto «sì», si conta (una volta per visita) l'uso del pulsante «Copia IBAN». Non si invia l'IBAN né altro dato.
+  // Resta spento finché ads-config.js non ha l'etichetta labelIban.
+  var ibanSent = false; try { ibanSent = sessionStorage.getItem('ds_ads_iban') === '1'; } catch (e) {}
+  document.addEventListener('click', function (ev) {
+    var b = ev.target && ev.target.closest ? ev.target.closest('button[data-copy]') : null;
+    if (!b || !/^[A-Z]{2}\d{2}[A-Z0-9]{10,30}$/.test((b.getAttribute('data-copy') || '').replace(/\s/g, ''))) return;
+    if (ibanSent || get() !== 'yes' || !window.gtag || !CFG.labelIban) return;
+    ibanSent = true; try { sessionStorage.setItem('ds_ads_iban', '1'); } catch (e) {} gtag('event', 'conversion', { send_to: CFG.tagId + '/' + CFG.labelIban });
   });
   render();
 })();
