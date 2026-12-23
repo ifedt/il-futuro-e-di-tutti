@@ -221,7 +221,7 @@
    }
   ],
   "err": "Setze das Häkchen im zweiten Kästchen, um die aufgeführten Klauseln zu genehmigen.",
-  "codenote": "In der soeben versandten E-Mail finden Sie unter dem Bestätigungslink den sechsstelligen Code für die gesonderte Zustimmung zu den Klauseln. Der Code ist ab der Anforderung 30 Minuten gültig. Nach Ablauf können Sie einen neuen anfordern."
+  "codenote": "In der soeben versandten E-Mail finden Sie unter dem Bestätigungslink den sechsstelligen Code, um die gesonderte Genehmigung der Klauseln abzuschließen. Der Code ist ab der Anforderung 30 Minuten gültig. Nach Ablauf können Sie einen neuen anfordern."
  },
  "es": {
   "heading": "Aprobación específica",
