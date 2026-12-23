@@ -67,6 +67,9 @@ def icon(name, tone):
     return f'<span class="ifedt-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false">{ICONS[name]}</svg></span>'
 
 
+ICONS.setdefault("file-text", '<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/>')
+ICONS.setdefault("mic", '<path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/>')
+ICONS.setdefault("refresh-cw", '<path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/>')
 PROJECT_ICONS = [("heart-handshake", "green"), ("users", "rose"), ("route", "blue"), ("house", "purple"), ("brain", "teal"), ("monitor", "indigo")]
 
 
@@ -97,7 +100,7 @@ def doc_label(key, l):
     # etichetta breve = parte centrale del titolo del documento (nessun testo scritto da noi)
     return doc_title(key, l).split(" — ")[1].strip()
 
-SX = {"nat": "natale", "support": "sostienici", "home": "home", "accanto": "accanto", "work": "cosa-facciamo", "about": "chi-siamo", "tax": "benefici", "dona": "dona"}   # pagina -> nome immagine in immagini/sito/
+SX = {"nat": "natale", "support": "sostienici", "home": "home", "accanto": "accanto", "work": "cosa-facciamo", "about": "chi-siamo", "tax": "benefici", "dona": "dona", "sw": "software", "ds": "software"}   # pagina -> nome immagine in immagini/sito/
 SX_ALT = json.load(open(os.path.join(ROOT, "tools", "testi_stile_immagini_alt.json"), encoding="utf-8")) if os.path.exists(os.path.join(ROOT, "tools", "testi_stile_immagini_alt.json")) else {}
 def sx_on(page):
     n = SX.get(page)
@@ -308,13 +311,16 @@ def page_ds(l):
     extra = ""
     if t.get("what_items"):
         items = "".join(f"<li><strong>{e(a)}</strong>: {e(b)}</li>" for a, b in t["what_items"])
-        extra = (f'<ul class="ds-list">{items}</ul><h3>{e(t["who_h"])}</h3><p>{e(t["who_p"])}</p>' + (f'<p>{e(t["who_p2"])}</p>' if t.get("who_p2") else '') + f'<h3>{e(t["content_h"])}</h3>' + "".join((f'<p><a class="text-link" href="{url(l,"priv")}">{e(x[7:-1])}</a></p>' if x.startswith("[LINK: ") else f'<p><span class="todo">{e(x)}</span></p>' if x.startswith("[") else f"<p>{e(x)}</p>") for x in t["content_p"].split("\n")))
+        lst = f'<ul class="ds-list">{items}</ul>'
+        if sx_on("ds") and len(t["what_items"]) == 3:
+            lst = '<div class="sx-feat">' + "".join(f'<article class="feature-card">{icon(ic, "")}<h3>{e(a)}</h3><p>{e(b)}</p></article>' for ic, (a, b) in zip(("file-text", "mic", "refresh-cw"), t["what_items"])) + '</div>'
+        extra = (lst + f'<h3>{e(t["who_h"])}</h3><p>{e(t["who_p"])}</p>' + (f'<p>{e(t["who_p2"])}</p>' if t.get("who_p2") else '') + f'<h3>{e(t["content_h"])}</h3>' + "".join((f'<p><a class="text-link" href="{url(l,"priv")}">{e(x[7:-1])}</a></p>' if x.startswith("[LINK: ") else f'<p><span class="todo">{e(x)}</span></p>' if x.startswith("[") else f"<p>{e(x)}</p>") for x in t["content_p"].split("\n")))
     what = f'<p>{e(t["what_p1"])}</p>' if t.get("what_p1") else ""
     free_line = f'<p><strong>{e(t["lic_free_line"])}</strong></p>' if t.get("lic_free_line") else ""
     free_line += f'<div class="ds-terr">{ml(t.get("terr_notice_ds", t["terr_notice"]))}</div>'
     return (head(l, t["ds_title"], t["ds_desc"], "ds") + header(l, "ds") +
-     f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">{e(t["ds_eyebrow"])}</p><h1>{e(t["ds_h1"])}</h1><p class="page-lead">{e(t["ds_lead"])}</p>'
-     f'<p class="ds-cta"><a class="button button-coral" href="#licenza">{e(t["cta_lic"])}</a> <a class="button button-secondary-dark" href="#dona">{e(t["cta_don"])}</a></p>{anno(l,"page_ds")}{anno(l,"page_miglioramento")}{free_line}</div></div></section>'
+     f'<section class="page-hero support-page-hero{" sx-has-fig" if sx_on("ds") else ""}" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">{e(t["ds_eyebrow"])}</p><h1>{e(t["ds_h1"])}</h1><p class="page-lead">{e(t["ds_lead"])}</p>'
+     f'<p class="ds-cta"><a class="button button-coral" href="#licenza">{e(t["cta_lic"])}</a> <a class="button button-secondary-dark" href="#dona">{e(t["cta_don"])}</a></p>{anno(l,"page_ds")}{anno(l,"page_miglioramento")}{free_line}</div>{sx_fig("ds", l)}</div></section>'
      + tutto_pc(l) +
      f'<section class="volunteer-section" id="cose"><div class="container volunteer-grid"><div><h2>{e(t["what_h"])}</h2></div><div>{what}{extra}</div></div></section>'
      f'<section class="bank-section" id="licenza"><div class="container volunteer-grid"><div><h2>{e(t["lic_h"])}</h2><{lt} class="ds-list">{li}</{lt}></div>'
@@ -627,8 +633,8 @@ SWT = json.load(open(os.path.join(ROOT, "tools", "testi_software_sites.json"), e
 def page_software(l):
     x, r = SWT[l], REV[l]
     return (head(l, x["title"], x["desc"], "sw") + header(l, "sw")
-        + f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><h1>{e(x["h1"])}</h1><p class="page-lead">{e(x["lead"])}</p></div>'
-          f'<article class="support-trust-card sw-card"><h2>DonorScribe</h2><p>{e(r["tool"])}</p><p class="donor-emphasis">{e(r["gift"])}</p>'
+        + f'<section class="page-hero support-page-hero{" sx-has-fig" if sx_on("sw") else ""}" id="contenuto"><div class="container support-hero-grid"><div><h1>{e(x["h1"])}</h1><p class="page-lead">{e(x["lead"])}</p></div>{sx_fig("sw", l)}</div></section>\n'
+          f'<section class="section pale-section sx-sw-card"><div class="container"><article class="support-trust-card sw-card"><h2>DonorScribe</h2><p>{e(r["tool"])}</p><p class="donor-emphasis">{e(r["gift"])}</p>'
           f'<div class="ds-cta"><a class="button button-coral" href="{url(l,"dona")}">{e(T[l]["cta_don"])}</a><a class="plain-cta" href="{url(l,"ds")}">{e(x["b1"])}</a></div></article></div></section>\n'
         + footer(l))
 

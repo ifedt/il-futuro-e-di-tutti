@@ -56,8 +56,8 @@ body:has([data-sx]) .ds-free,body:has([data-sx]) main blockquote{border-left-col
 body:has([data-sx=accanto]){--sx-acc:#24675D;--sx-tint:#D8E9E5;--sx-soft:#F0F7F5}
 body:has([data-sx=work]){--sx-acc:#855519;--sx-tint:#F2E3C8;--sx-soft:#FBF4E6}
 body:has([data-sx=about]){--sx-acc:#605737;--sx-tint:#E7E1D2;--sx-soft:#F6F3EB}
-body:has([data-sx=tax]){--sx-acc:#465584;--sx-tint:#DFE5F4;--sx-soft:#F1F3FA}
-[data-sx=accanto]{--sx-tint:#B9D6CF}[data-sx=work]{--sx-tint:#E8CFA3}[data-sx=about]{--sx-tint:#D5CDB4}[data-sx=tax]{--sx-tint:#C5CFEA}
+body:has([data-sx=sw]),body:has([data-sx=ds]),body:has([data-sx=tax]){--sx-acc:#465584;--sx-tint:#DFE5F4;--sx-soft:#F1F3FA}
+[data-sx=accanto]{--sx-tint:#B9D6CF}[data-sx=work]{--sx-tint:#E8CFA3}[data-sx=about]{--sx-tint:#D5CDB4}[data-sx=tax],[data-sx=sw],[data-sx=ds]{--sx-tint:#C5CFEA}
 body:has([data-sx=dona]){--sx-acc:#B03A2E;--sx-tint:#F5D9D3;--sx-soft:#FCF0ED}
 [data-sx=dona]{--sx-tint:#E9B7AE}
 [data-sx=dona] img{aspect-ratio:4/3}
@@ -90,3 +90,18 @@ body:has([data-sx]) .feature-card .ifedt-icon svg{width:27px;height:27px;fill:no
 body:has([data-sx]) .feature-card h2::before{display:none!important}
 
 .volunteer-grid.no-h2{display:block;max-width:820px}
+
+/* DonorScribe e Software */
+body:has([data-sx=ds]) #cose .volunteer-grid,body:has([data-sx=ds]) #licenza .volunteer-grid{display:block;max-width:900px}
+body:has([data-sx=ds]) #cose .volunteer-grid>div:first-child,body:has([data-sx=ds]) #licenza .volunteer-grid>div:first-child{margin-bottom:26px}
+body:has([data-sx=ds]) #cose h3,body:has([data-sx=ds]) #licenza h3{margin:34px 0 10px}
+body:has([data-sx=ds]) #cose p,body:has([data-sx=ds]) #licenza p{margin:0 0 16px;line-height:1.65}
+.sx-feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:0 0 8px}
+.sx-feat .feature-card h3{margin:0 0 6px;font-size:1.25rem}
+.sx-feat .feature-card p{margin:0}
+@media(max-width:899px){.sx-feat{grid-template-columns:1fr}}
+.sx-sw-card .sw-card{max-width:760px;margin:0 auto}
+body:has([data-sx=ds]) #cose .feature-card h3{margin:0 0 6px}
+body:has([data-sx=ds]) #cose .feature-card{padding:24px}
+body:has([data-sx=ds]) #cose h2,body:has([data-sx=ds]) #licenza h2{margin-bottom:22px}
+body:has([data-sx=ds]) #licenza .ds-list{margin-bottom:12px}
