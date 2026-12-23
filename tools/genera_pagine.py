@@ -663,8 +663,10 @@ PHONE = "tel:+393457782713"
 
 def institutional(l, page, title, lead, content, hero_extra=""):
     return (head(l, f"{title} | {HOLDER}", lead, page) + header(l, page)
-            + f'<section class="page-hero support-page-hero" id="contenuto"><div class="container"><div class="page-copy">'
-              f'<h1>{e(title)}</h1><p class="page-lead">{e(lead)}</p>{hero_extra}</div></div></section>\n'
+            + (f'<section class="page-hero support-page-hero sx-has-fig" id="contenuto"><div class="container support-hero-grid"><div class="page-copy">'
+               f'<h1>{e(title)}</h1><p class="page-lead">{e(lead)}</p>{hero_extra}</div>{sx_fig(page, l)}</div></section>\n' if sx_on(page) else
+               f'<section class="page-hero support-page-hero" id="contenuto"><div class="container"><div class="page-copy">'
+               f'<h1>{e(title)}</h1><p class="page-lead">{e(lead)}</p>{hero_extra}</div></div></section>\n')
             + content + footer(l, software=False))
 
 
