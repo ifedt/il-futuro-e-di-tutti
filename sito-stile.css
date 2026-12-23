@@ -53,3 +53,8 @@ body:has([data-sx]) .ds-list li::marker{color:var(--sx-acc)}
 body:has([data-sx]) .ds-free,body:has([data-sx]) main blockquote{border-left-color:var(--sx-acc)}
 .sx-pcard{overflow:hidden;padding-top:0!important}
 .sx-pcard .sx-thumb{display:block;width:calc(100% + 2*var(--sx-pad,28px));margin:0 calc(-1*var(--sx-pad,28px)) 14px;aspect-ratio:3/2;object-fit:cover;max-width:none}
+body:has([data-sx=accanto]){--sx-acc:#24675D;--sx-tint:#D8E9E5;--sx-soft:#F0F7F5}
+body:has([data-sx=work]){--sx-acc:#855519;--sx-tint:#F2E3C8;--sx-soft:#FBF4E6}
+body:has([data-sx=about]){--sx-acc:#605737;--sx-tint:#E7E1D2;--sx-soft:#F6F3EB}
+body:has([data-sx=tax]){--sx-acc:#465584;--sx-tint:#DFE5F4;--sx-soft:#F1F3FA}
+[data-sx=accanto]{--sx-tint:#B9D6CF}[data-sx=work]{--sx-tint:#E8CFA3}[data-sx=about]{--sx-tint:#D5CDB4}[data-sx=tax]{--sx-tint:#C5CFEA}

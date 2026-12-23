@@ -97,7 +97,7 @@ def doc_label(key, l):
     # etichetta breve = parte centrale del titolo del documento (nessun testo scritto da noi)
     return doc_title(key, l).split(" — ")[1].strip()
 
-SX = {"nat": "natale", "support": "sostienici", "home": "home"}   # pagina -> nome immagine in immagini/sito/
+SX = {"nat": "natale", "support": "sostienici", "home": "home", "accanto": "accanto", "work": "cosa-facciamo", "about": "chi-siamo", "tax": "benefici"}   # pagina -> nome immagine in immagini/sito/
 SX_ALT = json.load(open(os.path.join(ROOT, "tools", "testi_stile_immagini_alt.json"), encoding="utf-8")) if os.path.exists(os.path.join(ROOT, "tools", "testi_stile_immagini_alt.json")) else {}
 def sx_on(page):
     n = SX.get(page)
