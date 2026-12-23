@@ -77,7 +77,7 @@
 .spx-regole p{font-size:1.04rem;line-height:1.65;margin:0 0 14px;color:#dbe7e4}
 @media (max-width:899px){
  .spx-hero-grid,.spx-grid,.spx-caso:nth-child(even) .spx-grid,.spx-regole-in{grid-template-columns:minmax(0,1fr)}
- .spx-hero-fig{order:-1}.spx-hero-fig img{height:210px;object-fit:cover;object-position:50% 60%;border-radius:28px 28px 80px 28px}.spx-hero-fig::before{border-radius:28px 28px 80px 28px}.spx-hero-fig::before{inset:5% -2% -4% 4%}
+ .spx-hero-fig{order:-1}.spx-hero-fig img{aspect-ratio:4/3;object-position:50% 50%;border-radius:28px 28px 80px 28px}.spx-hero-fig::before{border-radius:28px 28px 80px 28px}.spx-hero-fig::before{inset:5% -2% -4% 4%}
  .spx-fig,.spx-caso:nth-child(even) .spx-fig{position:static;order:0}
  .spx-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
  .spx-go,.spx-cta .button{width:100%}
