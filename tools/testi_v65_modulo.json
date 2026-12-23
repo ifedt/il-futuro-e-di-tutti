@@ -72,7 +72,7 @@
     }
    ],
    "err": "Spunta la casella per confermare le clausole elencate.",
-   "codenote": "Dopo aver confermato il tuo indirizzo email, riceverai allo stesso indirizzo un’altra email con un codice di 6 cifre, valido per 30 minuti, per completare l’approvazione specifica."
+   "codenote": "Nell’email appena inviata trovi, sotto il collegamento di conferma, il codice di 6 cifre per completare l’approvazione specifica delle clausole. Il codice è valido per 30 minuti dalla richiesta e, se scade, puoi chiederne un altro."
   },
   "limits_more": "Tutti i limiti noti di questa versione",
   "terms_parts": [
@@ -156,7 +156,7 @@
     }
    ],
    "err": "Tick the box to confirm your approval of the listed clauses.",
-   "codenote": "After you confirm your email address, you will receive a separate email at the same address with a 6-digit code, valid for 30 minutes, to complete your specific approval."
+   "codenote": "In the email we just sent you, below the confirmation link, you’ll find the 6-digit code to complete the specific approval of the clauses. The code is valid for 30 minutes from the request, and you can request a new one if it expires."
   },
   "limits_more": "All known limitations of this version",
   "terms_parts": [
@@ -240,7 +240,7 @@
     }
    ],
    "err": "Cochez la case pour confirmer votre approbation des clauses énumérées.",
-   "codenote": "Après avoir confirmé votre adresse e-mail, vous recevrez à cette même adresse un autre e-mail contenant un code à 6 chiffres, valable 30 minutes, pour finaliser votre approbation spécifique."
+   "codenote": "Dans l’e-mail que nous venons de t’envoyer, sous le lien de confirmation, tu trouveras le code à 6 chiffres pour finaliser l’approbation spécifique des clauses. Le code est valable 30 minutes à compter de la demande et, s’il expire, tu peux en demander un nouveau."
   },
   "limits_more": "Toutes les limites connues de cette version",
   "terms_parts": [
@@ -324,7 +324,7 @@
     }
    ],
    "err": "Setzen Sie das Häkchen, um Ihre Genehmigung der aufgeführten Klauseln zu bestätigen.",
-   "codenote": "Nachdem Sie Ihre E-Mail-Adresse bestätigt haben, erhalten Sie an dieselbe Adresse eine weitere E-Mail mit einem sechsstelligen Code. Der Code ist 30 Minuten gültig und dient dazu, die gesonderte Genehmigung abzuschließen."
+   "codenote": "In der soeben versandten E-Mail finden Sie unter dem Bestätigungslink den sechsstelligen Code, um die gesonderte Genehmigung der Klauseln abzuschließen. Der Code ist ab der Anforderung 30 Minuten gültig. Nach Ablauf können Sie einen neuen anfordern."
   },
   "limits_more": "Alle bekannten Einschränkungen dieser Version",
   "terms_parts": [
@@ -408,7 +408,7 @@
     }
    ],
    "err": "Marca la casilla para confirmar que apruebas las cláusulas enumeradas.",
-   "codenote": "Después de confirmar tu dirección de correo electrónico, recibirás en esa misma dirección otro mensaje con un código de 6 dígitos, válido durante 30 minutos, para completar la aprobación específica."
+   "codenote": "En el correo electrónico que acabamos de enviarte, debajo del enlace de confirmación, encontrarás el código de 6 dígitos para completar la aprobación específica de las cláusulas. El código es válido durante 30 minutos desde la solicitud y, si caduca, puedes solicitar uno nuevo."
   },
   "limits_more": "Todas las limitaciones conocidas de esta versión",
   "terms_parts": [
