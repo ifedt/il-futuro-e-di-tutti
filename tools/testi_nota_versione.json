@@ -1,0 +1,62 @@
+{
+ "it": {
+  "h": "DonorScribe 6.5.5 – Ancora più attenzione ai tuoi file",
+  "intro": "Abbiamo migliorato il modo in cui DonorScribe gestisce e conserva i tuoi file.",
+  "items": [
+   "«Rifai tutto» e «Completa i mancanti»: i file esistenti, anche corretti a mano, restano intatti. I nuovi vengono salvati accanto, ad esempio «lezione (2).srt».",
+   "Modelli: le cartelle esistenti restano intatte, quelle nuove omonime ricevono il suffisso «.DonorScribe». Dopo errori di rete, le cartelle apparentemente danneggiate vengono messe da parte.",
+   "Nei lavori in serie e quando ottieni sottotitoli dai siti, i file con lo stesso nome vengono conservati senza sovrascriverli.",
+   "Esportazioni e licenza vengono salvate per evitare file incompleti in caso di interruzione. Il programma conserva anche una copia di sicurezza della licenza.",
+   "Se hai già la versione 6.5.4, avvia il nuovo installatore: file, licenza, impostazioni e modelli restano al loro posto."
+  ],
+  "fin": "Ti consigliamo di conservare sempre una copia dei tuoi file importanti."
+ },
+ "en": {
+  "h": "DonorScribe 6.5.5 – Even more care for your files",
+  "intro": "We've improved how DonorScribe manages and preserves your files.",
+  "items": [
+   "When redoing a task or completing missing subtitles, existing files, including manually edited ones, remain unchanged. New files are saved alongside them, e.g. “lesson (2).srt”.",
+   "Models: existing folders remain unchanged. New folders with matching names receive the “.DonorScribe” suffix. After network errors, apparently damaged folders are set aside.",
+   "When processing files in batches or retrieving subtitles from websites, files with matching names are preserved without being overwritten.",
+   "Exports and the license are saved to avoid incomplete files if interrupted. The program also keeps a backup copy of the license.",
+   "If you already have version 6.5.4, run the new installer: your files, license, settings and models remain in place."
+  ],
+  "fin": "We recommend always keeping a copy of your important files."
+ },
+ "fr": {
+  "h": "DonorScribe 6.5.5 – Encore plus d'attention à vos fichiers",
+  "intro": "Nous avons amélioré la façon dont DonorScribe gère et conserve vos fichiers.",
+  "items": [
+   "En relançant une tâche ou en complétant les sous-titres manquants, les fichiers existants, même corrigés manuellement, restent intacts. Exemple de nouveau fichier : « leçon (2).srt ».",
+   "Modèles : les dossiers existants restent intacts. Les nouveaux dossiers homonymes reçoivent le suffixe « .DonorScribe ». Après une erreur réseau, les dossiers apparemment endommagés sont mis à part.",
+   "Lors des traitements par lots ou de la récupération de sous-titres sur des sites, les fichiers portant le même nom sont conservés sans être écrasés.",
+   "Les exportations et la licence sont enregistrées pour éviter les fichiers incomplets en cas d'interruption. Le programme conserve aussi une copie de sauvegarde de la licence.",
+   "Si vous avez déjà la version 6.5.4, lancez le nouvel installateur : vos fichiers, votre licence, vos paramètres et vos modèles restent en place."
+  ],
+  "fin": "Nous vous conseillons de toujours conserver une copie de vos fichiers importants."
+ },
+ "de": {
+  "h": "DonorScribe 6.5.5 – Noch mehr Sorgfalt für Ihre Dateien",
+  "intro": "Wir haben die Verwaltung und Aufbewahrung Ihrer Dateien in DonorScribe verbessert.",
+  "items": [
+   "Beim Wiederholen von Aufgaben oder Ergänzen fehlender Untertitel bleiben vorhandene Dateien, auch manuell bearbeitete, unverändert. Neue Dateien erhalten einen anderen Namen, beispielsweise „Lektion (2).srt“.",
+   "Modelle: Vorhandene Ordner bleiben unverändert. Neue gleichnamige Ordner erhalten den Zusatz „.DonorScribe“. Nach Netzwerkfehlern werden offenbar beschädigte Ordner beiseitegelegt.",
+   "Bei der Stapelverarbeitung und beim Abrufen von Untertiteln von Webseiten bleiben gleichnamige Dateien erhalten und werden nicht überschrieben.",
+   "Exporte und Lizenz werden so gespeichert, dass bei Unterbrechungen unvollständige Dateien vermieden werden. Das Programm bewahrt außerdem eine Sicherungskopie der Lizenz auf.",
+   "Wenn Sie bereits Version 6.5.4 haben, starten Sie das neue Installationsprogramm. Ihre Dateien, Lizenz, Einstellungen und Modelle bleiben erhalten."
+  ],
+  "fin": "Wir empfehlen Ihnen, stets eine Kopie Ihrer wichtigen Dateien aufzubewahren."
+ },
+ "es": {
+  "h": "DonorScribe 6.5.5 – Aún más cuidado con tus archivos",
+  "intro": "Hemos mejorado la forma en que DonorScribe gestiona y conserva tus archivos.",
+  "items": [
+   "Al repetir tareas o completar subtítulos faltantes, los archivos existentes, incluso los corregidos manualmente, quedan intactos. Los nuevos se guardan al lado: «lección (2).srt».",
+   "Modelos: las carpetas existentes quedan intactas. Las nuevas homónimas reciben el sufijo «.DonorScribe». Tras errores de red, las carpetas aparentemente dañadas se guardan aparte.",
+   "Durante el procesamiento por lotes y al obtener subtítulos de sitios web, los archivos con el mismo nombre se conservan sin sobrescribirse.",
+   "Las exportaciones y la licencia se guardan para evitar archivos incompletos ante interrupciones. El programa conserva también una copia de seguridad de la licencia.",
+   "Si ya tienes la versión 6.5.4, ejecuta el nuevo instalador: tus archivos, licencia, ajustes y modelos permanecen en su sitio."
+  ],
+  "fin": "Te recomendamos conservar siempre una copia de tus archivos importantes."
+ }
+}
