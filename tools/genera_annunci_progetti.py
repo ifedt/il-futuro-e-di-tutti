@@ -27,7 +27,7 @@ CSS = ("<style>"
        "#ads-consent .sp-band-bt .button{flex:1 1 0;min-width:0;min-height:40px;padding:6px 8px;font-size:.8rem;line-height:1.2;white-space:normal;box-sizing:border-box}#ads-consent a{overflow-wrap:anywhere}"
        "#ads-consent [data-done]{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:14px}#ads-consent [data-done][hidden]{display:none}"
        "body:has(#ads-consent .sp-band:not([hidden])){padding-bottom:170px}#informativa-misurazione{overflow-wrap:anywhere}"
-       ".sp-fiducia{display:flex;gap:10px;align-items:center;margin:0 0 10px;font-size:.9rem;color:#173d3b}.sp-fiducia img{border-radius:50%;flex:none}"
+       ".sp-fiducia{display:flex;gap:10px;align-items:center;margin:0 0 10px;font-size:.9rem;color:#173d3b}.sp-fiducia img{border-radius:50%;flex:none}@media(min-width:900px){.spx-caso .sp-fiducia{max-width:calc(100% - 150px)}}"
        ".sp-torna{background:#fff8ec;padding:12px 0;border-bottom:1px solid #eadfc9}.sp-torna .button{white-space:normal}"
        "</style>")
 
