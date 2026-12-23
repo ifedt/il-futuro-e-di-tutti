@@ -40,10 +40,10 @@ def pre(l):
     return "" if l == "it" else f"/{l}"
 
 
-def band(l):
+def band(l, info_href="#informativa-misurazione"):
     x, a = TXT[l], A.TXT[l]
     return (f'<div id="ads-consent" role="region" aria-label="{e(a["cm_h"])}" data-saved-yes="{e(a["cm_saved_yes"])}" data-saved-no="{e(a["cm_saved_no"])}">'
-            f'<div class="sp-band" data-ask><p>{e(x["band_testo"])} <a href="#informativa-misurazione">{e(x["band_info"])}</a></p>'
+            f'<div class="sp-band" data-ask><p>{e(x["band_testo"])} <a href="{info_href}">{e(x["band_info"])}</a></p>'
             f'<div class="sp-band-bt"><button type="button" class="button button-secondary-dark" data-yes>{e(a["cm_yes"])}</button>'
             f'<button type="button" class="button button-secondary-dark" data-no>{e(a["cm_no"])}</button></div></div>'
             f'<div data-done hidden><p data-msg role="status"></p><button type="button" class="plain-cta" data-change>{e(a["cm_change"])}</button></div></div>')
@@ -100,6 +100,20 @@ def build(l):
     return page
 
 
+def fascia_arrivo(page, l):
+    """Pagine di arrivo degli annunci diverse dalla pagina dei progetti (ACCANTO informativa, associazione, come donare):
+    stessa fascia del consenso e stesso codice della pagina dei progetti. Chi dice «sì» qui viene riconosciuto come arrivato
+    da un annuncio anche quando, più avanti nella stessa visita, dona dalla pagina dei progetti (la scelta vale per la sessione)."""
+    assert 'id="ads-consent"' not in page, "fascia già presente"
+    blocco = f'<div class="container" id="misurazione-annunci">{band(l, pre(l) + "/sostieni-progetti/annunci/#informativa-misurazione")}</div>'
+    j = page.rindex("</main>") + len("</main>")   # dopo </main>: lo script dei contenuti italiani sostituisce tutto <main>, piè di pagina compreso
+    page = page[:j] + blocco + page[j:]
+    if "#ads-consent .sp-band{" not in page:
+        page = page.replace("</head>", CSS + "</head>", 1)
+    page = page.replace("</head>", "<style>#misurazione-annunci{font-size:.9rem;padding-bottom:16px}#misurazione-annunci [data-change]{background:none;border:0;padding:0;color:#173d3b;text-decoration:underline;font:inherit;cursor:pointer}</style></head>", 1)
+    return page.replace("</body>", A.ADS_SCRIPTS + "</body>", 1)
+
+
 def strip_torna(l):
     return (f'<div class="sp-torna"><div class="container"><a class="button button-coral" href="{pre(l)}/sostieni-progetti/annunci/">← {e(TXT[l]["come_donare"]["torna"])}</a></div></div>')
 
@@ -145,7 +159,7 @@ def main():
         for sub, testo in (("associazione", copia_con_ritorno(l, "chi-siamo", "associazione")), ("come-donare", come_donare(l))):
             d = os.path.join(base(l), "annunci", sub, "index.html")
             os.makedirs(os.path.dirname(d), exist_ok=True)
-            open(d, "w", encoding="utf-8").write(testo)
+            open(d, "w", encoding="utf-8").write(fascia_arrivo(testo, l))
     print("ok", len(G.LANGS), "pagine /sostieni-progetti/annunci/ (+ associazione, come-donare)")
 
 

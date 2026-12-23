@@ -48,7 +48,7 @@ def build(l):
     for x in G.LANGS:   # la barra lingue porta alla stessa pagina nelle altre lingue (se già scritta), altrimenti alla pagina annunci
         dest = "accanto/" if x in TUTTI else ""
         page = page.replace(f'href="{G.url(x, "tax")}" hreflang="{x}"', f'href="{pre(x)}/sostieni-progetti/annunci/{dest}" hreflang="{x}"')
-    return page
+    return P.fascia_arrivo(page, l)   # stessa fascia del consenso della pagina dei progetti
 
 
 if __name__ == "__main__":
