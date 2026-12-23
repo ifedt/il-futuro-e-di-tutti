@@ -1,0 +1,62 @@
+{
+ "it": {
+  "cta_scegli": "Scegli un progetto",
+  "cta_libera": "Dona liberamente",
+  "nav_aria": "Vai al progetto",
+  "breve": [
+   "Sostegno psicologico",
+   "ACCANTO",
+   "Autonomia",
+   "Benessere",
+   "Accademia"
+  ]
+ },
+ "en": {
+  "cta_scegli": "Choose a project",
+  "cta_libera": "Donate to the association",
+  "nav_aria": "Go to project",
+  "breve": [
+   "Psychological support",
+   "ACCANTO",
+   "Independence",
+   "Well-being",
+   "Academy"
+  ]
+ },
+ "fr": {
+  "cta_scegli": "Choisissez un projet",
+  "cta_libera": "Faites un don à l'association",
+  "nav_aria": "Aller au projet",
+  "breve": [
+   "Soutien psychologique",
+   "ACCANTO",
+   "Autonomie",
+   "Bien-être",
+   "Académie"
+  ]
+ },
+ "de": {
+  "cta_scegli": "Wählen Sie ein Projekt",
+  "cta_libera": "Spenden Sie für den Verein",
+  "nav_aria": "Zum Projekt",
+  "breve": [
+   "Psychologische Unterstützung",
+   "ACCANTO",
+   "Selbstständigkeit",
+   "Wohlbefinden",
+   "Akademie"
+  ]
+ },
+ "es": {
+  "cta_scegli": "Elige un proyecto",
+  "cta_libera": "Dona a la asociación",
+  "nav_aria": "Ir al proyecto",
+  "breve": [
+   "Apoyo psicológico",
+   "ACCANTO",
+   "Autonomía",
+   "Bienestar",
+   "Academia"
+  ]
+ }
+}

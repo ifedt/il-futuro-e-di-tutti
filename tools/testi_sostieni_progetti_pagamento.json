@@ -1,0 +1,37 @@
+{
+ "it": {
+  "causale_hint": "Scrivi nella causale del bonifico il codice del progetto scelto (P1, P2, P3, P4 o P5). Esempio: Erogazione liberale P3. Non inserire dati personali.",
+  "solo_bonifico": "Oggi puoi sostenere questo progetto con un bonifico bancario. Trovi i dati qui sotto.",
+  "errore_scelta": "Scegli un importo o inseriscine uno di almeno 5 €.",
+  "codici_titolo": "Codici dei progetti per la causale",
+  "sostieni_label": "Stai sostenendo:"
+ },
+ "en": {
+  "causale_hint": "Include the code of your chosen project (P1, P2, P3, P4 or P5) in the bank transfer reference. Example: Charitable donation P3. Do not include personal data.",
+  "solo_bonifico": "Today you can support this project by bank transfer. You'll find the details below.",
+  "errore_scelta": "Choose an amount or enter at least €5.",
+  "codici_titolo": "Project codes for the payment reference",
+  "sostieni_label": "You are supporting:"
+ },
+ "fr": {
+  "causale_hint": "Indiquez le code du projet choisi (P1, P2, P3, P4 ou P5) dans le libellé du virement. Exemple : Don P3. N'indiquez aucune donnée personnelle.",
+  "solo_bonifico": "Aujourd'hui, vous pouvez soutenir ce projet par virement bancaire. Vous trouverez les coordonnées ci-dessous.",
+  "errore_scelta": "Choisissez un montant ou saisissez au moins 5 €.",
+  "codici_titolo": "Codes des projets pour le libellé du virement",
+  "sostieni_label": "Vous soutenez :"
+ },
+ "de": {
+  "causale_hint": "Geben Sie im Verwendungszweck der Überweisung den Code des gewählten Projekts (P1, P2, P3, P4 oder P5) an. Beispiel: Spende P3. Geben Sie keine personenbezogenen Daten an.",
+  "solo_bonifico": "Heute können Sie dieses Projekt per Banküberweisung unterstützen. Die Bankverbindung finden Sie unten.",
+  "errore_scelta": "Wählen Sie einen Betrag oder geben Sie mindestens 5 € ein.",
+  "codici_titolo": "Projektcodes für den Verwendungszweck",
+  "sostieni_label": "Sie unterstützen:"
+ },
+ "es": {
+  "causale_hint": "Indica el código del proyecto elegido (P1, P2, P3, P4 o P5) en el concepto de la transferencia. Ejemplo: Donación voluntaria P3. No incluyas datos personales.",
+  "solo_bonifico": "Hoy puedes apoyar este proyecto mediante transferencia bancaria. Encontrarás los datos a continuación.",
+  "errore_scelta": "Elige un importe o introduce al menos 5 €.",
+  "codici_titolo": "Códigos de los proyectos para el concepto",
+  "sostieni_label": "Estás apoyando:"
+ }
+}

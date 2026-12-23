@@ -1,0 +1,522 @@
+{
+ "it": {
+  "title": "Progetto di Vita e Dopo di Noi | ACCANTO",
+  "meta_description": "Scopri cos'è il Progetto di Vita per le persone con disabilità, come funziona il Dopo di Noi e a quali enti rivolgerti per iniziare.",
+  "h1": "Progetto di Vita e Dopo di Noi: da dove iniziare",
+  "lead": "Se stai cercando informazioni per te o per una persona cara, orientarti tra diritti, servizi e procedure può essere difficile. In questa pagina trovi una spiegazione semplice del Progetto di Vita e del Dopo di Noi, con alcuni riferimenti da cui partire.",
+  "avviso": "Questa pagina offre informazioni generali e non costituisce una consulenza legale. Le regole possono cambiare: verifica sempre le informazioni presso gli enti competenti.",
+  "sezioni": [
+   {
+    "id": "progetto-di-vita",
+    "h2": "Che cos'è il Progetto di Vita",
+    "paragrafi": [
+     "Il Progetto di Vita individuale, personalizzato e partecipato, previsto dal decreto legislativo 3 maggio 2024, n. 62, parte dai desideri, dalle aspettative e dalle preferenze della persona con disabilità.",
+     "Il suo obiettivo è individuare e coordinare i sostegni necessari alla qualità della vita, rispettando le scelte della persona sui contesti in cui desidera vivere.",
+     "La persona già riconosciuta con disabilità può richiederlo a qualsiasi età e in qualsiasi momento, anche facendosi aiutare da una persona di fiducia.",
+     "Il Progetto di Vita non sostituisce il Piano Educativo Individualizzato (PEI) della scuola. Ha un orizzonte più ampio, che comprende la salute, l'abitare, il lavoro e la partecipazione alla vita sociale.",
+     "La riforma della disabilità è in corso di attuazione. Dal 1° gennaio 2027 l'INPS applica in tutta Italia la nuova procedura di valutazione di base della disabilità. Per sapere a chi presentare la richiesta del Progetto di Vita e quali tempi sono previsti nel tuo territorio, rivolgiti all'Ambito territoriale sociale e consulta le fonti ufficiali.",
+     "In generale, il percorso prevede questi passaggi:"
+    ],
+    "elenco": [
+     "Presentazione della richiesta all'Ambito territoriale sociale di residenza o all'altro ente indicato dalla Regione.",
+     "Comunicazione di avvio del procedimento.",
+     "Valutazione multidimensionale, che considera le esigenze della persona nei diversi ambiti della vita.",
+     "Sostegno alla partecipazione della persona e definizione degli interventi.",
+     "Definizione del budget di progetto, che riunisce in modo flessibile risorse professionali, umane, tecnologiche ed economiche.",
+     "Approvazione e sottoscrizione del progetto.",
+     "Monitoraggio del percorso."
+    ]
+   },
+   {
+    "id": "dopo-di-noi",
+    "h2": "Che cos'è il Dopo di Noi",
+    "paragrafi": [
+     "Pensare al futuro di una persona cara, quando la famiglia non potrà più occuparsi di lei, è una preoccupazione comprensibile.",
+     "La legge 22 giugno 2016, n. 112, conosciuta come legge sul Dopo di Noi, prevede misure di sostegno per le persone con disabilità grave prive del sostegno familiare. I requisiti di accesso sono definiti dal decreto del 23 novembre 2016.",
+     "L'obiettivo è favorire la massima autonomia e indipendenza possibile, promuovendo soluzioni di vita in ambienti simili alla casa familiare.",
+     "Un Fondo statale finanzia queste misure attraverso risorse ripartite ogni anno tra le Regioni. L'attuazione concreta spetta ai Comuni e agli Ambiti territoriali. Tra le misure finanziabili:"
+    ],
+    "elenco": [
+     "Percorsi di accompagnamento verso una vita fuori dalla famiglia di origine.",
+     "Sostegno alla vita quotidiana in abitazioni di tipo familiare o condivise.",
+     "Programmi per acquisire competenze di vita quotidiana, anche attraverso tirocini.",
+     "Soluzioni abitative innovative.",
+     "Permanenze temporanee in strutture, quando necessario e in via residuale."
+    ]
+   },
+   {
+    "id": "da-dove-iniziare",
+    "h2": "Da dove iniziare",
+    "paragrafi": [
+     "Non devi conoscere tutte le norme per fare il primo passo. Puoi cominciare chiedendo informazioni agli enti del tuo territorio."
+    ],
+    "elenco": [
+     "Rivolgiti al servizio sociale del tuo Comune o all'Ambito territoriale sociale di riferimento.",
+     "Chiedi informazioni sul Progetto di Vita, sul Dopo di Noi e sulle opportunità di vita indipendente.",
+     "Informati sui requisiti e sulle procedure previste nel tuo territorio.",
+     "Se lo desideri, fatti accompagnare da una persona di fiducia."
+    ]
+   },
+   {
+    "id": "cosa-vuole-fare-accanto",
+    "h2": "Cosa vuole fare ACCANTO",
+    "paragrafi": [
+     "Con il progetto ACCANTO vogliamo rendere più semplice per le famiglie orientarsi tra servizi, diritti, opportunità e procedure.",
+     "L'obiettivo sarà mettere a disposizione volontari e operatori formati per accompagnare le famiglie nelle loro scelte, anche nei percorsi del Progetto di Vita e del Dopo di Noi.",
+     "Vogliamo inoltre sviluppare un'applicazione web che renda le informazioni più comprensibili e aiuti le persone a orientarsi in autonomia.",
+     "Per realizzare il progetto vogliamo raccogliere 9.250 €. ACCANTO non è ancora finanziato né attivo: al momento non possiamo ricevere richieste personali di aiuto attraverso questo servizio. Il progetto non prevederà consulenze legali."
+    ],
+    "elenco": []
+   },
+   {
+    "id": "sostieni",
+    "h2": "Se vuoi sostenere ACCANTO",
+    "paragrafi": [
+     "Se condividi gli obiettivi di ACCANTO, puoi contribuire alla sua realizzazione con una donazione libera e volontaria."
+    ],
+    "elenco": []
+   }
+  ],
+  "cta_label": "Scopri e sostieni ACCANTO",
+  "cta_nota": "Puoi consultare liberamente queste informazioni, senza alcun obbligo di donazione.",
+  "fonti_h": "Fonti ufficiali",
+  "fonti": [
+   {
+    "id": "gazzetta_dlgs62",
+    "etichetta": "Normattiva – Decreto legislativo 3 maggio 2024, n. 62 (Gazzetta Ufficiale n. 111 del 14/05/2024)"
+   },
+   {
+    "id": "manuale_progetto_vita",
+    "etichetta": "Ministro per le disabilità – Manuale sul Progetto di Vita individuale, personalizzato e partecipato"
+   },
+   {
+    "id": "inps_comunicato",
+    "etichetta": "INPS – Comunicato stampa del 15/12/2026 sulla riforma della disabilità dal 1° gennaio 2027"
+   },
+   {
+    "id": "gazzetta_l112",
+    "etichetta": "Gazzetta Ufficiale – Legge 22 giugno 2016, n. 112 (Dopo di Noi)"
+   },
+   {
+    "id": "lavoro_dopo_di_noi",
+    "etichetta": "Ministero del Lavoro e delle Politiche Sociali – Dopo di Noi"
+   }
+  ]
+ },
+ "en": {
+  "title": "Progetto di Vita and Dopo di Noi | ACCANTO",
+  "meta_description": "Learn about the Progetto di Vita (individual life plan) for people with disabilities, how Dopo di Noi (After Us) works and where to start.",
+  "h1": "Progetto di Vita and Dopo di Noi: where to start",
+  "lead": "If you are looking for information for yourself or a loved one, navigating rights, services and procedures can be difficult. This page offers a simple explanation of the Progetto di Vita (individual life plan) and Dopo di Noi (After Us, planning for a future without family support), with some useful references to help you get started.",
+  "avviso": "This page provides general information and does not constitute legal advice. Rules may change: always check the information with the relevant authorities.",
+  "sezioni": [
+   {
+    "id": "progetto-di-vita",
+    "h2": "What is the Progetto di Vita?",
+    "paragrafi": [
+     "The individual, personalised and participatory Progetto di Vita (individual life plan), provided for by Decreto legislativo No. 62 of 3 May 2024 (Italian legislative decree), starts with the wishes, expectations and preferences of the person with a disability.",
+     "Its purpose is to identify and coordinate the support needed for quality of life, respecting the person's choices about the environments in which they wish to live.",
+     "Anyone whose disability has already been officially recognised can request it at any age and at any time, with the help of someone they trust if they wish.",
+     "The Progetto di Vita does not replace the school's Piano Educativo Individualizzato (PEI, individualised education plan). It has a broader scope, covering health, housing, employment and participation in social life.",
+     "The disability reform is being implemented. From 1 January 2027, INPS (Italy's national social security institute) applies the new basic disability assessment procedure throughout Italy. To find out where to submit your Progetto di Vita application and what timeframes apply in your area, contact your Ambito territoriale sociale (local social services district) and consult the official sources.",
+     "In general, the process involves the following steps:"
+    ],
+    "elenco": [
+     "Submit an application to the Ambito territoriale sociale for your place of residence or another authority designated by the Regione (regional authority).",
+     "Receive notification that the procedure has begun.",
+     "Multidimensional assessment, considering the person's needs across different areas of life.",
+     "Support for the person's participation and definition of the interventions.",
+     "Definition of the project budget, which flexibly combines professional, human, technological and financial resources.",
+     "Approval and signing of the project.",
+     "Monitoring of the process."
+    ]
+   },
+   {
+    "id": "dopo-di-noi",
+    "h2": "What is Dopo di Noi?",
+    "paragrafi": [
+     "Thinking about the future of a loved one when their family can no longer care for them is an understandable concern.",
+     "Legge No. 112 of 22 June 2016 (Italian law), known as the Dopo di Noi law (After Us), provides support measures for people with severe disabilities who lack family support. Eligibility requirements are defined by the Decreto of 23 November 2016 (Italian decree).",
+     "The aim is to foster the greatest possible autonomy and independence by promoting living arrangements in environments similar to the family home.",
+     "A national fund finances these measures through resources allocated annually to the Regioni (regional authorities). Implementation is the responsibility of the Comuni (municipalities) and Ambiti territoriali (local service districts). Measures eligible for funding include:"
+    ],
+    "elenco": [
+     "Support programmes for moving towards life outside the family of origin.",
+     "Support with everyday life in family-style or shared housing.",
+     "Programmes for acquiring daily living skills, including through work placements.",
+     "Innovative housing solutions.",
+     "Temporary stays in residential facilities, when necessary and as a last resort."
+    ]
+   },
+   {
+    "id": "da-dove-iniziare",
+    "h2": "Where to start",
+    "paragrafi": [
+     "You do not need to know every regulation to take the first step. You can start by asking your local authorities for information."
+    ],
+    "elenco": [
+     "Contact the social services department of your Comune (municipality) or your Ambito territoriale sociale (local social services district).",
+     "Ask about the Progetto di Vita (individual life plan), Dopo di Noi (After Us) and independent living opportunities.",
+     "Find out about the requirements and procedures that apply in your area.",
+     "If you wish, ask someone you trust to accompany you."
+    ]
+   },
+   {
+    "id": "cosa-vuole-fare-accanto",
+    "h2": "What ACCANTO aims to do",
+    "paragrafi": [
+     "Through ACCANTO, we want to make it easier for families to navigate services, rights, opportunities and procedures.",
+     "The aim will be to make trained volunteers and support workers available to guide families in their decisions, including the processes relating to the Progetto di Vita (individual life plan) and Dopo di Noi (After Us).",
+     "We also want to develop a web application that makes information easier to understand and helps people find their way independently.",
+     "To carry out the project, we want to raise €9,250. ACCANTO is not yet funded or active: at present, we cannot accept individual requests for help through this service. The project will not provide legal advice."
+    ],
+    "elenco": []
+   },
+   {
+    "id": "sostieni",
+    "h2": "If you would like to support ACCANTO",
+    "paragrafi": [
+     "If you share ACCANTO's aims, you can contribute to making the project possible through a voluntary donation."
+    ],
+    "elenco": []
+   }
+  ],
+  "cta_label": "Discover and support ACCANTO",
+  "cta_nota": "You can freely access this information without any obligation to donate.",
+  "fonti_h": "Official sources",
+  "fonti": [
+   {
+    "id": "gazzetta_dlgs62",
+    "etichetta": "Normattiva (Italian legislation database) – Decreto legislativo No. 62 of 3 May 2024 (legislative decree; Gazzetta Ufficiale, Italy's official gazette, No. 111 of 14 May 2024) (in Italian)"
+   },
+   {
+    "id": "manuale_progetto_vita",
+    "etichetta": "Ministro per le disabilità (Italian Minister for Disabilities) – Handbook on the individual, personalised and participatory Progetto di Vita (individual life plan) (in Italian)"
+   },
+   {
+    "id": "inps_comunicato",
+    "etichetta": "INPS (Italy's national social security institute) – Press release of 15 December 2026 on the disability reform from 1 January 2027 (in Italian)"
+   },
+   {
+    "id": "gazzetta_l112",
+    "etichetta": "Gazzetta Ufficiale (Italy's official gazette) – Legge No. 112 of 22 June 2016 (Dopo di Noi, After Us law) (in Italian)"
+   },
+   {
+    "id": "lavoro_dopo_di_noi",
+    "etichetta": "Ministero del Lavoro e delle Politiche Sociali (Italian Ministry of Labour and Social Policies) – Dopo di Noi (After Us) (in Italian)"
+   }
+  ]
+ },
+ "fr": {
+  "title": "Progetto di Vita et Dopo di Noi | ACCANTO",
+  "meta_description": "Découvrez le Progetto di Vita (projet de vie) pour les personnes handicapées, le Dopo di Noi (Après Nous) et les organismes auxquels vous adresser.",
+  "h1": "Progetto di Vita et Dopo di Noi : par où commencer",
+  "lead": "Si vous recherchez des informations pour vous-même ou pour un proche, il peut être difficile de vous orienter parmi les droits, les services et les démarches. Cette page vous propose une explication simple du Progetto di Vita (projet de vie) et du Dopo di Noi (Après Nous, préparation d'un avenir sans soutien familial), avec quelques références pour commencer.",
+  "avviso": "Cette page fournit des informations générales et ne constitue pas un conseil juridique. Les règles peuvent changer : vérifiez toujours les informations auprès des organismes compétents.",
+  "sezioni": [
+   {
+    "id": "progetto-di-vita",
+    "h2": "Qu'est-ce que le Progetto di Vita ?",
+    "paragrafi": [
+     "Le Progetto di Vita (projet de vie) individuel, personnalisé et participatif, prévu par le Decreto legislativo n° 62 du 3 mai 2024 (décret législatif italien), part des souhaits, des attentes et des préférences de la personne en situation de handicap.",
+     "Son objectif est d'identifier et de coordonner les soutiens nécessaires à la qualité de vie, en respectant les choix de la personne concernant les milieux dans lesquels elle souhaite vivre.",
+     "Toute personne dont le handicap a déjà été officiellement reconnu peut en faire la demande à tout âge et à tout moment, en se faisant éventuellement aider par une personne de confiance.",
+     "Le Progetto di Vita ne remplace pas le Piano Educativo Individualizzato (PEI, plan éducatif individualisé de l'école). Sa portée est plus large : il concerne la santé, le logement, le travail et la participation à la vie sociale.",
+     "La réforme du handicap est en cours de mise en œuvre. À partir du 1er janvier 2027, l'INPS (Institut national italien de prévoyance sociale) applique dans toute l'Italie la nouvelle procédure d'évaluation de base du handicap. Pour savoir à qui adresser votre demande de Progetto di Vita et quels délais sont prévus dans votre territoire, adressez-vous à l'Ambito territoriale sociale (circonscription locale des services sociaux) et consultez les sources officielles.",
+     "En général, le parcours comprend les étapes suivantes :"
+    ],
+    "elenco": [
+     "Dépôt de la demande auprès de l'Ambito territoriale sociale du lieu de résidence ou d'un autre organisme désigné par la Regione (autorité régionale).",
+     "Notification de l'ouverture de la procédure.",
+     "Évaluation multidimensionnelle, qui prend en compte les besoins de la personne dans les différents domaines de sa vie.",
+     "Soutien à la participation de la personne et définition des interventions.",
+     "Définition du budget du projet, qui réunit de manière flexible les ressources professionnelles, humaines, technologiques et financières.",
+     "Approbation et signature du projet.",
+     "Suivi du parcours."
+    ]
+   },
+   {
+    "id": "dopo-di-noi",
+    "h2": "Qu'est-ce que le Dopo di Noi ?",
+    "paragrafi": [
+     "Penser à l'avenir d'un proche lorsque sa famille ne pourra plus s'occuper de lui est une préoccupation compréhensible.",
+     "La Legge n° 112 du 22 juin 2016 (loi italienne), connue sous le nom de loi sur le Dopo di Noi (Après Nous), prévoit des mesures de soutien pour les personnes en situation de handicap grave privées de soutien familial. Les conditions d'accès sont définies par le Decreto du 23 novembre 2016 (décret italien).",
+     "L'objectif est de favoriser la plus grande autonomie et indépendance possible, en encourageant des solutions de vie dans des environnements semblables au domicile familial.",
+     "Un fonds national finance ces mesures grâce à des ressources réparties chaque année entre les Regioni (autorités régionales). Leur mise en œuvre relève des Comuni (communes) et des Ambiti territoriali (circonscriptions locales de services). Parmi les mesures pouvant être financées :"
+    ],
+    "elenco": [
+     "Parcours d'accompagnement vers une vie en dehors de la famille d'origine.",
+     "Soutien à la vie quotidienne dans des logements de type familial ou partagés.",
+     "Programmes d'acquisition de compétences de la vie quotidienne, notamment par des stages.",
+     "Solutions de logement innovantes.",
+     "Séjours temporaires en établissement, lorsque cela est nécessaire et en dernier recours."
+    ]
+   },
+   {
+    "id": "da-dove-iniziare",
+    "h2": "Par où commencer",
+    "paragrafi": [
+     "Vous n'avez pas besoin de connaître toutes les règles pour faire le premier pas. Vous pouvez commencer par demander des informations aux organismes de votre territoire."
+    ],
+    "elenco": [
+     "Adressez-vous au service social de votre Comune (commune) ou à votre Ambito territoriale sociale (circonscription locale des services sociaux).",
+     "Demandez des informations sur le Progetto di Vita (projet de vie), le Dopo di Noi (Après Nous) et les possibilités de vie autonome.",
+     "Renseignez-vous sur les conditions et les démarches prévues dans votre territoire.",
+     "Si vous le souhaitez, faites-vous accompagner par une personne de confiance."
+    ]
+   },
+   {
+    "id": "cosa-vuole-fare-accanto",
+    "h2": "Ce que souhaite faire ACCANTO",
+    "paragrafi": [
+     "Avec le projet ACCANTO, nous souhaitons aider les familles à s'orienter plus facilement parmi les services, les droits, les possibilités et les démarches.",
+     "L'objectif sera de mettre à disposition des bénévoles et des intervenants formés pour accompagner les familles dans leurs choix, notamment dans les démarches liées au Progetto di Vita (projet de vie) et au Dopo di Noi (Après Nous).",
+     "Nous souhaitons également développer une application web qui rende les informations plus compréhensibles et aide les personnes à s'orienter de manière autonome.",
+     "Pour réaliser ce projet, nous souhaitons collecter 9 250 €. ACCANTO n'est pas encore financé ni actif : pour le moment, nous ne pouvons pas recevoir de demandes individuelles d'aide par l'intermédiaire de ce service. Le projet ne proposera pas de conseils juridiques."
+    ],
+    "elenco": []
+   },
+   {
+    "id": "sostieni",
+    "h2": "Si vous souhaitez soutenir ACCANTO",
+    "paragrafi": [
+     "Si vous partagez les objectifs d'ACCANTO, vous pouvez contribuer à sa réalisation par un don libre et volontaire."
+    ],
+    "elenco": []
+   }
+  ],
+  "cta_label": "Découvrez et soutenez ACCANTO",
+  "cta_nota": "Vous pouvez consulter librement ces informations, sans aucune obligation de faire un don.",
+  "fonti_h": "Sources officielles",
+  "fonti": [
+   {
+    "id": "gazzetta_dlgs62",
+    "etichetta": "Normattiva (base de données de la législation italienne) – Decreto legislativo n° 62 du 3 mai 2024 (décret législatif ; Gazzetta Ufficiale, journal officiel italien, n° 111 du 14 mai 2024) (en italien)"
+   },
+   {
+    "id": "manuale_progetto_vita",
+    "etichetta": "Ministro per le disabilità (ministre italien chargé du handicap) – Manuel sur le Progetto di Vita (projet de vie) individuel, personnalisé et participatif (en italien)"
+   },
+   {
+    "id": "inps_comunicato",
+    "etichetta": "INPS (Institut national italien de prévoyance sociale) – Communiqué de presse du 15 décembre 2026 sur la réforme du handicap à partir du 1er janvier 2027 (en italien)"
+   },
+   {
+    "id": "gazzetta_l112",
+    "etichetta": "Gazzetta Ufficiale (journal officiel italien) – Legge n° 112 du 22 juin 2016 (loi sur le Dopo di Noi, Après Nous) (en italien)"
+   },
+   {
+    "id": "lavoro_dopo_di_noi",
+    "etichetta": "Ministero del Lavoro e delle Politiche Sociali (ministère italien du Travail et des Politiques sociales) – Dopo di Noi (Après Nous) (en italien)"
+   }
+  ]
+ },
+ "de": {
+  "title": "Progetto di Vita und Dopo di Noi | ACCANTO",
+  "meta_description": "Erfahren Sie, was Progetto di Vita (Lebensplan) für Menschen mit Behinderungen und Dopo di Noi (Nach uns) bedeuten und an wen Sie sich wenden können.",
+  "h1": "Progetto di Vita und Dopo di Noi: Wo fangen Sie an?",
+  "lead": "Wenn Sie Informationen für sich selbst oder einen nahestehenden Menschen suchen, kann es schwierig sein, sich zwischen Rechten, Angeboten und Verfahren zurechtzufinden. Auf dieser Seite finden Sie eine einfache Erklärung zum Progetto di Vita (individueller Lebensplan) und zum Dopo di Noi (Nach uns, Vorbereitung auf eine Zukunft ohne familiäre Unterstützung) sowie einige hilfreiche Anlaufstellen für den Einstieg.",
+  "avviso": "Diese Seite bietet allgemeine Informationen und stellt keine Rechtsberatung dar. Die Regelungen können sich ändern: Überprüfen Sie die Informationen stets bei den zuständigen Stellen.",
+  "sezioni": [
+   {
+    "id": "progetto-di-vita",
+    "h2": "Was ist der Progetto di Vita?",
+    "paragrafi": [
+     "Der individuelle, personalisierte und unter Beteiligung der betroffenen Person erstellte Progetto di Vita (individueller Lebensplan), der im Decreto legislativo Nr. 62 vom 3. Mai 2024 (italienisches Gesetzesdekret) vorgesehen ist, geht von den Wünschen, Erwartungen und persönlichen Vorstellungen des Menschen mit Behinderung aus.",
+     "Sein Ziel ist es, die für die Lebensqualität notwendigen Unterstützungsmaßnahmen zu bestimmen und zu koordinieren. Dabei werden die Entscheidungen der Person darüber respektiert, in welchem Umfeld sie leben möchte.",
+     "Menschen, deren Behinderung bereits offiziell anerkannt wurde, können den Lebensplan in jedem Alter und jederzeit beantragen. Dabei können sie sich auch von einer Vertrauensperson unterstützen lassen.",
+     "Der Progetto di Vita ersetzt nicht den Piano Educativo Individualizzato (PEI, individuellen schulischen Bildungsplan). Er umfasst einen größeren Lebensbereich, zu dem Gesundheit, Wohnen, Arbeit und die Teilnahme am gesellschaftlichen Leben gehören.",
+     "Die Reform im Bereich Behinderung wird derzeit umgesetzt. Ab dem 1. Januar 2027 wendet INPS (Italiens nationales Sozialversicherungsinstitut) das neue Verfahren zur grundlegenden Feststellung einer Behinderung in ganz Italien an. Um zu erfahren, wo Sie den Progetto di Vita beantragen können und welche Fristen in Ihrem Gebiet vorgesehen sind, wenden Sie sich an den Ambito territoriale sociale (örtlicher Sozialdienstbezirk) und informieren Sie sich anhand der offiziellen Quellen.",
+     "Im Allgemeinen umfasst das Verfahren folgende Schritte:"
+    ],
+    "elenco": [
+     "Antragstellung beim Ambito territoriale sociale des Wohnortes oder bei einer anderen von der Regione (Regionalverwaltung) bestimmten Stelle.",
+     "Mitteilung über die Einleitung des Verfahrens.",
+     "Mehrdimensionale Beurteilung, die die Bedürfnisse der Person in verschiedenen Lebensbereichen berücksichtigt.",
+     "Unterstützung bei der Beteiligung der Person und Festlegung der Maßnahmen.",
+     "Festlegung des Projektbudgets, das berufliche, personelle, technologische und finanzielle Ressourcen flexibel miteinander verbindet.",
+     "Genehmigung und Unterzeichnung des Projekts.",
+     "Begleitende Überprüfung des Verlaufs."
+    ]
+   },
+   {
+    "id": "dopo-di-noi",
+    "h2": "Was ist Dopo di Noi?",
+    "paragrafi": [
+     "Sich Gedanken über die Zukunft eines nahestehenden Menschen zu machen, wenn die Familie nicht mehr für ihn sorgen kann, ist eine verständliche Sorge.",
+     "Die Legge Nr. 112 vom 22. Juni 2016 (italienisches Gesetz), bekannt als Gesetz zum Dopo di Noi (Nach uns), sieht Unterstützungsmaßnahmen für Menschen mit schweren Behinderungen ohne familiäre Unterstützung vor. Die Zugangsvoraussetzungen sind im Decreto vom 23. November 2016 (italienischer Erlass) festgelegt.",
+     "Ziel ist es, größtmögliche Selbstständigkeit und Unabhängigkeit zu fördern, indem Wohn- und Lebensformen in einem Umfeld ermöglicht werden, das dem familiären Zuhause ähnelt.",
+     "Ein staatlicher Fonds finanziert diese Maßnahmen mit Mitteln, die jährlich auf die Regioni (Regionalverwaltungen) verteilt werden. Die konkrete Umsetzung liegt bei den Comuni (Gemeinden) und den Ambiti territoriali (örtlichen Dienstleistungsbezirken). Zu den Maßnahmen, die finanziert werden können, gehören:"
+    ],
+    "elenco": [
+     "Begleitprogramme für den Übergang zu einem Leben außerhalb der Herkunftsfamilie.",
+     "Unterstützung im Alltag in familienähnlichen oder gemeinschaftlichen Wohnformen.",
+     "Programme zum Erwerb von Alltagskompetenzen, auch durch Praktika.",
+     "Innovative Wohnlösungen.",
+     "Vorübergehende Aufenthalte in Einrichtungen, wenn dies notwendig ist und als letzte Möglichkeit."
+    ]
+   },
+   {
+    "id": "da-dove-iniziare",
+    "h2": "Wo fangen Sie an?",
+    "paragrafi": [
+     "Sie müssen nicht alle Regelungen kennen, um den ersten Schritt zu machen. Sie können zunächst bei den zuständigen Stellen in Ihrem Gebiet um Informationen bitten."
+    ],
+    "elenco": [
+     "Wenden Sie sich an den Sozialdienst Ihres Comune (Gemeinde) oder an den zuständigen Ambito territoriale sociale (örtlicher Sozialdienstbezirk).",
+     "Erkundigen Sie sich nach dem Progetto di Vita (individueller Lebensplan), dem Dopo di Noi (Nach uns) und den Möglichkeiten eines selbstständigen Lebens.",
+     "Informieren Sie sich über die Voraussetzungen und Verfahren in Ihrem Gebiet.",
+     "Wenn Sie möchten, lassen Sie sich von einer Vertrauensperson begleiten."
+    ]
+   },
+   {
+    "id": "cosa-vuole-fare-accanto",
+    "h2": "Was ACCANTO erreichen möchte",
+    "paragrafi": [
+     "Mit dem Projekt ACCANTO möchten wir es Familien erleichtern, sich zwischen Angeboten, Rechten, Möglichkeiten und Verwaltungsverfahren zurechtzufinden.",
+     "Ziel wird es sein, geschulte Ehrenamtliche und Mitarbeitende zur Verfügung zu stellen, die Familien bei ihren Entscheidungen begleiten, auch bei den Verfahren rund um den Progetto di Vita (individueller Lebensplan) und den Dopo di Noi (Nach uns).",
+     "Außerdem möchten wir eine Webanwendung entwickeln, die Informationen verständlicher macht und Menschen dabei hilft, sich selbstständig zurechtzufinden.",
+     "Für die Umsetzung des Projekts möchten wir 9.250 € sammeln. ACCANTO ist noch nicht finanziert und noch nicht aktiv: Derzeit können wir über dieses Angebot keine persönlichen Hilfeanfragen entgegennehmen. Das Projekt wird keine Rechtsberatung anbieten."
+    ],
+    "elenco": []
+   },
+   {
+    "id": "sostieni",
+    "h2": "Wenn Sie ACCANTO unterstützen möchten",
+    "paragrafi": [
+     "Wenn Sie die Ziele von ACCANTO teilen, können Sie mit einer freiwilligen Spende zur Umsetzung des Projekts beitragen."
+    ],
+    "elenco": []
+   }
+  ],
+  "cta_label": "Entdecken und unterstützen Sie ACCANTO",
+  "cta_nota": "Sie können diese Informationen frei abrufen, ohne zu einer Spende verpflichtet zu sein.",
+  "fonti_h": "Offizielle Quellen",
+  "fonti": [
+   {
+    "id": "gazzetta_dlgs62",
+    "etichetta": "Normattiva (italienische Rechtsdatenbank) – Decreto legislativo Nr. 62 vom 3. Mai 2024 (Gesetzesdekret; Gazzetta Ufficiale, italienisches Amtsblatt, Nr. 111 vom 14. Mai 2024) (auf Italienisch)"
+   },
+   {
+    "id": "manuale_progetto_vita",
+    "etichetta": "Ministro per le disabilità (italienischer Minister für die Belange von Menschen mit Behinderungen) – Handbuch zum individuellen, personalisierten und unter Beteiligung der betroffenen Person erstellten Progetto di Vita (Lebensplan) (auf Italienisch)"
+   },
+   {
+    "id": "inps_comunicato",
+    "etichetta": "INPS (Italiens nationales Sozialversicherungsinstitut) – Pressemitteilung vom 15. Dezember 2026 zur Reform im Bereich Behinderung ab dem 1. Januar 2027 (auf Italienisch)"
+   },
+   {
+    "id": "gazzetta_l112",
+    "etichetta": "Gazzetta Ufficiale (italienisches Amtsblatt) – Legge Nr. 112 vom 22. Juni 2016 (Gesetz zum Dopo di Noi, Nach uns) (auf Italienisch)"
+   },
+   {
+    "id": "lavoro_dopo_di_noi",
+    "etichetta": "Ministero del Lavoro e delle Politiche Sociali (italienisches Ministerium für Arbeit und Sozialpolitik) – Dopo di Noi (Nach uns) (auf Italienisch)"
+   }
+  ]
+ },
+ "es": {
+  "title": "Progetto di Vita y Dopo di Noi | ACCANTO",
+  "meta_description": "Descubre el Progetto di Vita (proyecto de vida) para personas con discapacidad, cómo funciona el Dopo di Noi (Después de Nosotros) y dónde informarte.",
+  "h1": "Progetto di Vita y Dopo di Noi: por dónde empezar",
+  "lead": "Si buscas información para ti o para un ser querido, orientarte entre derechos, servicios y trámites puede resultar difícil. En esta página encontrarás una explicación sencilla del Progetto di Vita (proyecto de vida) y del Dopo di Noi (Después de Nosotros, preparación para un futuro sin apoyo familiar), con algunas referencias por las que empezar.",
+  "avviso": "Esta página ofrece información general y no constituye asesoramiento jurídico. Las normas pueden cambiar: verifica siempre la información con los organismos competentes.",
+  "sezioni": [
+   {
+    "id": "progetto-di-vita",
+    "h2": "Qué es el Progetto di Vita",
+    "paragrafi": [
+     "El Progetto di Vita (proyecto de vida) individual, personalizado y participativo, previsto por el Decreto legislativo n.º 62 del 3 de mayo de 2024 (decreto legislativo italiano), parte de los deseos, las expectativas y las preferencias de la persona con discapacidad.",
+     "Su objetivo es identificar y coordinar los apoyos necesarios para la calidad de vida, respetando las decisiones de la persona sobre los entornos en los que desea vivir.",
+     "Toda persona cuya discapacidad ya haya sido reconocida oficialmente puede solicitarlo a cualquier edad y en cualquier momento, incluso con la ayuda de una persona de confianza.",
+     "El Progetto di Vita no sustituye al Piano Educativo Individualizzato (PEI, plan educativo individualizado de la escuela). Tiene un alcance más amplio, que incluye la salud, la vivienda, el trabajo y la participación en la vida social.",
+     "La reforma de la discapacidad está en proceso de aplicación. A partir del 1 de enero de 2027, el INPS (Instituto Nacional de Previsión Social de Italia) aplica en toda Italia el nuevo procedimiento de evaluación básica de la discapacidad. Para saber a quién presentar tu solicitud del Progetto di Vita y qué plazos están previstos en tu territorio, dirígete al Ambito territoriale sociale (distrito territorial de servicios sociales) y consulta las fuentes oficiales.",
+     "En general, el proceso incluye los siguientes pasos:"
+    ],
+    "elenco": [
+     "Presentación de la solicitud al Ambito territoriale sociale del lugar de residencia o a otro organismo designado por la Regione (autoridad regional).",
+     "Comunicación del inicio del procedimiento.",
+     "Evaluación multidimensional, que tiene en cuenta las necesidades de la persona en los distintos ámbitos de su vida.",
+     "Apoyo a la participación de la persona y definición de las intervenciones.",
+     "Definición del presupuesto del proyecto, que reúne de forma flexible recursos profesionales, humanos, tecnológicos y económicos.",
+     "Aprobación y firma del proyecto.",
+     "Seguimiento del proceso."
+    ]
+   },
+   {
+    "id": "dopo-di-noi",
+    "h2": "Qué es el Dopo di Noi",
+    "paragrafi": [
+     "Pensar en el futuro de un ser querido cuando la familia ya no pueda cuidar de él es una preocupación comprensible.",
+     "La Legge n.º 112 del 22 de junio de 2016 (ley italiana), conocida como ley del Dopo di Noi (Después de Nosotros), contempla medidas de apoyo para las personas con discapacidad grave que carecen de apoyo familiar. Los requisitos de acceso están definidos por el Decreto del 23 de noviembre de 2016 (decreto italiano).",
+     "El objetivo es fomentar la mayor autonomía e independencia posibles, promoviendo soluciones de vida en entornos similares al hogar familiar.",
+     "Un fondo estatal financia estas medidas mediante recursos que se distribuyen cada año entre las Regioni (autoridades regionales). La aplicación concreta corresponde a los Comuni (municipios) y a los Ambiti territoriali (distritos territoriales de servicios). Entre las medidas que pueden financiarse se encuentran:"
+    ],
+    "elenco": [
+     "Programas de acompañamiento hacia una vida fuera de la familia de origen.",
+     "Apoyo a la vida cotidiana en viviendas de tipo familiar o compartidas.",
+     "Programas para adquirir habilidades de la vida cotidiana, también mediante periodos de prácticas.",
+     "Soluciones de vivienda innovadoras.",
+     "Estancias temporales en centros residenciales, cuando sea necesario y como último recurso."
+    ]
+   },
+   {
+    "id": "da-dove-iniziare",
+    "h2": "Por dónde empezar",
+    "paragrafi": [
+     "No necesitas conocer todas las normas para dar el primer paso. Puedes empezar solicitando información a los organismos de tu territorio."
+    ],
+    "elenco": [
+     "Dirígete al servicio social de tu Comune (municipio) o al Ambito territoriale sociale (distrito territorial de servicios sociales) que te corresponda.",
+     "Solicita información sobre el Progetto di Vita (proyecto de vida), el Dopo di Noi (Después de Nosotros) y las oportunidades de vida independiente.",
+     "Infórmate sobre los requisitos y los trámites previstos en tu territorio.",
+     "Si lo deseas, pide a una persona de confianza que te acompañe."
+    ]
+   },
+   {
+    "id": "cosa-vuole-fare-accanto",
+    "h2": "Qué quiere hacer ACCANTO",
+    "paragrafi": [
+     "Con el proyecto ACCANTO queremos facilitar que las familias se orienten entre servicios, derechos, oportunidades y trámites.",
+     "El objetivo será poner a disposición de las familias voluntarios y personal formado para acompañarlas en sus decisiones, también en los procesos relacionados con el Progetto di Vita (proyecto de vida) y el Dopo di Noi (Después de Nosotros).",
+     "También queremos desarrollar una aplicación web que haga la información más comprensible y ayude a las personas a orientarse de forma autónoma.",
+     "Para realizar el proyecto queremos recaudar 9.250 €. ACCANTO todavía no está financiado ni activo: por el momento no podemos recibir solicitudes individuales de ayuda a través de este servicio. El proyecto no ofrecerá asesoramiento jurídico."
+    ],
+    "elenco": []
+   },
+   {
+    "id": "sostieni",
+    "h2": "Si quieres apoyar ACCANTO",
+    "paragrafi": [
+     "Si compartes los objetivos de ACCANTO, puedes contribuir a su realización mediante una donación libre y voluntaria."
+    ],
+    "elenco": []
+   }
+  ],
+  "cta_label": "Descubre y apoya ACCANTO",
+  "cta_nota": "Puedes consultar libremente esta información, sin ninguna obligación de donar.",
+  "fonti_h": "Fuentes oficiales",
+  "fonti": [
+   {
+    "id": "gazzetta_dlgs62",
+    "etichetta": "Normattiva (base de datos de la legislación italiana) – Decreto legislativo n.º 62 del 3 de mayo de 2024 (decreto legislativo; Gazzetta Ufficiale, diario oficial italiano, n.º 111 del 14 de mayo de 2024) (en italiano)"
+   },
+   {
+    "id": "manuale_progetto_vita",
+    "etichetta": "Ministro per le disabilità (ministro italiano responsable de discapacidad) – Manual sobre el Progetto di Vita (proyecto de vida) individual, personalizado y participativo (en italiano)"
+   },
+   {
+    "id": "inps_comunicato",
+    "etichetta": "INPS (Instituto Nacional de Previsión Social de Italia) – Comunicado de prensa del 15 de diciembre de 2026 sobre la reforma de la discapacidad a partir del 1 de enero de 2027 (en italiano)"
+   },
+   {
+    "id": "gazzetta_l112",
+    "etichetta": "Gazzetta Ufficiale (diario oficial italiano) – Legge n.º 112 del 22 de junio de 2016 (ley del Dopo di Noi, Después de Nosotros) (en italiano)"
+   },
+   {
+    "id": "lavoro_dopo_di_noi",
+    "etichetta": "Ministero del Lavoro e delle Politiche Sociali (Ministerio de Trabajo y Políticas Sociales de Italia) – Dopo di Noi (Después de Nosotros) (en italiano)"
+   }
+  ]
+ }
+}
