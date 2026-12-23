@@ -737,8 +737,9 @@ def work_page(l):
 def accanto_page(l):
     heading, lead, listen, listen_p, guide, guide_p, connect, connect_p, contact = SITE[l]["accanto"]
     lead = RS(l, "acc_lead", lead); listen_p = RS(l, "acc_listen", listen_p); guide_p = RS(l, "acc_guide", guide_p); connect_p = RS(l, "acc_connect", connect_p)
-    cards = "".join(f'<article class="feature-card"><h2>{e(title)}</h2><p>{e(body)}</p></article>'
-                    for title, body in [(listen, listen_p), (guide, guide_p), (connect, connect_p)])
+    _ic = ["users", "route", "heart-handshake"]
+    cards = "".join(f'<article class="feature-card">{icon(_ic[k], "") if sx_on("accanto") else ""}<h2>{e(title)}</h2><p>{e(body)}</p></article>'
+                    for k, (title, body) in enumerate([(listen, listen_p), (guide, guide_p), (connect, connect_p)]))
     body = f'<section class="section pale-section"><div class="container feature-grid">{cards}</div></section>\n'
     if RS(l, "acc_intro"):
         body = text_section(heading, [RS(l, "acc_intro")], "presentazione") + body
