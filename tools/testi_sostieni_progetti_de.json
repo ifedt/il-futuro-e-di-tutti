@@ -7,7 +7,7 @@
  ],
  "titolo_casi": "Unsere Projekte für 2027",
  "intro_casi": [
-  "Spenden sind freiwillig und frei wählbar. Die angegebenen Beträge entsprechen den Kosten der Aktivitäten, die wir finanzieren möchten, und sind nicht der Preis einer Dienstleistung. Sie können auch spenden, ohne ein Projekt auszuwählen: Wir setzen Ihre Spende dort ein, wo sie am dringendsten gebraucht wird."
+  "Spenden sind freiwillig und frei wählbar. Jeder Betrag entspricht den geplanten Kosten einer Aktivität, die wir umsetzen möchten. Sie können auch spenden, ohne ein Projekt auszuwählen: Wir setzen Ihre Spende dort ein, wo sie am dringendsten gebraucht wird."
  ],
  "casi": [
   {
@@ -94,7 +94,7 @@
     "Die Programme werden von Fachkräften gemeinsam mit der jeweiligen Person und ihrer Familie festgelegt. Dabei wählen sie aus den Maßnahmen aus, die in den Leitlinien des Istituto Superiore di Sanità (Italiens nationales Gesundheitsinstitut) genannt werden, einschließlich der angewandten Verhaltensanalyse (ABA).",
     "Il Futuro è di Tutti APS-ETS übernimmt die Kosten der von qualifizierten Fachkräften durchgeführten Aktivitäten und gibt Familien Vorrang, die diese Unterstützung am dringendsten benötigen."
    ],
-   "nota": "Die Beträge entsprechen den geschätzten Kosten der Aktivitäten. Jede Spende ist freiwillig und trägt zur Umsetzung des Projekts bei. Gesundheitsleistungen werden von externen Fachkräften mit entsprechender Berufszulassung in eigener beruflicher Verantwortung erbracht.",
+   "nota": "Die Beträge entsprechen den geplanten Kosten der Aktivitäten. Jede Spende ist freiwillig und trägt zur Umsetzung des Projekts bei. Die Aktivitäten werden qualifizierten Fachkräften anvertraut.",
    "intro_opzioni": "Wählen Sie, wie Sie beitragen möchten",
    "opzioni": [
     {
@@ -135,7 +135,7 @@
    "paragrafi": [
     "Wir möchten Familien und Menschen, die sich um ihre Angehörigen kümmern, neue Technologien für das persönliche Wohlbefinden zugänglich machen.",
     "Unser Ziel ist die Anschaffung des Vielight Neuro Pro 2, des Spitzenmodells der Vielight-Produktreihe, das vom Hersteller für das persönliche Wohlbefinden und mit einer nichtmedizinischen Zweckbestimmung entwickelt wurde. Das Gerät wird kostenlos zur selbstständigen Nutzung nach den Anweisungen des Herstellers ausgeliehen.",
-    "Die verwendete Technologie, die sogenannte transkranielle Photobiomodulation, nutzt Nahinfrarotlicht und ist Gegenstand internationaler wissenschaftlicher Forschung. Eine Literaturrecherche in PubMed vom 22. Dezember 2026 ergab über 240 Publikationen, mehr als 10 systematische Übersichtsarbeiten oder Metaanalysen und rund 30 Publikationen, die als randomisierte kontrollierte Studien eingestuft sind. Diese Publikationen betreffen die Methode und unterschiedliche Geräte."
+    "Die verwendete Technologie, die sogenannte transkranielle Photobiomodulation, nutzt Nahinfrarotlicht und ist Gegenstand internationaler wissenschaftlicher Forschung. Eine Literaturrecherche in PubMed vom 22. Dezember 2026 ergab über 240 Publikationen, mehr als 10 systematische Übersichtsarbeiten oder Metaanalysen und rund 30 Publikationen, die als randomisierte kontrollierte Studien eingestuft sind."
    ],
    "intro_opzioni": "Wählen Sie, wie Sie beitragen möchten",
    "opzioni": [
@@ -169,7 +169,7 @@
    "obiettivo": "Ziel: 7.500 €",
    "paragrafi": [
     "Eltern zu sein bedeutet auch, jeden Tag dazuzulernen. Wir möchten ein dauerhaftes, kostenloses und für alle zugängliches Bildungsangebot schaffen, das verständliche Informationen und Hilfsmittel bietet, um die Bedürfnisse der eigenen Kinder besser zu verstehen.",
-    "Unser Ziel für 2027 ist ein erstes Bildungsprogramm mit 40 Videolektionen, ergänzt durch kurze Vertiefungsbeiträge, Podcasts und Lernunterlagen, die nach und nach in fünf Sprachen verfügbar sein sollen. Wir beginnen im ersten Quartal 2027 mit drei Pilotlektionen und setzen das Programm je nach eingeworbenen Mitteln mit den weiteren Lektionen fort.",
+    "Unser Ziel für 2027 ist ein erstes Bildungsprogramm mit 40 Videolektionen, ergänzt durch kurze Vertiefungsbeiträge, Podcasts und Lernunterlagen, die nach und nach in fünf Sprachen verfügbar sein sollen. Wir starten im ersten Quartal 2027 mit drei Pilotlektionen und setzen das Angebot dank der Unterstützung unserer Förderer fort.",
     "Die Inhalte werden auf wissenschaftlicher Fachliteratur, den in den Leitlinien des Istituto Superiore di Sanità (Italiens nationales Gesundheitsinstitut) genannten Maßnahmen und internationalen wissenschaftlichen Quellen basieren. Sie werden mithilfe von KI-Werkzeugen erstellt und von Fachleuten aus dem Hochschulbereich mit spezifischer Expertise in den behandelten Fachgebieten wissenschaftlich geprüft, die für das Projekt ausgewählt und beauftragt werden.",
     "Mit Ihrer Spende tragen Sie zum Kauf wissenschaftlicher Fachbücher und zur fachlichen Überprüfung der Lektionen bei."
    ],
@@ -201,7 +201,7 @@
     }
    ],
    "bottone": "Unterstützen Sie die Elternbildung",
-   "nota": "Die Lektionen sind kostenlos und für alle zugänglich. Die Beträge entsprechen den geschätzten Kosten der Aktivitäten. Die Inhalte dienen der Information und Bildung: Sie stellen keine Therapie dar und ersetzen keine professionelle Unterstützung.",
+   "nota": "Die Lektionen werden kostenlos und für alle zugänglich sein. Die Beträge entsprechen den geplanten Kosten der Aktivitäten. Die Inhalte dienen der Information und Weiterbildung.",
    "codice": "P5"
   }
  ],
@@ -209,7 +209,7 @@
  "regole": [
   "Spenden sind freiwillig und frei wählbar. Wird das Spendenziel eines Projekts nicht erreicht, setzen wir die Aktivitäten um, die sich mit den gesammelten Mitteln finanzieren lassen. Kann ein Projekt nicht umgesetzt werden, fließen die Mittel in andere Maßnahmen mit denselben Zielen des Vereins. Überschüssige Mittel dienen in erster Linie der Fortführung desselben Projekts.",
   "Wir veröffentlichen regelmäßig, wie viel für jedes Projekt gesammelt und ausgegeben wurde und welche Aktivitäten durchgeführt wurden. Sie können per Karte oder Banküberweisung spenden und eine Spendenbescheinigung für eventuell gesetzlich vorgesehene Steuervergünstigungen anfordern.",
-  "Für den Zugang zu den Programmen der Projekte 1 und 3 gelten für alle dieselben Kriterien (Dringlichkeit, Schweregrad, Fehlen anderer Angebote und finanzielle Schwierigkeiten), die von Fachkräften und Beauftragten des Vereins beurteilt werden."
+  "Die Anfragen zur Teilnahme an den Projekten 1 und 3 werden von Fachkräften und Beauftragten des Vereins nach einheitlichen Kriterien beurteilt."
  ],
  "fonti_pagina": {
   "titolo": "Wissenschaftliche Quellen und Referenzen",

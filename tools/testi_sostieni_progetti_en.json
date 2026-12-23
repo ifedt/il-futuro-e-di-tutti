@@ -7,7 +7,7 @@
  ],
  "titolo_casi": "Our 2027 projects",
  "intro_casi": [
-  "Donations are entirely voluntary. The amounts shown represent the costs of the activities we want to fund, not the price of a service. You can also donate without choosing a project: we will use your donation where it is needed most."
+  "Donations are entirely voluntary. Each amount reflects the estimated cost of an activity we aim to carry out. You can also donate without choosing a project: we will use your donation where it is needed most."
  ],
  "casi": [
   {
@@ -94,7 +94,7 @@
     "The programmes are defined by professionals together with the person and their family, choosing from the interventions indicated in the guidelines of the Istituto Superiore di Sanità (Italy's National Institute of Health), including applied behaviour analysis (ABA).",
     "Il Futuro è di Tutti APS-ETS covers the cost of activities carried out by qualified professionals, giving priority to families who need them most."
    ],
-   "nota": "The amounts represent the estimated costs of the activities. Every donation is voluntary and contributes to the project. Healthcare services are provided by licensed external professionals under their own professional responsibility.",
+   "nota": "The amounts reflect the estimated costs of the activities. Every donation is voluntary and helps bring the project to life. The activities will be entrusted to qualified professionals.",
    "intro_opzioni": "Choose how to contribute",
    "opzioni": [
     {
@@ -135,7 +135,7 @@
    "paragrafi": [
     "We want to make new technologies dedicated to personal wellbeing accessible to families and those who care for their loved ones.",
     "Our goal is to purchase the Vielight Neuro Pro 2, the flagship model in the Vielight range, designed by the manufacturer for personal wellbeing and with a non-medical intended purpose. The device will be made available on free loan for independent use according to the manufacturer's instructions.",
-    "The technology used, called transcranial photobiomodulation, uses near-infrared light and is the subject of international scientific research. A literature search on PubMed on 22 December 2026 identified over 240 publications, more than 10 systematic reviews or meta-analyses and around 30 publications classified as randomised controlled trials. These publications concern the technique and different devices."
+    "The technology used, called transcranial photobiomodulation, uses near-infrared light and is the subject of international scientific research. A literature search on PubMed on 22 December 2026 identified over 240 publications, more than 10 systematic reviews or meta-analyses and around 30 publications classified as randomised controlled trials."
    ],
    "intro_opzioni": "Choose how to contribute",
    "opzioni": [
@@ -169,7 +169,7 @@
    "obiettivo": "Goal: €7,500",
    "paragrafi": [
     "Being a parent also means learning every day. We want to create a space for ongoing learning, free and open to everyone, where parents can find clear information and tools to better understand their children's needs.",
-    "Our goal for 2027 is to create an initial programme of 40 video lessons, accompanied by short supplementary materials, podcasts and handouts, gradually made available in five languages. We will start with three pilot lessons in the first quarter of 2027 and continue with the remaining lessons according to the funds raised.",
+    "Our goal for 2027 is to create an initial programme of 40 video lessons, accompanied by short supplementary materials, podcasts and handouts, gradually made available in five languages. We will launch three pilot lessons in the first quarter of 2027 and continue with further lessons thanks to the generosity of our supporters.",
     "The content will draw on scientific literature, interventions indicated in the guidelines of the Istituto Superiore di Sanità (Italy's National Institute of Health), and international scientific references. It will be produced with the support of artificial intelligence tools and scientifically reviewed by academic experts with specialised knowledge of the subjects covered, who will be selected and appointed for the project.",
     "Your donation will contribute to the purchase of scientific textbooks and the professional review of the lessons."
    ],
@@ -201,7 +201,7 @@
     }
    ],
    "bottone": "Support education for parents",
-   "nota": "The lessons are free and accessible to everyone. The amounts represent the estimated costs of the activities. The content is for informational and educational purposes: it does not constitute therapy or replace professional support.",
+   "nota": "The lessons will be free and open to everyone. The amounts reflect the estimated costs of the activities. The content is designed to inform and educate.",
    "codice": "P5"
   }
  ],
@@ -209,7 +209,7 @@
  "regole": [
   "Donations are entirely voluntary. If a project's funding goal is not reached, we will carry out the activities that the funds raised allow us to finance. If a project cannot be carried out, the funds will be allocated to other interventions with the same objectives as the association. Any surplus funds will primarily support the continuation of the same project.",
   "We will regularly publish how much has been raised and spent for each project and which activities have been carried out. You can donate by card or bank transfer and request a donation receipt for any tax benefits provided for by law.",
-  "Access to the programmes of Projects 1 and 3 follows the same criteria for everyone (urgency, severity, lack of other services and financial hardship), assessed by professionals and designated representatives of the association."
+  "Applications to take part in projects 1 and 3 will be assessed by professionals and designated representatives of the association using the same criteria for everyone."
  ],
  "fonti_pagina": {
   "titolo": "Scientific sources and references",
