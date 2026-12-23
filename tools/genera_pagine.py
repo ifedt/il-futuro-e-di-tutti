@@ -97,7 +97,7 @@ def doc_label(key, l):
     # etichetta breve = parte centrale del titolo del documento (nessun testo scritto da noi)
     return doc_title(key, l).split(" — ")[1].strip()
 
-SX = {"nat": "natale", "support": "sostienici", "home": "home", "accanto": "accanto", "work": "cosa-facciamo", "about": "chi-siamo", "tax": "benefici"}   # pagina -> nome immagine in immagini/sito/
+SX = {"nat": "natale", "support": "sostienici", "home": "home", "accanto": "accanto", "work": "cosa-facciamo", "about": "chi-siamo", "tax": "benefici", "dona": "dona"}   # pagina -> nome immagine in immagini/sito/
 SX_ALT = json.load(open(os.path.join(ROOT, "tools", "testi_stile_immagini_alt.json"), encoding="utf-8")) if os.path.exists(os.path.join(ROOT, "tools", "testi_stile_immagini_alt.json")) else {}
 def sx_on(page):
     n = SX.get(page)
@@ -368,8 +368,8 @@ def q1_section(l):
 def page_dona(l):
     t = T[l]
     lead = RS(l, "do_lead", t["do_lead"]); slogan = RS(l, "do_slogan")
-    hero = (f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">{e(t["do_eyebrow"])}</p><h1>{e(t["do_h1"])}</h1><p class="page-lead">{e(lead)}</p>'
-            + (f'<p class="page-lead"><strong>{e(slogan)}</strong></p>' if slogan else '') + '</div></div></section>')
+    hero = (f'<section class="page-hero support-page-hero{" sx-has-fig" if sx_on("dona") else ""}" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">{e(t["do_eyebrow"])}</p><h1>{e(t["do_h1"])}</h1><p class="page-lead">{e(lead)}</p>'
+            + (f'<p class="page-lead"><strong>{e(slogan)}</strong></p>' if slogan else '') + f'</div>{sx_fig("dona", l)}</div></section>')
     req = requested(l)
     if RS(l, "dn_p1"):   # riquadro «Hai richiesto DonorScribe?»: licenza gratuita, chiave subito, donare facoltativo
         req = (f'<section class="bank-section" id="hai-richiesto" hidden data-ds-licenza><div class="container volunteer-grid"><div><h2>{e(t["dn_h"])}</h2></div><div><p>{e(RS(l, "dn_p1"))}</p></div></div></section>')
