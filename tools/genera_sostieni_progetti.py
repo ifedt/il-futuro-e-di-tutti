@@ -171,7 +171,7 @@ def pagina_fonti():
     f = testi["fonti_pagina"]
     def blocco(lista):
         return "".join(
-            f'<h3>{e(s["titolo"])}</h3><ul class="sp-fonti-lista">{"".join(voce(v) for v in s["voci"])}</ul>'
+            f'<div class="sp-fonti-box"><h3>{e(s["titolo"])}</h3><ul class="sp-fonti-lista">{"".join(voce(v) for v in s["voci"])}</ul></div>'
             for s in lista
         )
 
@@ -179,10 +179,11 @@ def pagina_fonti():
     sez += f'<h2 id="linee-guida">{e(f["titolo_lg"])}</h2><p>{e(f["intro_lg"])}</p>' + blocco(f["sezioni_lg"])
     hero = (
         stile
-        + '<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div>'
+        + '<span data-sx="fonti" hidden></span>'
+        + f'<section class="page-hero support-page-hero{" sx-has-fig" if _G.sx_on("fonti") else ""}" id="contenuto"><div class="container support-hero-grid"><div>'
         + f'<p class="eyebrow light">{e(UI["eyebrow_fonti"])}</p><h1>{e(f["titolo"])}</h1>'
         + "".join(f'<p class="page-lead">{e(p)}</p>' for p in f["intro"])
-        + "</div></div></section>"
+        + "</div>" + _G.sx_fig("fonti", LINGUA) + "</div></section>"
     )
     corpo = (
         '<section class="volunteer-section"><div class="container sp-fonti-pagina">'

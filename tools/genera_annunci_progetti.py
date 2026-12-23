@@ -125,6 +125,10 @@ def come_donare(l):
            G_.actions(G_.link(f"{pre(l)}/sostieni-progetti/annunci/#bonifico", UI_(l)["torna_ai_progetti"], text=True)))
            + G_.text_section(c["quietanza_h"], [c["quietanza_p"]], "quietanza", G_.actions(G_.link(G_.url(l, "tax"), G_.REV[l]["tax"], text=True))))
     page = G_.institutional(l, "tax", c["titolo"], c["lead"], sez + strip_torna(l))
+    # apertura con l'illustrazione di Dona (mani sulla piantina), non con quella dei benefici fiscali
+    page = (page.replace("/immagini/sito/benefici-960.webp", "/immagini/sito/dona-960.webp").replace("/immagini/sito/benefici-600.webp", "/immagini/sito/dona-600.webp")
+            .replace('data-sx="tax"', 'data-sx="dona"'))
+    page = re.sub(r'(<figure class="sx-fig"[^>]*><img [^>]*alt=")[^"]*', lambda m: m.group(1) + html.escape(G_.SX_ALT["dona"][l]), page, count=1)
     page = page.replace("</head>", CSS + '<meta name="robots" content="noindex"/></head>', 1)
     i = page.index("<main")
     page = page[:i] + strip_torna(l) + page[i:]

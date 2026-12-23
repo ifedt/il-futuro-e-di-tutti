@@ -255,7 +255,7 @@ SITE = {
         ),
         "tax": (
             "Steuervorteile und Spendenbescheinigung",
-            "Nach Artikel 83 des italienischen Gesetzesdekrets 117/2017 können Privatpersonen für nachverfolgbare Spenden an Organisationen des Dritten Sektors in Italien 30 % der Spende von der Einkommensteuer absetzen, bis zu einem jährlichen Spendenbetrag von 30.000 Euro. Alternativ ist unter den gesetzlichen Voraussetzungen ein Abzug von bis zu 10 % des erklärten Gesamteinkommens möglich. Dieser Abzug gilt auch für Organisationen und Unternehmen.",
+            "Nach Artikel 83 des italienischen gesetzesvertretenden Dekrets 117/2017 können Privatpersonen für nachverfolgbare Spenden an Organisationen des Dritten Sektors in Italien 30 % der Spende von der Einkommensteuer absetzen, bis zu einem jährlichen Spendenbetrag von 30.000 Euro. Alternativ ist unter den gesetzlichen Voraussetzungen ein Abzug von bis zu 10 % des erklärten Gesamteinkommens möglich. Dieser Abzug gilt auch für Organisationen und Unternehmen.",
             "Bewahren Sie den Nachweis der Kartenzahlung oder Überweisung auf. Für eine Bescheinigung des Vereins teilen Sie uns Datum, Betrag und Zahlungsart mit. Wir sagen Ihnen, welche Angaben wir für die Ausstellung benötigen.",
             "Außerhalb Italiens richten sich mögliche Vorteile nach den Regeln des Landes, in dem Sie Ihre Steuererklärung abgeben.",
             "Bescheinigung anfordern", "Artikel 83 auf Italienisch lesen",

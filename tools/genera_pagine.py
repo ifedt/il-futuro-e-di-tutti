@@ -123,6 +123,9 @@ def yearend(l):
 YEAREND_JS = '<script src="/invito-fine-anno.js" defer></script>'
 
 
+SVC_PAGES = ("mod", "dl", "ver", "rec", "act", "badge")   # pagine di servizio DonorScribe: solo colori, spazi e contrasto
+
+
 def head(l, title, desc, page):
     emo = '<link rel="stylesheet" href="/ifedt-emotion.css"/>' if page in ("home", "work", "support", "dona", "nat") else ""
     alts = "".join(f'<link rel="alternate" hreflang="{x}" href="{ORIGIN}{url(x,page)}"/>' for x in LANGS)
@@ -131,10 +134,10 @@ def head(l, title, desc, page):
     if page == "act": robots += '<meta name="referrer" content="no-referrer"/>'   # la chiave sta nel frammento: niente referrer, niente statistiche
     return (f'<!DOCTYPE html>\n<html lang="{l}"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>'
             f'<title>{e(title)}</title><meta name="description" content="{e(desc)}"/><link rel="stylesheet" href="{CSS}"/><link rel="stylesheet" href="/donorscribe.css"/>'
-            f'<link rel="stylesheet" href="/sito.css"/>{emo}{'<link rel="stylesheet" href="/sito-stile.css"/>' if sx_on(page) else ''}<link rel="canonical" href="{ORIGIN}{url(l,page)}"/>{alts}{robots}'
+            f'<link rel="stylesheet" href="/sito.css"/>{emo}{'<link rel="stylesheet" href="/sito-stile.css"/>' if (sx_on(page) or page in SVC_PAGES) else ''}<link rel="canonical" href="{ORIGIN}{url(l,page)}"/>{alts}{robots}'
             f'<meta property="og:title" content="{e(title)}"/><meta property="og:description" content="{e(desc)}"/><meta property="og:locale" content="{LOCALE[l]}"/>'
             f'<meta property="og:image" content="{ORIGIN}/hero-community.jpg"/><meta property="og:type" content="website"/>'
-            '</head><body>\n')
+            '</head><body>\n' + ('<span data-sx="sv" hidden></span>' if page in SVC_PAGES else ''))
 
 
 COLL = json.load(open(os.path.join(ROOT, "tools", "testi_progetti_collegamenti.json"), encoding="utf-8"))

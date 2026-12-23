@@ -147,7 +147,7 @@ T = {
  do_eyebrow="Unterstützen", do_title="Spenden | Il Futuro è di Tutti APS-ETS", do_desc="Spenden Sie per Überweisung oder Karte: unterstützen Sie die Projekte von Il Futuro è di Tutti APS-ETS und kostenlose digitale Werkzeuge wie DonorScribe.",
  do_h1="Gemeinsam füreinander sorgen.", do_lead="Mit Ihrer Spende verwandeln wir Solidarität in konkrete Antworten: begleitete Familien, Selbstständigkeit, Inklusion und kostenlose digitale Werkzeuge.",
  more="DonorScribe entdecken", member_note="Der Mitgliedsbeitrag ist keine Spende: siehe Seite „Unterstützen“ (auf Italienisch).",
- f_assoc="Verein zur sozialen Förderung – Einrichtung des Dritten Sektors (Italien)", f_seat="Sitz: Pinarolo Po (PV), Italien", f_cf="Steuernummer", draft="Unveröffentlichter Entwurf"),
+ f_assoc="Verein zur Förderung des Gemeinwesens – Einrichtung des Dritten Sektors (Italien)", f_seat="Sitz: Pinarolo Po (PV), Italien", f_cf="Steuernummer", draft="Unveröffentlichter Entwurf"),
 "es": dict(
  skip="Ir al contenido", lang_label="Idioma", nav_ds="DonorScribe", nav_donate="Donar", nav_support="Apóyanos",
  ds_title="DonorScribe | Il Futuro è di Tutti APS-ETS",

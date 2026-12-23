@@ -41,8 +41,8 @@
 body:has([data-sx=nat]){--sx-acc:#7B3A58;--sx-tint:#F2DCE2;--sx-soft:#FBF1F3}
 body:has([data-sx=home]){--sx-acc:#24675D;--sx-tint:#D8E9E5;--sx-soft:#F0F7F5}
 body:has([data-sx=support]){--sx-acc:#B03A2E;--sx-tint:#F5D9D3;--sx-soft:#FCF0ED}
-body:has([data-sx]) .sx-has-fig,body:has([data-sx]) .sx-hero-home{position:relative}
-body:has([data-sx]) .sx-has-fig::after,body:has([data-sx]) .sx-hero-home::after{content:"";position:absolute;left:0;right:0;bottom:-24px;height:48px;z-index:3;pointer-events:none;
+body:has([data-sx]) .sx-has-fig,body:has([data-sx]) .sx-hero-home,body:has([data-sx=sv]) .page-hero,body:has([data-sx=fonti]) .page-hero{position:relative}
+body:has([data-sx]) .sx-has-fig::after,body:has([data-sx]) .sx-hero-home::after,body:has([data-sx=sv]) .page-hero::after,body:has([data-sx=fonti]) .page-hero::after{content:"";position:absolute;left:0;right:0;bottom:-24px;height:48px;z-index:3;pointer-events:none;
   background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 60' preserveAspectRatio='none'><defs><linearGradient id='g'><stop offset='0' stop-color='%237B3A58'/><stop offset='.3' stop-color='%2324675D'/><stop offset='.6' stop-color='%23C98A2B'/><stop offset='1' stop-color='%23B03A2E'/></linearGradient></defs><path d='M0 30 C150 -5 300 65 450 30 S750 -5 900 30 S1100 55 1200 28' fill='none' stroke='url(%23g)' stroke-width='3' stroke-linecap='round'/></svg>") center/100% 100% no-repeat}
 body:has([data-sx]) main>section:not(.page-hero):not(.hero) h2{position:relative;letter-spacing:-.01em}
 body:has([data-sx]) main>section:not(.page-hero):not(.hero) h2::before{content:"";display:block;width:44px;height:5px;border-radius:5px;background:var(--sx-acc);margin-bottom:14px}
@@ -56,8 +56,8 @@ body:has([data-sx]) .ds-free,body:has([data-sx]) main blockquote{border-left-col
 body:has([data-sx=accanto]){--sx-acc:#24675D;--sx-tint:#D8E9E5;--sx-soft:#F0F7F5}
 body:has([data-sx=work]){--sx-acc:#855519;--sx-tint:#F2E3C8;--sx-soft:#FBF4E6}
 body:has([data-sx=about]){--sx-acc:#605737;--sx-tint:#E7E1D2;--sx-soft:#F6F3EB}
-body:has([data-sx=sw]),body:has([data-sx=ds]),body:has([data-sx=tax]){--sx-acc:#465584;--sx-tint:#DFE5F4;--sx-soft:#F1F3FA}
-[data-sx=accanto]{--sx-tint:#B9D6CF}[data-sx=work]{--sx-tint:#E8CFA3}[data-sx=about]{--sx-tint:#D5CDB4}[data-sx=tax],[data-sx=sw],[data-sx=ds]{--sx-tint:#C5CFEA}
+body:has([data-sx=fonti]),body:has([data-sx=sv]),body:has([data-sx=sw]),body:has([data-sx=ds]),body:has([data-sx=tax]){--sx-acc:#465584;--sx-tint:#DFE5F4;--sx-soft:#F1F3FA}
+[data-sx=accanto]{--sx-tint:#B9D6CF}[data-sx=work]{--sx-tint:#E8CFA3}[data-sx=about]{--sx-tint:#D5CDB4}[data-sx=tax],[data-sx=fonti],[data-sx=sv],[data-sx=sw],[data-sx=ds]{--sx-tint:#C5CFEA}
 body:has([data-sx=dona]){--sx-acc:#B03A2E;--sx-tint:#F5D9D3;--sx-soft:#FCF0ED}
 [data-sx=dona]{--sx-tint:#E9B7AE}
 [data-sx=dona] img{aspect-ratio:4/3}
@@ -71,19 +71,19 @@ body:has([data-sx]) .feature-card p{font-size:1.02rem;line-height:1.55;color:#2c
 body:has([data-sx]) .feature-card h2::before{display:none}
 body:has([data-sx]) .pale-section{background:var(--sx-soft)}
 /* elenchi lunghi: percorso a tappe lungo il filo rosato */
-body:has([data-sx]) .ds-list:has(li:nth-child(4)){list-style:none;margin:0;padding:0 0 0 38px;position:relative;display:grid;gap:14px}
-body:has([data-sx]) .ds-list:has(li:nth-child(4))::before{content:"";position:absolute;left:11px;top:10px;bottom:10px;width:3px;border-radius:3px;background:linear-gradient(180deg,#7B3A58,#24675D 35%,#C98A2B 70%,#B03A2E)}
-body:has([data-sx]) .ds-list:has(li:nth-child(4))>li{position:relative;background:#fff;border:1px solid rgba(15,47,45,.07);border-radius:18px;padding:16px 20px;box-shadow:0 8px 22px rgba(15,47,45,.07);color:#2c3f3b;line-height:1.55}
-body:has([data-sx]) .ds-list:has(li:nth-child(4))>li::before{content:"";position:absolute;left:-35px;top:20px;width:15px;height:15px;border-radius:50%;background:#fff;border:4px solid var(--sx-acc);box-sizing:border-box}
-body:has([data-sx]) .ds-list:has(li:nth-child(4))>li strong{color:var(--sx-acc)}
-body:has([data-sx]) .ds-list:has(li:nth-child(4))>li::marker{content:""}
+body:has([data-sx]) .ds-list:is(:has(li:nth-child(4)),.sx-steps){list-style:none;margin:0;padding:0 0 0 38px;position:relative;display:grid;gap:14px}
+body:has([data-sx]) .ds-list:is(:has(li:nth-child(4)),.sx-steps)::before{content:"";position:absolute;left:11px;top:10px;bottom:10px;width:3px;border-radius:3px;background:linear-gradient(180deg,#7B3A58,#24675D 35%,#C98A2B 70%,#B03A2E)}
+body:has([data-sx]) .ds-list:is(:has(li:nth-child(4)),.sx-steps)>li{position:relative;background:#fff;border:1px solid rgba(15,47,45,.07);border-radius:18px;padding:16px 20px;box-shadow:0 8px 22px rgba(15,47,45,.07);color:#2c3f3b;line-height:1.55}
+body:has([data-sx]) .ds-list:is(:has(li:nth-child(4)),.sx-steps)>li::before{content:"";position:absolute;left:-35px;top:20px;width:15px;height:15px;border-radius:50%;background:#fff;border:4px solid var(--sx-acc);box-sizing:border-box}
+body:has([data-sx]) .ds-list:is(:has(li:nth-child(4)),.sx-steps)>li strong{color:var(--sx-acc)}
+body:has([data-sx]) .ds-list:is(:has(li:nth-child(4)),.sx-steps)>li::marker{content:""}
 @media (max-width:899px){
   body:has([data-sx]) .volunteer-grid{gap:16px}
   body:has([data-sx]) .section.text-section,body:has([data-sx]) .volunteer-section{padding-top:clamp(2.2rem,8vw,3.2rem);padding-bottom:clamp(2.2rem,8vw,3.2rem)}
   body:has([data-sx]) .feature-grid{gap:16px}
-  body:has([data-sx]) .ds-list:has(li:nth-child(4)){padding-left:30px}
-  body:has([data-sx]) .ds-list:has(li:nth-child(4))::before{left:8px}
-  body:has([data-sx]) .ds-list:has(li:nth-child(4))>li::before{left:-29px}
+  body:has([data-sx]) .ds-list:is(:has(li:nth-child(4)),.sx-steps){padding-left:30px}
+  body:has([data-sx]) .ds-list:is(:has(li:nth-child(4)),.sx-steps)::before{left:8px}
+  body:has([data-sx]) .ds-list:is(:has(li:nth-child(4)),.sx-steps)>li::before{left:-29px}
 }
 body:has([data-sx]) .feature-card .ifedt-icon{display:grid;place-items:center;border-radius:14px;flex:0 0 auto}
 body:has([data-sx]) .feature-card .ifedt-icon svg{width:27px;height:27px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
@@ -109,3 +109,17 @@ body:has([data-sx=ds]) #licenza .ds-list{margin-bottom:12px}
 /* Invito di fine anno */
 .sx-yearend{display:inline-block;max-width:34rem;margin:16px 0 0;padding:10px 16px 10px 14px;border-radius:14px;background:var(--sx-soft,#FDF8F0);border-left:4px solid var(--sx-acc,#B03A2E);color:#0F2F2D;font-weight:600;font-size:1rem;line-height:1.45;text-align:left}
 .sx-hero-home .sx-yearend{background:rgba(255,255,255,.82)}
+/* Pagine di servizio DonorScribe: niente barretta dei titoli dentro i riquadri */
+body:has([data-sx=sv]) .ds-terr-box h2::before,body:has([data-sx=sv]) .ds-terr-box h3::before{display:none!important}
+
+/* Fonti scientifiche: ogni gruppo di fonti in un riquadro */
+.sp-fonti-box{background:#fff;border:1px solid rgba(15,47,45,.07);border-radius:20px;box-shadow:0 10px 28px rgba(15,47,45,.08);padding:22px 26px;margin:0 0 20px}
+.sp-fonti-box h3{margin:0 0 8px!important}
+.sp-fonti-box .sp-fonti-lista{margin:0;padding-left:1.2rem}
+@media(max-width:899px){.sp-fonti-box{padding:18px 18px 18px 16px;border-radius:16px}}
+/* Pagine di servizio: titolo del gruppo di campi dentro il riquadro; spazio sopra i titoli di sezione */
+body:has([data-sx=sv]) fieldset.f-row{min-width:0}
+body:has([data-sx=sv]) fieldset.f-row>legend{float:left;width:100%;box-sizing:border-box;padding:0;margin:0 0 12px;white-space:normal;overflow-wrap:anywhere}
+body:has([data-sx=sv]) fieldset.f-row>legend+*{clear:both}
+body:has([data-sx=sv]) .f-wrap *+h2{margin-top:44px}
+.sp-fonti-pagina h2{margin:8px 0 22px}.sp-fonti-pagina h2~h2{margin-top:48px}
