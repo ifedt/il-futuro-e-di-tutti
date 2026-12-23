@@ -194,7 +194,7 @@ def header(l, page, home=False):
             '</div></header>\n')
 
 
-def footer(l, software=True):
+def footer(l, software=True, mail=None):
     t = T[l]
     sub, seat, cf, contact = SITE[l]["footer"]
     legal = (f'<a href="{url(l,"cond")}">{e(t["l_terms"])}</a> <a href="{url(l,"priv")}">{e(t["l_priv"])}</a>'
@@ -204,7 +204,7 @@ def footer(l, software=True):
              ' <span class="ds-credit"><a href="https://db-ip.com" target="_blank" rel="noreferrer">IP Geolocation by DB-IP</a></span>') if software else (
              f'<a href="{url(l,"don")}">{e(doc_label("don", l))}</a> <a href="{url(l,"work")}">{e(t["l_proj"])}</a>'
              ' <a href="https://www.facebook.com/1216656081533587" target="_blank" rel="noreferrer">Facebook</a>')
-    mail = MAIL if software else "info@ilfuturoeditutti.it"
+    mail = mail or (MAIL if software else "info@ilfuturoeditutti.it")
     return (f'<footer class="site-footer"><div class="container footer-top"><div class="footer-brand"><a class="footer-home" href="{url(l,"home")}">{HOLDER}</a><p>{e(sub)}</p></div>'
             f'<div><p>{e(t["f_assoc"])}<br/>{e(seat)} · Pinarolo Po (PV)<br/>{e(cf)} {CF}</p></div>'
             f'<div><p><a href="mailto:{mail}">{mail}</a></p></div></div>'
@@ -260,7 +260,7 @@ def payments(l, tax=False, emo=False, generic=False):
     cardsec = (
      f'<section class="donation-section" id="carta"><div class="container"><div class="section-heading donation-heading"><h2>{e(t["card_h"])}</h2></div>'
      f'<div class="donation-grid ds-grid">{cards}</div>' + more +
-     f'<p class="ds-free"><strong>{e(t["free"])}</strong></p><p class="external-note">{e(t["sup_note_emo"] if emo and t.get("sup_note_emo") else t["sup_note"])}</p><p class="external-note">{e(t["sumup_note"])}</p></div></section>')
+     (f'<p class="ds-free"><strong>{e(t["free"])}</strong></p>' if not generic else '') + f'<p class="external-note">{e(t["sup_note_emo"] if emo and t.get("sup_note_emo") else t["sup_note"])}</p><p class="external-note">{e(t["sumup_note"])}</p></div></section>')
     return (
      f'<div id="ds-pay" data-lang="{l}" data-err="{_esc(t["pay_err"])}" hidden></div>'
      f'<section class="donation-section" id="dona"><div class="container"><div class="section-heading donation-heading"><p class="eyebrow dark">{e(t["pay_eyebrow"])}</p><h2>{e(t["pay_h"])}</h2><p>{e(t["pay_intro"])}</p></div></div></section>'
@@ -401,7 +401,7 @@ def page_dona(l):
     thanks = (f'<section class="volunteer-section" id="grazie"><div class="container"><p class="ds-free"><strong>{e(RS(l, "do_thanks"))}</strong></p></div></section>' if RS(l, "do_thanks") else "")
     return (head(l, t["do_title"], t["do_desc"], "dona") + header(l, "dona") + hero + choose_block(l, "#dona")
      + req + q1_section(l) + payments(l, tax=True, emo=True, generic=True) + impact(l, "dona") + first(l, "dona") + story +
-     f'<section class="volunteer-section"><div class="container"><p><a class="text-link" href="{url(l,"ds")}">{e(t["more"])}</a></p><p class="external-note ds-left">{e(t["member_note"])}</p></div></section>' + thanks + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script><script src="/donorscribe-badge.js" defer></script>'))
+     f'<section class="volunteer-section"><div class="container"><p><a class="text-link" href="{url(l,"ds")}">{e(t["more"])}</a></p><p class="external-note ds-left">{e(t["member_note"])}</p></div></section>' + thanks + footer(l, mail="info@ilfuturoeditutti.it").replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script><script src="/donorscribe-badge.js" defer></script>'))
 
 VER = json.load(open(os.path.join(ROOT, "tools", "testi_verifica.json"), encoding="utf-8"))
 
@@ -639,7 +639,7 @@ def page_natale(l):
              f'<p class="external-note ds-left">{e(N["nat_reg"])}</p></div></section>')
     return (head(l, N["nat_title"], N["nat_desc"], "nat") + header(l, "nat") + hero + built + q1_section(l)
             + payments(l, tax=True, emo=True, generic=True) + gift + trust
-            + footer(l).replace('<script src="/donorscribe.js" defer></script>', PAY_SCRIPTS).replace("</body>", YEAREND_JS + "</body>"))
+            + footer(l, mail="info@ilfuturoeditutti.it").replace('<script src="/donorscribe.js" defer></script>', PAY_SCRIPTS).replace("</body>", YEAREND_JS + "</body>"))
 
 SWT = json.load(open(os.path.join(ROOT, "tools", "testi_software_sites.json"), encoding="utf-8"))
 
