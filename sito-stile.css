@@ -35,3 +35,4 @@
   html:not([lang=it]) .sx-hero-home .hero-copy{max-width:440px}
   html:not([lang=it]) .site-page .sx-hero-home .sx-bg{width:62%}
 }
+.sx-has-fig .external-note{text-align:left;margin:14px 0 0}
