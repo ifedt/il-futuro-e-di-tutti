@@ -313,6 +313,16 @@ def avviso(l):
             f'<p class="ds-steps">{e(a["steps"])}</p>'
             f'<p><a class="text-link" href="{url(l, "ver")}">{e(VER[l]["link_label"])}</a></p></div>')
 
+NOTA = json.load(open(os.path.join(ROOT, "tools", "testi_nota_versione.json"), encoding="utf-8"))
+
+
+def nota_versione(l):
+    """Novità dell'ultima versione del programma, sulla pagina di download (testi di ChatGPT Sol, 5 lingue)."""
+    n = NOTA[l]
+    li = "".join(f"<li>{e(x)}</li>" for x in n["items"])
+    return f'<div class="ds-terr-box ds-notice"><h3>{e(n["h"])}</h3><p>{e(n["intro"])}</p><ul class="ds-list">{li}</ul><p>{e(n["fin"])}</p></div>'
+
+
 PAY_SCRIPTS = '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script><script src="/donorscribe-badge.js" defer></script>'
 
 
@@ -595,7 +605,7 @@ def page_scarica(l):
      f'<p id="dl-ready" hidden><button type="button" class="button button-coral" id="dl-btn">{e(t["dl_btn"])}</button><br/>{e(t["dl_micro"])}</p>'
      + portable_block(l) +
      f'<div id="dl-err" class="v-out v-bad" role="alert" hidden><h2>{e(SCA[l]["t2h"])}</h2><p>{e(SCA[l]["t2p"])}</p><p><a class="button button-coral" href="{url(l,"mod")}">{e(SCA[l]["t2b"])}</a></p></div></div></div></section>'
-     + payments(l) + f'<section class="volunteer-section"><div class="container">{avviso(l)}</div></section>'
+     + payments(l) + f'<section class="volunteer-section"><div class="container">{nota_versione(l)}{avviso(l)}</div></section>'
      + f'<section class="volunteer-section"><div class="container">{source_line(l)}</div></section>'
      + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script><script src="/donorscribe-badge.js" defer></script><script src="/donorscribe-scarica.js" defer></script>'))
 
