@@ -25,8 +25,8 @@
 .sx-hero-home .button-secondary-dark{color:#0F2F2D;border-color:#0F2F2D;background:rgba(253,248,240,.7)}
 .sx-hero-home .plain-cta{color:#0F2F2D}
 @media (max-width:899px){
-  .sx-hero-home{display:flex;flex-direction:column}
+  .site-page .sx-hero-home{display:flex;flex-direction:column;min-height:0}
   .sx-hero-home picture{display:block;order:-1}
-  .sx-hero-home .sx-bg{position:static;width:100%;height:auto;aspect-ratio:4/3;object-position:center;-webkit-mask-image:none;mask-image:none}
+  .site-page .sx-hero-home .sx-bg{position:static;width:100%;height:auto;aspect-ratio:4/3;object-position:center;-webkit-mask-image:none;mask-image:none}
   .sx-hero-home .hero-inner{padding-top:1.6rem;padding-bottom:2.4rem}
 }
