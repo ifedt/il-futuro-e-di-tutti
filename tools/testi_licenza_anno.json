@@ -1,0 +1,42 @@
+{
+ "en": {
+  "page_ds": "**Free licence for one year.** The Association may renew it free of charge depending on its available resources. Donating is optional.",
+  "page_richiedi": "You’ll receive your activation code by email straight away. The licence is free and valid for one year from the date it is issued. The Association may renew it free of charge depending on its available resources.",
+  "page_scarica": "Enter the code you received by email to download DonorScribe. The free licence is valid for one year from the date it is issued. You’ll find the expiry date in the email.",
+  "page_attiva": "Enter the code you received by email. The free licence is valid for one year from the date it is issued. You’ll find the expiry date in the email.",
+  "modulo_summary": "**Your free licence is valid for one year from the date it is issued.** The Association may renew it free of charge depending on its available resources. You can withdraw from the contract within 14 days of concluding it, even after installing DonorScribe.",
+  "page_miglioramento": "**DonorScribe keeps improving with help from optional donations, and available updates are free while your licence is valid.**"
+ },
+ "fr": {
+  "page_ds": "**Licence gratuite pendant un an.** L’Association peut la renouveler gratuitement selon les ressources dont elle dispose. Faire un don est facultatif.",
+  "page_richiedi": "Vous recevez immédiatement votre code d’activation par e-mail. La licence est gratuite et valable pendant un an à compter de sa date d’émission. L’Association peut la renouveler gratuitement selon les ressources dont elle dispose.",
+  "page_scarica": "Saisissez le code reçu par e-mail pour télécharger DonorScribe. La licence gratuite est valable pendant un an à compter de sa date d’émission. Vous trouverez la date d’expiration dans l’e-mail.",
+  "page_attiva": "Saisissez le code reçu par e-mail. La licence gratuite est valable pendant un an à compter de sa date d’émission. Vous trouverez la date d’expiration dans l’e-mail.",
+  "modulo_summary": "**Votre licence gratuite est valable pendant un an à compter de sa date d’émission.** L’Association peut la renouveler gratuitement selon les ressources dont elle dispose. Vous pouvez vous rétracter dans les 14 jours suivant la conclusion du contrat, même après avoir installé DonorScribe.",
+  "page_miglioramento": "**DonorScribe continue de s’améliorer grâce notamment aux dons facultatifs, et les mises à jour disponibles sont gratuites tant que votre licence est valide.**"
+ },
+ "de": {
+  "page_ds": "**Kostenlose Lizenz für ein Jahr.** Der Verein kann sie je nach verfügbaren Mitteln kostenlos verlängern. Spenden sind freiwillig.",
+  "page_richiedi": "Sie erhalten den Aktivierungscode sofort per E-Mail. Die Lizenz ist kostenlos und ab ihrer Ausstellung ein Jahr lang gültig. Der Verein kann sie je nach verfügbaren Mitteln kostenlos verlängern.",
+  "page_scarica": "Geben Sie den Code aus Ihrer E-Mail ein, um DonorScribe herunterzuladen. Die kostenlose Lizenz ist ab ihrer Ausstellung ein Jahr lang gültig. Das Ablaufdatum finden Sie in der E-Mail.",
+  "page_attiva": "Geben Sie den Code aus Ihrer E-Mail ein. Die kostenlose Lizenz ist ab ihrer Ausstellung ein Jahr lang gültig. Das Ablaufdatum finden Sie in der E-Mail.",
+  "modulo_summary": "**Ihre kostenlose Lizenz ist ab ihrer Ausstellung ein Jahr lang gültig.** Der Verein kann sie je nach verfügbaren Mitteln kostenlos verlängern. Sie können den Vertrag innerhalb von 14 Tagen nach Vertragsschluss widerrufen, auch wenn Sie DonorScribe bereits installiert haben.",
+  "page_miglioramento": "**DonorScribe wird auch dank freiwilliger Spenden laufend weiterentwickelt, und verfügbare Updates sind kostenlos, solange Ihre Lizenz gültig ist.**"
+ },
+ "es": {
+  "page_ds": "**Licencia gratuita durante un año.** La Asociación puede renovarla gratuitamente en función de los recursos disponibles. Donar es voluntario.",
+  "page_richiedi": "Recibirás enseguida el código de activación por correo electrónico. La licencia es gratuita y válida durante un año a partir de su fecha de emisión. La Asociación puede renovarla gratuitamente en función de los recursos disponibles.",
+  "page_scarica": "Introduce el código que has recibido por correo electrónico para descargar DonorScribe. La licencia gratuita es válida durante un año a partir de su fecha de emisión. Encontrarás la fecha de caducidad en el correo electrónico.",
+  "page_attiva": "Introduce el código que has recibido por correo electrónico. La licencia gratuita es válida durante un año a partir de su fecha de emisión. Encontrarás la fecha de caducidad en el correo electrónico.",
+  "modulo_summary": "**Tu licencia gratuita es válida durante un año a partir de su fecha de emisión.** La Asociación puede renovarla gratuitamente en función de los recursos disponibles. Puedes desistir del contrato en un plazo de 14 días desde su celebración, incluso después de haber instalado DonorScribe.",
+  "page_miglioramento": "**DonorScribe sigue mejorando gracias, entre otras cosas, a las donaciones voluntarias, y las actualizaciones disponibles son gratuitas mientras tu licencia esté vigente.**"
+ },
+ "it": {
+  "page_ds": "**Licenza gratuita per un anno.** L’Associazione può rinnovarla gratuitamente in base alle risorse disponibili. Donare è facoltativo.",
+  "page_richiedi": "Ricevi subito via email il codice di attivazione. La licenza è gratuita e vale un anno dall’emissione. L’Associazione può rinnovarla gratuitamente in base alle risorse disponibili.",
+  "page_scarica": "Inserisci il codice ricevuto via email per scaricare DonorScribe. La licenza gratuita vale un anno dall’emissione. Trovi la data di scadenza nell’email.",
+  "page_attiva": "Inserisci il codice ricevuto via email. La licenza gratuita vale un anno dall’emissione. Trovi la data di scadenza nell’email.",
+  "modulo_summary": "**La tua licenza gratuita vale un anno dall’emissione.** L’Associazione può rinnovarla gratuitamente in base alle risorse disponibili. Puoi recedere dal contratto entro 14 giorni dalla sua conclusione, anche dopo aver installato DonorScribe.",
+  "page_miglioramento": "**DonorScribe continua a migliorare anche grazie alle donazioni facoltative, e gli aggiornamenti disponibili sono gratuiti finché la licenza è valida.**"
+ }
+}

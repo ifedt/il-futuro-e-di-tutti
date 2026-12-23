@@ -1,0 +1,32 @@
+{
+ "it": {
+  "portable_btn": "Scarica la versione portatile",
+  "portable_desc": "Avvia DonorScribe dalla cartella senza installarlo, con la stessa licenza e la stessa procedura di attivazione della versione con installatore.",
+  "portable_tip": "Per lavorare più velocemente e proteggere meglio i tuoi file, copia la cartella dalla chiavetta USB al disco del computer prima di avviare DonorScribe.",
+  "portable_err": "Il collegamento per il download non si apre. Riprova tra poco."
+ },
+ "en": {
+  "portable_btn": "Download the portable version",
+  "portable_desc": "Run DonorScribe straight from its folder without installing it, using the same licence and activation steps as the installer version.",
+  "portable_tip": "For better performance and to help keep your files safe, copy the folder from the USB drive to your computer before opening DonorScribe.",
+  "portable_err": "The download link couldn’t be opened. Please try again in a moment."
+ },
+ "fr": {
+  "portable_btn": "Télécharger la version portable",
+  "portable_desc": "Lancez DonorScribe depuis son dossier sans l’installer, avec la même licence et les mêmes étapes d’activation que pour la version à installer.",
+  "portable_tip": "Pour travailler plus vite et mieux protéger vos fichiers, copiez le dossier de la clé USB sur le disque de votre ordinateur avant de lancer DonorScribe.",
+  "portable_err": "Le lien de téléchargement ne s’ouvre pas. Réessayez dans un instant."
+ },
+ "de": {
+  "portable_btn": "Portable Version herunterladen",
+  "portable_desc": "Starten Sie DonorScribe direkt aus dem Ordner ohne Installation, mit derselben Lizenz und denselben Aktivierungsschritten wie bei der Version mit Installationsprogramm.",
+  "portable_tip": "Damit DonorScribe schneller läuft und Ihre Dateien besser geschützt sind, kopieren Sie den Ordner vor dem Start vom USB-Stick auf ein Laufwerk Ihres Computers.",
+  "portable_err": "Der Downloadlink lässt sich nicht öffnen. Versuchen Sie es gleich noch einmal."
+ },
+ "es": {
+  "portable_btn": "Descargar la versión portátil",
+  "portable_desc": "Abre DonorScribe desde su carpeta sin instalarlo, con la misma licencia y los mismos pasos de activación que en la versión con instalador.",
+  "portable_tip": "Para trabajar más rápido y proteger mejor tus archivos, copia la carpeta de la memoria USB al disco de tu ordenador antes de abrir DonorScribe.",
+  "portable_err": "El enlace de descarga no se abre. Vuelve a intentarlo en unos instantes."
+ }
+}
