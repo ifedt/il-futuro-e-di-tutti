@@ -27,7 +27,7 @@ CSS = ("<style>"
        "#ads-consent .sp-band-bt .button{flex:1 1 0;min-width:0;min-height:40px;padding:6px 8px;font-size:.8rem;line-height:1.2;white-space:normal;box-sizing:border-box}#ads-consent a{overflow-wrap:anywhere}"
        "#ads-consent [data-done]{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:14px}#ads-consent [data-done][hidden]{display:none}"
        "body:has(#ads-consent .sp-band:not([hidden])){padding-bottom:170px}#informativa-misurazione{overflow-wrap:anywhere}"
-       ".sp-fiducia{display:flex;gap:10px;align-items:center;margin:0 0 10px;font-size:.9rem;color:#173d3b}.sp-fiducia img{border-radius:50%;flex:none}"
+       ".sp-fiducia{display:flex;gap:10px;align-items:center;margin:0 0 10px;font-size:.9rem;color:#173d3b}.sp-fiducia img{border-radius:50%;flex:none}@media(min-width:900px){.spx-caso .sp-fiducia{max-width:calc(100% - 150px)}}"
        ".sp-torna{background:#fff8ec;padding:12px 0;border-bottom:1px solid #eadfc9}.sp-torna .button{white-space:normal}"
        "</style>")
 
@@ -58,10 +58,10 @@ def informativa(l):
 
 def riordina(art, l):
     """Ogni scheda si regge da sola: nome e fiducia in cima, importi e pulsante dopo il primo paragrafo, il resto sotto."""
-    m = re.match(r'(<article class="sp-caso" id="[^"]+">)(.*?)(<p><strong>[^<]*</strong></p><ul class="sp-opzioni">.*?</span>)(</article>)$', art, re.S)
+    m = re.match(r'(<article [^>]*class="sp-caso[^"]*"[^>]*>.*?<div class="spx-body">)(.*?)(<p class="spx-pick">.*?</span>)(<div class="spx-pay"></div></div></div></article>)$', art, re.S)
     assert m, "struttura della scheda cambiata"
     aperta, corpo, azione, chiusa = m.groups()
-    k = corpo.index('<p class="sp-obiettivo">'); k = corpo.index("</p>", k) + 4
+    k = corpo.index('<p class="sp-obiettivo'); k = corpo.index("</p>", k) + 4
     j = corpo.index("</p>", k) + 4          # primo paragrafo di testo
     fid = (f'<p class="sp-fiducia"><img src="/logo-il-futuro.jpg" alt="" width="36" height="36"/><span><strong>Il Futuro è di Tutti APS-ETS</strong><br/>{e(TXT[l]["fiducia"])}</span></p>')
     return aperta + fid + corpo[:j] + azione + '<div class="sp-resto">' + corpo[j:] + "</div>" + chiusa
@@ -69,11 +69,12 @@ def riordina(art, l):
 
 def build(l):
     page = open(os.path.join(base(l), "index.html"), encoding="utf-8").read()
-    n_prima = page.count('<article class="sp-caso"')
+    n_prima = page.count('<article class="sp-caso')
     for cid in ("casco", "accademia"):
-        page, k = re.subn(rf'<article class="sp-caso" id="{cid}">.*?</article>', "", page, count=1, flags=re.S)
+        page, k = re.subn(rf'<article class="sp-caso[^"]*" id="{cid}">.*?</article>', "", page, count=1, flags=re.S)
+        page = re.sub(rf'<li><a href="#{cid}"[^>]*>.*?</a></li>', "", page, count=1)
         assert k == 1, "scheda non trovata: " + cid
-    assert n_prima == 5 and page.count('<article class="sp-caso"') == 3, "struttura della pagina cambiata"
+    assert n_prima == 5 and page.count('<article class="sp-caso') == 3, "struttura della pagina cambiata"
     testo = re.sub(r"<script.*?</script>|<style.*?</style>", "", page, flags=re.S).lower()
     assert "vielight" not in testo and "casco" not in testo and "helmet" not in testo, "resta un riferimento al casco"
     a, b = FRASE[l]
@@ -84,10 +85,12 @@ def build(l):
     page = page.replace("P1-P5", "P1-P3")
     page = re.sub(r"P1, P2, P3, P4 \w+ P5", f"P1, P2 {ODER[l]} P3", page)
     # ACCANTO: una frase su Progetto di Vita e Dopo di Noi, coerente con le pagine «Cosa facciamo»
-    i0 = page.index('<article class="sp-caso" id="accanto">')
-    i1 = page.index('<p><strong>', i0)
+    i0 = page.index('id="accanto">')
+    i1 = page.index('<p class="spx-pick">', i0)
     page = page[:i1] + f"<p>{e(TXT[l]['accanto_extra'])}</p>" + page[i1:]
-    page = re.sub(r'<article class="sp-caso" id="[^"]+">.*?</article>', lambda mm: riordina(mm.group(0), l), page, flags=re.S)
+    page = re.sub(r'<article class="sp-caso[^"]*" id="[^"]+">.*?</article>', lambda mm: riordina(mm.group(0), l), page, flags=re.S)
+    # nella pagina annunci non si esce dal percorso: via il pulsante «Dona liberamente» verso un'altra pagina
+    page = re.sub(r'<a class="button spx-ghost"[^>]*>.*?</a>', "", page, count=1)
     # fascia del consenso sempre visibile + informativa completa in fondo
     page = re.sub(r"(<footer class=\"site-footer\")", lambda mm: informativa(l) + mm.group(1), page, count=1)
     page = page.replace("</head>", CSS + '<meta name="robots" content="noindex"/></head>', 1)
