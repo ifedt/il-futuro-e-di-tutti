@@ -7,8 +7,8 @@
    "Sostegno psicologico",
    "ACCANTO",
    "Autonomia",
-   "Benessere",
-   "Accademia"
+   "Accademia",
+   "Benessere"
   ]
  },
  "en": {
@@ -19,8 +19,8 @@
    "Psychological support",
    "ACCANTO",
    "Independence",
-   "Well-being",
-   "Academy"
+   "Academy",
+   "Well-being"
   ]
  },
  "fr": {
@@ -31,8 +31,8 @@
    "Soutien psychologique",
    "ACCANTO",
    "Autonomie",
-   "Bien-être",
-   "Académie"
+   "Académie",
+   "Bien-être"
   ]
  },
  "de": {
@@ -43,8 +43,8 @@
    "Psychologische Unterstützung",
    "ACCANTO",
    "Selbstständigkeit",
-   "Wohlbefinden",
-   "Akademie"
+   "Akademie",
+   "Wohlbefinden"
   ]
  },
  "es": {
@@ -55,8 +55,8 @@
    "Apoyo psicológico",
    "ACCANTO",
    "Autonomía",
-   "Bienestar",
-   "Academia"
+   "Academia",
+   "Bienestar"
   ]
  }
 }

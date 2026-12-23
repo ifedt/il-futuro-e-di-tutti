@@ -63,7 +63,8 @@ def cifre(importo):
 import csv as _csv
 _ALT = {r["id"]: r for r in _csv.DictReader(open(RADICE / "tools" / "testi_sostieni_progetti_alt.csv", encoding="utf8"))}
 ALT = {k: v[LINGUA] for k, v in _ALT.items()}
-ACC = ["genitori", "accanto", "neurosviluppo", "casco", "accademia"]
+ACC = ["genitori", "accanto", "neurosviluppo", "accademia", "casco"]
+_COL = {"genitori": 1, "accanto": 2, "neurosviluppo": 3, "casco": 4, "accademia": 5}   # il colore resta legato al progetto, non alla posizione
 DES = json.loads((RADICE / "tools" / "testi_sostieni_progetti_design.json").read_text(encoding="utf8"))[LINGUA]
 _CHECK = '<svg class="spx-ck" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 
@@ -132,7 +133,7 @@ def bonifico():
 
 _FILO = '<svg class="spx-filo" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 30 C150 -5 300 65 450 30 S750 -5 900 30 S1100 55 1200 28" fill="none" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/><defs><linearGradient id="g"><stop offset="0" stop-color="#7B3A58"/><stop offset=".25" stop-color="#24675D"/><stop offset=".5" stop-color="#C98A2B"/><stop offset=".75" stop-color="#465584"/><stop offset="1" stop-color="#8A7F4A"/></linearGradient></defs></svg>'
 _nav = "".join(
-    f'<li><a href="#{e(c["id"])}" style="--acc:var(--spx-{i + 1})"><span class="spx-dot" aria-hidden="true"></span>{e(DES["breve"][i])}</a></li>'
+    f'<li><a href="#{e(c["id"])}" style="--acc:var(--spx-{_COL[c["id"]]})"><span class="spx-dot" aria-hidden="true"></span>{e(DES["breve"][i])}</a></li>'
     for i, c in enumerate(testi["casi"])
 )
 contenuto = (
@@ -175,8 +176,8 @@ def pagina_fonti():
             for s in lista
         )
 
-    sez = f'<h2 id="fotobiomodulazione">{e(UI["titolo_fotobiomodulazione"])}</h2>' + blocco(f["sezioni"])
-    sez += f'<h2 id="linee-guida">{e(f["titolo_lg"])}</h2><p>{e(f["intro_lg"])}</p>' + blocco(f["sezioni_lg"])
+    sez = f'<h2 id="linee-guida">{e(f["titolo_lg"])}</h2><p>{e(f["intro_lg"])}</p>' + blocco(f["sezioni_lg"])
+    sez += f'<h2 id="fotobiomodulazione">{e(UI["titolo_fotobiomodulazione"])}</h2>' + blocco(f["sezioni"])
     hero = (
         stile
         + '<span data-sx="fonti" hidden></span>'
