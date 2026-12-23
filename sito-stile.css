@@ -58,3 +58,35 @@ body:has([data-sx=work]){--sx-acc:#855519;--sx-tint:#F2E3C8;--sx-soft:#FBF4E6}
 body:has([data-sx=about]){--sx-acc:#605737;--sx-tint:#E7E1D2;--sx-soft:#F6F3EB}
 body:has([data-sx=tax]){--sx-acc:#465584;--sx-tint:#DFE5F4;--sx-soft:#F1F3FA}
 [data-sx=accanto]{--sx-tint:#B9D6CF}[data-sx=work]{--sx-tint:#E8CFA3}[data-sx=about]{--sx-tint:#D5CDB4}[data-sx=tax]{--sx-tint:#C5CFEA}
+body:has([data-sx=dona]){--sx-acc:#B03A2E;--sx-tint:#F5D9D3;--sx-soft:#FCF0ED}
+[data-sx=dona]{--sx-tint:#E9B7AE}
+[data-sx=dona] img{aspect-ratio:4/3}
+
+/* ---- Rifiniture: leggibilità, riquadri, percorso a tappe, spaziature da telefono ---- */
+body:has([data-sx]){--muted:#3a4e4b}
+body:has([data-sx]) .feature-card{background:#fff;border:1px solid rgba(15,47,45,.07);border-radius:24px;box-shadow:0 14px 34px rgba(15,47,45,.10);min-height:0;padding:28px;gap:6px}
+body:has([data-sx]) .feature-card .ifedt-icon{margin-bottom:10px;background:var(--sx-tint);color:var(--sx-acc);width:52px;height:52px}
+body:has([data-sx]) .feature-card h2{font-size:1.35rem;margin:0 0 6px}
+body:has([data-sx]) .feature-card p{font-size:1.02rem;line-height:1.55;color:#2c3f3b}
+body:has([data-sx]) .feature-card h2::before{display:none}
+body:has([data-sx]) .pale-section{background:var(--sx-soft)}
+/* elenchi lunghi: percorso a tappe lungo il filo rosato */
+body:has([data-sx]) .ds-list:has(li:nth-child(4)){list-style:none;margin:0;padding:0 0 0 38px;position:relative;display:grid;gap:14px}
+body:has([data-sx]) .ds-list:has(li:nth-child(4))::before{content:"";position:absolute;left:11px;top:10px;bottom:10px;width:3px;border-radius:3px;background:linear-gradient(180deg,#7B3A58,#24675D 35%,#C98A2B 70%,#B03A2E)}
+body:has([data-sx]) .ds-list:has(li:nth-child(4))>li{position:relative;background:#fff;border:1px solid rgba(15,47,45,.07);border-radius:18px;padding:16px 20px;box-shadow:0 8px 22px rgba(15,47,45,.07);color:#2c3f3b;line-height:1.55}
+body:has([data-sx]) .ds-list:has(li:nth-child(4))>li::before{content:"";position:absolute;left:-35px;top:20px;width:15px;height:15px;border-radius:50%;background:#fff;border:4px solid var(--sx-acc);box-sizing:border-box}
+body:has([data-sx]) .ds-list:has(li:nth-child(4))>li strong{color:var(--sx-acc)}
+body:has([data-sx]) .ds-list:has(li:nth-child(4))>li::marker{content:""}
+@media (max-width:899px){
+  body:has([data-sx]) .volunteer-grid{gap:16px}
+  body:has([data-sx]) .section.text-section,body:has([data-sx]) .volunteer-section{padding-top:clamp(2.2rem,8vw,3.2rem);padding-bottom:clamp(2.2rem,8vw,3.2rem)}
+  body:has([data-sx]) .feature-grid{gap:16px}
+  body:has([data-sx]) .ds-list:has(li:nth-child(4)){padding-left:30px}
+  body:has([data-sx]) .ds-list:has(li:nth-child(4))::before{left:8px}
+  body:has([data-sx]) .ds-list:has(li:nth-child(4))>li::before{left:-29px}
+}
+body:has([data-sx]) .feature-card .ifedt-icon{display:grid;place-items:center;border-radius:14px;flex:0 0 auto}
+body:has([data-sx]) .feature-card .ifedt-icon svg{width:27px;height:27px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+body:has([data-sx]) .feature-card h2::before{display:none!important}
+
+.volunteer-grid.no-h2{display:block;max-width:820px}

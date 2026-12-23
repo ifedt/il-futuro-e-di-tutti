@@ -97,7 +97,7 @@ def doc_label(key, l):
     # etichetta breve = parte centrale del titolo del documento (nessun testo scritto da noi)
     return doc_title(key, l).split(" — ")[1].strip()
 
-SX = {"nat": "natale", "support": "sostienici", "home": "home"}   # pagina -> nome immagine in immagini/sito/
+SX = {"nat": "natale", "support": "sostienici", "home": "home", "accanto": "accanto", "work": "cosa-facciamo", "about": "chi-siamo", "tax": "benefici", "dona": "dona"}   # pagina -> nome immagine in immagini/sito/
 SX_ALT = json.load(open(os.path.join(ROOT, "tools", "testi_stile_immagini_alt.json"), encoding="utf-8")) if os.path.exists(os.path.join(ROOT, "tools", "testi_stile_immagini_alt.json")) else {}
 def sx_on(page):
     n = SX.get(page)
@@ -368,8 +368,8 @@ def q1_section(l):
 def page_dona(l):
     t = T[l]
     lead = RS(l, "do_lead", t["do_lead"]); slogan = RS(l, "do_slogan")
-    hero = (f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">{e(t["do_eyebrow"])}</p><h1>{e(t["do_h1"])}</h1><p class="page-lead">{e(lead)}</p>'
-            + (f'<p class="page-lead"><strong>{e(slogan)}</strong></p>' if slogan else '') + '</div></div></section>')
+    hero = (f'<section class="page-hero support-page-hero{" sx-has-fig" if sx_on("dona") else ""}" id="contenuto"><div class="container support-hero-grid"><div><p class="eyebrow light">{e(t["do_eyebrow"])}</p><h1>{e(t["do_h1"])}</h1><p class="page-lead">{e(lead)}</p>'
+            + (f'<p class="page-lead"><strong>{e(slogan)}</strong></p>' if slogan else '') + f'</div>{sx_fig("dona", l)}</div></section>')
     req = requested(l)
     if RS(l, "dn_p1"):   # riquadro «Hai richiesto DonorScribe?»: licenza gratuita, chiave subito, donare facoltativo
         req = (f'<section class="bank-section" id="hai-richiesto" hidden data-ds-licenza><div class="container volunteer-grid"><div><h2>{e(t["dn_h"])}</h2></div><div><p>{e(RS(l, "dn_p1"))}</p></div></div></section>')
@@ -673,8 +673,10 @@ def institutional(l, page, title, lead, content, hero_extra=""):
 def text_section(title, paragraphs, section_id="", links=""):
     anchor = f' id="{section_id}"' if section_id else ""
     body = "".join(f"<p>{e(line)}</p>" for line in paragraphs)
-    return (f'<section class="section text-section"{anchor}><div class="container volunteer-grid">'
-            f'<h2>{e(title)}</h2><div>{body}{links}</div></div></section>\n')
+    h2 = f'<h2>{e(title)}</h2>' if title else ""
+    cls = "" if title else " no-h2"
+    return (f'<section class="section text-section"{anchor}><div class="container volunteer-grid{cls}">'
+            f'{h2}<div>{body}{links}</div></div></section>\n')
 
 
 def link(href, label, emphasis=False, text=False):
@@ -737,11 +739,12 @@ def work_page(l):
 def accanto_page(l):
     heading, lead, listen, listen_p, guide, guide_p, connect, connect_p, contact = SITE[l]["accanto"]
     lead = RS(l, "acc_lead", lead); listen_p = RS(l, "acc_listen", listen_p); guide_p = RS(l, "acc_guide", guide_p); connect_p = RS(l, "acc_connect", connect_p)
-    cards = "".join(f'<article class="feature-card"><h2>{e(title)}</h2><p>{e(body)}</p></article>'
-                    for title, body in [(listen, listen_p), (guide, guide_p), (connect, connect_p)])
+    _ic = ["users", "route", "heart-handshake"]
+    cards = "".join(f'<article class="feature-card">{icon(_ic[k], "") if sx_on("accanto") else ""}<h2>{e(title)}</h2><p>{e(body)}</p></article>'
+                    for k, (title, body) in enumerate([(listen, listen_p), (guide, guide_p), (connect, connect_p)]))
     body = f'<section class="section pale-section"><div class="container feature-grid">{cards}</div></section>\n'
     if RS(l, "acc_intro"):
-        body = text_section(heading, [RS(l, "acc_intro")], "presentazione") + body
+        body = text_section("", [RS(l, "acc_intro")], "presentazione") + body
         body += text_section(RS(l, "acc_for_h"), [RS(l, "acc_for_p")], "destinatari")
     body += text_section(RS(l, "acc_contact_h", contact), [RS(l, "acc_contact_p")] if RS(l, "acc_contact_p") else [], "contatti", contacts(l, mailbox=INFO + "?subject=ACCANTO"))
     if RS(l, "acc_support_p"):
@@ -790,7 +793,7 @@ def support_page(l):
 def tax_page(l):
     heading, rules, receipt, international, request, article = SITE[l]["tax"]
     return institutional(l, "tax", heading, international, text_section(
-        heading, [rules, receipt], "ricevuta",
+        "", [rules, receipt], "ricevuta",
         actions(link(INFO + "?subject=Attestazione%20donazione", request, True), link(TAX_SOURCE, article, text=True))))
 
 
