@@ -136,14 +136,15 @@ _nav = "".join(
     for i, c in enumerate(testi["casi"])
 )
 contenuto = (
-    '<link rel="preload" as="image" href="/immagini/sostieni/hero-1500.webp" imagesrcset="/immagini/sostieni/hero-600.webp 600w, /immagini/sostieni/hero-1500.webp 1500w" imagesizes="(min-width:900px) 46vw, 92vw"/>'
+    '<link rel="preload" as="image" media="(min-width:900px)" href="/immagini/sostieni/hero-1500.webp" imagesrcset="/immagini/sostieni/hero-600.webp 600w, /immagini/sostieni/hero-1500.webp 1500w" imagesizes="46vw"/>'
+    '<link rel="preload" as="image" media="(max-width:899px)" href="/immagini/sostieni/hero-m-960.webp" imagesrcset="/immagini/sostieni/hero-m-600.webp 600w, /immagini/sostieni/hero-m-960.webp 960w" imagesizes="92vw"/>'
     '<link rel="stylesheet" href="/sostieni-progetti.css"/>'
     + '<section class="spx-hero" id="contenuto"><div class="container spx-hero-grid"><div class="spx-hero-txt">'
     + f'<p class="spx-eyebrow-hero">{e(testi["eyebrow"])}</p><h1>{e(testi["titolo"])}</h1>'
     + "".join(f'<p class="spx-lead">{e(p)}</p>' for p in testi["introduzione"])
     + f'<div class="spx-cta"><a class="button button-coral" href="#casi">{e(DES["cta_scegli"])}</a>'
     + f'<a class="button spx-ghost" href="{PRE}/dona/">{e(DES["cta_libera"])}</a></div></div>'
-    + f'<figure class="spx-hero-fig"><img src="/immagini/sostieni/hero-1500.webp" srcset="/immagini/sostieni/hero-600.webp 600w, /immagini/sostieni/hero-1500.webp 1500w" sizes="(min-width:900px) 46vw, 92vw" width="1500" height="1000" alt="{e(ALT["hero"])}" fetchpriority="high" decoding="async"/></figure>'
+    + f'<figure class="spx-hero-fig"><picture><source media="(max-width:899px)" srcset="/immagini/sostieni/hero-m-600.webp 600w, /immagini/sostieni/hero-m-960.webp 960w" sizes="92vw"/><img src="/immagini/sostieni/hero-1500.webp" srcset="/immagini/sostieni/hero-600.webp 600w, /immagini/sostieni/hero-1500.webp 1500w" sizes="(min-width:900px) 46vw, 92vw" width="1500" height="1000" alt="{e(ALT["hero"])}" fetchpriority="high" decoding="async"/></picture></figure>'
     + "</div></section>"
     + f'<nav class="spx-chips" aria-label="{e(DES["nav_aria"])}"><div class="container"><ul>{_nav}</ul></div></nav>'
     + _FILO
