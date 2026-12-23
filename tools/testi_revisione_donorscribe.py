@@ -4,7 +4,7 @@ REV = {
     "it": {
         "donation_head": "Il tuo dono dà alle famiglie un punto da cui partire.",
         "donation_lead": "Aiutaci a preparare incontri di orientamento, percorsi di autonomia e strumenti gratuiti. Grazie per dare tempo e risorse al lavoro dei volontari.",
-        "gift": "Il tuo contributo conta (tanto!): aiuta i volontari a migliorare gli strumenti gratuiti e a portare avanti i progetti per le famiglie.",
+        "gift": "Il tuo contributo ha un grande valore: aiuta i volontari a migliorare gli strumenti gratuiti e a portare avanti i progetti per le famiglie.",
         "requested": (
             "Per offrirti DonorScribe sono serviti mesi di lavoro volontario. Anche un piccolo contributo ci aiuta a crescere, avviare nuovi progetti e rendicontare con chiarezza risorse e risultati. Grazie per il sostegno che sceglierai di darci.",
             "La licenza e il download sono disponibili anche senza donazione.",
@@ -40,7 +40,7 @@ REV = {
     "en": {
         "donation_head": "Give families a place to start.",
         "donation_lead": "Help us prepare guidance meetings, pathways to independent living and free tools. Thank you for giving our volunteers the time and resources to do this work.",
-        "gift": "Your contribution matters: it helps our volunteers improve free tools and move our projects for families forward.",
+        "gift": "Your contribution is truly valuable: it helps our volunteers improve free tools and move our projects for families forward.",
         "requested": (
             "It took months of volunteer work to bring you DonorScribe. Even a small gift helps us grow, start new projects and report clearly on how funds are used and what they achieve. Thank you for any support you choose to give.",
             "The licence and download are available without a donation.",
@@ -76,7 +76,7 @@ REV = {
     "fr": {
         "donation_head": "Votre don donne aux familles un point de départ.",
         "donation_lead": "Aidez-nous à préparer des rencontres d’orientation, des parcours d’autonomie et des outils gratuits. Merci de donner à nos bénévoles les moyens d’agir.",
-        "gift": "Votre contribution compte : elle permet à nos bénévoles d’améliorer les outils gratuits et de faire avancer les projets pour les familles.",
+        "gift": "Votre contribution est précieuse : elle permet à nos bénévoles d’améliorer les outils gratuits et de faire avancer les projets pour les familles.",
         "requested": (
             "Il a fallu des mois de travail bénévole pour vous proposer DonorScribe. Même un petit don nous aide à grandir, à lancer de nouveaux projets et à rendre compte de l’utilisation des fonds et des résultats. Merci pour le soutien que vous choisirez de nous apporter.",
             "La licence et le téléchargement sont accessibles sans don.",
@@ -112,7 +112,7 @@ REV = {
     "de": {
         "donation_head": "Ihre Spende gibt Familien eine erste Anlaufstelle.",
         "donation_lead": "Helfen Sie uns, Orientierungstreffen, Wege in ein selbstbestimmtes Leben und kostenlose Werkzeuge vorzubereiten. Danke, dass Sie unsere Ehrenamtlichen dabei unterstützen.",
-        "gift": "Ihre Unterstützung zählt: Sie hilft unseren Ehrenamtlichen, kostenlose Werkzeuge zu verbessern und Projekte für Familien voranzubringen.",
+        "gift": "Ihre Unterstützung ist sehr wertvoll: Sie hilft unseren Ehrenamtlichen, kostenlose Werkzeuge zu verbessern und Projekte für Familien voranzubringen.",
         "requested": (
             "In DonorScribe stecken Monate ehrenamtlicher Arbeit. Schon ein kleiner Beitrag hilft uns zu wachsen, neue Projekte zu beginnen und die Verwendung der Mittel und die Ergebnisse nachvollziehbar darzulegen. Danke für jede Unterstützung.",
             "Lizenz und Download stehen auch ohne Spende zur Verfügung.",
@@ -148,7 +148,7 @@ REV = {
     "es": {
         "donation_head": "Tu donación da a las familias un punto de partida.",
         "donation_lead": "Ayúdanos a preparar encuentros de orientación, itinerarios de autonomía y herramientas gratuitas. Gracias por dar a nuestros voluntarios los medios para hacerlo.",
-        "gift": "Tu aportación cuenta: ayuda a nuestros voluntarios a mejorar las herramientas gratuitas y a impulsar los proyectos para las familias.",
+        "gift": "Tu aportación es muy valiosa: ayuda a nuestros voluntarios a mejorar las herramientas gratuitas y a impulsar los proyectos para las familias.",
         "requested": (
             "Hemos dedicado meses de trabajo voluntario a ofrecerte DonorScribe. Incluso una pequeña aportación nos ayuda a crecer, poner en marcha nuevos proyectos y explicar con claridad el uso de los recursos y los resultados. Gracias por el apoyo que decidas darnos.",
             "La licencia y la descarga están disponibles sin donación.",
