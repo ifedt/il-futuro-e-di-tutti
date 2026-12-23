@@ -209,7 +209,7 @@
  "regole": [
   "Las donaciones son libres y voluntarias. Cada aportación apoya el proyecto que has elegido y, cuando sea necesario, otras iniciativas con los mismos fines de la asociación. Los posibles excedentes se destinarán prioritariamente a la continuidad del mismo proyecto.",
   "Publicaremos periódicamente cuánto se ha recaudado y gastado en cada proyecto y qué actividades se han realizado. Podrás donar con tarjeta o mediante transferencia bancaria y solicitar un recibo de donación para los posibles beneficios fiscales previstos por la ley.",
-  "Las solicitudes de participación en los proyectos 1 y 3 serán valoradas por profesionales y personas designadas por la asociación, siguiendo los mismos criterios para todos."
+  "Las solicitudes de participación en los proyectos «Cuidemos también a quienes cuidan de los demás» y «Un paso hacia la autonomía» serán valoradas por profesionales y personas designadas por la asociación, siguiendo los mismos criterios para todos."
  ],
  "fonti_pagina": {
   "titolo": "Fuentes y referencias científicas",
@@ -245,14 +245,14 @@
    {
     "titolo": "Cómo hemos realizado la búsqueda",
     "voci": [
-     "Búsqueda en PubMed del 22 de diciembre de 2026 con la expresión «transcranial photobiomodulation» en el título o el resumen: 246 publicaciones. Con el filtro de revisiones sistemáticas y metaanálisis: 12. Con el tipo de publicación «randomized controlled trial»: 30. Son resultados bibliográficos, no una selección manual ni una revisión sistemática realizada por nosotros."
+     "Búsqueda en PubMed del 22 de diciembre de 2026 con la expresión «transcranial photobiomodulation» en el título o el resumen: 246 publicaciones. Con el filtro de revisiones sistemáticas y metaanálisis: 12. Con el tipo de publicación «randomized controlled trial»: 30. Las cifras indican el número de resultados de las búsquedas bibliográficas, no los de una revisión sistemática propia, y esta página recoge únicamente las referencias utilizadas para nuestros proyectos."
     ]
    },
    {
     "titolo": "Revisiones y metaanálisis",
     "voci": [
      "<a href=\"https://pubmed.ncbi.nlm.nih.gov/40394373/\" rel=\"noopener\">Zhu y colaboradores, Lasers in Medical Science 2025</a>: metaanálisis de 24 estudios aleatorizados con 820 participantes, entre personas sanas y personas con deterioro cognitivo; fotobiomodulación en general. Se observaron mejoras en la función cognitiva global, la memoria de trabajo, la atención y los tiempos de reacción de las funciones ejecutivas.",
-     "<a href=\"https://www.degruyterbrill.com/document/doi/10.1515/revneuro-2023-0003/html\" rel=\"noopener\">Dole y colaboradores, Reviews in the Neurosciences 2023</a>: revisión sistemática de los efectos de la fotobiomodulación transcraneal sobre la actividad cerebral humana. En personas sanas, incluso después de una sola sesión, se observaron aumentos del flujo sanguíneo cerebral regional, cambios en la actividad neuronal y modificaciones de la conectividad entre las redes cerebrales, también mediante estimulación localizada. En personas con afecciones neurológicas, los estudios disponibles, menos numerosos, aportaron resultados indicativos de posibles mejoras del flujo sanguíneo y de la conectividad funcional en distintas regiones cerebrales.",
+     "<a href=\"https://www.degruyterbrill.com/document/doi/10.1515/revneuro-2023-0003/html\" rel=\"noopener\">Dole y colaboradores, Reviews in the Neurosciences 2023</a>: revisión sistemática de los efectos de la fotobiomodulación transcraneal sobre la actividad cerebral humana. En personas sanas, incluso después de una sola sesión, se observaron aumentos del flujo sanguíneo cerebral regional. En personas con afecciones neurológicas, los estudios disponibles, menos numerosos, aportaron resultados indicativos de posibles mejoras del flujo sanguíneo y de la conectividad funcional en distintas regiones cerebrales.",
      "<a href=\"https://www.frontiersin.org/journals/behavioral-neuroscience/articles/10.3389/fnbeh.2025.1542462/full\" rel=\"noopener\">Gaggi y colaboradores, Frontiers in Behavioral Neuroscience 2025</a>: revisión sistemática de 17 estudios sobre el sueño, la vigilia y las funciones cognitivas. Los autores examinan el aumento de la actividad mitocondrial y del flujo sanguíneo cerebral entre los mecanismos que pueden explicar las mejoras observadas en la calidad del sueño y la vigilia, a partir de estudios con personas sanas y con distintas condiciones de salud.",
      "<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC11171912/\" rel=\"noopener\">Nairuz y colaboradores, Cells 2024</a>: revisión narrativa de los mecanismos celulares de la fotobiomodulación cerebral mediante luz roja e infrarroja cercana. Los autores describen la activación de la citocromo c oxidasa en las mitocondrias, el aumento de la producción de ATP, fuente de energía para las células, y las respuestas antioxidantes y antiinflamatorias estudiadas en la investigación preclínica y clínica."
     ]

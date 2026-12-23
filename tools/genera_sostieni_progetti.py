@@ -92,8 +92,8 @@ def caso(c, n):
     return (
         f'<article class="sp-caso spx-caso spx-{c["id"]}" id="{cid}"><div class="container spx-grid">'
         f'<figure class="spx-fig"><img src="{img}-600.webp" srcset="{img}-600.webp 600w, {img}-960.webp 960w" sizes="(min-width:900px) 40vw, 92vw" width="960" height="720" alt="{alt}" loading="lazy" decoding="async"/></figure>'
-        f'<div class="spx-body"><span class="spx-num" aria-hidden="true">{n:02d}</span>'
-        f'<p class="eyebrow dark spx-eyebrow">{e(c["numero"])}</p><h3>{e(c["titolo"])}</h3>'
+        f'<div class="spx-body">'
+        f'<h3>{e(c["titolo"])}</h3>'
         f'<p class="sp-sotto">{e(c["sottotitolo"])}</p>'
         f'<p class="sp-obiettivo spx-goal"><span class="spx-goal-l">{e(et)}</span><strong>{e(imp)}</strong></p>'
         f'{paragrafi(c["paragrafi"])}{extra}{note}'

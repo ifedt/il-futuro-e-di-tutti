@@ -209,7 +209,7 @@
  "regole": [
   "Donations are entirely voluntary. Every contribution supports the project you have chosen and, where needed, other initiatives that serve the same goals as the association. Any surplus funds will primarily support the continuation of the same project.",
   "We will regularly publish how much has been raised and spent for each project and which activities have been carried out. You can donate by card or bank transfer and request a donation receipt for any tax benefits provided for by law.",
-  "Applications to take part in projects 1 and 3 will be assessed by professionals and designated representatives of the association using the same criteria for everyone."
+  "Applications to take part in the projects “Let's care for those who care for others, too” and “A step towards independence” will be assessed by professionals and designated representatives of the association using the same criteria for everyone."
  ],
  "fonti_pagina": {
   "titolo": "Scientific sources and references",
@@ -245,14 +245,14 @@
    {
     "titolo": "How we searched",
     "voci": [
-     "PubMed search on 22 December 2026 using the expression 'transcranial photobiomodulation' in the title or abstract: 246 publications. Using the systematic reviews and meta-analyses filter: 12. Using the 'randomized controlled trial' publication type: 30. These are bibliographic search results, not manually selected publications or a systematic review of our own."
+     "PubMed search on 22 December 2026 using the expression 'transcranial photobiomodulation' in the title or abstract: 246 publications. Using the systematic reviews and meta-analyses filter: 12. Using the 'randomized controlled trial' publication type: 30. The figures show the number of bibliographic search results, not the results of a systematic review of our own, and this page lists only the references used for our projects."
     ]
    },
    {
     "titolo": "Reviews and meta-analyses",
     "voci": [
      "<a href=\"https://pubmed.ncbi.nlm.nih.gov/40394373/\" rel=\"noopener\">Zhu and colleagues, Lasers in Medical Science 2025</a>: meta-analysis of 24 randomised studies involving 820 participants, including healthy individuals and people with cognitive impairment; photobiomodulation in general. Improvements were observed in global cognitive function, working memory, attention and reaction time in executive function.",
-     "<a href=\"https://www.degruyterbrill.com/document/doi/10.1515/revneuro-2023-0003/html\" rel=\"noopener\">Dole and colleagues, Reviews in the Neurosciences 2023</a>: systematic review of the effects of transcranial photobiomodulation on human brain activity. In healthy individuals, increases in regional cerebral blood flow, changes in neuronal activity and alterations in brain network connectivity were observed even after a single session, including with localized stimulation. In people with neurological conditions, fewer studies were available, with findings indicating potential improvements in blood flow and functional connectivity in several brain regions.",
+     "<a href=\"https://www.degruyterbrill.com/document/doi/10.1515/revneuro-2023-0003/html\" rel=\"noopener\">Dole and colleagues, Reviews in the Neurosciences 2023</a>: systematic review of the effects of transcranial photobiomodulation on human brain activity. In healthy individuals, increases in regional cerebral blood flow were observed even after a single session. In people with neurological conditions, fewer studies were available, with findings indicating potential improvements in blood flow and functional connectivity in several brain regions.",
      "<a href=\"https://www.frontiersin.org/journals/behavioral-neuroscience/articles/10.3389/fnbeh.2025.1542462/full\" rel=\"noopener\">Gaggi and colleagues, Frontiers in Behavioral Neuroscience 2025</a>: systematic review of 17 studies on sleep, wakefulness and cognitive function. The authors examine increased mitochondrial activity and cerebral blood flow as potential mechanisms behind the observed improvements in sleep quality and wakefulness, drawing on studies involving healthy individuals and people with various health conditions.",
      "<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC11171912/\" rel=\"noopener\">Nairuz and colleagues, Cells 2024</a>: narrative review of the cellular mechanisms of brain photobiomodulation using red and near-infrared light. The authors describe the activation of mitochondrial cytochrome c oxidase, increased production of ATP, a source of cellular energy, and antioxidant and anti-inflammatory responses investigated in preclinical and clinical research."
     ]

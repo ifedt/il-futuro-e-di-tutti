@@ -209,7 +209,7 @@
  "regole": [
   "Le donazioni sono libere e volontarie. Ogni contributo sostiene il progetto che hai scelto e, se serve, altri interventi con le stesse finalità dell'associazione. Le eventuali eccedenze sosterranno prima di tutto la prosecuzione dello stesso progetto.",
   "Pubblicheremo periodicamente quanto è stato raccolto e speso per ogni progetto e le attività realizzate. Potrai donare con carta o con bonifico e chiedere la quietanza per gli eventuali benefici fiscali previsti dalla legge.",
-  "Le richieste di accesso ai percorsi dei progetti 1 e 3 saranno valutate da professionisti e incaricati dell'associazione secondo criteri uguali per tutti."
+  "Le richieste di accesso ai percorsi dei progetti «Prendiamoci cura anche di chi si prende cura» e «Un passo verso l'autonomia» saranno valutate da professionisti e incaricati dell'associazione secondo criteri uguali per tutti."
  ],
  "nota_bozza": "",
  "fonti_pagina": {
@@ -246,14 +246,14 @@
    {
     "titolo": "Come abbiamo cercato",
     "voci": [
-     "Ricerca su PubMed del 22 dicembre 2026 con l'espressione «transcranial photobiomodulation» nel titolo o nel riassunto: 246 pubblicazioni. Con il filtro revisioni sistematiche e metanalisi: 12. Con il tipo «randomized controlled trial»: 30. Sono risultati bibliografici, non una selezione fatta a mano e non una revisione sistematica nostra."
+     "Ricerca su PubMed del 22 dicembre 2026 con l'espressione «transcranial photobiomodulation» nel titolo o nel riassunto: 246 pubblicazioni. Con il filtro revisioni sistematiche e metanalisi: 12. Con il tipo «randomized controlled trial»: 30. I numeri indicano il conteggio dei risultati delle ricerche bibliografiche, non di una nostra revisione sistematica, e questa pagina riporta soltanto i riferimenti utilizzati per i progetti."
     ]
    },
    {
     "titolo": "Revisioni e metanalisi",
     "voci": [
      "<a href=\"https://pubmed.ncbi.nlm.nih.gov/40394373/\" rel=\"noopener\">Zhu e colleghi, Lasers in Medical Science 2025</a>: metanalisi di 24 studi randomizzati con 820 partecipanti, persone sane e con deficit cognitivo; fotobiomodulazione in generale. Sono stati osservati miglioramenti nella funzione cognitiva globale, nella memoria di lavoro, nell'attenzione e nei tempi di reazione delle funzioni esecutive.",
-     "<a href=\"https://www.degruyterbrill.com/document/doi/10.1515/revneuro-2023-0003/html\" rel=\"noopener\">Dole e colleghi, Reviews in the Neurosciences 2023</a>: revisione sistematica degli effetti della fotobiomodulazione transcranica sull'attività cerebrale nell'uomo. Nelle persone sane, già dopo una sola seduta sono stati osservati aumenti del flusso sanguigno cerebrale regionale, variazioni dell'attività neuronale e modificazioni della connettività tra le reti cerebrali anche attraverso stimolazioni localizzate. Nelle persone con patologie neurologiche, gli studi disponibili, meno numerosi, hanno riportato risultati indicativi di miglioramenti del flusso sanguigno e della connettività funzionale in diverse regioni cerebrali.",
+     "<a href=\"https://www.degruyterbrill.com/document/doi/10.1515/revneuro-2023-0003/html\" rel=\"noopener\">Dole e colleghi, Reviews in the Neurosciences 2023</a>: revisione sistematica degli effetti della fotobiomodulazione transcranica sull'attività cerebrale nell'uomo. Nelle persone sane, già dopo una sola seduta sono stati osservati aumenti del flusso sanguigno cerebrale regionale. Nelle persone con patologie neurologiche, gli studi disponibili, meno numerosi, hanno riportato risultati indicativi di miglioramenti del flusso sanguigno e della connettività funzionale in diverse regioni cerebrali.",
      "<a href=\"https://www.frontiersin.org/journals/behavioral-neuroscience/articles/10.3389/fnbeh.2025.1542462/full\" rel=\"noopener\">Gaggi e colleghi, Frontiers in Behavioral Neuroscience 2025</a>: revisione sistematica di 17 studi sul sonno, la veglia e le funzioni cognitive. Gli autori esaminano l'aumento dell'attività mitocondriale e del flusso sanguigno cerebrale tra i meccanismi che possono spiegare i miglioramenti osservati nella qualità del sonno e nella veglia, prendendo in considerazione studi su persone sane e con diverse condizioni di salute.",
      "<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC11171912/\" rel=\"noopener\">Nairuz e colleghi, Cells 2024</a>: revisione narrativa dei meccanismi cellulari della fotobiomodulazione cerebrale attraverso la luce rossa e il vicino infrarosso. Gli autori descrivono l'attivazione del citocromo c ossidasi nei mitocondri, l'aumento della produzione di ATP, fonte di energia per le cellule, e le risposte antiossidanti e antinfiammatorie studiate nella ricerca preclinica e clinica."
     ]
