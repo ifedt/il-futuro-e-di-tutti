@@ -46,12 +46,12 @@
   });
   // Bonifico: se il visitatore ha detto «sì», si conta (una volta per visita) l'uso del pulsante «Copia IBAN». Non si invia l'IBAN né altro dato.
   // Resta spento finché ads-config.js non ha l'etichetta labelIban.
-  var ibanSent = false;
+  var ibanSent = false; try { ibanSent = sessionStorage.getItem('ds_ads_iban') === '1'; } catch (e) {}
   document.addEventListener('click', function (ev) {
     var b = ev.target && ev.target.closest ? ev.target.closest('button[data-copy]') : null;
     if (!b || !/^[A-Z]{2}\d{2}[A-Z0-9]{10,30}$/.test((b.getAttribute('data-copy') || '').replace(/\s/g, ''))) return;
     if (ibanSent || get() !== 'yes' || !window.gtag || !CFG.labelIban) return;
-    ibanSent = true; gtag('event', 'conversion', { send_to: CFG.tagId + '/' + CFG.labelIban });
+    ibanSent = true; try { sessionStorage.setItem('ds_ads_iban', '1'); } catch (e) {} gtag('event', 'conversion', { send_to: CFG.tagId + '/' + CFG.labelIban });
   });
   render();
 })();
