@@ -21,7 +21,7 @@
     var y = 120;
     if (name) { fit(c, name, 'bold {s}px ' + F, 760, 72); c.fillText(name, 70, y); y += 70; } else { y = 150; }
     c.fillStyle = '#e8c9a0'; c.font = '600 46px ' + F; c.fillText(T.small, 70, y + 40);
-    c.fillStyle = '#fff'; fit(c, T.org, 'bold {s}px ' + F, 940, 110); c.fillText(T.org, 70, y + 150);
+    c.fillStyle = '#fff'; fit(c, T.org, 'bold {s}px ' + F, 880, 110); c.fillText(T.org, 70, y + 150);
     c.fillStyle = '#e9f2ec'; fit(c, T.tag, '{s}px ' + F, 900, 44); c.fillText(T.tag, 70, y + 220);
     c.fillStyle = '#fff'; var r = 44, bx = 70, by = 470, bw = 1060, bh = 100; c.beginPath(); c.moveTo(bx + r, by); c.arcTo(bx + bw, by, bx + bw, by + bh, r); c.arcTo(bx + bw, by + bh, bx, by + bh, r); c.arcTo(bx, by + bh, bx, by, r); c.arcTo(bx, by, bx + bw, by, r); c.closePath(); c.fill();
     c.fillStyle = '#2c3f3b'; c.font = '34px ' + F; var lw = c.measureText(T.url_label + ' ').width; c.fillText(T.url_label, bx + 36, by + 64);
