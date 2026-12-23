@@ -112,6 +112,17 @@ def sx_fig(page, l):
             f'sizes="(max-width:899px) 92vw, 46vw" width="960" height="720" alt="{e(alt)}" fetchpriority="high" decoding="async"/></figure>')
 
 
+YEAREND = {"it": "Con una donazione entro il 31 dicembre, puoi contribuire a dare vita ai nostri progetti per il 2027.",
+    "en": "By donating by 31 December, you can help bring our 2027 projects to life.",
+    "fr": "En faisant un don d'ici le 31 décembre, vous pouvez contribuer à donner vie à nos projets pour 2027.",
+    "de": "Mit einer Spende bis zum 31. Dezember können Sie dazu beitragen, unsere Projekte für 2027 zu verwirklichen.",
+    "es": "Con una donación hasta el 31 de diciembre, puedes contribuir a dar vida a nuestros proyectos para 2027."}
+def yearend(l):
+    # visibile fino alla fine del 31/12/2026 (ora di Roma = 23:00 UTC); /invito-fine-anno.js lo toglie da solo dopo la scadenza
+    return f'<p class="sx-yearend" data-until="2026-12-31T23:00:00Z">{e(YEAREND[l])}</p>'
+YEAREND_JS = '<script src="/invito-fine-anno.js" defer></script>'
+
+
 def head(l, title, desc, page):
     emo = '<link rel="stylesheet" href="/ifedt-emotion.css"/>' if page in ("home", "work", "support", "dona", "nat") else ""
     alts = "".join(f'<link rel="alternate" hreflang="{x}" href="{ORIGIN}{url(x,page)}"/>' for x in LANGS)
@@ -617,7 +628,7 @@ def page_natale(l):
     build = "".join(f"<li>{e(N['nat_b'+str(i)])}</li>" for i in (1, 2, 3))
     hero = (f'<section class="page-hero support-page-hero{" sx-has-fig" if sx_on("nat") else ""}" id="contenuto"><div class="container support-hero-grid"><div><h1>{e(N["nat_h1"])}</h1>'
             f'<p class="page-lead">{e(N["nat_l1"])}</p><p class="page-lead">{e(N["nat_l2"])}</p>'
-            f'<p class="ds-cta"><a class="button button-coral" href="#carta">{e(N["nat_cta"])}</a></p><p class="external-note">{e(N["nat_note"])}</p></div>{sx_fig("nat", l)}</div></section>')
+            f'<p class="ds-cta"><a class="button button-coral" href="#carta">{e(N["nat_cta"])}</a></p>{yearend(l)}<p class="external-note">{e(N["nat_note"])}</p></div>{sx_fig("nat", l)}</div></section>')
     built = (f'<section class="volunteer-section" id="costruiamo"><div class="container volunteer-grid"><div><h2>{e(N["nat_build_h"])}</h2></div><div><ul class="ds-list">{build}</ul></div></div></section>')
     gift = (f'<section class="bank-section" id="regalo"><div class="container volunteer-grid"><div><h2>{e(N["nat_gift_h"])}</h2></div><div><p>{e(N["nat_gift_p"])}</p>'
             f'<p><a class="button button-secondary-dark" href="{url(l,"ds")}">{e(N["nat_gift_btn"])}</a></p></div></div></section>')
@@ -625,7 +636,7 @@ def page_natale(l):
              f'<p class="external-note ds-left">{e(N["nat_reg"])}</p></div></section>')
     return (head(l, N["nat_title"], N["nat_desc"], "nat") + header(l, "nat") + hero + built + q1_section(l)
             + payments(l, tax=True, emo=True, generic=True) + gift + trust
-            + footer(l).replace('<script src="/donorscribe.js" defer></script>', PAY_SCRIPTS))
+            + footer(l).replace('<script src="/donorscribe.js" defer></script>', PAY_SCRIPTS).replace("</body>", YEAREND_JS + "</body>"))
 
 SWT = json.load(open(os.path.join(ROOT, "tools", "testi_software_sites.json"), encoding="utf-8"))
 
@@ -721,9 +732,9 @@ def home_page(l):
                f'<div class="hero-shade"></div><div class="container hero-inner" id="contenuto"><div class="hero-copy">')
             + (f'<p class="eyebrow">{e(area)}</p>' if area else '') + f'<h1>{e(title)}</h1><p class="hero-lead">{e(lead)}</p>'
             + actions(link(url(l, "dona"), n[5], True), link(url(l, "prog"), COLL[l]["menu_label"]), link(url(l, "sw"), n[6]), link(url(l, "work") + "#orientamento", ask, text=True))
-            + '</div></div></section>\n'
+            + yearend(l) + '</div></div></section>\n'
             + impact(l, "home") + home_projects(l) + accanto + about + support + text_section(RS(l, "home_contact_h", s["ui"][2]), [RS(l, "home_contact_p")] if RS(l, "home_contact_p") else [], "contatti", contacts(l, "info@ilfuturoeditutti.it"))
-            + footer(l, software=False))
+            + footer(l, software=False).replace("</body>", YEAREND_JS + "</body>"))
 
 
 def work_page(l):

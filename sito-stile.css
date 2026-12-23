@@ -105,3 +105,7 @@ body:has([data-sx=ds]) #cose .feature-card h3{margin:0 0 6px}
 body:has([data-sx=ds]) #cose .feature-card{padding:24px}
 body:has([data-sx=ds]) #cose h2,body:has([data-sx=ds]) #licenza h2{margin-bottom:22px}
 body:has([data-sx=ds]) #licenza .ds-list{margin-bottom:12px}
+
+/* Invito di fine anno */
+.sx-yearend{display:inline-block;max-width:34rem;margin:16px 0 0;padding:10px 16px 10px 14px;border-radius:14px;background:var(--sx-soft,#FDF8F0);border-left:4px solid var(--sx-acc,#B03A2E);color:#0F2F2D;font-weight:600;font-size:1rem;line-height:1.45;text-align:left}
+.sx-hero-home .sx-yearend{background:rgba(255,255,255,.82)}
