@@ -97,6 +97,18 @@ def doc_label(key, l):
     # etichetta breve = parte centrale del titolo del documento (nessun testo scritto da noi)
     return doc_title(key, l).split(" — ")[1].strip()
 
+SX = {"nat": "natale", "support": "sostienici", "home": "home"}   # pagina -> nome immagine in immagini/sito/
+SX_ALT = json.load(open(os.path.join(ROOT, "tools", "testi_stile_immagini_alt.json"), encoding="utf-8")) if os.path.exists(os.path.join(ROOT, "tools", "testi_stile_immagini_alt.json")) else {}
+def sx_on(page):
+    n = SX.get(page)
+    return bool(n) and os.path.exists(os.path.join(ROOT, "immagini", "sito", n + "-960.webp"))
+def sx_fig(page, l):
+    if not sx_on(page): return ""
+    n = SX[page]; alt = SX_ALT.get(page, {}).get(l, "")
+    return (f'<figure class="sx-fig" data-sx="{page}"><img src="/immagini/sito/{n}-960.webp" srcset="/immagini/sito/{n}-600.webp 600w, /immagini/sito/{n}-960.webp 960w" '
+            f'sizes="(max-width:899px) 92vw, 46vw" width="960" height="720" alt="{e(alt)}" fetchpriority="high" decoding="async"/></figure>')
+
+
 def head(l, title, desc, page):
     emo = '<link rel="stylesheet" href="/ifedt-emotion.css"/>' if page in ("home", "work", "support", "dona", "nat") else ""
     alts = "".join(f'<link rel="alternate" hreflang="{x}" href="{ORIGIN}{url(x,page)}"/>' for x in LANGS)
@@ -105,7 +117,7 @@ def head(l, title, desc, page):
     if page == "act": robots += '<meta name="referrer" content="no-referrer"/>'   # la chiave sta nel frammento: niente referrer, niente statistiche
     return (f'<!DOCTYPE html>\n<html lang="{l}"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>'
             f'<title>{e(title)}</title><meta name="description" content="{e(desc)}"/><link rel="stylesheet" href="{CSS}"/><link rel="stylesheet" href="/donorscribe.css"/>'
-            f'<link rel="stylesheet" href="/sito.css"/>{emo}<link rel="canonical" href="{ORIGIN}{url(l,page)}"/>{alts}{robots}'
+            f'<link rel="stylesheet" href="/sito.css"/>{emo}{'<link rel="stylesheet" href="/sito-stile.css"/>' if sx_on(page) else ''}<link rel="canonical" href="{ORIGIN}{url(l,page)}"/>{alts}{robots}'
             f'<meta property="og:title" content="{e(title)}"/><meta property="og:description" content="{e(desc)}"/><meta property="og:locale" content="{LOCALE[l]}"/>'
             f'<meta property="og:image" content="{ORIGIN}/hero-community.jpg"/><meta property="og:type" content="website"/>'
             '</head><body>\n')
@@ -123,7 +135,7 @@ def home_projects(l):
     """Sezione della home con i cinque progetti: titolo, obiettivo e pulsante verso la pagina del progetto."""
     c = COLL[l]; page = url(l, "prog")
     cards = "".join(
-        f'<article class="ifedt-card"><p class="eyebrow dark">{e(x["numero"])}</p><h3>{e(x["titolo"])}</h3><p><strong>{e(x["obiettivo"])}</strong></p>'
+        f'<article class="ifedt-card{" sx-pcard" if sx_on("home") else ""}">' + (f'<img class="sx-thumb" src="/immagini/sostieni/{x["id"]}-600.webp" width="600" height="400" alt="" loading="lazy" decoding="async"/>' if sx_on("home") else '') + f'<p class="eyebrow dark">{e(x["numero"])}</p><h3>{e(x["titolo"])}</h3><p><strong>{e(x["obiettivo"])}</strong></p>'
         f'<a class="button button-coral" href="{page}#{e(x["id"])}">{e(c["home_card_cta"])}</a></article>'
         for x in _progetti(l))
     return (f'<section class="volunteer-section ifedt-impact" id="progetti"><div class="container"><p class="eyebrow dark">{e(c["home_eyebrow"])}</p>'
@@ -597,9 +609,9 @@ def page_badge(l):
 def page_natale(l):
     t = T[l]; N = NAT[l]
     build = "".join(f"<li>{e(N['nat_b'+str(i)])}</li>" for i in (1, 2, 3))
-    hero = (f'<section class="page-hero support-page-hero" id="contenuto"><div class="container support-hero-grid"><div><h1>{e(N["nat_h1"])}</h1>'
+    hero = (f'<section class="page-hero support-page-hero{" sx-has-fig" if sx_on("nat") else ""}" id="contenuto"><div class="container support-hero-grid"><div><h1>{e(N["nat_h1"])}</h1>'
             f'<p class="page-lead">{e(N["nat_l1"])}</p><p class="page-lead">{e(N["nat_l2"])}</p>'
-            f'<p class="ds-cta"><a class="button button-coral" href="#carta">{e(N["nat_cta"])}</a></p><p class="external-note">{e(N["nat_note"])}</p></div></div></section>')
+            f'<p class="ds-cta"><a class="button button-coral" href="#carta">{e(N["nat_cta"])}</a></p><p class="external-note">{e(N["nat_note"])}</p></div>{sx_fig("nat", l)}</div></section>')
     built = (f'<section class="volunteer-section" id="costruiamo"><div class="container volunteer-grid"><div><h2>{e(N["nat_build_h"])}</h2></div><div><ul class="ds-list">{build}</ul></div></div></section>')
     gift = (f'<section class="bank-section" id="regalo"><div class="container volunteer-grid"><div><h2>{e(N["nat_gift_h"])}</h2></div><div><p>{e(N["nat_gift_p"])}</p>'
             f'<p><a class="button button-secondary-dark" href="{url(l,"ds")}">{e(N["nat_gift_btn"])}</a></p></div></div></section>')
@@ -651,8 +663,10 @@ PHONE = "tel:+393457782713"
 
 def institutional(l, page, title, lead, content, hero_extra=""):
     return (head(l, f"{title} | {HOLDER}", lead, page) + header(l, page)
-            + f'<section class="page-hero support-page-hero" id="contenuto"><div class="container"><div class="page-copy">'
-              f'<h1>{e(title)}</h1><p class="page-lead">{e(lead)}</p>{hero_extra}</div></div></section>\n'
+            + (f'<section class="page-hero support-page-hero sx-has-fig" id="contenuto"><div class="container support-hero-grid"><div class="page-copy">'
+               f'<h1>{e(title)}</h1><p class="page-lead">{e(lead)}</p>{hero_extra}</div>{sx_fig(page, l)}</div></section>\n' if sx_on(page) else
+               f'<section class="page-hero support-page-hero" id="contenuto"><div class="container"><div class="page-copy">'
+               f'<h1>{e(title)}</h1><p class="page-lead">{e(lead)}</p>{hero_extra}</div></div></section>\n')
             + content + footer(l, software=False))
 
 
@@ -691,8 +705,12 @@ def home_page(l):
     support = text_section(RS(l, "home_support_h", s["support"][0]), [s["support"][1]], "sostienici",
                            actions(link(url(l, "dona"), n[5], True), link(url(l, "support"), n[4], text=True)))
     return (head(l, f"{HOLDER} | {title}", lead, "home") + header(l, "home", home=True)
-            + f'<section class="hero" id="inizio"><img class="hero-image" src="/hero-community.jpg" fetchpriority="high" width="1674" height="940" alt="{e(alt)}"/>'
-              f'<div class="hero-shade"></div><div class="container hero-inner" id="contenuto"><div class="hero-copy">'
+            + (f'<section class="hero sx-hero-home" id="inizio" data-sx="home"><picture><source media="(max-width:899px)" srcset="/immagini/sito/home-m-600.webp 600w, /immagini/sito/home-m-960.webp 960w" sizes="100vw"/>'
+               f'<img class="hero-image sx-bg" src="/immagini/sito/home-1500.webp" fetchpriority="high" width="1500" height="1000" alt="{e(SX_ALT.get("home", {}).get(l, alt))}"/></picture>'
+               f'<div class="container hero-inner" id="contenuto"><div class="hero-copy">'
+               if sx_on("home") else
+               f'<section class="hero" id="inizio"><img class="hero-image" src="/hero-community.jpg" fetchpriority="high" width="1674" height="940" alt="{e(alt)}"/>'
+               f'<div class="hero-shade"></div><div class="container hero-inner" id="contenuto"><div class="hero-copy">')
             + (f'<p class="eyebrow">{e(area)}</p>' if area else '') + f'<h1>{e(title)}</h1><p class="hero-lead">{e(lead)}</p>'
             + actions(link(url(l, "dona"), n[5], True), link(url(l, "prog"), COLL[l]["menu_label"]), link(url(l, "sw"), n[6]), link(url(l, "work") + "#orientamento", ask, text=True))
             + '</div></div></section>\n'
