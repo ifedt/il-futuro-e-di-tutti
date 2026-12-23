@@ -1,0 +1,27 @@
+{
+  "it": {
+    "h": "Prova lo strumento di orientamento",
+    "p": "Rispondi ad alcune domande, senza indicare nome e cognome, e scopri quali aiuti nazionali, regionali e locali puoi chiedere e a quale ufficio rivolgerti. È una versione sperimentale: affianca l'ascolto di ACCANTO, non lo sostituisce.",
+    "cta": "Apri lo strumento (versione sperimentale)"
+  },
+  "en": {
+    "h": "Try the guidance tool",
+    "p": "Answer a few questions, without giving your name, and find out which national, regional and local support you can ask for and which office to contact. It is an experimental version: it works alongside ACCANTO’s listening and does not replace it. The tool is available in Italian only.",
+    "cta": "Open the tool (experimental version, in Italian)"
+  },
+  "fr": {
+    "h": "Essayez l’outil d’orientation",
+    "p": "Répondez à quelques questions, sans indiquer votre nom ni votre prénom, et découvrez quelles aides nationales, régionales et locales vous pouvez demander et à quel service vous adresser. Il s’agit d’une version expérimentale : elle accompagne l’écoute d’ACCANTO, sans la remplacer. L’outil est disponible en italien uniquement.",
+    "cta": "Ouvrir l’outil (version expérimentale, en italien)"
+  },
+  "de": {
+    "h": "Testen Sie das Orientierungswerkzeug",
+    "p": "Beantworten Sie einige Fragen, ohne Ihren Namen anzugeben, und erfahren Sie, welche nationalen, regionalen und örtlichen Hilfen Sie beantragen können und an welche Stelle Sie sich wenden sollten. Es handelt sich um eine Testversion: Sie ergänzt das Zuhören von ACCANTO, ersetzt es aber nicht. Das Werkzeug ist nur auf Italienisch verfügbar.",
+    "cta": "Werkzeug öffnen (Testversion, auf Italienisch)"
+  },
+  "es": {
+    "h": "Prueba la herramienta de orientación",
+    "p": "Responde a algunas preguntas, sin indicar tu nombre ni tus apellidos, y descubre qué ayudas nacionales, regionales y locales puedes solicitar y a qué oficina dirigirte. Es una versión experimental: acompaña la escucha de ACCANTO, no la sustituye. La herramienta solo está disponible en italiano.",
+    "cta": "Abrir la herramienta (versión experimental, en italiano)"
+  }
+}
