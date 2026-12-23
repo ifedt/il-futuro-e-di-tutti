@@ -7,7 +7,7 @@
  ],
  "titolo_casi": "Nos projets pour 2027",
  "intro_casi": [
-  "Les dons sont libres et volontaires. Les montants indiqués correspondent au coût des activités que nous souhaitons financer, et non au prix d'un service. Vous pouvez aussi faire un don sans choisir de projet : nous l'utiliserons là où les besoins sont les plus importants."
+  "Les dons sont libres et volontaires. Chaque montant correspond au coût prévu d'une activité que nous souhaitons réaliser. Vous pouvez aussi faire un don sans choisir de projet : nous l'utiliserons là où les besoins sont les plus importants."
  ],
  "casi": [
   {
@@ -94,7 +94,7 @@
     "Les parcours sont définis par les professionnels avec la personne et sa famille, en choisissant parmi les interventions indiquées dans les lignes directrices de l'Istituto Superiore di Sanità (Institut national de la santé italien), dont l'analyse appliquée du comportement (ABA).",
     "Il Futuro è di Tutti APS-ETS prend en charge le coût des activités réalisées par des professionnels qualifiés, en donnant la priorité aux familles qui en ont le plus besoin."
    ],
-   "nota": "Les montants représentent les coûts indicatifs des activités. Chaque don est libre et contribue à la réalisation du projet. Les prestations de santé sont assurées par des professionnels de santé externes habilités, sous leur propre responsabilité professionnelle.",
+   "nota": "Les montants correspondent aux coûts prévus des activités. Chaque don est libre et contribue à la réalisation du projet. Les activités seront confiées à des professionnels qualifiés.",
    "intro_opzioni": "Choisissez comment contribuer",
    "opzioni": [
     {
@@ -135,7 +135,7 @@
    "paragrafi": [
     "Nous souhaitons rendre les nouvelles technologies consacrées au bien-être personnel accessibles aux familles et à ceux qui prennent soin de leurs proches.",
     "Notre objectif est d'acquérir le Vielight Neuro Pro 2, le modèle phare de la gamme Vielight, conçu par le fabricant pour le bien-être personnel et destiné à un usage non médical. L'appareil sera mis à disposition sous forme de prêt gratuit, pour une utilisation autonome selon les indications du fabricant.",
-    "La technologie utilisée, appelée photobiomodulation transcrânienne, utilise la lumière proche infrarouge et fait l'objet de recherches scientifiques internationales. Une recherche bibliographique sur PubMed du 22 décembre 2026 a recensé plus de 240 publications, plus de 10 revues systématiques ou méta-analyses et environ 30 publications classées comme essais contrôlés randomisés. Ces publications concernent la technique et différents appareils."
+    "La technologie utilisée, appelée photobiomodulation transcrânienne, utilise la lumière proche infrarouge et fait l'objet de recherches scientifiques internationales. Une recherche bibliographique sur PubMed du 22 décembre 2026 a recensé plus de 240 publications, plus de 10 revues systématiques ou méta-analyses et environ 30 publications classées comme essais contrôlés randomisés."
    ],
    "intro_opzioni": "Choisissez comment contribuer",
    "opzioni": [
@@ -169,7 +169,7 @@
    "obiettivo": "Objectif : 7 500 €",
    "paragrafi": [
     "Être parent, c'est aussi apprendre chaque jour. Nous souhaitons créer un espace de formation permanente, gratuit et ouvert à tous, où trouver des informations claires et des outils pour mieux comprendre les besoins de ses enfants.",
-    "Notre objectif pour 2027 est de réaliser un premier parcours de 40 leçons vidéo, accompagnées de courts approfondissements, de podcasts et de supports pédagogiques, progressivement accessibles en cinq langues. Nous commencerons par trois leçons pilotes au premier trimestre 2027 et poursuivrons avec les autres leçons en fonction des fonds collectés.",
+    "Notre objectif pour 2027 est de réaliser un premier parcours de 40 leçons vidéo, accompagnées de courts approfondissements, de podcasts et de supports pédagogiques, progressivement accessibles en cinq langues. Nous commencerons par trois cours pilotes au premier trimestre 2027 et poursuivrons avec d'autres cours grâce à la générosité de celles et ceux qui nous soutiennent.",
     "Les contenus s'appuieront sur la littérature scientifique, les interventions indiquées dans les lignes directrices de l'Istituto Superiore di Sanità (Institut national de la santé italien) et les références scientifiques internationales. Ils seront réalisés à l'aide d'outils d'intelligence artificielle et feront l'objet d'une relecture scientifique par des experts du milieu universitaire possédant des compétences spécifiques dans les disciplines abordées, qui seront sélectionnés et missionnés pour le projet.",
     "Votre don contribuera à l'achat des ouvrages scientifiques et à la relecture professionnelle des leçons."
    ],
@@ -201,7 +201,7 @@
     }
    ],
    "bottone": "Soutenez la formation des parents",
-   "nota": "Les leçons sont gratuites et accessibles à tous. Les montants représentent les coûts indicatifs des activités. Les contenus ont une finalité informative et pédagogique : ils ne constituent pas une thérapie et ne remplacent pas l'accompagnement des professionnels.",
+   "nota": "Les cours seront gratuits et accessibles à tous. Les montants correspondent aux coûts prévus des activités. Les contenus sont conçus pour informer et former.",
    "codice": "P5"
   }
  ],
@@ -209,7 +209,7 @@
  "regole": [
   "Les dons sont libres et volontaires. Si l'objectif financier d'un projet n'est pas atteint, nous réaliserons les activités que les sommes collectées permettront de financer. Si un projet ne peut pas être réalisé, les sommes seront affectées à d'autres interventions répondant aux mêmes objectifs de l'association. Les éventuels excédents serviront en priorité à poursuivre le même projet.",
   "Nous publierons régulièrement les montants collectés et dépensés pour chaque projet ainsi que les activités réalisées. Vous pourrez faire un don par carte ou par virement bancaire et demander un reçu de don pour les éventuels avantages fiscaux prévus par la loi.",
-  "L'accès aux parcours des projets 1 et 3 repose sur les mêmes critères pour tous (urgence, gravité, absence d'autres services, difficultés financières), évalués par des professionnels et des personnes mandatées par l'association."
+  "Les demandes de participation aux projets 1 et 3 seront examinées par des professionnels et des personnes mandatées par l'association, selon les mêmes critères pour tous."
  ],
  "fonti_pagina": {
   "titolo": "Sources et références scientifiques",
