@@ -30,7 +30,10 @@
       var holder = document.createElement('div'); holder.id = 'sumup-card';
       var fr = frame(amount); fr.appendChild(holder); fr.appendChild(el('p', 'ds-frame-cards', FR[3] || '')); fr.appendChild(el('p', 'ds-frame-thanks', FR[4] || ''));
       show(fr);
-      window.SumUpCard.mount({ id: 'sumup-card', checkoutId: co.checkout_id, locale: LOC, amount: Number(amount), currency: 'EUR', showEmail: true, email: em || undefined, onResponse: function (type) { if (type === 'success') thanks(co.reference, 0); else if (type === 'error' || type === 'fail') fail(); } });
+      var opt = { id: 'sumup-card', checkoutId: co.checkout_id, locale: LOC, amount: Number(amount), currency: 'EUR', showEmail: true, email: em || undefined, onResponse: function (type) { if (type === 'success') thanks(co.reference, 0); else if (type === 'error' || type === 'fail') fail(); } };
+      // Google Pay: si attiva solo se in modulo-config.js c'è il merchantId rilasciato da Google. Senza, resta il modulo della carta di prima.
+      var gp = CFG.googlePay; if (gp && /^[A-Za-z0-9]{6,40}$/.test(gp.merchantId || '')) opt.googlePay = { merchantId: gp.merchantId, merchantName: gp.merchantName || 'Il Futuro è di Tutti APS-ETS' };
+      window.SumUpCard.mount(opt);
     };
     s.onerror = fail; document.head.appendChild(s);
   }
