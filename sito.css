@@ -95,6 +95,7 @@ body { font-size: clamp(1.0625rem, 0.99rem + 0.3vw, 1.1875rem); }
 .site-page .ds-iban strong { overflow-wrap: anywhere; }
 .site-page .donation-grid { margin-top: 1.25rem; }
 .site-page .donation-card { min-width: 0; padding: 1.35rem; gap: .5rem; }
+.site-page .donation-card.featured:not(:has(.ifedt-row)){padding-top:56px}
 .site-page .donation-card .donation-amount { margin: .3rem 0; font-size: clamp(2rem, 1.4rem + 2.15vw, 3.2rem); }
 .site-page .donation-custom {
   display: grid;
