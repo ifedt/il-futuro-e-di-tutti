@@ -5,7 +5,7 @@
   "vpn_h": "Utilizzo dei link con una VPN",
   "vpn_p": "Quando utilizzi DonorScribe con link a siti e piattaforme, una VPN può causare limitazioni di accesso, soprattutto dopo numerose richieste. Se non hai bisogno della VPN, preferisci una connessione diretta e affidabile.",
   "up_h": "Aggiorni da una versione precedente?",
-  "up_p": "Se DonorScribe era installato per tutti gli utenti del computer, l’installazione della nuova versione si ferma e ti chiede di disinstallare prima quella vecchia. Fallo da «App installate» di Windows: i tuoi file, le tue impostazioni e la tua licenza restano al loro posto. Poi avvia di nuovo l’installazione. Se la tua licenza non viene riconosciuta, apri «Licenza» nel programma e inserisci di nuovo la stessa chiave; se non basta, scrivi a info@ilfuturoeditutti.it. Quando l’aggiornamento parte dal programma, DonorScribe si chiude: riaprilo tu dal menu Start."
+  "up_p": "Se hai già una versione precedente di DonorScribe, l’installazione della nuova può fermarsi e chiederti di disinstallare prima quella vecchia. In tal caso, disinstallala da «App installate» di Windows: i tuoi file e le tue impostazioni restano al loro posto. Poi avvia di nuovo l’installazione. Se la tua licenza non viene riconosciuta, apri «Licenza» nel programma e inserisci di nuovo la stessa chiave; se non basta, scrivi a info@ilfuturoeditutti.it. Quando l’aggiornamento parte dal programma, DonorScribe si chiude: riaprilo dal menu Start."
  },
  "en": {
   "av_h": "If your antivirus checks DonorScribe",
@@ -13,7 +13,7 @@
   "vpn_h": "Using links with a VPN",
   "vpn_p": "When using DonorScribe with links to websites and platforms, a VPN may cause access restrictions, especially after numerous requests. If you do not need a VPN, use a trusted direct connection instead.",
   "up_h": "Updating from an earlier version?",
-  "up_p": "If DonorScribe was installed for all users of this computer, installing the new version stops and asks you to uninstall the old one first. Do it from Windows “Installed apps”: your files, settings and licence stay in place. Then run the installation again. If your license is not recognized, open “License” in the program and enter the same key again; if that does not help, write to info@ilfuturoeditutti.it. When the update starts from inside the program, DonorScribe closes: reopen it yourself from the Start menu."
+  "up_p": "If you already have an earlier version of DonorScribe, installing the new one may stop and ask you to uninstall the old one first. If that happens, uninstall it from Windows “Installed apps”: your files and settings stay in place. Then run the installation again. If your license is not recognized, open “License” in the program and enter the same key again; if that does not help, write to info@ilfuturoeditutti.it. When the update starts from within the program, DonorScribe closes: reopen it from the Start menu."
  },
  "fr": {
   "av_h": "Si votre antivirus contrôle DonorScribe",
@@ -21,7 +21,7 @@
   "vpn_h": "Utilisation des liens avec un VPN",
   "vpn_p": "Lorsque vous utilisez DonorScribe avec des liens vers des sites et des plateformes, un VPN peut entraîner des restrictions d’accès, notamment après de nombreuses requêtes. Si vous n’avez pas besoin du VPN, privilégiez une connexion directe et fiable.",
   "up_h": "Mise à jour depuis une version précédente ?",
-  "up_p": "Si DonorScribe était installé pour tous les utilisateurs de l’ordinateur, l’installation de la nouvelle version s’arrête et vous demande de désinstaller d’abord l’ancienne. Faites-le depuis « Applications installées » de Windows : vos fichiers, vos paramètres et votre licence sont conservés. Relancez ensuite l’installation. Si votre licence n’est pas reconnue, ouvrez « Licence » dans le programme et saisissez de nouveau la même clé ; si cela ne suffit pas, écrivez à info@ilfuturoeditutti.it. Lorsque la mise à jour démarre depuis le programme, DonorScribe se ferme : rouvrez-le vous-même depuis le menu Démarrer."
+  "up_p": "Si vous avez déjà une version précédente de DonorScribe, l’installation de la nouvelle peut s’arrêter et vous demander de désinstaller d’abord l’ancienne. Dans ce cas, désinstallez-la depuis « Applications installées » de Windows : vos fichiers et vos paramètres sont conservés. Relancez ensuite l’installation. Si votre licence n’est pas reconnue, ouvrez « Licence » dans le programme et saisissez de nouveau la même clé ; si cela ne suffit pas, écrivez à info@ilfuturoeditutti.it. Lorsque la mise à jour démarre depuis le programme, DonorScribe se ferme : rouvrez-le depuis le menu Démarrer."
  },
  "de": {
   "av_h": "Wenn Ihr Virenschutz DonorScribe überprüft",
@@ -29,7 +29,7 @@
   "vpn_h": "Nutzung von Links mit einem VPN",
   "vpn_p": "Wenn Sie DonorScribe mit Links zu Websites und Plattformen verwenden, kann ein VPN zu Zugriffsbeschränkungen führen, insbesondere nach zahlreichen Anfragen. Wenn Sie kein VPN benötigen, verwenden Sie vorzugsweise eine direkte, vertrauenswürdige Verbindung.",
   "up_h": "Update von einer früheren Version?",
-  "up_p": "Wurde DonorScribe für alle Benutzer dieses Computers installiert, hält die Installation der neuen Version an und bittet Sie, zuerst die alte Version zu deinstallieren. Tun Sie das unter „Installierte Apps“ in Windows: Ihre Dateien, Einstellungen und Ihre Lizenz bleiben erhalten. Starten Sie danach die Installation erneut. Falls Ihre Lizenz nicht erkannt wird, öffnen Sie im Programm „Lizenz“ und geben Sie denselben Schlüssel erneut ein. Reicht das nicht aus, schreiben Sie an info@ilfuturoeditutti.it. Wenn das Update aus dem Programm heraus startet, schließt sich DonorScribe: Öffnen Sie es selbst wieder über das Startmenü."
+  "up_p": "Wenn Sie bereits eine frühere Version von DonorScribe haben, kann die Installation der neuen Version anhalten und Sie bitten, zuerst die alte Version zu deinstallieren. Deinstallieren Sie sie in diesem Fall unter „Installierte Apps“ in Windows: Ihre Dateien und Einstellungen bleiben erhalten. Starten Sie danach die Installation erneut. Falls Ihre Lizenz nicht erkannt wird, öffnen Sie im Programm „Lizenz“ und geben Sie denselben Schlüssel erneut ein. Reicht das nicht aus, schreiben Sie an info@ilfuturoeditutti.it. Wenn das Update aus dem Programm heraus startet, schließt sich DonorScribe. Öffnen Sie es anschließend über das Startmenü."
  },
  "es": {
   "av_h": "Si tu antivirus comprueba DonorScribe",
@@ -37,6 +37,6 @@
   "vpn_h": "Uso de enlaces con una VPN",
   "vpn_p": "Cuando utilizas DonorScribe con enlaces a sitios web y plataformas, una VPN puede provocar restricciones de acceso, especialmente después de numerosas solicitudes. Si no necesitas la VPN, utiliza preferiblemente una conexión directa y de confianza.",
   "up_h": "¿Actualizas desde una versión anterior?",
-  "up_p": "Si DonorScribe estaba instalado para todos los usuarios del equipo, la instalación de la nueva versión se detiene y te pide que desinstales antes la versión anterior. Hazlo desde «Aplicaciones instaladas» de Windows: tus archivos, ajustes y licencia se conservan. Después, vuelve a iniciar la instalación. Si no se reconoce tu licencia, abre «Licencia» en el programa e introduce de nuevo la misma clave; si no basta, escribe a info@ilfuturoeditutti.it. Cuando la actualización empieza desde el programa, DonorScribe se cierra: ábrelo tú de nuevo desde el menú Inicio."
+  "up_p": "Si ya tienes una versión anterior de DonorScribe, la instalación de la nueva puede detenerse y pedirte que desinstales primero la antigua. En ese caso, desinstálala desde «Aplicaciones instaladas» de Windows: tus archivos y ajustes se conservan. Después, vuelve a iniciar la instalación. Si no se reconoce tu licencia, abre «Licencia» en el programa e introduce de nuevo la misma clave; si no basta, escribe a info@ilfuturoeditutti.it. Cuando la actualización se inicia desde el programa, DonorScribe se cierra: vuelve a abrirlo desde el menú Inicio."
  }
 }
