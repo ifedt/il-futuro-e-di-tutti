@@ -215,9 +215,34 @@
   "titolo": "Sources et références scientifiques",
   "intro": [
    "Cette page rassemble les références utilisées pour deux projets : la recherche sur la photobiomodulation transcrânienne (projet « L'innovation au service du bien-être ») et les lignes directrices relatives aux interventions du projet « Un pas vers l'autonomie ».",
-   "Pour chaque source, nous indiquons ce qu'elle présente et qui l'a financée, dans la mesure où ces informations ont été vérifiées. Il ne s'agit pas de promesses de résultats."
+   "Pour chaque source, nous indiquons ce qu'elle présente et qui l'a financée, dans la mesure où ces informations ont été vérifiées. Il ne s'agit pas de promesses de résultats.",
+   "Le Vielight Neuro Pro 2 est un produit destiné au bien-être personnel et n'est pas un dispositif médical."
   ],
   "sezioni": [
+   {
+    "titolo": "Un domaine de recherche jeune et en pleine croissance",
+    "voci": [
+     "La photobiomodulation transcrânienne, c'est-à-dire l'application de lumière proche infrarouge sur la tête, est un domaine de recherche récent qui progresse d'année en année : avec la recherche décrite plus bas, les publications passent de 4 en 2018 à 45 en 2025.",
+     "Au total, on compte 246 publications, dont 12 revues systématiques et méta-analyses et 30 essais randomisés contrôlés. La méta-analyse la plus récente réunit 24 études randomisées portant sur 820 participants.",
+     "Des universités et des hôpitaux de nombreux pays s'y intéressent, notamment l'Université de Californie à San Francisco, la Boston University, l'Université de l'Utah, la Chinese University of Hong Kong, l'Université de Sydney, la Capital Medical University de Pékin et la Brigham Young University."
+    ]
+   },
+   {
+    "titolo": "Là où la technique a été étudiée : études avec des appareils Vielight",
+    "voci": [
+     "<a href=\"https://pubmed.ncbi.nlm.nih.gov/31050950/\" rel=\"noopener\">Chao et ses collègues, Photobiomodulation, Photomedicine, and Laser Surgery 2019</a> : étudiée chez des <strong>personnes atteintes de démence</strong> (Université de Californie à San Francisco). Étude randomisée portant sur 8 personnes : 12 semaines d'utilisation à domicile du Vielight Neuro Gamma, ou soins habituels. Une amélioration des scores cognitifs et comportementaux et une augmentation de la perfusion cérébrale ont été observées.",
+     "<a href=\"https://pubmed.ncbi.nlm.nih.gov/34215216/\" rel=\"noopener\">Liebert et ses collègues, BMC Neurology 2021</a> : étudiée chez des <strong>personnes atteintes de la maladie de Parkinson</strong> (Université de Sydney et d'autres universités australiennes). Étude portant sur 12 personnes, 12 semaines d'utilisation du Vielight Neuro Gamma et d'autres dispositifs. Une amélioration de la mobilité, de la cognition, de l'équilibre dynamique et de la motricité fine a été observée.",
+     "<a href=\"https://pubmed.ncbi.nlm.nih.gov/41768981/\" rel=\"noopener\">Lim et ses collègues, eClinicalMedicine 2026</a> : étudiée chez des <strong>personnes souffrant de brouillard mental après la COVID-19 (COVID long)</strong>. Étude randomisée portant sur 43 adultes, application active ou simulée à domicile avec un appareil Vielight. Une amélioration constante a été observée dans les tâches d'attention et, chez les participants de moins de 45 ans, dans les scores cognitifs globaux.",
+     "<a href=\"https://pubmed.ncbi.nlm.nih.gov/31004126/\" rel=\"noopener\">Zomorrodi et ses collègues, Scientific Reports 2019</a> : étudiée chez des <strong>personnes en bonne santé</strong>. Étude randomisée portant sur 20 adultes avec le Vielight Neuro Gamma : après une seule séance, une modification de l'activité électrique cérébrale (EEG) a été observée par rapport à l'application simulée."
+    ]
+   },
+   {
+    "titolo": "Là où la technique a été étudiée : autres études",
+    "voci": [
+     "<a href=\"https://pubmed.ncbi.nlm.nih.gov/40485299/\" rel=\"noopener\">Lee et ses collègues, Journal of Neurotrauma 2025</a> : étudiée chez des <strong>personnes avec un traumatisme crânien léger</strong> (Chinese University of Hong Kong). Étude randomisée portant sur 17 personnes, avec application active et simulée dans un ordre alterné. Après l'application active, une amélioration a été observée dans la mémoire de travail visuelle, l'apprentissage verbal, le sommeil déclaré, les symptômes post-commotionnels, la douleur et les symptômes de stress post-traumatique.",
+     "<a href=\"https://pubmed.ncbi.nlm.nih.gov/40719008/\" rel=\"noopener\">Tate et ses collègues, Photobiomodulation, Photomedicine, and Laser Surgery 2025</a> : étudiée en lien avec <strong>le stress et le bien-être chez des sapeurs-pompiers</strong> (Université de l'Utah). Étude pilote portant sur 16 personnes, 8 semaines de séances. Une amélioration de l'humeur, des symptômes de stress post-traumatique, de l'interférence de la douleur et des fonctions cognitives a été observée."
+    ]
+   },
    {
     "titolo": "Comment nous avons effectué nos recherches",
     "voci": [
@@ -227,36 +252,38 @@
    {
     "titolo": "Revues et méta-analyses",
     "voci": [
-     "<a href=\"https://pubmed.ncbi.nlm.nih.gov/40394373/\" rel=\"noopener\">Zhu et ses collègues, Lasers in Medical Science 2025</a> : méta-analyse de 24 études randomisées portant sur 820 participants, comprenant des personnes en bonne santé et des personnes présentant des troubles cognitifs ; photobiomodulation en général.",
-     "<a href=\"https://www.degruyterbrill.com/document/doi/10.1515/revneuro-2023-0003/html\" rel=\"noopener\">Revue systématique, Reviews in the Neurosciences 2023</a> : effets de la photobiomodulation transcrânienne sur l'activité cérébrale humaine.",
-     "<a href=\"https://www.frontiersin.org/journals/behavioral-neuroscience/articles/10.3389/fnbeh.2025.1542462/full\" rel=\"noopener\">Gaggi et ses collègues, Frontiers in Behavioral Neuroscience 2025</a> : revue systématique de 17 études ; les effets secondaires légers ou modérés signalés sont également décrits.",
+     "<a href=\"https://pubmed.ncbi.nlm.nih.gov/40394373/\" rel=\"noopener\">Zhu et ses collègues, Lasers in Medical Science 2025</a> : méta-analyse de 24 études randomisées portant sur 820 participants, comprenant des personnes en bonne santé et des personnes présentant des troubles cognitifs ; photobiomodulation en général. Des améliorations ont été observées dans la fonction cognitive globale, la mémoire de travail, l'attention et les temps de réaction des fonctions exécutives.",
+     "<a href=\"https://www.degruyterbrill.com/document/doi/10.1515/revneuro-2023-0003/html\" rel=\"noopener\">Dole et ses collègues, Reviews in the Neurosciences 2023</a> : revue systématique des effets de la photobiomodulation transcrânienne sur l'activité cérébrale humaine.",
+     "<a href=\"https://www.frontiersin.org/journals/behavioral-neuroscience/articles/10.3389/fnbeh.2025.1542462/full\" rel=\"noopener\">Gaggi et ses collègues, Frontiers in Behavioral Neuroscience 2025</a> : revue systématique de 17 études sur le sommeil, la vigilance et les fonctions cognitives ; les effets secondaires légers ou modérés signalés sont également décrits.",
      "<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC11171912/\" rel=\"noopener\">Revue narrative des mécanismes proposés</a> : cytochrome c oxydase, monoxyde d'azote, production d'énergie cellulaire ; décrit également des essais portant sur d'autres appareils."
     ]
    },
    {
     "titolo": "Études contrôlées",
     "voci": [
-     "<a href=\"https://pubmed.ncbi.nlm.nih.gov/40485299/\" rel=\"noopener\">Lee et ses collègues, Journal of Neurotrauma 2025</a> : étude randomisée croisée avec traitement simulé, portant sur 17 personnes présentant un traumatisme crânien léger.",
-     "<a href=\"https://pubmed.ncbi.nlm.nih.gov/43113608/\" rel=\"noopener\">Wheeler et ses collègues, Psychophysiology, décembre 2026</a> : étude randomisée portant sur 142 adultes en bonne santé, une séance de 10 minutes ; aucune différence par rapport au traitement simulé n'a été observée dans les résultats comportementaux et neuronaux mesurés. L'appareil n'est pas précisé dans le résumé."
+     "<a href=\"https://pubmed.ncbi.nlm.nih.gov/43113608/\" rel=\"noopener\">Wheeler et ses collègues, Psychophysiology, décembre 2026</a> : étude randomisée portant sur 142 adultes en bonne santé, une séance de 10 minutes."
     ]
    },
    {
     "titolo": "Quels appareils ont été étudiés",
     "voci": [
-     "Les études menées chez l'être humain avec des appareils Vielight concernent des modèles antérieurs de la gamme (par exemple, le Neuro Gamma), auprès de personnes en bonne santé et d'athlètes universitaires ; la liste figure dans la <a href=\"https://www.vielight.com/research/\" rel=\"noopener\">bibliothèque d'études du fabricant</a>.",
-     "Pour le Neuro Pro 2, le modèle phare de la gamme, nous avons identifié une étude sur la quantité de lumière traversant la peau, le crâne et les liquides (Scientific Reports, Université de l'Illinois à Chicago) ; elle ne concerne pas les effets sur les personnes.",
-     "Les autres études citées concernent la technique avec des appareils autres que ceux de Vielight, ou ne précisent pas l'appareil utilisé."
+     "Les études menées chez l'être humain avec des appareils Vielight concernent plusieurs modèles de la gamme (par exemple, le Neuro Gamma), auprès de personnes en bonne santé, d'athlètes universitaires et de groupes présentant des conditions différentes ; la liste figure dans la <a href=\"https://www.vielight.com/research/\" rel=\"noopener\">bibliothèque d'études du fabricant</a>.",
+     "Il s'agit d'appareils Vielight de la même famille que le Neuro Pro 2, comme le Neuro Gamma et le Neuro Alpha.",
+     "Les revues citées rassemblent des études menées avec des appareils de fabricants variés, y compris Vielight."
     ]
    },
    {
     "titolo": "Financements",
     "voci": [
      "Zhu et ses collègues 2025 : financements publics chinois (Capital's Funds for Health Improvement and Research, National Key R&D Program of China, fondations nationales et municipales de sciences naturelles).",
-     "Revue systématique de 2023 (Reviews in the Neurosciences) : soutenue par Covea, selon les données bibliographiques.",
+     "Dole et ses collègues 2023 (Reviews in the Neurosciences) : soutenue par Covea, selon les données bibliographiques.",
      "Gaggi et ses collègues 2025 : bourse de l'American Academy of Sleep Medicine ; trois auteurs déclarent des liens de conseil ou de financement avec des entreprises pharmaceutiques et des fabricants de dispositifs, les autres ne déclarent aucun lien commercial.",
      "Wheeler et ses collègues 2026 : Brigham Young University.",
      "Revue narrative de 2024 (PMC11171912) : financements publics coréens ; les auteurs déclarent l'absence de conflits d'intérêts.",
      "Lee et ses collègues 2025 : aucun financement n'est mentionné dans les données bibliographiques ; la déclaration complète figure dans l'article.",
+     "Chao et ses collègues 2019 et Tate et ses collègues 2025 : aucun financement n'est mentionné dans les données bibliographiques ; la déclaration complète figure dans l'article.",
+     "Liebert et ses collègues 2021 : Parkinson's South Australia, San Foundation, Cardiac Health Institute et dons ; deux auteurs sont cofondateurs d'une entreprise biomédicale.",
+     "Lim et ses collègues 2026 : financé par Vielight ; les auteurs sont employés ou consultants du fabricant. Zomorrodi et ses collègues 2019 : auteurs employés, fondateur ou consultants du fabricant.",
      "Études figurant dans la bibliothèque du fabricant : la bibliothèque est tenue par le fabricant ; les financements et les conflits d'intérêts doivent être consultés dans chaque publication."
     ]
    }
@@ -288,7 +315,7 @@
     "voci": [
      "Il s'agit de recommandations « conditionnelles » (« le groupe d'experts suggère ») : le choix revient aux professionnels avec la famille.",
      "Les interventions indiquées doivent être réalisées par des professionnels formés à la méthode spécifique et peuvent être combinées dans un parcours personnalisé.",
-     "Documents : <a href=\"https://www.iss.it/en/-/raccomandazioni-lg-diagnosi-trattamento-di-bambini-adolescenti-con-asd\" rel=\"noopener\">lignes directrices de l'ISS pour les enfants et les adolescents</a> et lignes directrices de l'ISS pour les adultes sur le site du Système national de lignes directrices. Référence internationale : <a href=\"https://www.nice.org.uk/guidance/cg170\" rel=\"noopener\">NICE CG170</a>."
+     "Documents : <a href=\"https://www.iss.it/en/-/raccomandazioni-lg-diagnosi-trattamento-di-bambini-adolescenti-con-asd\" rel=\"noopener\">lignes directrices de l'ISS pour les enfants et les adolescents</a> et <a href=\"https://www.iss.it/documents/20126/8968214/Linea_Guida_ASD_adulti_agg2025.pdf/cd6edd99-cbf6-9cda-1ae7-a920e532f947\" rel=\"noopener\">lignes directrices de l'ISS pour les adultes</a> (PDF). Référence internationale : <a href=\"https://www.nice.org.uk/guidance/cg170\" rel=\"noopener\">NICE CG170</a>."
     ]
    }
   ]
