@@ -319,7 +319,7 @@ NOTA = json.load(open(os.path.join(ROOT, "tools", "testi_nota_versione.json"), e
 def nota_versione(l):
     """Novità dell'ultima versione del programma, sulla pagina di download (testi di ChatGPT Sol, 5 lingue)."""
     n = NOTA[l]
-    li = "".join(f"<li>{e(x)}</li>" for x in n["items"])
+    li = "".join(f"<li>{e(x)}</li>" for x in n["items"] if PORTABLE_OFFERTA or x != n.get("portatile"))
     intro = f'<p>{e(n["intro"])}</p>' if n.get("intro") else ""
     fin = f'<p>{e(n["fin"])}</p>' if n.get("fin") else ""
     return f'<div class="ds-terr-box ds-notice"><h3>{e(n["h"])}</h3>{intro}<ul class="ds-list">{li}</ul>{fin}</div>'
@@ -589,9 +589,12 @@ def only_site(txt):
     head, _, last = txt.rstrip().rpartition(". ")
     return e(head + ". ") + '<strong class="ds-only">' + e(last) + '</strong>' if head else e(txt)
 
+# Versione portatile: False = non offerta né citata (pulsante, novità). Ripristino: True e rigenerare le pagine.
+PORTABLE_OFFERTA = False
 PORT = json.load(open(os.path.join(ROOT, "tools", "testi_portable.json"), encoding="utf-8"))
 def portable_block(l):
     """Versione portatile: stesso percorso protetto dell'installatore (POST /downloads con variant=portable)."""
+    if not PORTABLE_OFFERTA: return ""
     q = PORT[l]
     return (f'<div id="dl-portable" class="ds-terr-box" hidden><p><button type="button" class="button button-secondary-dark" id="dl-pbtn">{e(q["portable_btn"])}</button></p>'
             f'<p>{e(q["portable_desc"])}</p><p><strong>{e(q["portable_tip"])}</strong></p><p id="dl-perr" class="f-err" role="alert" hidden>{e(q["portable_err"])}</p></div>')

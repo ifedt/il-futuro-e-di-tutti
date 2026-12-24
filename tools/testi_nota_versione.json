@@ -13,7 +13,8 @@
    "Più ordine dopo gli aggiornamenti. DonorScribe rimuove soltanto i propri installatori di aggiornamento già utilizzati, lasciando intatti i tuoi file.",
    "Versione portatile più intuitiva. Se la cartella del programma è protetta da scrittura, un messaggio ti spiega come procedere."
   ],
-  "fin": ""
+  "fin": "",
+  "portatile": "Versione portatile più intuitiva. Se la cartella del programma è protetta da scrittura, un messaggio ti spiega come procedere."
  },
  "en": {
   "h": "DonorScribe 6.5.6 – Even easier to use",
@@ -29,7 +30,8 @@
    "Less clutter after updates. DonorScribe removes only its own previously used update installers, leaving your files untouched.",
    "A more intuitive portable version. If the program folder is write-protected, a message explains how to proceed."
   ],
-  "fin": ""
+  "fin": "",
+  "portatile": "A more intuitive portable version. If the program folder is write-protected, a message explains how to proceed."
  },
  "fr": {
   "h": "DonorScribe 6.5.6 – Encore plus simple à utiliser",
@@ -45,7 +47,8 @@
    "Plus d’ordre après les mises à jour. DonorScribe supprime uniquement ses propres fichiers d’installation de mises à jour déjà utilisés, sans modifier vos fichiers.",
    "Version portable plus intuitive. Si le dossier du programme est protégé en écriture, un message vous explique comment procéder."
   ],
-  "fin": ""
+  "fin": "",
+  "portatile": "Version portable plus intuitive. Si le dossier du programme est protégé en écriture, un message vous explique comment procéder."
  },
  "de": {
   "h": "DonorScribe 6.5.6 – Noch einfacher zu bedienen",
@@ -61,7 +64,8 @@
    "Mehr Ordnung nach Updates. DonorScribe entfernt ausschließlich seine eigenen, bereits verwendeten Installationsdateien für Updates. Ihre Dateien bleiben dabei unverändert.",
    "Einfachere Nutzung der portablen Version. Wenn der Programmordner schreibgeschützt ist, erklärt Ihnen eine Meldung, wie Sie vorgehen können."
   ],
-  "fin": ""
+  "fin": "",
+  "portatile": "Einfachere Nutzung der portablen Version. Wenn der Programmordner schreibgeschützt ist, erklärt Ihnen eine Meldung, wie Sie vorgehen können."
  },
  "es": {
   "h": "DonorScribe 6.5.6 – Aún más fácil de usar",
@@ -77,6 +81,7 @@
    "Más orden después de las actualizaciones. DonorScribe elimina únicamente sus propios instaladores de actualización ya utilizados, sin modificar tus archivos.",
    "Versión portátil más intuitiva. Si la carpeta del programa está protegida contra escritura, un mensaje te explica cómo proceder."
   ],
-  "fin": ""
+  "fin": "",
+  "portatile": "Versión portátil más intuitiva. Si la carpeta del programa está protegida contra escritura, un mensaje te explica cómo proceder."
  }
 }
