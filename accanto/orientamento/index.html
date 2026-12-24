@@ -286,11 +286,11 @@ const FRASE_DOPO = 'Il Dopo di Noi può riguardarti anche dopo i 65 anni. Rispon
 const FRASE_FIGLIO = 'Contributo mensile della Regione: servono altre informazioni per capire se questo aiuto può riguardare tuo figlio. Puoi già chiedere all’ASST quali documenti preparare.';
 const senzaVerbale = a => a.eta < 18 && [a.l104, a.inv, a.acc, a.d62].every(x => ['no', null, undefined].includes(x));
 const dopoSenzaEta = a => a.eta >= 65 && a.prima65 == null;
-function finestraASST(oggi) {
+function finestraASST(oggi, finoA31 = false) {   // finoA31: solo per il contributo ALTO (ex B1), come approvato
   const y = +oggi.slice(0, 4), da = y + '-03-01', a = y + '-10-31';
   if (oggi >= da && oggi <= a) return {stato: 'aperta', testo: 'Aperta fino al ' + data(a)};
   const apre = oggi < da ? da : (y + 1) + '-03-01';
-  return {stato: 'chiusa', testo: 'Chiusa. Riapre il ' + data(apre) + ', fino al ' + data(apre.slice(0, 4) + '-10-31'), apre};
+  return {stato: 'chiusa', testo: 'Chiusa. Riapre il ' + data(apre) + (finoA31 ? ', fino al ' + data(apre.slice(0, 4) + '-10-31') : ''), apre};
 }
 function finestraAmbito(k, oggi, pv = true) {
   if (!k) return {stato: 'ignota', testo: pv ? 'Serve il Comune per sapere le date' : 'Date fissate dal tuo Ambito: chiedile all\'Ufficio di Piano'};
@@ -386,7 +386,7 @@ function valuta(a, oggi) {
         ...(Array.isArray(a.cond) && imp ? ['Hai indicato più condizioni: l\'importo mostrato non è una somma, è il più alto fra quelli previsti per le singole condizioni. Confermalo con ' + (pv ? 'ASST Pavia' : 'la tua ASST') + '.'] : []),
         ...(a.assiste === 'familiare' ? ['Se ad assistere è solo un familiare, l\'Ambito può aggiungere servizi (non soldi) fino a 65 € al mese (fino a 780 € l\'anno)' + (a.eta >= 70 ? ', fino a 150 € al mese per le persone anziane non autosufficienti' : '') + ', se l\'ha previsto nella sua programmazione: chiedi all\'Ufficio di Piano.'] : []),
         DUE_ANNI],
-      finestra: finestraASST(oggi), decide: ASST + ', con una valutazione della persona', fonti: [L6320], attiva: ha('b1')});
+      finestra: finestraASST(oggi, true), decide: ASST + ', con una valutazione della persona', fonti: [L6320], attiva: ha('b1')});
   }
   // 2. Misura Sostegno, elevato: regionale, ma importi, date e soglie li fissa l'Ambito
   { const imp = importoElevato(k, perImporto), f = 'avviso dell\'Ambito';
