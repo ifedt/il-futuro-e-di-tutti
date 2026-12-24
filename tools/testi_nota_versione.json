@@ -1,62 +1,82 @@
 {
  "it": {
-  "h": "DonorScribe 6.5.5 – Ancora più attenzione ai tuoi file",
-  "intro": "Abbiamo migliorato il modo in cui DonorScribe gestisce e conserva i tuoi file.",
+  "h": "DonorScribe 6.5.6 – Ancora più semplice da usare",
+  "intro": "",
   "items": [
-   "«Rifai tutto» e «Completa i mancanti»: i file esistenti, anche corretti a mano, restano intatti. I nuovi vengono salvati accanto, ad esempio «lezione (2).srt».",
-   "Modelli: le cartelle esistenti restano intatte, quelle nuove omonime ricevono il suffisso «.DonorScribe». Dopo errori di rete, le cartelle apparentemente danneggiate vengono messe da parte.",
-   "Nei lavori in serie e quando ottieni sottotitoli dai siti, i file con lo stesso nome vengono conservati senza sovrascriverli.",
-   "Esportazioni e licenza vengono salvate per evitare file incompleti in caso di interruzione. Il programma conserva anche una copia di sicurezza della licenza.",
-   "Se hai già la versione 6.5.4, avvia il nuovo installatore: file, licenza, impostazioni e modelli restano al loro posto."
+   "Condizioni d’uso più leggibili. Anche su schermi piccoli o con un ingrandimento elevato, i pulsanti «Accetta e continua» e «Rifiuta ed esci» restano visibili. I documenti si aprono nella lingua scelta.",
+   "Attivazione più chiara. Se l’attivazione non riesce, DonorScribe ne spiega il motivo: chiave non trovata, licenza sospesa o scaduta, limite di computer raggiunto, difficoltà del server o della connessione. Gli spazi in eccesso e i caratteri invisibili vengono rimossi automaticamente dalla chiave incollata.",
+   "Disattivazione della licenza più chiara. Quando il server non conferma la disattivazione, DonorScribe ti informa che la licenza resta attiva su questo computer.",
+   "Accesso ai contenuti di YouTube. Quando YouTube chiede di confermare che non sei un robot, DonorScribe mostra un messaggio specifico.",
+   "Messaggi più comprensibili. Indicazioni più chiare per i video protetti da password, i contenuti non disponibili nel tuo paese, i modelli di trascrizione danneggiati, le attese scadute, la mancanza di FFmpeg, i download annullati e la memoria insufficiente per elaborare file molto lunghi, in tutte e cinque le lingue.",
+   "Trascrizioni senza sospensione automatica. Durante la trascrizione, DonorScribe mantiene attivo il computer, evitando la sospensione automatica di Windows.",
+   "Una sola finestra di DonorScribe. Se avvii nuovamente il programma, la finestra già aperta torna in primo piano.",
+   "Più ordine dopo gli aggiornamenti. DonorScribe rimuove soltanto i propri installatori di aggiornamento già utilizzati, lasciando intatti i tuoi file.",
+   "Versione portatile più intuitiva. Se la cartella del programma è protetta da scrittura, un messaggio ti spiega come procedere."
   ],
-  "fin": "Ti consigliamo di conservare sempre una copia dei tuoi file importanti."
+  "fin": ""
  },
  "en": {
-  "h": "DonorScribe 6.5.5 – Even more care for your files",
-  "intro": "We've improved how DonorScribe manages and preserves your files.",
+  "h": "DonorScribe 6.5.6 – Even easier to use",
+  "intro": "",
   "items": [
-   "When redoing a task or completing missing subtitles, existing files, including manually edited ones, remain unchanged. New files are saved alongside them, e.g. “lesson (2).srt”.",
-   "Models: existing folders remain unchanged. New folders with matching names receive the “.DonorScribe” suffix. After network errors, apparently damaged folders are set aside.",
-   "When processing files in batches or retrieving subtitles from websites, files with matching names are preserved without being overwritten.",
-   "Exports and the license are saved to avoid incomplete files if interrupted. The program also keeps a backup copy of the license.",
-   "If you already have version 6.5.4, run the new installer: your files, license, settings and models remain in place."
+   "Easier-to-read Terms of Use. Even on small screens or at high zoom levels, the “Accept and continue” and “Decline and exit” buttons remain visible. Documents open in your chosen language.",
+   "Clearer activation. If activation cannot be completed, DonorScribe explains why: key not found, suspended or expired license, computer limit reached, server or connection issues. Extra spaces and invisible characters are automatically removed from the pasted key.",
+   "Clearer license deactivation. When the server does not confirm deactivation, DonorScribe lets you know that the license remains active on this computer.",
+   "Access to YouTube content. When YouTube asks you to confirm that you are not a robot, DonorScribe displays a specific message.",
+   "Easier-to-understand messages. Clearer guidance for password-protected videos, content unavailable in your country, damaged transcription models, requests taking too long, missing FFmpeg, cancelled downloads and insufficient memory to process very long files, in all five languages.",
+   "Transcription without automatic sleep. During transcription, DonorScribe keeps your computer awake, preventing Windows from automatically entering sleep mode.",
+   "One DonorScribe window. If you start the program again, the existing window is brought to the foreground.",
+   "Less clutter after updates. DonorScribe removes only its own previously used update installers, leaving your files untouched.",
+   "A more intuitive portable version. If the program folder is write-protected, a message explains how to proceed."
   ],
-  "fin": "We recommend always keeping a copy of your important files."
+  "fin": ""
  },
  "fr": {
-  "h": "DonorScribe 6.5.5 – Encore plus d'attention à vos fichiers",
-  "intro": "Nous avons amélioré la façon dont DonorScribe gère et conserve vos fichiers.",
+  "h": "DonorScribe 6.5.6 – Encore plus simple à utiliser",
+  "intro": "",
   "items": [
-   "En relançant une tâche ou en complétant les sous-titres manquants, les fichiers existants, même corrigés manuellement, restent intacts. Exemple de nouveau fichier : « leçon (2).srt ».",
-   "Modèles : les dossiers existants restent intacts. Les nouveaux dossiers homonymes reçoivent le suffixe « .DonorScribe ». Après une erreur réseau, les dossiers apparemment endommagés sont mis à part.",
-   "Lors des traitements par lots ou de la récupération de sous-titres sur des sites, les fichiers portant le même nom sont conservés sans être écrasés.",
-   "Les exportations et la licence sont enregistrées pour éviter les fichiers incomplets en cas d'interruption. Le programme conserve aussi une copie de sauvegarde de la licence.",
-   "Si vous avez déjà la version 6.5.4, lancez le nouvel installateur : vos fichiers, votre licence, vos paramètres et vos modèles restent en place."
+   "Conditions d’utilisation plus lisibles. Même sur les petits écrans ou avec un agrandissement important, les boutons « Accepter et continuer » et « Refuser et quitter » restent visibles. Les documents s’ouvrent dans la langue choisie.",
+   "Activation plus claire. Si l’activation n’aboutit pas, DonorScribe vous en indique la raison : clé introuvable, licence suspendue ou expirée, nombre maximal d’ordinateurs atteint, difficulté liée au serveur ou à la connexion. Les espaces superflus et les caractères invisibles sont automatiquement supprimés de la clé collée.",
+   "Désactivation de la licence plus claire. Lorsque le serveur ne confirme pas la désactivation, DonorScribe vous informe que la licence reste active sur cet ordinateur.",
+   "Accès aux contenus de YouTube. Lorsque YouTube vous demande de confirmer que vous n’êtes pas un robot, DonorScribe affiche un message spécifique.",
+   "Messages plus faciles à comprendre. Des indications plus claires pour les vidéos protégées par mot de passe, les contenus indisponibles dans votre pays, les modèles de transcription endommagés, les délais d’attente dépassés, l’absence de FFmpeg, les téléchargements annulés et la mémoire insuffisante pour traiter des fichiers très longs, dans les cinq langues.",
+   "Transcription sans mise en veille automatique. Pendant la transcription, DonorScribe maintient votre ordinateur actif et empêche la mise en veille automatique de Windows.",
+   "Une seule fenêtre DonorScribe. Si vous relancez le programme, la fenêtre déjà ouverte revient au premier plan.",
+   "Plus d’ordre après les mises à jour. DonorScribe supprime uniquement ses propres fichiers d’installation de mises à jour déjà utilisés, sans modifier vos fichiers.",
+   "Version portable plus intuitive. Si le dossier du programme est protégé en écriture, un message vous explique comment procéder."
   ],
-  "fin": "Nous vous conseillons de toujours conserver une copie de vos fichiers importants."
+  "fin": ""
  },
  "de": {
-  "h": "DonorScribe 6.5.5 – Noch mehr Sorgfalt für Ihre Dateien",
-  "intro": "Wir haben die Verwaltung und Aufbewahrung Ihrer Dateien in DonorScribe verbessert.",
+  "h": "DonorScribe 6.5.6 – Noch einfacher zu bedienen",
+  "intro": "",
   "items": [
-   "Beim Wiederholen von Aufgaben oder Ergänzen fehlender Untertitel bleiben vorhandene Dateien, auch manuell bearbeitete, unverändert. Neue Dateien erhalten einen anderen Namen, beispielsweise „Lektion (2).srt“.",
-   "Modelle: Vorhandene Ordner bleiben unverändert. Neue gleichnamige Ordner erhalten den Zusatz „.DonorScribe“. Nach Netzwerkfehlern werden offenbar beschädigte Ordner beiseitegelegt.",
-   "Bei der Stapelverarbeitung und beim Abrufen von Untertiteln von Webseiten bleiben gleichnamige Dateien erhalten und werden nicht überschrieben.",
-   "Exporte und Lizenz werden so gespeichert, dass bei Unterbrechungen unvollständige Dateien vermieden werden. Das Programm bewahrt außerdem eine Sicherungskopie der Lizenz auf.",
-   "Wenn Sie bereits Version 6.5.4 haben, starten Sie das neue Installationsprogramm. Ihre Dateien, Lizenz, Einstellungen und Modelle bleiben erhalten."
+   "Besser lesbare Nutzungsbedingungen. Auch bei kleinen Bildschirmen oder starker Vergrößerung bleiben die Schaltflächen „Akzeptieren und fortfahren“ und „Ablehnen und beenden“ sichtbar. Die Dokumente öffnen sich in der gewählten Sprache.",
+   "Verständlichere Aktivierung. Wenn die Aktivierung nicht gelingt, erklärt DonorScribe den Grund: Schlüssel nicht gefunden, Lizenz ausgesetzt oder abgelaufen, maximale Computeranzahl erreicht, Probleme mit dem Server oder der Verbindung. Überflüssige Leerzeichen und unsichtbare Zeichen werden automatisch aus dem eingefügten Schlüssel entfernt.",
+   "Verständlichere Deaktivierung der Lizenz. Wenn der Server die Deaktivierung nicht bestätigt, informiert DonorScribe Sie darüber, dass die Lizenz auf diesem Computer aktiv bleibt.",
+   "Zugriff auf YouTube-Inhalte. Wenn YouTube Sie auffordert, zu bestätigen, dass Sie kein Roboter sind, zeigt DonorScribe einen entsprechenden Hinweis an.",
+   "Leichter verständliche Meldungen. Klarere Hinweise bei passwortgeschützten Videos, in Ihrem Land nicht verfügbaren Inhalten, beschädigten Transkriptionsmodellen, überschrittenen Wartezeiten, fehlendem FFmpeg, abgebrochenen Downloads und unzureichendem Arbeitsspeicher für die Verarbeitung sehr langer Dateien, in allen fünf Sprachen.",
+   "Transkription ohne automatischen Energiesparmodus. Während der Transkription hält DonorScribe Ihren Computer aktiv und verhindert den automatischen Wechsel in den Windows-Energiesparmodus.",
+   "Nur ein DonorScribe-Fenster. Wenn Sie das Programm erneut starten, erscheint das bereits geöffnete Fenster im Vordergrund.",
+   "Mehr Ordnung nach Updates. DonorScribe entfernt ausschließlich seine eigenen, bereits verwendeten Installationsdateien für Updates. Ihre Dateien bleiben dabei unverändert.",
+   "Einfachere Nutzung der portablen Version. Wenn der Programmordner schreibgeschützt ist, erklärt Ihnen eine Meldung, wie Sie vorgehen können."
   ],
-  "fin": "Wir empfehlen Ihnen, stets eine Kopie Ihrer wichtigen Dateien aufzubewahren."
+  "fin": ""
  },
  "es": {
-  "h": "DonorScribe 6.5.5 – Aún más cuidado con tus archivos",
-  "intro": "Hemos mejorado la forma en que DonorScribe gestiona y conserva tus archivos.",
+  "h": "DonorScribe 6.5.6 – Aún más fácil de usar",
+  "intro": "",
   "items": [
-   "Al repetir tareas o completar subtítulos faltantes, los archivos existentes, incluso los corregidos manualmente, quedan intactos. Los nuevos se guardan al lado: «lección (2).srt».",
-   "Modelos: las carpetas existentes quedan intactas. Las nuevas homónimas reciben el sufijo «.DonorScribe». Tras errores de red, las carpetas aparentemente dañadas se guardan aparte.",
-   "Durante el procesamiento por lotes y al obtener subtítulos de sitios web, los archivos con el mismo nombre se conservan sin sobrescribirse.",
-   "Las exportaciones y la licencia se guardan para evitar archivos incompletos ante interrupciones. El programa conserva también una copia de seguridad de la licencia.",
-   "Si ya tienes la versión 6.5.4, ejecuta el nuevo instalador: tus archivos, licencia, ajustes y modelos permanecen en su sitio."
+   "Condiciones de uso más legibles. Incluso en pantallas pequeñas o con un nivel de ampliación elevado, los botones «Aceptar y continuar» y «Rechazar y salir» permanecen visibles. Los documentos se abren en el idioma elegido.",
+   "Activación más clara. Si la activación no se completa, DonorScribe te explica el motivo: clave no encontrada, licencia suspendida o caducada, límite de ordenadores alcanzado, dificultades con el servidor o la conexión. Los espacios sobrantes y los caracteres invisibles se eliminan automáticamente de la clave pegada.",
+   "Desactivación de la licencia más clara. Cuando el servidor no confirma la desactivación, DonorScribe te informa de que la licencia sigue activa en este ordenador.",
+   "Acceso a los contenidos de YouTube. Cuando YouTube te pide que confirmes que no eres un robot, DonorScribe muestra un mensaje específico.",
+   "Mensajes más fáciles de entender. Indicaciones más claras para los vídeos protegidos con contraseña, los contenidos no disponibles en tu país, los modelos de transcripción dañados, los tiempos de espera agotados, la ausencia de FFmpeg, las descargas canceladas y la memoria insuficiente para procesar archivos muy largos, en los cinco idiomas.",
+   "Transcripción sin suspensión automática. Durante la transcripción, DonorScribe mantiene activo tu ordenador y evita la suspensión automática de Windows.",
+   "Una sola ventana de DonorScribe. Si vuelves a iniciar el programa, la ventana que ya estaba abierta pasa a primer plano.",
+   "Más orden después de las actualizaciones. DonorScribe elimina únicamente sus propios instaladores de actualización ya utilizados, sin modificar tus archivos.",
+   "Versión portátil más intuitiva. Si la carpeta del programa está protegida contra escritura, un mensaje te explica cómo proceder."
   ],
-  "fin": "Te recomendamos conservar siempre una copia de tus archivos importantes."
+  "fin": ""
  }
 }

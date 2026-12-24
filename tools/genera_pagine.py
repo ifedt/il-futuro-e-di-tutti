@@ -320,7 +320,9 @@ def nota_versione(l):
     """Novità dell'ultima versione del programma, sulla pagina di download (testi di ChatGPT Sol, 5 lingue)."""
     n = NOTA[l]
     li = "".join(f"<li>{e(x)}</li>" for x in n["items"])
-    return f'<div class="ds-terr-box ds-notice"><h3>{e(n["h"])}</h3><p>{e(n["intro"])}</p><ul class="ds-list">{li}</ul><p>{e(n["fin"])}</p></div>'
+    intro = f'<p>{e(n["intro"])}</p>' if n.get("intro") else ""
+    fin = f'<p>{e(n["fin"])}</p>' if n.get("fin") else ""
+    return f'<div class="ds-terr-box ds-notice"><h3>{e(n["h"])}</h3>{intro}<ul class="ds-list">{li}</ul>{fin}</div>'
 
 
 PAY_SCRIPTS = '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script><script src="/donorscribe-badge.js" defer></script>'
