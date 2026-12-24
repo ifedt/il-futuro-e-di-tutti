@@ -10,11 +10,9 @@
    "Messaggi più comprensibili. Indicazioni più chiare per i video protetti da password, i contenuti non disponibili nel tuo paese, i modelli di trascrizione danneggiati, le attese scadute, la mancanza di FFmpeg, i download annullati e la memoria insufficiente per elaborare file molto lunghi, in tutte e cinque le lingue.",
    "Trascrizioni senza sospensione automatica. Durante la trascrizione, DonorScribe mantiene attivo il computer, evitando la sospensione automatica di Windows.",
    "Una sola finestra di DonorScribe. Se avvii nuovamente il programma, la finestra già aperta torna in primo piano.",
-   "Più ordine dopo gli aggiornamenti. DonorScribe rimuove soltanto i propri installatori di aggiornamento già utilizzati, lasciando intatti i tuoi file.",
-   "Versione portatile più intuitiva. Se la cartella del programma è protetta da scrittura, un messaggio ti spiega come procedere."
+   "Più ordine dopo gli aggiornamenti. DonorScribe rimuove soltanto i propri installatori di aggiornamento già utilizzati, lasciando intatti i tuoi file."
   ],
-  "fin": "",
-  "portatile": "Versione portatile più intuitiva. Se la cartella del programma è protetta da scrittura, un messaggio ti spiega come procedere."
+  "fin": ""
  },
  "en": {
   "h": "DonorScribe 6.5.6 – Even easier to use",
@@ -27,11 +25,9 @@
    "Easier-to-understand messages. Clearer guidance for password-protected videos, content unavailable in your country, damaged transcription models, requests taking too long, missing FFmpeg, cancelled downloads and insufficient memory to process very long files, in all five languages.",
    "Transcription without automatic sleep. During transcription, DonorScribe keeps your computer awake, preventing Windows from automatically entering sleep mode.",
    "One DonorScribe window. If you start the program again, the existing window is brought to the foreground.",
-   "Less clutter after updates. DonorScribe removes only its own previously used update installers, leaving your files untouched.",
-   "A more intuitive portable version. If the program folder is write-protected, a message explains how to proceed."
+   "Less clutter after updates. DonorScribe removes only its own previously used update installers, leaving your files untouched."
   ],
-  "fin": "",
-  "portatile": "A more intuitive portable version. If the program folder is write-protected, a message explains how to proceed."
+  "fin": ""
  },
  "fr": {
   "h": "DonorScribe 6.5.6 – Encore plus simple à utiliser",
@@ -44,11 +40,9 @@
    "Messages plus faciles à comprendre. Des indications plus claires pour les vidéos protégées par mot de passe, les contenus indisponibles dans votre pays, les modèles de transcription endommagés, les délais d’attente dépassés, l’absence de FFmpeg, les téléchargements annulés et la mémoire insuffisante pour traiter des fichiers très longs, dans les cinq langues.",
    "Transcription sans mise en veille automatique. Pendant la transcription, DonorScribe maintient votre ordinateur actif et empêche la mise en veille automatique de Windows.",
    "Une seule fenêtre DonorScribe. Si vous relancez le programme, la fenêtre déjà ouverte revient au premier plan.",
-   "Plus d’ordre après les mises à jour. DonorScribe supprime uniquement ses propres fichiers d’installation de mises à jour déjà utilisés, sans modifier vos fichiers.",
-   "Version portable plus intuitive. Si le dossier du programme est protégé en écriture, un message vous explique comment procéder."
+   "Plus d’ordre après les mises à jour. DonorScribe supprime uniquement ses propres fichiers d’installation de mises à jour déjà utilisés, sans modifier vos fichiers."
   ],
-  "fin": "",
-  "portatile": "Version portable plus intuitive. Si le dossier du programme est protégé en écriture, un message vous explique comment procéder."
+  "fin": ""
  },
  "de": {
   "h": "DonorScribe 6.5.6 – Noch einfacher zu bedienen",
@@ -61,11 +55,9 @@
    "Leichter verständliche Meldungen. Klarere Hinweise bei passwortgeschützten Videos, in Ihrem Land nicht verfügbaren Inhalten, beschädigten Transkriptionsmodellen, überschrittenen Wartezeiten, fehlendem FFmpeg, abgebrochenen Downloads und unzureichendem Arbeitsspeicher für die Verarbeitung sehr langer Dateien, in allen fünf Sprachen.",
    "Transkription ohne automatischen Energiesparmodus. Während der Transkription hält DonorScribe Ihren Computer aktiv und verhindert den automatischen Wechsel in den Windows-Energiesparmodus.",
    "Nur ein DonorScribe-Fenster. Wenn Sie das Programm erneut starten, erscheint das bereits geöffnete Fenster im Vordergrund.",
-   "Mehr Ordnung nach Updates. DonorScribe entfernt ausschließlich seine eigenen, bereits verwendeten Installationsdateien für Updates. Ihre Dateien bleiben dabei unverändert.",
-   "Einfachere Nutzung der portablen Version. Wenn der Programmordner schreibgeschützt ist, erklärt Ihnen eine Meldung, wie Sie vorgehen können."
+   "Mehr Ordnung nach Updates. DonorScribe entfernt ausschließlich seine eigenen, bereits verwendeten Installationsdateien für Updates. Ihre Dateien bleiben dabei unverändert."
   ],
-  "fin": "",
-  "portatile": "Einfachere Nutzung der portablen Version. Wenn der Programmordner schreibgeschützt ist, erklärt Ihnen eine Meldung, wie Sie vorgehen können."
+  "fin": ""
  },
  "es": {
   "h": "DonorScribe 6.5.6 – Aún más fácil de usar",
@@ -78,10 +70,8 @@
    "Mensajes más fáciles de entender. Indicaciones más claras para los vídeos protegidos con contraseña, los contenidos no disponibles en tu país, los modelos de transcripción dañados, los tiempos de espera agotados, la ausencia de FFmpeg, las descargas canceladas y la memoria insuficiente para procesar archivos muy largos, en los cinco idiomas.",
    "Transcripción sin suspensión automática. Durante la transcripción, DonorScribe mantiene activo tu ordenador y evita la suspensión automática de Windows.",
    "Una sola ventana de DonorScribe. Si vuelves a iniciar el programa, la ventana que ya estaba abierta pasa a primer plano.",
-   "Más orden después de las actualizaciones. DonorScribe elimina únicamente sus propios instaladores de actualización ya utilizados, sin modificar tus archivos.",
-   "Versión portátil más intuitiva. Si la carpeta del programa está protegida contra escritura, un mensaje te explica cómo proceder."
+   "Más orden después de las actualizaciones. DonorScribe elimina únicamente sus propios instaladores de actualización ya utilizados, sin modificar tus archivos."
   ],
-  "fin": "",
-  "portatile": "Versión portátil más intuitiva. Si la carpeta del programa está protegida contra escritura, un mensaje te explica cómo proceder."
+  "fin": ""
  }
 }
