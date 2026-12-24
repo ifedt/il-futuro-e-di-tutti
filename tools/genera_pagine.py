@@ -769,6 +769,9 @@ def work_page(l):
                          actions(link("#orientamento", SITE[l]["ui"][4], True), link(url(l, "dona"), SITE[l]["nav"][5], text=True)))
 
 
+ORI = json.load(open(os.path.join(ROOT, "tools", "testi_accanto_orientamento.json"), encoding="utf-8"))   # strumento sperimentale, solo in italiano
+
+
 def accanto_page(l):
     heading, lead, listen, listen_p, guide, guide_p, connect, connect_p, contact = SITE[l]["accanto"]
     lead = RS(l, "acc_lead", lead); listen_p = RS(l, "acc_listen", listen_p); guide_p = RS(l, "acc_guide", guide_p); connect_p = RS(l, "acc_connect", connect_p)
@@ -779,6 +782,7 @@ def accanto_page(l):
     if RS(l, "acc_intro"):
         body = text_section("", [RS(l, "acc_intro")], "presentazione") + body
         body += text_section(RS(l, "acc_for_h"), [RS(l, "acc_for_p")], "destinatari")
+    body += text_section(ORI[l]["h"], [ORI[l]["p"]], "orientamento", actions(link("/accanto/orientamento/", ORI[l]["cta"], True)))
     body += text_section(RS(l, "acc_contact_h", contact), [RS(l, "acc_contact_p")] if RS(l, "acc_contact_p") else [], "contatti", contacts(l, mailbox=INFO + "?subject=ACCANTO"))
     if RS(l, "acc_support_p"):
         body += text_section(RS(l, "acc_cta2"), [RS(l, "acc_support_p")], "sostegno", actions(link(url(l, "dona"), RS(l, "acc_cta2"), False, True)))

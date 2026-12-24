@@ -5,7 +5,7 @@ Uso:  python3 tools/percorsi_protetti.py snapshot   (dopo una modifica voluta: a
 import hashlib, os, sys, glob
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LANGS = ["", "en/", "fr/", "de/", "es/"]
-PATTERNS = ["software/donorscribe/**", "attiva/**", "dona/**", "legale/**", "donorscribe*.js", "donorscribe*.css", "*-config.js", "tools/**"] + [f"{l}{d}/**" for l in LANGS[1:] for d in ("software/donorscribe", "attiva", "dona", "legale")]
+PATTERNS = ["software/donorscribe/**", "attiva/**", "dona/**", "legale/**", "accanto/orientamento/**", "donorscribe*.js", "donorscribe*.css", "*-config.js", "tools/**"] + [f"{l}{d}/**" for l in LANGS[1:] for d in ("software/donorscribe", "attiva", "dona", "legale")]
 LIST = os.path.join(ROOT, "tools", "percorsi_protetti.sha256")
 
 def files():
