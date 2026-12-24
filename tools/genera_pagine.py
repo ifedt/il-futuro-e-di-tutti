@@ -931,6 +931,8 @@ def generate():
         for l in LANGS:
             for sub in ("", "fonti-scientifiche/"):
                 file.write(f"  <url><loc>{ORIGIN}{url(l, 'prog')}{sub}</loc></url>\n")
+        for l in LANGS:  # pagina del cambio PC (scritta a mano, non nel generatore)
+            file.write(f"  <url><loc>{ORIGIN}{url(l, 'cpc')}</loc></url>\n")
         file.write("</urlset>\n")
     print("ok", len(LANGS) * len(PAGES), "pagine generate in 5 lingue")
 
