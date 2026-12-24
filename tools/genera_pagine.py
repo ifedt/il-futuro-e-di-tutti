@@ -89,8 +89,8 @@ def ml(x):
 
 COND_VERSION = open(os.path.join(ROOT, "tools", "versione_condizioni.txt")).read().strip()   # v6.2 (pubblicata) o v6.3: si cambia solo con tools/imposta_condizioni.py
 _V65 = tuple(int(x) for x in COND_VERSION[1:].split(".")) >= (6, 5)   # dalla v6.5: informativa v3.3 e AUP v1.1
-_V66 = tuple(int(x) for x in COND_VERSION[1:].split(".")) >= (6, 6)   # dalla v6.6: licenza di un anno, informativa v3.4
-DOCS = {"cond": "condizioni-" + COND_VERSION, "priv": ("informativa-privacy-v3.4" if _V66 else "informativa-privacy-v3.3") if _V65 else "informativa-privacy-v3.2", "aup": "aup-v1.1" if _V65 else "aup-v1.0", "don": "informativa-donatori-v1"}
+_V66 = tuple(int(x) for x in COND_VERSION[1:].split(".")) >= (6, 6)   # dalla v6.6: licenza di un anno, informativa v3.5
+DOCS = {"cond": "condizioni-" + COND_VERSION, "priv": ("informativa-privacy-v3.5" if _V66 else "informativa-privacy-v3.3") if _V65 else "informativa-privacy-v3.2", "aup": "aup-v1.1" if _V65 else "aup-v1.0", "don": "informativa-donatori-v1"}
 
 def doc_title(key, l):
     first = open(os.path.join(ROOT, "legale", f"{DOCS[key]}-{l}.txt"), encoding="utf-8").readline().lstrip("# ").strip()
