@@ -152,12 +152,12 @@ def home_projects(l):
     """Sezione della home con i cinque progetti: titolo, obiettivo e pulsante verso la pagina del progetto."""
     c = COLL[l]; page = url(l, "prog")
     cards = "".join(
-        f'<article class="ifedt-card{" sx-pcard" if sx_on("home") else ""}">' + (f'<img class="sx-thumb" src="/immagini/sostieni/{x["id"]}-600.webp" width="600" height="400" alt="" loading="lazy" decoding="async"/>' if sx_on("home") else '') + f'<h3>{e(x["titolo"])}</h3><p><strong>{e(x["obiettivo"])}</strong></p>'
+        f'<article class="ifedt-card{" sx-pcard" if sx_on("home") else ""}">' + (f'<img class="sx-thumb" src="/immagini/sostieni/{x["id"]}-600.webp" width="600" height="400" alt="" loading="lazy" decoding="async"/>' if sx_on("home") else '') + f'<h3>{e(x["titolo"])}</h3>' + (f'<p class="ifedt-example"><strong>{e(x["home_esempio"][0])}</strong> – {e(x["home_esempio"][1][0].upper() + x["home_esempio"][1][1:])}.</p><p class="ifedt-goal">{e(x["obiettivo"])}</p>' if x.get("home_esempio") else f'<p><strong>{e(x["obiettivo"])}</strong></p>') +
         f'<a class="button button-coral" href="{page}#{e(x["id"])}">{e(c["home_card_cta"])}</a></article>'
         for x in _progetti(l))
     return (f'<section class="volunteer-section ifedt-impact" id="progetti"><div class="container"><p class="eyebrow dark">{e(c["home_eyebrow"])}</p>'
             f'<h2>{e(c["home_h"])}</h2><p>{e(c["home_intro"])}</p><div class="ifedt-grid">{cards}</div>'
-            f'<p><a class="text-link" href="{page}">{e(c["home_all"])}</a></p></div></section>\n')
+            + (f'<p><a class="button button-coral" href="{url(l, "dona")}#dona">{e(c["home_free_cta"])}</a></p>' if c.get("home_free_cta") else '') + f'<p><a class="text-link" href="{page}">{e(c["home_all"])}</a></p></div></section>\n')
 
 
 def choose_block(l, general_href):
