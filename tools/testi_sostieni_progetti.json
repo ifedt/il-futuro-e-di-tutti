@@ -12,10 +12,11 @@
  "casi": [
   {
    "id": "genitori",
+ "home_esempio": ["20 €", "la partecipazione di un genitore a un incontro di gruppo"],
    "numero": "Progetto 1",
    "titolo": "Prendiamoci cura anche di chi si prende cura",
    "sottotitolo": "Sostegno psicologico ai genitori",
-   "obiettivo": "Obiettivo: 4.200 €",
+   "obiettivo": "Traguardo da raggiungere insieme: 4.200 €",
    "paragrafi": [
     "Crescere un figlio con una disabilità richiede energie, tempo e una grande forza interiore. Anche i genitori hanno bisogno di essere ascoltati, accompagnati e sostenuti.",
     "Vogliamo offrire incontri individuali e di gruppo con psicologi iscritti all'albo, dando la precedenza alle famiglie che ne hanno più bisogno."
@@ -48,10 +49,11 @@
   },
   {
    "id": "accanto",
+ "home_esempio": ["30 €", "un’ora di accompagnamento a una famiglia"],
    "numero": "Progetto 2",
    "titolo": "ACCANTO: nessuna famiglia lasciata sola",
    "sottotitolo": "Accompagnamento e strumenti per l'autonomia",
-   "obiettivo": "Obiettivo: 9.250 €",
+   "obiettivo": "Traguardo da raggiungere insieme: 9.250 €",
    "paragrafi": [
     "Orientarsi tra servizi, diritti, opportunità e procedure può diventare un percorso difficile per una famiglia.",
     "Con ACCANTO vogliamo mettere a disposizione persone dedicate, capaci di accompagnare le famiglie nelle loro scelte, e sviluppare un'applicazione web che renda le informazioni più semplici e aiuti ciascuno a orientarsi anche in autonomia."
@@ -84,10 +86,11 @@
   },
   {
    "id": "neurosviluppo",
+ "home_esempio": ["20 €", "un incontro di gruppo sulle abilità sociali"],
    "numero": "Progetto 3",
    "titolo": "Un passo verso l'autonomia",
    "sottotitolo": "Ogni persona ha il diritto di costruire il proprio futuro, con il sostegno di cui ha bisogno.",
-   "obiettivo": "Obiettivo: 10.000 €",
+   "obiettivo": "Traguardo da raggiungere insieme: 10.000 €",
    "paragrafi": [
     "Vogliamo aiutare bambini, ragazzi e adulti nello spettro autistico ad accedere a percorsi personalizzati dedicati all'autonomia, alla comunicazione, alle relazioni e alla vita quotidiana.",
     "Il progetto finanzia valutazioni individuali, attività educative e comportamentali, interventi a sostegno della comunicazione e incontri di formazione per genitori e caregiver.",
@@ -128,10 +131,11 @@
   },
   {
    "id": "accademia",
+ "home_esempio": ["20 €", "un contributo all’acquisto dei testi scientifici"],
    "numero": "Progetto 4",
    "titolo": "Accademia dei Genitori",
    "sottotitolo": "Conoscere, comprendere e affrontare insieme le sfide della vita quotidiana",
-   "obiettivo": "Obiettivo: 7.500 €",
+   "obiettivo": "Traguardo da raggiungere insieme: 7.500 €",
    "paragrafi": [
     "Essere genitori significa anche imparare ogni giorno. Vogliamo creare uno spazio di formazione permanente, gratuito e aperto a tutti, dove trovare informazioni chiare e strumenti per comprendere meglio le esigenze dei propri figli.",
     "Il nostro obiettivo per il 2027 è realizzare un primo percorso di 40 lezioni online, vere e proprie lezioni anche in forma di webinar, che resteranno poi in video a disposizione di tutti i genitori. Saranno accompagnate da brevi approfondimenti, podcast e dispense, accessibili progressivamente in cinque lingue.",
@@ -172,10 +176,11 @@
   },
   {
    "id": "casco",
+ "home_esempio": ["20 €", "un contributo all’acquisto del dispositivo"],
    "numero": "Progetto 5",
    "titolo": "Innovazione al servizio del benessere",
    "sottotitolo": "Un momento di benessere per chi vive e cura la famiglia",
-   "obiettivo": "Obiettivo: 5.400 €",
+   "obiettivo": "Traguardo da raggiungere insieme: 5.400 €",
    "paragrafi": [
     "Vogliamo rendere accessibili alle famiglie e a chi si prende cura dei propri cari nuove tecnologie dedicate al benessere personale.",
     "Il nostro obiettivo è acquistare il Vielight Neuro Pro 2, il modello di punta della gamma Vielight, progettato dal produttore per il benessere personale e con destinazione d'uso non medica. L'apparecchiatura sarà messa a disposizione gratuitamente, in prestito, per essere utilizzata in autonomia secondo le indicazioni del produttore.",

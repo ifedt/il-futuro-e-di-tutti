@@ -112,11 +112,11 @@ def sx_fig(page, l):
             f'sizes="(max-width:899px) 92vw, 46vw" width="960" height="720" alt="{e(alt)}" fetchpriority="high" decoding="async"/></figure>')
 
 
-YEAREND = {"it": "Con una donazione entro il 31 dicembre, puoi contribuire a dare vita ai nostri progetti per il 2027.",
-    "en": "By donating by 31 December, you can help bring our 2027 projects to life.",
-    "fr": "En faisant un don d'ici le 31 décembre, vous pouvez contribuer à donner vie à nos projets pour 2027.",
-    "de": "Mit einer Spende bis zum 31. Dezember können Sie dazu beitragen, unsere Projekte für 2027 zu verwirklichen.",
-    "es": "Con una donación hasta el 31 de diciembre, puedes contribuir a dar vida a nuestros proyectos para 2027."}
+YEAREND = {"it": "Con una donazione entro il 31 dicembre, puoi contribuire a dare vita ai nostri progetti per il 2027. Anche un contributo di 10 € sostiene il nostro impegno per le famiglie.",
+    "en": "By donating by 31 December, you can help bring our 2027 projects to life. Even a donation of €10 supports our work for families.",
+    "fr": "En faisant un don d'ici le 31 décembre, vous pouvez contribuer à donner vie à nos projets pour 2027. Même un don de 10 € soutient notre engagement auprès des familles.",
+    "de": "Mit einer Spende bis zum 31. Dezember können Sie dazu beitragen, unsere Projekte für 2027 zu verwirklichen. Auch mit einer Spende von 10 € unterstützen Sie unser Engagement für Familien.",
+    "es": "Con una donación hasta el 31 de diciembre, puedes contribuir a dar vida a nuestros proyectos para 2027. Incluso una donación de 10 € apoya nuestro compromiso con las familias."}
 def yearend(l):
     # visibile fino alla fine del 31/12/2026 (ora di Roma = 23:00 UTC); /invito-fine-anno.js lo toglie da solo dopo la scadenza
     return f'<p class="sx-yearend" data-until="2026-12-31T23:00:00Z">{e(YEAREND[l])}</p>'
@@ -152,12 +152,12 @@ def home_projects(l):
     """Sezione della home con i cinque progetti: titolo, obiettivo e pulsante verso la pagina del progetto."""
     c = COLL[l]; page = url(l, "prog")
     cards = "".join(
-        f'<article class="ifedt-card{" sx-pcard" if sx_on("home") else ""}">' + (f'<img class="sx-thumb" src="/immagini/sostieni/{x["id"]}-600.webp" width="600" height="400" alt="" loading="lazy" decoding="async"/>' if sx_on("home") else '') + f'<h3>{e(x["titolo"])}</h3><p><strong>{e(x["obiettivo"])}</strong></p>'
+        f'<article class="ifedt-card{" sx-pcard" if sx_on("home") else ""}">' + (f'<img class="sx-thumb" src="/immagini/sostieni/{x["id"]}-600.webp" width="600" height="400" alt="" loading="lazy" decoding="async"/>' if sx_on("home") else '') + f'<h3>{e(x["titolo"])}</h3>' + (f'<p class="ifedt-example"><strong>{e(x["home_esempio"][0])}</strong> – {e(x["home_esempio"][1][0].upper() + x["home_esempio"][1][1:])}.</p><p class="ifedt-goal">{e(x["obiettivo"])}</p>' if x.get("home_esempio") else f'<p><strong>{e(x["obiettivo"])}</strong></p>') +
         f'<a class="button button-coral" href="{page}#{e(x["id"])}">{e(c["home_card_cta"])}</a></article>'
         for x in _progetti(l))
     return (f'<section class="volunteer-section ifedt-impact" id="progetti"><div class="container"><p class="eyebrow dark">{e(c["home_eyebrow"])}</p>'
-            f'<h2>{e(c["home_h"])}</h2><p>{e(c["home_intro"])}</p><div class="ifedt-grid">{cards}</div>'
-            f'<p><a class="text-link" href="{page}">{e(c["home_all"])}</a></p></div></section>\n')
+            f'<h2>{e(c["home_h"])}</h2><p>{e(c["home_intro"])}</p>'
+            + (f'<p><a class="button button-coral" href="{url(l, "dona")}#dona">{e(c["home_free_cta"])}</a></p>' if c.get("home_free_cta") else '') + f'<div class="ifedt-grid">{cards}</div><p><a class="text-link" href="{page}">{e(c["home_all"])}</a></p></div></section>\n')
 
 
 def choose_block(l, general_href):

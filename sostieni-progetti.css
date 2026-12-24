@@ -43,8 +43,8 @@
 .spx-caso h3{font-size:clamp(1.55rem,3.4vw,2.25rem);line-height:1.12;letter-spacing:-.02em;color:var(--spx-ink);margin:0 0 8px;max-width:20em;text-wrap:balance}
 .spx-caso .sp-sotto{color:#3b4d4b;font-size:1.05rem;margin:0 0 18px}
 .spx-goal{display:inline-flex;align-items:baseline;gap:12px;background:var(--acc);color:#fff;border-radius:16px;padding:10px 20px;margin:0 0 20px}
-.spx-goal-l{color:#fff;font-size:.8rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;opacity:.92}
-.spx-goal strong{color:#fff;font-size:1.7rem;letter-spacing:-.02em}
+.spx-goal-l{color:#fff;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;opacity:.92}
+.spx-goal strong{white-space:nowrap;color:#fff;font-size:1.7rem;letter-spacing:-.02em}
 .spx-body>p{font-size:1.04rem;line-height:1.65;color:#243735;max-width:38em}
 .spx-body .text-link{color:var(--acc);font-weight:800}
 .spx-caso .sp-nota{color:#3b4d4b;border-left:4px solid var(--acc);background:#ffffff80;border-radius:0 12px 12px 0;padding:10px 14px;font-size:.92rem}

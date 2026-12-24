@@ -53,3 +53,7 @@ a.ifedt-mode:hover,a.ifedt-mode:focus-visible{box-shadow:0 6px 18px rgba(0,0,0,.
 .ifedt-callout p{margin:0;font-size:clamp(1.2rem,1.05rem + .5vw,1.45rem);line-height:1.55;font-weight:600;max-width:60ch}
 /* messaggio chiave «regalo per tutti»: verde scuro su verde tenue (contrasto 8,4:1), il corallo resta alle azioni di donazione */
 .ifedt-callout p.ifedt-gift{display:block;margin:14px 0;padding:12px 18px;border-radius:12px;background:#e8f1e9;color:#184d3b;border-left:6px solid #184d3b;font-size:clamp(1.35rem,1.15rem + .8vw,1.7rem);font-weight:700;line-height:1.35}
+.ifedt-card .ifedt-example{font-size:1.05rem;line-height:1.45}
+.ifedt-card .ifedt-example strong{font-size:1.5rem;font-weight:800;margin-right:.15em}
+.ifedt-card .ifedt-goal{font-size:.88rem;opacity:.78}
+.ifedt-card>a.button{margin-top:auto}

@@ -12,10 +12,11 @@
  "casi": [
   {
    "id": "genitori",
+ "home_esempio": ["20 €", "la participation d’un parent à une séance de groupe"],
    "numero": "Projet 1",
    "titolo": "Prenons aussi soin de ceux qui prennent soin des autres",
    "sottotitolo": "Soutien psychologique aux parents",
-   "obiettivo": "Objectif : 4 200 €",
+   "obiettivo": "Un objectif à atteindre ensemble : 4 200 €",
    "paragrafi": [
     "Élever un enfant en situation de handicap demande de l'énergie, du temps et une grande force intérieure. Les parents aussi ont besoin d'être écoutés, accompagnés et soutenus.",
     "Nous souhaitons proposer des séances individuelles et collectives avec des psychologues inscrits au registre professionnel, en donnant la priorité aux familles qui en ont le plus besoin."
@@ -48,10 +49,11 @@
   },
   {
    "id": "accanto",
+ "home_esempio": ["30 €", "une heure d’accompagnement pour une famille"],
    "numero": "Projet 2",
    "titolo": "ACCANTO : aucune famille laissée seule",
    "sottotitolo": "Accompagnement et outils pour l'autonomie",
-   "obiettivo": "Objectif : 9 250 €",
+   "obiettivo": "Un objectif à atteindre ensemble : 9 250 €",
    "paragrafi": [
     "S'orienter parmi les services, les droits, les possibilités et les démarches peut devenir un parcours difficile pour une famille.",
     "Avec ACCANTO, nous souhaitons mettre à disposition des personnes dédiées à l'accompagnement des familles dans leurs choix et développer une application web qui rende les informations plus simples et aide chacun à s'orienter aussi de manière autonome."
@@ -84,10 +86,11 @@
   },
   {
    "id": "neurosviluppo",
+ "home_esempio": ["20 €", "une séance de groupe consacrée aux compétences sociales"],
    "numero": "Projet 3",
    "titolo": "Un pas vers l'autonomie",
    "sottotitolo": "Chaque personne a le droit de construire son propre avenir, avec le soutien dont elle a besoin.",
-   "obiettivo": "Objectif : 10 000 €",
+   "obiettivo": "Un objectif à atteindre ensemble : 10 000 €",
    "paragrafi": [
     "Nous souhaitons aider les enfants, les jeunes et les adultes sur le spectre de l'autisme à accéder à des parcours personnalisés consacrés à l'autonomie, à la communication, aux relations et à la vie quotidienne.",
     "Le projet finance des évaluations individuelles, des activités éducatives et comportementales, des interventions de soutien à la communication et des séances de formation pour les parents et les aidants.",
@@ -128,10 +131,11 @@
   },
   {
    "id": "accademia",
+ "home_esempio": ["20 €", "une contribution à l’achat d’ouvrages scientifiques"],
    "numero": "Projet 4",
    "titolo": "Académie des parents",
    "sottotitolo": "Apprendre, comprendre et relever ensemble les défis de la vie quotidienne",
-   "obiettivo": "Objectif : 7 500 €",
+   "obiettivo": "Un objectif à atteindre ensemble : 7 500 €",
    "paragrafi": [
     "Être parent, c'est aussi apprendre chaque jour. Nous souhaitons créer un espace de formation permanente, gratuit et ouvert à tous, où trouver des informations claires et des outils pour mieux comprendre les besoins de ses enfants.",
     "Notre objectif pour 2027 est de réaliser un premier parcours de 40 leçons en ligne, de véritables cours proposés aussi sous forme de webinaires, qui resteront ensuite disponibles en vidéo pour tous les parents. Elles seront accompagnées de courts approfondissements, de podcasts et de supports pédagogiques, progressivement accessibles en cinq langues.",
@@ -172,10 +176,11 @@
   },
   {
    "id": "casco",
+ "home_esempio": ["20 €", "une contribution à l’achat de l’appareil"],
    "numero": "Projet 5",
    "titolo": "L'innovation au service du bien-être",
    "sottotitolo": "Un moment de bien-être pour ceux qui partagent la vie de leur famille et prennent soin de leurs proches",
-   "obiettivo": "Objectif : 5 400 €",
+   "obiettivo": "Un objectif à atteindre ensemble : 5 400 €",
    "paragrafi": [
     "Nous souhaitons rendre les nouvelles technologies consacrées au bien-être personnel accessibles aux familles et à ceux qui prennent soin de leurs proches.",
     "Notre objectif est d'acquérir le Vielight Neuro Pro 2, le modèle phare de la gamme Vielight, conçu par le fabricant pour le bien-être personnel et destiné à un usage non médical. L'appareil sera mis à disposition sous forme de prêt gratuit, pour une utilisation autonome selon les indications du fabricant.",
