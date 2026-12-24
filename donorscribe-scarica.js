@@ -15,17 +15,6 @@
       .then(function (j) { if (!j.url || !/^https:\/\//.test(j.url)) throw 0; location.href = j.url; done(); })
       .catch(fail);
   }
-  var pbox = document.getElementById('dl-portable'), pbtn = document.getElementById('dl-pbtn'), perr = document.getElementById('dl-perr');
-  function portableAsk(payload) { // versione portatile: stessa richiesta, con variant
-    payload.variant = 'portable'; pbtn.disabled = true; perr.hidden = true;
-    ask(payload, function () { setTimeout(function () { pbtn.disabled = false; }, 4000); }, function () { perr.hidden = false; pbtn.disabled = false; });
-  }
-  if (pbtn) pbtn.addEventListener('click', function () { (function () {
-      if (token) return portableAsk({ token: token });
-      var k = (document.getElementById('dl-key').value || '').trim().toUpperCase(), ke = document.getElementById('dl-keyerr');
-      if (!/^OMNI-[A-Z0-9]{4}(-[A-Z0-9]{4}){3}$/.test(k)) { ke.hidden = false; return; }
-      ke.hidden = true; portableAsk({ key: k });
-    })(); });
   var kf = document.getElementById('dl-keyform');
   if (kf && CFG.enabled) kf.addEventListener('submit', function (ev) {
     ev.preventDefault();
@@ -34,8 +23,8 @@
     ke.hidden = true; kb.disabled = true;
     ask({ key: k }, function () { setTimeout(function () { kb.disabled = false; }, 4000); }, function () { ke.hidden = false; kb.disabled = false; });
   });
-  if (!token || !CFG.enabled) { need.hidden = false; if (pbox && CFG.enabled) pbox.hidden = false; return; }
-  ready.hidden = false; if (pbox) pbox.hidden = false;
+  if (!token || !CFG.enabled) { need.hidden = false; return; }
+  ready.hidden = false;
   btn.addEventListener('click', function () {
     btn.disabled = true; err.hidden = true;
     ask({ token: token }, function () { setTimeout(function () { btn.disabled = false; }, 4000); }, function () { err.hidden = false; btn.disabled = false; });

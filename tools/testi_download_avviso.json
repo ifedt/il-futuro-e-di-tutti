@@ -40,8 +40,8 @@
   "steps": "Pasos: «Más información» → «Ejecutar de todas formas»"
  },
  "_meta": {
-  "sha256": "aac788b5c958c9831deb36f55d9471d388efe5db5dddfe1387dd7287f5e2f06a",
-  "vt": "https://www.virustotal.com/gui/file/aac788b5c958c9831deb36f55d9471d388efe5db5dddfe1387dd7287f5e2f06a",
+  "sha256": "3ec38c7f4edd96885bc31f95fb1390f1ad7b0df7bea3a2f5e840088091adfc4e",
+  "vt": "https://www.virustotal.com/gui/file/3ec38c7f4edd96885bc31f95fb1390f1ad7b0df7bea3a2f5e840088091adfc4e",
   "data_scansione": "2026-12-13",
   "nota": "Riferito all'installer DonorScribe_Setup.exe di questa versione: se cambia, rifare scansione e aggiornare impronta, link, numero e data."
  }
