@@ -53,7 +53,7 @@ ROUTES = {
     "home": "", "work": "cosa-facciamo", "accanto": "accanto", "about": "chi-siamo",
     "support": "sostienici", "prog": "sostieni-progetti", "tax": "sostienici/benefici-fiscali",
     "ds": "software/donorscribe", "dona": "dona", "ver": "software/donorscribe/verifica",
-    "mod": "software/donorscribe/richiedi", "rec": "software/donorscribe/recesso", "cond": "legale/condizioni",
+    "mod": "software/donorscribe/richiedi", "cpc": "software/donorscribe/cambio-pc", "rec": "software/donorscribe/recesso", "cond": "legale/condizioni",
     "dl": "software/donorscribe/scarica", "sw": "software", "priv": "legale/privacy",
     "aup": "legale/aup", "don": "legale/donatori", "act": "attiva", "nat": "natale", "badge": "badge", "missing": "404",
 }
@@ -325,6 +325,13 @@ def nota_versione(l):
     return f'<div class="ds-terr-box ds-notice"><h3>{e(n["h"])}</h3>{intro}<ul class="ds-list">{li}</ul>{fin}</div>'
 
 
+CPC_TITLE = {"it": "Ho cambiato o perso il computer", "en": "I\u2019ve replaced or lost my computer", "fr": "J\u2019ai chang\u00e9 ou perdu mon ordinateur",
+             "de": "Ich habe meinen Computer ersetzt oder verloren", "es": "He cambiado o perdido mi ordenador"}
+
+def cpc_link(l):
+    """Collegamento alla pagina del cambio PC: nascosto finch\u00e9 modulo-config.js non porta deviceRelease:true (lo rivela donorscribe-cambiopc-link.js)."""
+    return f'<p class="ds-cpc" data-cambiopc hidden><a class="text-link" href="{url(l,"cpc")}">{e(CPC_TITLE[l])}</a></p>'
+
 PAY_SCRIPTS = '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script><script src="/donorscribe-badge.js" defer></script>'
 
 
@@ -349,7 +356,7 @@ def page_ds(l):
      f'<p class="ds-cta"><a class="button button-coral" href="#licenza">{e(t["cta_lic"])}</a> <a class="button button-secondary-dark" href="#dona">{e(t["cta_don"])}</a></p>{anno(l,"page_ds")}{anno(l,"page_miglioramento")}{free_line}</div>{sx_fig("ds", l)}</div></section>'
      + tutto_pc(l) +
      f'<section class="volunteer-section" id="cose"><div class="container volunteer-grid"><div><h2>{e(t["what_h"])}</h2></div><div>{what}{extra}</div></div></section>'
-     f'<section class="bank-section" id="licenza"><div class="container volunteer-grid"><div><h2>{e(t["lic_h"])}</h2><{lt} class="ds-list">{li}</{lt}></div>'
+     f'<section class="bank-section" id="licenza"><div class="container volunteer-grid"><div><h2>{e(t["lic_h"])}</h2><{lt} class="ds-list">{li}</{lt}>{cpc_link(l)}</div>'
      f'<div><h3>{e(t["lic_how"])}</h3><p>{e(t["lic_how_p"])}</p>{send}'
      f'<div class="ds-terr-box">{ml(t.get("terr_notice_ds", t["terr_notice"]))}</div>'
      f'<p><label class="ds-decl"><input type="checkbox" id="ds-terr-ok"/> {e(t["terr_decl"])}</label></p>'
@@ -358,7 +365,7 @@ def page_ds(l):
      f'<p>{e(t["dl_micro"])}</p>'
      + avviso(l) +
      f'<p>{e(t["lic_mail_note"])}<br/><a class="text-link" href="mailto:{MAIL}?subject={subj}">{MAIL}</a></p></div></div></section>'
-     + payments(l) + impact(l, "ds") + f'<section class="volunteer-section"><div class="container"><p class="ds-free"><strong>{e(t["closing"])}</strong></p></div></section>' + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script><script src="/donorscribe-badge.js" defer></script>'))
+     + payments(l) + impact(l, "ds") + f'<section class="volunteer-section"><div class="container"><p class="ds-free"><strong>{e(t["closing"])}</strong></p></div></section>' + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe-cambiopc-link.js" defer></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script><script src="/donorscribe-badge.js" defer></script>'))
 
 def first(l, page=None):
     t = T[l]
@@ -601,9 +608,9 @@ def page_scarica(l):
      f'<p id="dl-ready" hidden><button type="button" class="button button-coral" id="dl-btn">{e(t["dl_btn"])}</button><br/>{e(t["dl_micro"])}</p>'
      +
      f'<div id="dl-err" class="v-out v-bad" role="alert" hidden><h2>{e(SCA[l]["t2h"])}</h2><p>{e(SCA[l]["t2p"])}</p><p><a class="button button-coral" href="{url(l,"mod")}">{e(SCA[l]["t2b"])}</a></p></div></div></div></section>'
-     + payments(l) + f'<section class="volunteer-section"><div class="container">{nota_versione(l)}{avviso(l)}</div></section>'
+     + payments(l) + f'<section class="volunteer-section"><div class="container">{nota_versione(l)}{avviso(l)}{cpc_link(l)}</div></section>'
      + f'<section class="volunteer-section"><div class="container">{source_line(l)}</div></section>'
-     + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script><script src="/donorscribe-badge.js" defer></script><script src="/donorscribe-scarica.js" defer></script>'))
+     + footer(l).replace('<script src="/donorscribe.js" defer></script>', '<script src="/modulo-config.js"></script><script src="/donorscribe-cambiopc-link.js" defer></script><script src="/donorscribe.js" defer></script><script src="/donorscribe-donazioni.js" defer></script><script src="/donorscribe-badge.js" defer></script><script src="/donorscribe-scarica.js" defer></script>'))
 
 ATT = json.load(open(os.path.join(ROOT, "tools", "testi_attiva.json"), encoding="utf-8"))
 
