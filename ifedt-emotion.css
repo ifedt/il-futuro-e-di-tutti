@@ -56,3 +56,4 @@ a.ifedt-mode:hover,a.ifedt-mode:focus-visible{box-shadow:0 6px 18px rgba(0,0,0,.
 .ifedt-card .ifedt-example{font-size:1.05rem;line-height:1.45}
 .ifedt-card .ifedt-example strong{font-size:1.5rem;font-weight:800;margin-right:.15em}
 .ifedt-card .ifedt-goal{font-size:.88rem;opacity:.78}
+.ifedt-card>a.button{margin-top:auto}

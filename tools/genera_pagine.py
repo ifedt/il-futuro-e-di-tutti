@@ -112,7 +112,7 @@ def sx_fig(page, l):
             f'sizes="(max-width:899px) 92vw, 46vw" width="960" height="720" alt="{e(alt)}" fetchpriority="high" decoding="async"/></figure>')
 
 
-YEAREND = {"it": "Con una donazione entro il 31 dicembre, puoi contribuire a dare vita ai nostri progetti per il 2027.",
+YEAREND = {"it": "Con una donazione entro il 31 dicembre, puoi contribuire a dare vita ai nostri progetti per il 2027. Anche un contributo di 10 € sostiene il nostro impegno per le famiglie.",
     "en": "By donating by 31 December, you can help bring our 2027 projects to life.",
     "fr": "En faisant un don d'ici le 31 décembre, vous pouvez contribuer à donner vie à nos projets pour 2027.",
     "de": "Mit einer Spende bis zum 31. Dezember können Sie dazu beitragen, unsere Projekte für 2027 zu verwirklichen.",
@@ -156,8 +156,8 @@ def home_projects(l):
         f'<a class="button button-coral" href="{page}#{e(x["id"])}">{e(c["home_card_cta"])}</a></article>'
         for x in _progetti(l))
     return (f'<section class="volunteer-section ifedt-impact" id="progetti"><div class="container"><p class="eyebrow dark">{e(c["home_eyebrow"])}</p>'
-            f'<h2>{e(c["home_h"])}</h2><p>{e(c["home_intro"])}</p><div class="ifedt-grid">{cards}</div>'
-            + (f'<p><a class="button button-coral" href="{url(l, "dona")}#dona">{e(c["home_free_cta"])}</a></p>' if c.get("home_free_cta") else '') + f'<p><a class="text-link" href="{page}">{e(c["home_all"])}</a></p></div></section>\n')
+            f'<h2>{e(c["home_h"])}</h2><p>{e(c["home_intro"])}</p>'
+            + (f'<p><a class="button button-coral" href="{url(l, "dona")}#dona">{e(c["home_free_cta"])}</a></p>' if c.get("home_free_cta") else '') + f'<div class="ifedt-grid">{cards}</div><p><a class="text-link" href="{page}">{e(c["home_all"])}</a></p></div></section>\n')
 
 
 def choose_block(l, general_href):
