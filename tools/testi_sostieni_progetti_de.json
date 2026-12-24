@@ -12,10 +12,11 @@
  "casi": [
   {
    "id": "genitori",
+ "home_esempio": ["20 €", "die Teilnahme eines Elternteils an einem Gruppentreffen"],
    "numero": "Projekt 1",
    "titolo": "Kümmern wir uns auch um diejenigen, die sich um andere kümmern",
    "sottotitolo": "Psychologische Unterstützung für Eltern",
-   "obiettivo": "Ziel: 4.200 €",
+   "obiettivo": "Unser gemeinsames Ziel: 4.200 €",
    "paragrafi": [
     "Ein Kind mit einer Behinderung großzuziehen, erfordert Energie, Zeit und große innere Stärke. Auch Eltern brauchen Menschen, die ihnen zuhören, sie begleiten und unterstützen.",
     "Wir möchten Einzel- und Gruppentermine mit in das Berufsregister eingetragenen Psychologinnen und Psychologen anbieten. Vorrang haben Familien, die diese Unterstützung am dringendsten benötigen."
@@ -48,10 +49,11 @@
   },
   {
    "id": "accanto",
+ "home_esempio": ["30 €", "eine Stunde Begleitung für eine Familie"],
    "numero": "Projekt 2",
    "titolo": "ACCANTO: keine Familie bleibt allein",
    "sottotitolo": "Begleitung und Hilfsmittel für mehr Selbstständigkeit",
-   "obiettivo": "Ziel: 9.250 €",
+   "obiettivo": "Unser gemeinsames Ziel: 9.250 €",
    "paragrafi": [
     "Sich zwischen Angeboten, Rechten, Möglichkeiten und Verwaltungsverfahren zurechtzufinden, kann für eine Familie eine große Herausforderung sein.",
     "Mit ACCANTO möchten wir feste Ansprechpersonen zur Verfügung stellen, die Familien bei ihren Entscheidungen begleiten, und eine Webanwendung entwickeln, die Informationen verständlicher macht und jedem hilft, sich auch selbstständig zurechtzufinden."
@@ -84,10 +86,11 @@
   },
   {
    "id": "neurosviluppo",
+ "home_esempio": ["20 €", "eine Gruppeneinheit zur Förderung sozialer Kompetenzen"],
    "numero": "Projekt 3",
    "titolo": "Ein Schritt in Richtung Selbstständigkeit",
    "sottotitolo": "Jeder Mensch hat das Recht, seine eigene Zukunft zu gestalten, mit der Unterstützung, die er braucht.",
-   "obiettivo": "Ziel: 10.000 €",
+   "obiettivo": "Unser gemeinsames Ziel: 10.000 €",
    "paragrafi": [
     "Wir möchten Kindern, Jugendlichen und Erwachsenen im Autismus-Spektrum den Zugang zu individuell abgestimmten Programmen ermöglichen, die auf Selbstständigkeit, Kommunikation, zwischenmenschliche Beziehungen und den Alltag ausgerichtet sind.",
     "Das Projekt finanziert individuelle Einschätzungen, pädagogische und verhaltensorientierte Aktivitäten, Maßnahmen zur Unterstützung der Kommunikation sowie Schulungen für Eltern und betreuende Angehörige.",
@@ -128,10 +131,11 @@
   },
   {
    "id": "accademia",
+ "home_esempio": ["20 €", "ein Beitrag zum Kauf wissenschaftlicher Fachbücher"],
    "numero": "Projekt 4",
    "titolo": "Elternakademie",
    "sottotitolo": "Lernen, verstehen und gemeinsam die Herausforderungen des Alltags meistern",
-   "obiettivo": "Ziel: 7.500 €",
+   "obiettivo": "Unser gemeinsames Ziel: 7.500 €",
    "paragrafi": [
     "Eltern zu sein bedeutet auch, jeden Tag dazuzulernen. Wir möchten ein dauerhaftes, kostenloses und für alle zugängliches Bildungsangebot schaffen, das verständliche Informationen und Hilfsmittel bietet, um die Bedürfnisse der eigenen Kinder besser zu verstehen.",
     "Unser Ziel für 2027 ist ein erstes Bildungsprogramm mit 40 Online-Lektionen: richtiger Unterricht, auch in Form von Webinaren, der anschließend als Video allen Eltern zur Verfügung steht. Ergänzt wird er durch kurze Vertiefungsbeiträge, Podcasts und Lernunterlagen, die nach und nach in fünf Sprachen verfügbar sein sollen.",
@@ -172,10 +176,11 @@
   },
   {
    "id": "casco",
+ "home_esempio": ["20 €", "ein Beitrag zum Kauf des Geräts"],
    "numero": "Projekt 5",
    "titolo": "Innovation im Dienste des Wohlbefindens",
    "sottotitolo": "Ein Moment des Wohlbefindens für Menschen, die den Familienalltag teilen und sich um ihre Angehörigen kümmern",
-   "obiettivo": "Ziel: 5.400 €",
+   "obiettivo": "Unser gemeinsames Ziel: 5.400 €",
    "paragrafi": [
     "Wir möchten Familien und Menschen, die sich um ihre Angehörigen kümmern, neue Technologien für das persönliche Wohlbefinden zugänglich machen.",
     "Unser Ziel ist die Anschaffung des Vielight Neuro Pro 2, des Spitzenmodells der Vielight-Produktreihe, das vom Hersteller für das persönliche Wohlbefinden und mit einer nichtmedizinischen Zweckbestimmung entwickelt wurde. Das Gerät wird kostenlos zur selbstständigen Nutzung nach den Anweisungen des Herstellers ausgeliehen.",

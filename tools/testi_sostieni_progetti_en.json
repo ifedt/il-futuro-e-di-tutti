@@ -12,10 +12,11 @@
  "casi": [
   {
    "id": "genitori",
+ "home_esempio": ["€20", "a parent's participation in a group session"],
    "numero": "Project 1",
    "titolo": "Let's care for those who care for others, too",
    "sottotitolo": "Psychological support for parents",
-   "obiettivo": "Goal: €4,200",
+   "obiettivo": "Our shared goal: €4,200",
    "paragrafi": [
     "Raising a child with a disability takes energy, time and great inner strength. Parents, too, need to be heard, guided and supported.",
     "We want to offer individual and group sessions with psychologists registered with the professional register, giving priority to families who need them most."
@@ -48,10 +49,11 @@
   },
   {
    "id": "accanto",
+ "home_esempio": ["€30", "an hour of support for a family"],
    "numero": "Project 2",
    "titolo": "ACCANTO: no family left alone",
    "sottotitolo": "Guidance and tools for independence",
-   "obiettivo": "Goal: €9,250",
+   "obiettivo": "Our shared goal: €9,250",
    "paragrafi": [
     "Navigating services, rights, opportunities and procedures can be a difficult journey for a family.",
     "Through ACCANTO, we want to provide dedicated people who can guide families in their decisions and develop a web application that makes information easier to understand and helps everyone find their way independently, too."
@@ -84,10 +86,11 @@
   },
   {
    "id": "neurosviluppo",
+ "home_esempio": ["€20", "a group session focused on social skills"],
    "numero": "Project 3",
    "titolo": "A step towards independence",
    "sottotitolo": "Everyone has the right to build their own future, with the support they need.",
-   "obiettivo": "Goal: €10,000",
+   "obiettivo": "Our shared goal: €10,000",
    "paragrafi": [
     "We want to help children, young people and adults on the autism spectrum access personalised programmes focused on independence, communication, relationships and everyday life.",
     "The project funds individual assessments, educational and behavioural activities, interventions supporting communication, and training sessions for parents and caregivers.",
@@ -128,10 +131,11 @@
   },
   {
    "id": "accademia",
+ "home_esempio": ["€20", "a contribution towards purchasing scientific books"],
    "numero": "Project 4",
    "titolo": "Parents' Academy",
    "sottotitolo": "Learning, understanding and facing the challenges of everyday life together",
-   "obiettivo": "Goal: €7,500",
+   "obiettivo": "Our shared goal: €7,500",
    "paragrafi": [
     "Being a parent also means learning every day. We want to create a space for ongoing learning, free and open to everyone, where parents can find clear information and tools to better understand their children's needs.",
     "Our goal for 2027 is to create an initial programme of 40 online lessons, proper classes that will also take the form of webinars and will then remain available on video to all parents. They will be accompanied by short supplementary materials, podcasts and handouts, gradually made available in five languages.",
@@ -172,10 +176,11 @@
   },
   {
    "id": "casco",
+ "home_esempio": ["€20", "a contribution towards purchasing the device"],
    "numero": "Project 5",
    "titolo": "Innovation in the service of wellbeing",
    "sottotitolo": "A moment of wellbeing for those who share in family life and care for their loved ones",
-   "obiettivo": "Goal: €5,400",
+   "obiettivo": "Our shared goal: €5,400",
    "paragrafi": [
     "We want to make new technologies dedicated to personal wellbeing accessible to families and those who care for their loved ones.",
     "Our goal is to purchase the Vielight Neuro Pro 2, the flagship model in the Vielight range, designed by the manufacturer for personal wellbeing and with a non-medical intended purpose. The device will be made available on free loan for independent use according to the manufacturer's instructions.",

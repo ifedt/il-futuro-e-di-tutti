@@ -12,10 +12,11 @@
  "casi": [
   {
    "id": "genitori",
+ "home_esempio": ["20 €", "la participación de un padre o una madre en una sesión grupal"],
    "numero": "Proyecto 1",
    "titolo": "Cuidemos también a quienes cuidan de los demás",
    "sottotitolo": "Apoyo psicológico a los padres",
-   "obiettivo": "Objetivo: 4.200 €",
+   "obiettivo": "Una meta que alcanzar juntos: 4.200 €",
    "paragrafi": [
     "Criar a un hijo con discapacidad requiere energía, tiempo y una gran fortaleza interior. Los padres también necesitan que alguien los escuche, los acompañe y los apoye.",
     "Queremos ofrecer sesiones individuales y grupales con psicólogos colegiados, dando prioridad a las familias que más las necesitan."
@@ -48,10 +49,11 @@
   },
   {
    "id": "accanto",
+ "home_esempio": ["30 €", "una hora de acompañamiento a una familia"],
    "numero": "Proyecto 2",
    "titolo": "ACCANTO: ninguna familia se queda sola",
    "sottotitolo": "Acompañamiento y herramientas para la autonomía",
-   "obiettivo": "Objetivo: 9.250 €",
+   "obiettivo": "Una meta que alcanzar juntos: 9.250 €",
    "paragrafi": [
     "Orientarse entre servicios, derechos, oportunidades y trámites puede convertirse en un camino difícil para una familia.",
     "Con ACCANTO queremos poner a disposición de las familias personas dedicadas a acompañarlas en sus decisiones y desarrollar una aplicación web que simplifique la información y ayude a cada persona a orientarse también de forma autónoma."
@@ -84,10 +86,11 @@
   },
   {
    "id": "neurosviluppo",
+ "home_esempio": ["20 €", "una sesión grupal centrada en las habilidades sociales"],
    "numero": "Proyecto 3",
    "titolo": "Un paso hacia la autonomía",
    "sottotitolo": "Cada persona tiene derecho a construir su propio futuro, con el apoyo que necesita.",
-   "obiettivo": "Objetivo: 10.000 €",
+   "obiettivo": "Una meta que alcanzar juntos: 10.000 €",
    "paragrafi": [
     "Queremos ayudar a niños, jóvenes y adultos en el espectro del autismo a acceder a programas personalizados dedicados a la autonomía, la comunicación, las relaciones y la vida cotidiana.",
     "El proyecto financia evaluaciones individuales, actividades educativas y conductuales, intervenciones de apoyo a la comunicación y sesiones de formación para padres y cuidadores.",
@@ -128,10 +131,11 @@
   },
   {
    "id": "accademia",
+ "home_esempio": ["20 €", "una aportación para la compra de libros científicos"],
    "numero": "Proyecto 4",
    "titolo": "Academia de Padres",
    "sottotitolo": "Aprender, comprender y afrontar juntos los retos de la vida cotidiana",
-   "obiettivo": "Objetivo: 7.500 €",
+   "obiettivo": "Una meta que alcanzar juntos: 7.500 €",
    "paragrafi": [
     "Ser padre o madre también significa aprender cada día. Queremos crear un espacio de formación permanente, gratuito y abierto a todos, donde encontrar información clara y herramientas para comprender mejor las necesidades de los hijos.",
     "Nuestro objetivo para 2027 es realizar un primer programa de 40 lecciones en línea, auténticas clases también en formato de seminario web, que después quedarán en vídeo a disposición de todos los padres y madres. Irán acompañadas de breves contenidos complementarios, pódcast y materiales didácticos, accesibles progresivamente en cinco idiomas.",
@@ -172,10 +176,11 @@
   },
   {
    "id": "casco",
+ "home_esempio": ["20 €", "una aportación para la compra del dispositivo"],
    "numero": "Proyecto 5",
    "titolo": "Innovación al servicio del bienestar",
    "sottotitolo": "Un momento de bienestar para quienes comparten la vida familiar y cuidan de sus seres queridos",
-   "obiettivo": "Objetivo: 5.400 €",
+   "obiettivo": "Una meta que alcanzar juntos: 5.400 €",
    "paragrafi": [
     "Queremos hacer accesibles las nuevas tecnologías dedicadas al bienestar personal a las familias y a quienes cuidan de sus seres queridos.",
     "Nuestro objetivo es adquirir el Vielight Neuro Pro 2, el modelo insignia de la gama Vielight, diseñado por el fabricante para el bienestar personal y destinado a un uso no médico. El dispositivo se pondrá a disposición en préstamo gratuito para su uso autónomo según las indicaciones del fabricante.",

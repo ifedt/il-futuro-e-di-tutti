@@ -113,10 +113,10 @@ def sx_fig(page, l):
 
 
 YEAREND = {"it": "Con una donazione entro il 31 dicembre, puoi contribuire a dare vita ai nostri progetti per il 2027. Anche un contributo di 10 € sostiene il nostro impegno per le famiglie.",
-    "en": "By donating by 31 December, you can help bring our 2027 projects to life.",
-    "fr": "En faisant un don d'ici le 31 décembre, vous pouvez contribuer à donner vie à nos projets pour 2027.",
-    "de": "Mit einer Spende bis zum 31. Dezember können Sie dazu beitragen, unsere Projekte für 2027 zu verwirklichen.",
-    "es": "Con una donación hasta el 31 de diciembre, puedes contribuir a dar vida a nuestros proyectos para 2027."}
+    "en": "By donating by 31 December, you can help bring our 2027 projects to life. Even a donation of €10 supports our work for families.",
+    "fr": "En faisant un don d'ici le 31 décembre, vous pouvez contribuer à donner vie à nos projets pour 2027. Même un don de 10 € soutient notre engagement auprès des familles.",
+    "de": "Mit einer Spende bis zum 31. Dezember können Sie dazu beitragen, unsere Projekte für 2027 zu verwirklichen. Auch mit einer Spende von 10 € unterstützen Sie unser Engagement für Familien.",
+    "es": "Con una donación hasta el 31 de diciembre, puedes contribuir a dar vida a nuestros proyectos para 2027. Incluso una donación de 10 € apoya nuestro compromiso con las familias."}
 def yearend(l):
     # visibile fino alla fine del 31/12/2026 (ora di Roma = 23:00 UTC); /invito-fine-anno.js lo toglie da solo dopo la scadenza
     return f'<p class="sx-yearend" data-until="2026-12-31T23:00:00Z">{e(YEAREND[l])}</p>'
