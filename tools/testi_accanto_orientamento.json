@@ -1,0 +1,27 @@
+{
+ "it": {
+  "h": "Prova lo strumento di orientamento",
+  "p": "Rispondi ad alcune domande, senza indicare nome e cognome, e scopri quali aiuti puoi chiedere e a quale ufficio rivolgerti. Lo strumento contiene gli aiuti nazionali per tutta Italia, quelli regionali per la Lombardia e quelli di Comuni e Ambiti per la provincia di Pavia. È una versione sperimentale: affianca l'ascolto di ACCANTO, non lo sostituisce.",
+  "cta": "Apri lo strumento (versione sperimentale)"
+ },
+ "en": {
+  "h": "Try the guidance tool",
+  "p": "Answer a few questions, without giving your name, and find out which support you can ask for and which office to contact. The tool covers national support for all of Italy, regional support for Lombardy, and local support for the province of Pavia. It is an experimental version: it works alongside ACCANTO’s listening and does not replace it. The tool is available in Italian only.",
+  "cta": "Open the tool (experimental version, in Italian)"
+ },
+ "fr": {
+  "h": "Essayez l’outil d’orientation",
+  "p": "Répondez à quelques questions, sans indiquer votre nom ni votre prénom, et découvrez quelles aides vous pouvez demander et à quel service vous adresser. L’outil contient les aides nationales pour toute l’Italie, les aides régionales pour la Lombardie et les aides locales pour la province de Pavie. Il s’agit d’une version expérimentale : elle accompagne l’écoute d’ACCANTO, sans la remplacer. L’outil est disponible en italien uniquement.",
+  "cta": "Ouvrir l’outil (version expérimentale, en italien)"
+ },
+ "de": {
+  "h": "Testen Sie das Orientierungswerkzeug",
+  "p": "Beantworten Sie einige Fragen, ohne Ihren Namen anzugeben, und erfahren Sie, welche Hilfen Sie beantragen können und an welche Stelle Sie sich wenden sollten. Das Werkzeug enthält die nationalen Hilfen für ganz Italien, die regionalen Hilfen für die Lombardei und die örtlichen Hilfen für die Provinz Pavia. Es handelt sich um eine Testversion: Sie ergänzt das Zuhören von ACCANTO, ersetzt es aber nicht. Das Werkzeug ist nur auf Italienisch verfügbar.",
+  "cta": "Werkzeug öffnen (Testversion, auf Italienisch)"
+ },
+ "es": {
+  "h": "Prueba la herramienta de orientación",
+  "p": "Responde a algunas preguntas, sin indicar tu nombre ni tus apellidos, y descubre qué ayudas puedes solicitar y a qué oficina dirigirte. La herramienta incluye las ayudas nacionales para toda Italia, las regionales para Lombardía y las locales para la provincia de Pavía. Es una versión experimental: acompaña la escucha de ACCANTO, no la sustituye. La herramienta solo está disponible en italiano.",
+  "cta": "Abrir la herramienta (versión experimental, en italiano)"
+ }
+}

@@ -194,3 +194,8 @@ body { font-size: clamp(1.0625rem, 0.99rem + 0.3vw, 1.1875rem); }
 .site-page .text-section#sostienici :is(p,li,small,.external-note),.site-page .text-section#sostegno :is(p,li,small,.external-note),.site-page .text-section#donazione :is(p,li,small,.external-note),.site-page .volunteer-section#costruiamo :is(p,li,small,.external-note),
 .site-page .text-section#benefici-fiscali :is(p,li,small,.external-note),.site-page .text-section#cinque-per-mille :is(p,li,small,.external-note),.site-page .text-section#contatti :is(p,li,small,.external-note),.site-page .volunteer-section#trasparenza :is(p,li,small,.external-note){color:#2c3f3b}
 .f-opt :is(p,small,.f-help),.ds-all .f-help{color:#2c3f3b}
+
+/* 24/12/2026 - pagine ACCANTO: titoli lunghi a capo su schermi stretti; collegamenti comodi al tocco (almeno 44 px) */
+.volunteer-grid>*{min-width:0}.volunteer-grid h2{overflow-wrap:anywhere;hyphens:auto}
+.lang-bar a{display:inline-flex!important;align-items:center;justify-content:center;min-height:44px!important;min-width:44px}
+.desktop-nav a,.site-footer a,.site-page a.text-link{display:inline-flex!important;align-items:center;min-height:44px!important;min-width:44px}.site-footer .ds-legal{flex-wrap:wrap}
