@@ -282,11 +282,15 @@ const CONDIZIONI = {
 const nomiCondizioni = c => insieme(c).map(x => CONDIZIONI[x]).join('; ');
 
 // Finestra ASST: ogni anno dal 1° marzo al 31 ottobre (Allegato 3, par. 3.2.1)
+const FRASE_DOPO = 'Il Dopo di Noi può riguardarti anche dopo i 65 anni. Rispondi alla prossima domanda per capire se può essere adatto alla tua situazione.';
+const FRASE_FIGLIO = 'Contributo mensile della Regione: servono altre informazioni per capire se questo aiuto può riguardare tuo figlio. Puoi già chiedere all’ASST quali documenti preparare.';
+const senzaVerbale = a => a.eta < 18 && [a.l104, a.inv, a.acc, a.d62].every(x => ['no', null, undefined].includes(x));
+const dopoSenzaEta = a => a.eta >= 65 && a.prima65 == null;
 function finestraASST(oggi) {
   const y = +oggi.slice(0, 4), da = y + '-03-01', a = y + '-10-31';
   if (oggi >= da && oggi <= a) return {stato: 'aperta', testo: 'Aperta fino al ' + data(a)};
   const apre = oggi < da ? da : (y + 1) + '-03-01';
-  return {stato: 'chiusa', testo: 'Chiusa. Riapre il ' + data(apre), apre};
+  return {stato: 'chiusa', testo: 'Chiusa. Riapre il ' + data(apre) + ', fino al ' + data(apre.slice(0, 4) + '-10-31'), apre};
 }
 function finestraAmbito(k, oggi, pv = true) {
   if (!k) return {stato: 'ignota', testo: pv ? 'Serve il Comune per sapere le date' : 'Date fissate dal tuo Ambito: chiedile all\'Ufficio di Piano'};
@@ -371,7 +375,7 @@ function valuta(a, oggi) {
       regole: [
         {r: 'Residenza in Lombardia', v: res, tu: tuo.comune, f: f1, fai: 'Scegli il Comune.'}, domicilio('par. 1'),
         {r: 'Indennità di accompagnamento, legge 104 grave o nuovo certificato di disabilità', v: rAttest, tu: sAcc + ', ' + s104, f: f1, fai: 'Cerca il verbale INPS. Se mancano entrambi, chiedi ad ASST se vale un\'altra attestazione di non autosufficienza, oppure chiedi un nuovo accertamento.'},
-        {r: 'Una delle nove condizioni gravissime', v: gravissima, tu: a.cond ? nomiCondizioni(a.cond) : 'non indicata', f: f1, fai: 'Chiedi al medico specialista se la diagnosi rientra nell\'elenco.', cambia: 'Senza una di queste condizioni si guarda la misura per bisogni gravi.'},
+        {r: 'Una delle nove condizioni gravissime', v: gravissima, tu: a.cond ? nomiCondizioni(a.cond) : 'non indicata', f: f1, fai: 'Chiedi al medico specialista se la diagnosi rientra nell\'elenco.', cambia: 'Se hai dubbi, chiedi all\'ASST e ai servizi sociali del tuo Comune quale livello di aiuto può essere adatto alla tua situazione.'},
         {f: f1, cambia: 'Sopra la soglia la domanda viene respinta.', ...isee(50000, 65000)},
         {r: 'Un familiare che assiste, o un assistente assunto per almeno 10 ore', v: chi === undefined ? null : chi, tu: ({familiare: 'un familiare', assunto: 'assistente' + (a.ore == null ? '' : ', ' + a.ore + ' ore'), entrambi: 'familiare e assistente', nessuno: 'nessuno'})[a.assiste] || 'non indicato', f: 'par. 2.1', fai: 'Indica chi assiste e per quante ore.', cambia: 'Assumendo un assistente per almeno 10 ore il requisito si soddisfa.'},
         ...incompatibili(f4)],
@@ -606,11 +610,11 @@ function azioni(a, M, oggi, k, pv, inc) {
   const isee = new Set(M.filter(m => m.esito === 'manca' && !(m.id === 'PROVI' && a.eta < 18)).flatMap(m => m.mancano.map(x => x.manca)).filter(Boolean));
   if (isee.size) out.push({p: 4, t: 'Fai l\'ISEE ' + [...isee].map(x => x.slice(5)).join(' e quello '), d: 'L’ISEE misura redditi e risparmi della famiglia. Lo fa gratis il CAF. Di’ al CAF per quale aiuto ti serve: con il tipo sbagliato la domanda viene respinta.' + (a.eta < 18 && (pv || a.regione === 'Lombardia') ? ' Per i contributi mensili di un minorenne serve quello ordinario.' : '')});
   const alto = di('ALTO'), el = di('ELEVATO');
-  if (!alto.attiva && buona(alto)) out.push(alto.finestra.stato === 'aperta' ? {p: 2, tema: ['soldi', 'assistenza'], t: 'Fai domanda ' + aAsst + ' per il contributo mensile', d: alto.finestra.testo + '.'} : {p: 5, tema: ['soldi', 'assistenza'], dal: alto.finestra.apre, t: 'Prepara la domanda ' + aAsst + ' per il contributo mensile', d: 'La domanda riapre il ' + data(alto.finestra.apre) + '. Prepara intanto i verbali, la diagnosi dello specialista e l’ISEE.'});
+  if (!alto.attiva && buona(alto)) { if (!senzaVerbale(a)) out.push(alto.finestra.stato === 'aperta' ? {p: 2, tema: ['soldi', 'assistenza'], t: 'Fai domanda ' + aAsst + ' per il contributo mensile', d: alto.finestra.testo + '.'} : {p: 5, tema: ['soldi', 'assistenza'], dal: alto.finestra.apre, t: 'Prepara la domanda ' + aAsst + ' per il contributo mensile', d: 'La domanda riapre il ' + data(alto.finestra.apre) + ', fino al ' + data(alto.finestra.apre.slice(0, 4) + '-10-31') + '. Prepara intanto i verbali, la diagnosi dello specialista e l’ISEE.'}) }
   else if (!alto.attiva && !el.attiva && (buona(el) || el.esito === 'verifica')) out.push(el.finestra.stato === 'ignota'
     ? {p: 5, tema: ['soldi', 'assistenza'], t: 'Chiedi del contributo mensile all’ufficio dei Comuni (Ufficio di Piano)', d: Contatto + '. Chiedi date, importi e requisiti dell\'avviso.'}
     : {p: 5, tema: ['soldi', 'assistenza'], t: el.finestra.stato === 'aperta' ? 'Fai domanda per il contributo mensile' : 'Chiedi quando si può fare domanda per il contributo mensile', d: Contatto + '. ' + el.finestra.testo + '.'});
-  if (di('DOPO').esito === 'si' || (di('DOPO').esito === 'manca' && a.eta >= 18 && a.l104 === 'grave')) out.push({p: 6, tema: ['tutela', 'casa'], t: 'Chiedi un incontro per il «Dopo di Noi»: l’aiuto per quando i genitori non potranno più', d: A ? A.dopo.chi + '. ' + A.dopo.testo + '.' : Contatto + '.'});
+  if (di('DOPO').esito === 'si' || (di('DOPO').esito === 'manca' && a.eta >= 18 && a.l104 === 'grave' && !dopoSenzaEta(a))) out.push({p: 6, tema: ['tutela', 'casa'], t: 'Chiedi un incontro per il «Dopo di Noi»: l’aiuto per quando i genitori non potranno più', d: A ? A.dopo.chi + '. ' + A.dopo.testo + '.' : Contatto + '.'});
   const iv = di('IVOL'); if (iv && ['si', 'verifica'].includes(iv.esito)) out.push({p: 7, tema: ['mobilita'], t: 'Chiedi la tessera per pagare meno autobus e treni', d: a.eta != null && a.eta < 18 ? 'Per posta, PEC o a SpazioRegione: per i minori la domanda online non è disponibile.' : 'Online sul portale regionale IVOL, o agli sportelli SpazioRegione.'});
   return out.sort((x, z) => x.p - z.p || String(x.entro || '9').localeCompare(String(z.entro || '9')));
 }
@@ -1419,8 +1423,9 @@ function origine(x) {
 const fuoriPV = t => testoZona(t, vis);
 function sommario(m) {
   const no = m.esito === 'no', manca = m.esito === 'manca', k = manca ? mancanti(m).length || 1 : 0;
+  const frase = manca && (['DOPO', 'DOPO_DI_NOI'].includes(m.id) && k === 1 && dopoSenzaEta(S) ? FRASE_DOPO : m.id === 'ALTO' && senzaVerbale(S) ? FRASE_FIGLIO : '');
   const altro = righe(spiegazione(m.id).detto_anche).join(', ');
-  return `<h3 class="tit">${esc(titolo(m))}${m.chi === 'familiare' && !/chi assiste/i.test(titolo(m)) ? ' <em>per chi aiuta</em>' : ''}</h3>${altro ? `<span class="sport">Allo sportello si chiama: ${esc(altro)}</span>` : ''}${perChi(m) ? `<span class="per">Per: ${esc(m.per.si.map(chiFamiliare).join('; '))}</span>` : ''}${manca ? `<span class="uff">${k === 1 ? 'Rispondi a 1 domanda in più' : 'Rispondi a ' + k + ' domande in più'}</span>` : no ? `<span class="uff no">${esc(m.perche.filter(x => !x.inc)[0].r)}: ${esc(m.perche.filter(x => !x.inc)[0].tu)}</span>` : (valoreDi(m) ? `<span class="imp">${esc(valoreDi(m))}</span>` : '') + (m.esito === 'verifica' && m.gruppo !== 'chiusa' ? `<span class="uff">Prima controlla una cosa</span>` : `<span class="uff">${esc(m.finestra.testo)}</span>`)}`;
+  return `<h3 class="tit">${esc(titolo(m))}${m.chi === 'familiare' && !/chi assiste/i.test(titolo(m)) ? ' <em>per chi aiuta</em>' : ''}</h3>${altro ? `<span class="sport">Allo sportello si chiama: ${esc(altro)}</span>` : ''}${perChi(m) ? `<span class="per">Per: ${esc(m.per.si.map(chiFamiliare).join('; '))}</span>` : ''}${frase ? `<span class="uff">${esc(frase)}</span>` : manca ? `<span class="uff">${k === 1 ? 'Rispondi a 1 domanda in più' : 'Rispondi a ' + k + ' domande in più'}</span>` : no ? `<span class="uff no">${esc(m.perche.filter(x => !x.inc)[0].r)}: ${esc(m.perche.filter(x => !x.inc)[0].tu)}</span>` : (valoreDi(m) ? `<span class="imp">${esc(valoreDi(m))}</span>` : '') + (m.esito === 'verifica' && m.gruppo !== 'chiusa' ? `<span class="uff">Prima controlla una cosa</span>` : m.esito === 'attiva' && m.finestra.stato === 'chiusa' ? '' : `<span class="uff">${esc(m.finestra.testo)}</span>`)}`;
 }
 function dentro(m) {
   const no = m.esito === 'no', manca = m.esito === 'manca', p = m.id + '#p';
@@ -1429,7 +1434,7 @@ function dentro(m) {
   ${perChi(m) ? `<p class="n per">${esc(perChi(m))}</p>` : ''}
   ${!no && valoreDi(m) ? `<p class="n imp">${esc(valoreDi(m))}</p>` : ''}
   ${!no && m.importi && m.importi.length > 1 ? `<ul>${m.importi.map(i => `<li>${esc(i.testo)}</li>`).join('')}</ul>` : ''}
-  ${no ? m.perche.filter(x => !x.inc).map(x => `<div class="n"><span class="no">Condizione richiesta: ${esc(x.r)}.</span> ${origine(x)} ${esc(x.cambia || '')}</div>`).join('') : `<p class="n"><b>${esc(m.finestra.testo)}.</b></p>`}
+  ${no ? m.perche.filter(x => !x.inc).map(x => `<div class="n"><span class="no">Condizione richiesta: ${esc(x.r)}.</span> ${origine(x)} ${esc(x.cambia || '')}</div>`).join('') : (m.esito === 'attiva' && m.finestra.stato === 'chiusa' ? '' : `<p class="n"><b>${esc(m.finestra.testo)}.</b></p>`)}
   ${m.esito === 'scelta' ? (m.alternativa ? `<p class="n">${esc(m.alternativa)}</p>` : m.perche.map(x => `<div class="n"><span class="no">${esc(x.r)}:</span> ${origine(x)} ${esc(x.cambia || '')}</div>`).join('')) : ''}
   ${['manca', 'scelta'].includes(m.esito) && m.mancano.length ? `${manca ? `<p class="n"><b>Per saperlo, dicci:</b> ${esc(mancanti(m).join(', '))}</p>` : ''}<ul>${m.mancano.map(x => `<li><b>${esc(x.r)}.</b> ${esc(x.fai || '')}</li>`).join('')}</ul>` : ''}
   ${!no ? (m.passo ? `<p class="n"><b>Che cosa fare adesso.</b> ${esc(m.passo)}</p>` : '') + `<p class="n">Fai la domanda qui: <b>${esc(m.ente)}</b>. Chi decide: ${esc(m.decide)}.</p>` : ''}
@@ -1578,7 +1583,7 @@ function piano() {
     for (const x of new Map(c.map(y => [y.nome, y])).values()) { const v = enti.get(x.nome) || {c: x, aiuti: []}; v.aiuti.push(conUfficiale(m)); enti.set(x.nome, v); }
   }
   const recapiti = c => [c.tel && 'telefono ' + c.tel + (/^80[03][\d ]+$/.test(c.tel) ? ' (da rete fissa)' : ''), c.email && 'email ' + c.email, c.pec && 'PEC ' + c.pec, c.web && 'sito ' + c.web].filter(Boolean).join('; ') || c.testo || 'recapito da cercare sul sito dell\'ente';
-  const elenco = stati.filter(e => n(e).length).map(e => VOCE[e][0].toUpperCase() + '\n' + n(e).map(m => '- ' + [conUfficiale(m), valoreDi(m), m.finestra.testo, perChi(m).replace(/\.$/, ''), 'A chi rivolgersi: ' + m.ente].filter(Boolean).join('. ')).join('\n')).join('\n\n');
+  const elenco = stati.filter(e => n(e).length).map(e => VOCE[e][0].toUpperCase() + '\n' + n(e).map(m => '- ' + [conUfficiale(m), valoreDi(m), m.esito === 'attiva' && m.finestra.stato === 'chiusa' ? '' : m.finestra.testo, perChi(m).replace(/\.$/, ''), 'A chi rivolgersi: ' + m.ente].filter(Boolean).join('. ')).join('\n')).join('\n\n');
   return spiega((esempio ? 'ESEMPIO INVENTATO\n\n' : '') + 'ORIENTAMENTO ACCANTO del ' + data(OGGI) + ', elaborato in automatico su norme e avvisi ufficiali.\nOrientamento automatico: chiedi conferma agli enti indicati. La decisione spetta all\'ente competente.\n\n' + (inCima ? frase.replace(/<a [^>]*>|<\/a>|<\/?b>/g, '') + '\n\n' : r.avviso ? r.avviso + '\n\n' : '') + 'LE COSE DA FARE ADESSO\n' + azioni.map((x, i) => (i + 1) + '. ' + (x.entro ? 'Entro il ' + data(x.entro) + ': ' : x.dal ? 'Dal ' + data(x.dal) + ': ' : '') + rinomina(x.t, conUfficiale) + '. ' + x.d + (x.elenco ? ' ' + x.elenco.map(y => rinomina(y, conUfficiale)).join('; ') + '.' : '')).join('\n') + (elenco ? '\n\n' + elenco : '') + '\n\nA CHI CHIEDERE CONFERMA\n' + [...enti.values()].map(({c, aiuti}) => '- ' + c.nome + (c.ufficio ? ', ' + c.ufficio : '') + ': ' + recapiti(c) + '\n  Per: ' + aiuti.join('; ')).join('\n') + (n('manca').length ? '\n\nAiuti che hanno bisogno di altre risposte: ' + n('manca').length + '.' : ''), new Set());
   });
 }
