@@ -57,3 +57,10 @@ def test_atteso_non_valido_e_nessuna_pagina_sono_errori(monkeypatch):
 def test_il_sito_com_e_oggi_e_pulito():
     r = subprocess.run([sys.executable, str(ROOT / "tools" / "verifica_iban.py")], env={"IBAN_ATTESO": OK, "PATH": ""}, capture_output=True, text=True)
     assert r.returncode == 0, r.stdout
+
+
+def test_iban_cambiato_solo_nel_pulsante_copia_e_segnalato():
+    html_ko = f"<p id='iban-val'>IT53 V368 8801 6001 0000 0106 350</p><button data-copy=\"DE89370400440532013000\">Copia IBAN</button>"
+    assert v.esamina(html_ko, OK)[1] == ["IBAN diverso: DE89370400440532013000"]
+    html_ok = f"<p id='iban-val'>IT53 V368 8801 6001 0000 0106 350</p><button data-copy='{OK}'>Copia IBAN</button>"
+    assert v.esamina(html_ok, OK) == (True, [])

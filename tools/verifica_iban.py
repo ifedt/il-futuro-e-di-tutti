@@ -2,7 +2,7 @@
 """Controllo dell'IBAN dell'associazione sul sito.
 
 Per ogni pagina:
-  - cerca TUTTI gli IBAN di qualsiasi paese (controllo a cifre di controllo, con spazi, trattini, spazi non separabili o
+  - cerca TUTTI gli IBAN di qualsiasi paese, nel testo e negli attributi (come quello che il pulsante «Copia IBAN» copia) (controllo a cifre di controllo, con spazi, trattini, spazi non separabili o
     tag HTML tra i gruppi) e segnala ogni IBAN diverso da quello atteso;
   - se la pagina mostra un IBAN, o e' una pagina con il riquadro dell'IBAN (id «iban-val»), deve mostrare quello atteso:
     altrimenti e' un'anomalia (IBAN tolto, spezzato o sostituito).
@@ -41,7 +41,9 @@ def iban_valido(s: str) -> bool:
 
 
 def normalizza(testo: str) -> str:
-    t = re.sub(r"<[^>]+>", " ", testo)
+    """Testo visibile + valori degli attributi (es. data-copy del pulsante «Copia IBAN»), separati da spazi."""
+    attributi = " ".join(a or b for a, b in re.findall(r'=\s*"([^"]*)"|=\s*\'([^\']*)\'', testo))
+    t = re.sub(r"<[^>]+>", " ", testo) + " \n " + attributi
     return html.unescape(t).replace("\u00a0", " ").replace("\u202f", " ").upper()
 
 
