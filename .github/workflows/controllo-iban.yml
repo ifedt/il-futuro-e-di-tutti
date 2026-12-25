@@ -1,0 +1,24 @@
+name: Controllo IBAN
+# Ogni giorno confronta l'IBAN mostrato dalle pagine (nel repository e online) con quello atteso.
+# L'IBAN atteso sta nel segreto IBAN_ATTESO delle impostazioni del repository, non nel codice.
+# Se manca il segreto o una pagina mostra un IBAN diverso, l'esecuzione fallisce e GitHub avvisa.
+# Il segreto facoltativo IMPRONTE_ATTESE (uscita di «python3 tools/verifica_iban.py --impronte») fa fallire il
+# controllo anche se cambia, compare o sparisce un file di programma; va rigenerato dopo ogni modifica voluta.
+on:
+  schedule:
+    - cron: "30 5 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  controllo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Confronto dell'IBAN
+        env:
+          IBAN_ATTESO: ${{ secrets.IBAN_ATTESO }}
+          IMPRONTE_ATTESE: ${{ secrets.IMPRONTE_ATTESE }}
+          # Numero di pagine che mostrano l'IBAN: aggiornarlo quando si aggiungono pagine.
+          IBAN_PAGINE_MINIME: "35"
+        run: python3 tools/verifica_iban.py --live
