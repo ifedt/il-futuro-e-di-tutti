@@ -1,9 +1,9 @@
 {
- "identificativo": "2026-12-25-46642c1dd77f",
- "costruita_utc": "2026-12-25T16:16:38+00:00",
- "costruita_ora_di_roma": "2026-12-25T17:16:38+01:00",
+ "identificativo": "2026-12-25-83fb95ef6438",
+ "costruita_utc": "2026-12-25T22:34:08+00:00",
+ "costruita_ora_di_roma": "2026-12-25T23:34:08+01:00",
  "versione_condizioni": "1.0",
  "sha256_condizioni": "b075e99b14d91deeef82f2eb60863e59e079be0b32b594b57dea7c2044bfd9ae",
  "sha256_condizioni_calcolato_su": "UTF-8 delle otto condizioni («N. testo») e delle due caselle di TESTO.md, una per riga, unite da un a capo senza a capo finale",
- "sha256_index_html": "1374f89a2a56d9d8057c6882df7fc111cdf93dd1f1edd1f379480dbb91804c56"
+ "sha256_index_html": "19a86ced2376d5b8320cf322dd55fc9f072c1bbe896ea813f8b9aee6625f85d5"
 }
