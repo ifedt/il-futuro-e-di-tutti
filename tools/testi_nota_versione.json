@@ -1,76 +1,56 @@
 {
  "it": {
-  "h": "DonorScribe 6.5.6 – Ancora più semplice da usare",
+  "h": "DonorScribe 6.5.7 – Più accessibile e più chiaro",
   "intro": "",
   "items": [
-   "Condizioni d’uso più leggibili. Anche su schermi piccoli o con un ingrandimento elevato, i pulsanti «Accetta e continua» e «Rifiuta ed esci» restano visibili. I documenti si aprono nella lingua scelta.",
-   "Attivazione più chiara. Se l’attivazione non riesce, DonorScribe ne spiega il motivo: chiave non trovata, licenza sospesa o scaduta, limite di computer raggiunto, difficoltà del server o della connessione. Gli spazi in eccesso e i caratteri invisibili vengono rimossi automaticamente dalla chiave incollata.",
-   "Disattivazione della licenza più chiara. Quando il server non conferma la disattivazione, DonorScribe ti informa che la licenza resta attiva su questo computer.",
-   "Accesso ai contenuti di YouTube. Quando YouTube chiede di confermare che non sei un robot, DonorScribe mostra un messaggio specifico.",
-   "Messaggi più comprensibili. Indicazioni più chiare per i video protetti da password, i contenuti non disponibili nel tuo paese, i modelli di trascrizione danneggiati, le attese scadute, la mancanza di FFmpeg, i download annullati e la memoria insufficiente per elaborare file molto lunghi, in tutte e cinque le lingue.",
-   "Trascrizioni senza sospensione automatica. Durante la trascrizione, DonorScribe mantiene attivo il computer, evitando la sospensione automatica di Windows.",
-   "Una sola finestra di DonorScribe. Se avvii nuovamente il programma, la finestra già aperta torna in primo piano.",
-   "Più ordine dopo gli aggiornamenti. DonorScribe rimuove soltanto i propri installatori di aggiornamento già utilizzati, lasciando intatti i tuoi file."
+   "Più facile da usare con la tastiera. Puoi spostarti tra i comandi con Tab, attivarli con Invio o Spazio e riconoscere quello selezionato grazie a un contorno azzurro. Da tastiera, le operazioni di cancellazione richiedono conferma, con «No» già selezionato.",
+   "Modelli di trascrizione. Se un modello è danneggiato o manca spazio sul disco, DonorScribe ti spiega il problema e ti indica come procedere, senza cancellare i tuoi file.",
+   "Attivazione e disattivazione più chiare. Messaggi più semplici ti aiutano a capire cosa succede e come procedere.",
+   "Cambio del computer. Quando liberi il posto occupato da un computer, DonorScribe mostra un messaggio chiaro sul vecchio dispositivo."
   ],
   "fin": ""
  },
  "en": {
-  "h": "DonorScribe 6.5.6 – Even easier to use",
+  "h": "DonorScribe 6.5.7 – More accessible and clearer",
   "intro": "",
   "items": [
-   "Easier-to-read Terms of Use. Even on small screens or at high zoom levels, the “Accept and continue” and “Decline and exit” buttons remain visible. Documents open in your chosen language.",
-   "Clearer activation. If activation cannot be completed, DonorScribe explains why: key not found, suspended or expired license, computer limit reached, server or connection issues. Extra spaces and invisible characters are automatically removed from the pasted key.",
-   "Clearer license deactivation. When the server does not confirm deactivation, DonorScribe lets you know that the license remains active on this computer.",
-   "Access to YouTube content. When YouTube asks you to confirm that you are not a robot, DonorScribe displays a specific message.",
-   "Easier-to-understand messages. Clearer guidance for password-protected videos, content unavailable in your country, damaged transcription models, requests taking too long, missing FFmpeg, cancelled downloads and insufficient memory to process very long files, in all five languages.",
-   "Transcription without automatic sleep. During transcription, DonorScribe keeps your computer awake, preventing Windows from automatically entering sleep mode.",
-   "One DonorScribe window. If you start the program again, the existing window is brought to the foreground.",
-   "Less clutter after updates. DonorScribe removes only its own previously used update installers, leaving your files untouched."
+   "Easier to use with the keyboard. You can move between controls with Tab, activate them with Enter or Space, and recognise the selected control by its blue outline. When using the keyboard, deletion actions require confirmation, with “No” already selected.",
+   "Transcription models. If a model is damaged or there is not enough disk space, DonorScribe explains the problem and shows you how to proceed, without deleting your files.",
+   "Clearer activation and deactivation. Simpler messages help you understand what is happening and what to do next.",
+   "Changing computers. When you free up a computer’s spot, DonorScribe displays a clear message on the old device."
   ],
   "fin": ""
  },
  "fr": {
-  "h": "DonorScribe 6.5.6 – Encore plus simple à utiliser",
+  "h": "DonorScribe 6.5.7 – Plus accessible et plus clair",
   "intro": "",
   "items": [
-   "Conditions d’utilisation plus lisibles. Même sur les petits écrans ou avec un agrandissement important, les boutons « Accepter et continuer » et « Refuser et quitter » restent visibles. Les documents s’ouvrent dans la langue choisie.",
-   "Activation plus claire. Si l’activation n’aboutit pas, DonorScribe vous en indique la raison : clé introuvable, licence suspendue ou expirée, nombre maximal d’ordinateurs atteint, difficulté liée au serveur ou à la connexion. Les espaces superflus et les caractères invisibles sont automatiquement supprimés de la clé collée.",
-   "Désactivation de la licence plus claire. Lorsque le serveur ne confirme pas la désactivation, DonorScribe vous informe que la licence reste active sur cet ordinateur.",
-   "Accès aux contenus de YouTube. Lorsque YouTube vous demande de confirmer que vous n’êtes pas un robot, DonorScribe affiche un message spécifique.",
-   "Messages plus faciles à comprendre. Des indications plus claires pour les vidéos protégées par mot de passe, les contenus indisponibles dans votre pays, les modèles de transcription endommagés, les délais d’attente dépassés, l’absence de FFmpeg, les téléchargements annulés et la mémoire insuffisante pour traiter des fichiers très longs, dans les cinq langues.",
-   "Transcription sans mise en veille automatique. Pendant la transcription, DonorScribe maintient votre ordinateur actif et empêche la mise en veille automatique de Windows.",
-   "Une seule fenêtre DonorScribe. Si vous relancez le programme, la fenêtre déjà ouverte revient au premier plan.",
-   "Plus d’ordre après les mises à jour. DonorScribe supprime uniquement ses propres fichiers d’installation de mises à jour déjà utilisés, sans modifier vos fichiers."
+   "Plus facile à utiliser au clavier. Vous pouvez passer d’une commande à l’autre avec Tab, les activer avec Entrée ou Espace et reconnaître la commande sélectionnée grâce à un contour bleu. Au clavier, les opérations de suppression nécessitent une confirmation, avec « Non » présélectionné.",
+   "Modèles de transcription. Si un modèle est endommagé ou si l’espace disque est insuffisant, DonorScribe vous explique le problème et vous indique comment procéder, sans supprimer vos fichiers.",
+   "Activation et désactivation plus claires. Des messages plus simples vous aident à comprendre ce qui se passe et comment procéder.",
+   "Changement d’ordinateur. Lorsque vous libérez la place occupée par un ordinateur, DonorScribe affiche un message clair sur l’ancien appareil."
   ],
   "fin": ""
  },
  "de": {
-  "h": "DonorScribe 6.5.6 – Noch einfacher zu bedienen",
+  "h": "DonorScribe 6.5.7 – Barriereärmer und verständlicher",
   "intro": "",
   "items": [
-   "Besser lesbare Nutzungsbedingungen. Auch bei kleinen Bildschirmen oder starker Vergrößerung bleiben die Schaltflächen „Akzeptieren und fortfahren“ und „Ablehnen und beenden“ sichtbar. Die Dokumente öffnen sich in der gewählten Sprache.",
-   "Verständlichere Aktivierung. Wenn die Aktivierung nicht gelingt, erklärt DonorScribe den Grund: Schlüssel nicht gefunden, Lizenz ausgesetzt oder abgelaufen, maximale Computeranzahl erreicht, Probleme mit dem Server oder der Verbindung. Überflüssige Leerzeichen und unsichtbare Zeichen werden automatisch aus dem eingefügten Schlüssel entfernt.",
-   "Verständlichere Deaktivierung der Lizenz. Wenn der Server die Deaktivierung nicht bestätigt, informiert DonorScribe Sie darüber, dass die Lizenz auf diesem Computer aktiv bleibt.",
-   "Zugriff auf YouTube-Inhalte. Wenn YouTube Sie auffordert, zu bestätigen, dass Sie kein Roboter sind, zeigt DonorScribe einen entsprechenden Hinweis an.",
-   "Leichter verständliche Meldungen. Klarere Hinweise bei passwortgeschützten Videos, in Ihrem Land nicht verfügbaren Inhalten, beschädigten Transkriptionsmodellen, überschrittenen Wartezeiten, fehlendem FFmpeg, abgebrochenen Downloads und unzureichendem Arbeitsspeicher für die Verarbeitung sehr langer Dateien, in allen fünf Sprachen.",
-   "Transkription ohne automatischen Energiesparmodus. Während der Transkription hält DonorScribe Ihren Computer aktiv und verhindert den automatischen Wechsel in den Windows-Energiesparmodus.",
-   "Nur ein DonorScribe-Fenster. Wenn Sie das Programm erneut starten, erscheint das bereits geöffnete Fenster im Vordergrund.",
-   "Mehr Ordnung nach Updates. DonorScribe entfernt ausschließlich seine eigenen, bereits verwendeten Installationsdateien für Updates. Ihre Dateien bleiben dabei unverändert."
+   "Einfachere Bedienung mit der Tastatur. Mit der Tabulatortaste wechseln Sie zwischen den Bedienelementen und mit der Eingabe- oder Leertaste aktivieren Sie diese. Ein blauer Rahmen zeigt das ausgewählte Element an. Beim Löschen über die Tastatur ist eine Bestätigung erforderlich, wobei „Nein“ bereits ausgewählt ist.",
+   "Transkriptionsmodelle. Wenn ein Modell beschädigt ist oder nicht genügend Speicherplatz zur Verfügung steht, erklärt Ihnen DonorScribe das Problem und zeigt Ihnen, wie Sie weiter vorgehen können, ohne Ihre Dateien zu löschen.",
+   "Verständlichere Aktivierung und Deaktivierung. Einfachere Meldungen helfen Ihnen zu verstehen, was gerade passiert und wie Sie weiter vorgehen können.",
+   "Computerwechsel. Wenn Sie den Platz eines Computers freigeben, zeigt DonorScribe auf dem bisherigen Gerät eine klare Meldung an."
   ],
   "fin": ""
  },
  "es": {
-  "h": "DonorScribe 6.5.6 – Aún más fácil de usar",
+  "h": "DonorScribe 6.5.7 – Más accesible y más claro",
   "intro": "",
   "items": [
-   "Condiciones de uso más legibles. Incluso en pantallas pequeñas o con un nivel de ampliación elevado, los botones «Aceptar y continuar» y «Rechazar y salir» permanecen visibles. Los documentos se abren en el idioma elegido.",
-   "Activación más clara. Si la activación no se completa, DonorScribe te explica el motivo: clave no encontrada, licencia suspendida o caducada, límite de ordenadores alcanzado, dificultades con el servidor o la conexión. Los espacios sobrantes y los caracteres invisibles se eliminan automáticamente de la clave pegada.",
-   "Desactivación de la licencia más clara. Cuando el servidor no confirma la desactivación, DonorScribe te informa de que la licencia sigue activa en este ordenador.",
-   "Acceso a los contenidos de YouTube. Cuando YouTube te pide que confirmes que no eres un robot, DonorScribe muestra un mensaje específico.",
-   "Mensajes más fáciles de entender. Indicaciones más claras para los vídeos protegidos con contraseña, los contenidos no disponibles en tu país, los modelos de transcripción dañados, los tiempos de espera agotados, la ausencia de FFmpeg, las descargas canceladas y la memoria insuficiente para procesar archivos muy largos, en los cinco idiomas.",
-   "Transcripción sin suspensión automática. Durante la transcripción, DonorScribe mantiene activo tu ordenador y evita la suspensión automática de Windows.",
-   "Una sola ventana de DonorScribe. Si vuelves a iniciar el programa, la ventana que ya estaba abierta pasa a primer plano.",
-   "Más orden después de las actualizaciones. DonorScribe elimina únicamente sus propios instaladores de actualización ya utilizados, sin modificar tus archivos."
+   "Más fácil de usar con el teclado. Puedes desplazarte entre los controles con Tab, activarlos con Intro o la barra espaciadora y reconocer el control seleccionado por su contorno azul. Al usar el teclado, las operaciones de eliminación requieren confirmación, con «No» seleccionado de antemano.",
+   "Modelos de transcripción. Si un modelo está dañado o no hay suficiente espacio en el disco, DonorScribe te explica el problema y te indica cómo proceder, sin eliminar tus archivos.",
+   "Activación y desactivación más claras. Los mensajes más sencillos te ayudan a entender qué ocurre y cómo proceder.",
+   "Cambio de ordenador. Cuando liberas la plaza ocupada por un ordenador, DonorScribe muestra un mensaje claro en el dispositivo anterior."
   ],
   "fin": ""
  }
