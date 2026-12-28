@@ -1,0 +1,15 @@
+name: Solo file del sito
+on:
+  push:
+  pull_request:
+jobs:
+  controllo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Nel repository pubblico non devono comparire materiali di lavoro
+        run: |
+          vietati=$(ls -A | grep -E '^(tools|docs|tests|test|README\.md|CLAUDE\.md|\.claude|node_modules)$' || true)
+          altri=$(ls -A .github/workflows | grep -v '^solo-sito.yml$' || true)
+          if [ -n "$vietati$altri" ]; then echo "Trovati: $vietati $altri"; exit 1; fi
+          echo "Solo file del sito."
