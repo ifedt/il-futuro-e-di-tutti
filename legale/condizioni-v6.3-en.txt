@@ -1,0 +1,220 @@
+# DonorScribe — Terms of Use (v6.3)
+
+Version 6.3 · Effective date: 20/12/2026
+
+**Who provides the Program.** Il Futuro è di Tutti APS-ETS (the “Association”), tax identification number 93018390182, with its registered office at Via Natale Riccardi 73, 27040 Pinarolo Po (PV), registered in the Italian National Single Register of the Third Sector (RUNTS) under no. 180659, Section B (Social Promotion Associations).
+
+- Certified email (PEC): futuroditutti@pec.it
+- Information and privacy: info@ilfuturoeditutti.it
+- Support and disputes: donorscribe.licenza@ilfuturoeditutti.it
+- Security and vulnerabilities: donorscribe.sicurezza@ilfuturoeditutti.it
+
+## 1. What DonorScribe is
+
+DonorScribe is a free program that assists with the transcription and processing of audio, video and text content. The processing operations available depend on the functions of the installed version and their technical requirements.
+
+## 2. Licence and transfer
+
+Each licence allows only one active installation at a time. You can transfer it free of charge to another computer of your own by deactivating the previous installation and activating the new one. You can ask the Association for assistance if needed.
+
+An internet connection is required to activate the Program and periodically check its licence. If the Program is unable to complete the online check, it can continue to operate for a grace period of 14 days. Once that period has expired, the Program remains blocked until the online check succeeds, subject to art. 8 on discontinuation of the licence service.
+
+## 3. What is not permitted
+
+Subject to the rights granted by law, you may reproduce DonorScribe’s proprietary components to the extent necessary for authorised installation and use. Distribution, commercialisation or modification of those components requires authorisation from the rights holder. Circumventing licence checks to use the Program beyond the limits set out in art. 2 is prohibited. Third-party components are subject to their respective licences, as set out in arts. 7.9 and 9.
+
+Use the Program to acquire, process or share materials only if you are entitled to carry out the particular operation. Respect third-party rights, privacy and the applicable terms of the service from which the materials originate. The mere availability of an online link does not authorise every use of the material. Using the Program to unlawfully circumvent access restrictions or technological measures that protect content is prohibited. Art. 7.11 also applies to recordings.
+
+## 4. Your content
+
+During local processing, audio, video, documents and texts remain on your device. The Program does not automatically transmit them to the Association. Functions that use an external service may send it the data needed for the operation only when you choose to use those functions after receiving the relevant information. The Privacy Notice applies to processing carried out by the Association.
+
+In the distributed version, audio and video streams acquired from internet links are used as intermediate material for processing. The Program does not offer dedicated functions for exporting or playing those streams separately. The Program is configured to delete its own intermediate files once the operations that require them are complete. Ordinary deletion does not guarantee that the files will be unrecoverable. Keep the originals and the results you intend to retain separately, as provided in art. 7.2.
+
+## 5. Donations
+
+DonorScribe is free of charge. Donations are voluntary and support the Association’s institutional purposes, including the maintenance, updating and development of free digital tools. A donation does not constitute consideration and is not a condition for issuing, activating or using the licence. It does not unlock functions or confer a right to continuity of service.
+
+## 6. Communications
+
+We contact you when needed to manage your licence, send you the key, inform you about updates or security, and respond to support requests and disputes.
+
+On the website and in DonorScribe’s information sections, you may find news about the Association’s projects and invitations to support its initiatives.
+
+## 6-bis. Definitions and user status
+
+A “Consumer” is a natural person who enters into the contract for purposes outside their trade, business, craft or profession, in accordance with applicable law. For the purposes of these Terms, a “Professional User” is anyone who enters into the contract in the course of any such activity or on behalf of an organisation.
+
+In the form, you declare whether the intended use is personal, professional or mixed. In cases of mixed use, user status is determined by the actual purpose of the contract and the applicable rules. For any given version, the Program’s functions do not depend on the declared user status.
+
+## 7. Results and liability
+
+### 7.1 Nature and warranties
+
+DonorScribe is provided free of charge “as is”, with no contractual warranties beyond those expressly undertaken in these Terms. The Association does not promise error-free results, compatibility with every configuration or uninterrupted availability of all functions. Arts. 7.8 and 7.15 apply.
+
+### 7.2 Verification of results and backups
+
+Before using, sharing or publishing the results, check their accuracy, completeness and suitability against the original source and the intended use, in accordance with art. 7.13. Keep the original files and backup copies of the data and results you intend to retain separately, taking reasonable precautions proportionate to their importance. Art. 7.10 also applies to high-risk uses.
+
+### 7.3 Nature as a support tool
+
+DonorScribe is a support tool. Automatically generated transcriptions and translations do not constitute advice, certification, sworn attestation, sworn translation, an official record, or clinical or legal validation. Art. 7.10 applies to uses that require a qualified assessment.
+
+### 7.4 Use of the Program, external services and contribution to the damage
+
+Use the Program in accordance with the Terms and the rights relating to the content, observing the precautions set out in art. 7.2.
+
+The Association is not liable for damage caused solely by the user’s conduct or by third-party services that the user independently chooses and uses and on which the Association does not rely to fulfil its own obligations.
+
+Pursuant to art. 1227 of the Italian Civil Code, if the user’s negligent conduct contributed to the damage, compensation is reduced according to the seriousness of the fault and the consequences resulting from it. Compensation is excluded for damage the user could have avoided by exercising ordinary diligence.
+
+### 7.5 Limitations of liability
+
+Solely in relation to Professional Users and to the extent permitted by law:
+
+**a)** The Association’s liability for damage arising from slight negligence in the provision or operation of the Program is excluded.
+
+**b)** Loss of profit, loss of opportunity, damage arising from business interruption, indirect damage, loss or corruption of data used for professional purposes, and financial loss arising from the use of results whose inaccuracy or incompleteness is due solely to the limitations of automated processing are excluded.
+
+**c)** For other compensable damage for which liability may be limited, the Association’s total liability is limited to **1,000 euros for the entire licence relationship with the Professional User**, including where there are multiple events or claims for compensation.
+
+### 7.6 Availability, suspension and discontinuation of service
+
+Functions that require a connection, third-party services or the licence service also depend on their availability and compatibility.
+
+The Association may modify, suspend or discontinue the affected functions or the licence service, in whole or in part, on the grounds and in the manner set out in art. 8. Discontinuation is also permitted where, for objective technical, organisational or economic reasons, the service cannot reasonably be sustained. The Association gives reasonable advance notice of planned measures in accordance with art. 8 and limits suspensions to the period reasonably necessary.
+
+A lawfully implemented modification, suspension or discontinuation does not in itself give rise to any entitlement to refunds, compensation payments or damages. Arts. 7.8 and 7.15 apply. Art. 8 and the Responsible Use Rules apply to individual measures.
+
+### 7.7 Indemnity — Professional Users only
+
+The Professional User indemnifies the Association against the financial consequences of third-party claims to the extent that they arise directly from the Professional User’s use of the Program or its results in breach of the Terms, the Responsible Use Rules or the law.
+
+To that extent, the indemnity covers sums payable to third parties under an enforceable decision or a reasonable settlement, and reimbursement of reasonable and documented legal and technical defence costs incurred in or out of court. The Association may request reimbursement of defence costs as it incurs them.
+
+The Association promptly informs the Professional User of the claim. The User cooperates in the defence by making available the relevant information and documents at their disposal. Before entering into a settlement for which it will seek reimbursement, the Association informs the User of its terms and gives the User a reasonable period to submit comments.
+
+### 7.8 Statutory limits and validity of the remaining provisions
+
+The exclusions and limitations provided for in these Terms and the Responsible Use Rules apply to the extent permitted by the mandatory rules applicable to the relationship. In the event of conflict, this article prevails over the other provisions of both documents.
+
+The invalidity or ineffectiveness of any provision leaves the other provisions unaffected, including exclusions and limitations of liability that can operate independently under applicable law.
+
+### 7.9 Third-party components and models
+
+DonorScribe integrates components and models developed by third parties, including OpenAI’s Whisper. References to their names identify the components used. Their integration does not imply affiliation, endorsement or representation. The components are subject to their respective licences, as set out in art. 9.
+
+The use of third-party components does not entail a warranty that the results are accurate or complete. The Association is not liable for damage arising from those components to the extent that the damage is not legally attributable to the Association, as provided in art. 7.8.
+
+### 7.10 High-risk uses
+
+DonorScribe is a transcription support tool. Using the results as the sole or determining basis for clinical, judicial, legal or safety decisions, or for other decisions that may significantly affect people’s health, safety or rights, is prohibited.
+
+In these contexts, the results may be used as an aid after the relevant passages have been checked against the original source by a person qualified for the context in which they are used. The decision rests with the person competent to make it.
+
+### 7.11 Recordings and third-party rights
+
+Before recording, acquiring, processing or sharing content, check that you can carry out each operation in compliance with the law and third-party rights, including privacy, copyright and applicable duties of confidentiality. Where required, provide the notices, identify an appropriate legal basis and obtain the necessary consents or authorisations.
+
+Using DonorScribe for unlawful interception or to acquire, process or disseminate content in breach of the law or third-party rights is prohibited. For Professional Users, art. 7.7 applies to third-party claims and defence costs directly attributable to a breach of this article, subject to the conditions set out in art. 7.7.
+
+### 7.12 Severability and failure to exercise rights
+
+Art. 7.8 applies to the effects of the invalidity or ineffectiveness of a provision.
+
+Failure or delay in exercising a right, including in cases of occasional forbearance, does not in itself constitute a waiver of that right.
+
+### 7.13 Notice on verification of results
+
+Before the first processing operation, DonorScribe displays the following notice in the interface. The full text remains easily accessible during use and is included in exported files where the format permits.
+
+> Automated transcription may be inaccurate or incomplete: always verify the content against the original source before use.
+
+### 7.14 Officers, collaborators and volunteers
+
+Pursuant to art. 1411 of the Italian Civil Code, the Association stipulates for the benefit of its officers, collaborators and volunteers the right to rely on exclusions and limitations of liability that are validly enforceable against the user. This benefit covers activities carried out on behalf of the Association within the scope of the role or assignment entrusted to them and applies within the limits of art. 7.8.
+
+### 7.15 Conformity, updates and cessation of use
+
+The Association informs the user of necessary updates, including security updates, and makes them available for the period required by applicable law. Further updates and new functions are optional.
+
+To the extent permitted by law, the Association is not liable for a defect resulting solely from failure to install an update within a reasonable period, provided that it informed the user of the availability of the update and the consequences of failing to install it, and that the failure to install it or its incorrect installation is not due to shortcomings in the instructions provided.
+
+You can stop using the licence at any time by uninstalling DonorScribe.
+
+### 7.16 Reports and complaints
+
+To report a problem or submit a complaint, write to **donorscribe.licenza@ilfuturoeditutti.it**. To assist with the review, state the version of the Program, the function affected and, if available, the licence reference. Send only the information needed to describe the problem.
+
+## 8. Modification of functions, suspension and revocation of the licence
+
+The Association may modify, limit or suspend the affected functions to comply with legal obligations or decisions of an authority, address concrete risks to the security or integrity of the Program, adapt to technical changes in third-party services essential to a function, or protect the rights of the Association, users or third parties where a substantiated claim has been raised. The measure is proportionate to the grounds that justify it and preserves other functions where reasonably possible. The Association communicates material changes with reasonable advance notice and on a durable medium where required by law. Changes are made at no additional cost to the user.
+
+Where there is concrete evidence indicating abuse of the licence, tampering with the verification mechanisms or a serious breach of the Terms or the Responsible Use Rules, the Association may impose a temporary and proportionate suspension. Revocation is reserved for established breaches for which a less restrictive measure would be insufficient.
+
+Individual measures are taken by a designated person. The reasons for those measures are stated and the measures are communicated to the user. Unless immediate action is necessary for security reasons or to comply with a legal obligation, the Association notifies the user and gives them an opportunity to submit comments before the decision. The user may request a review by writing to **donorscribe.licenza@ilfuturoeditutti.it**, in accordance with arts. 7 and 8 of the Responsible Use Rules. Where the Program must give effect to the measure without connecting to the server, the Association may also communicate it by means of a signed document that can be verified offline.
+
+Measures affecting the licence do not involve access to, modification of or deletion of the user’s local files. If the licence service is discontinued, subsequent use of the Program is possible only for the versions and under the conditions, if any, enabled by a continuity document signed by the Association. Art. 7.8 also applies to discontinuation of the service.
+
+## 9. Third-party component licences
+
+The licences and attributions for third-party components distributed with DonorScribe are set out in the `LICENZE_TERZE.txt` file included in the package.
+
+FFmpeg is distributed as a separate executable. The included version is subject to the GNU GPL v3 as indicated in the package. The source code corresponding to the distributed executable can be downloaded at no additional cost. The direct link to the source code for the specific version is provided alongside the Program download and in `LICENZE_TERZE.txt`. The source code may be hosted in the **Releases** section of the project repository, provided that the link gives access to the corresponding version.
+
+The rights granted under the component licences, including the GNU GPL applicable to FFmpeg, may be exercised in accordance with those licences.
+
+## 10. Governing law, jurisdiction, languages, assignment and amendments to the Terms
+
+**Governing law and jurisdiction.** The relationship is governed by Italian law. Where applicable, the consumer retains the protection afforded by the mandatory provisions of the law that would apply in the absence of that choice, in accordance with art. 6 of Regulation (EC) No 593/2008. The exclusive jurisdiction of the courts of Pavia is agreed for disputes with Professional Users, to the extent that the departure from the otherwise applicable rules of jurisdiction is permitted and validly approved. Consumers are subject to the rules of jurisdiction laid down by law.
+
+**Languages and documents.** The Italian text is the reference version, without prejudice to the interpretation most favourable to the consumer in the cases provided for by law. In the event of conflict, art. 7.8 applies. Subject to that article, the Terms prevail over the Responsible Use Rules. The Privacy Notice separately describes the processing of personal data. Optional consents are collected separately.
+
+**Assignment and transfer.** Assignment of the licence or the contract to a third party requires the Association’s authorisation. The licence holder may transfer the installation between their own devices free of charge, in accordance with the applicable activation rules.
+
+**Amendments to the Terms.** The Association communicates new versions, identifying the material changes and when they take effect. Material changes apply after renewed acceptance and, for clauses that require it, renewed specific approval. Changes to the Program’s functions are governed by art. 8.
+
+
+## 11. Territorial availability
+
+DonorScribe is free of charge. The licence is currently issued to anyone habitually resident in one of the 27 Member States of the European Union, Norway, Iceland, Liechtenstein, Switzerland or the United Kingdom, or applying on behalf of an organisation established in one of those countries. The updated list is published on the website. Anyone resident or established elsewhere may request an individual assessment by writing to **donorscribe.licenza@ilfuturoeditutti.it**. The assessment and the issuance of the licence are independent of any donation.
+
+The licence is intended for installation and use in eligible countries or in the country authorised for the individual case. A duly authorised user may continue to use it during temporary stays elsewhere. Circumventing the territorial conditions through inaccurate declarations, the use of third parties as intermediaries or alteration of verification data is prohibited. Changes to the list are communicated before they take effect and apply to newly issued licences, except as required by law or by a decision of an authority. For Professional Users, art. 7.7 applies to third-party claims and related costs directly attributable to a breach of this article.
+
+For the purposes of issuing the licence, the relevant country is the one declared by the user. The country estimate derived from the IP address is a verification factor when the licence is first issued. Any discrepancy may be clarified before the decision on whether to issue the licence. The processing of the IP address, including its recording in the hosting provider’s technical logs, is described in the Privacy Notice.
+
+## 12. Minimum age, acceptance and specific approval
+
+**Legal capacity and declarations.** You declare that you are at least 18 years old and have the legal capacity to enter into the contract. If you act on behalf of an organisation, you declare that you have authority to represent it. In the form, you indicate whether the intended use is personal, professional or mixed. The legal classification of the relationship depends on the actual purpose of the contract and the applicable rules.
+
+The country declaration is collected separately using the following wording:
+
+> I declare that the country indicated corresponds to my country of habitual residence or the country in which the organisation I represent is established, and that I have read the territorial availability conditions.
+
+**Acceptance of the Terms.** Before accepting, you can consult and download the version of the Terms and the Responsible Use Rules presented to you. The first checkbox, which is not pre-ticked, reads:
+
+> I declare that I have read and accept the DonorScribe licence terms and Responsible Use Rules.
+
+**Specific approval.** Where required, approval is obtained separately through a second checkbox that is not pre-ticked and is confirmed with a one-time code sent to the verified contact details. The code is associated with that specific transaction and the texts displayed. Before confirmation, the form makes the text of each clause available for consultation and displays the following wording:
+
+> Pursuant to arts. 1341 and 1342 of the Italian Civil Code, I specifically approve, to the extent that they apply to me, the clauses identified below by number and content.
+
+- **Art. 7.1** — Limitations of warranties.
+- **Art. 7.4** — Use of the Program, external services and the user’s contribution to the damage.
+- **Art. 7.5** — Exclusion of liability for slight negligence, exclusion of certain categories of damage and overall cap of 1,000 euros for Professional Users.
+- **Art. 7.6** — Suspension of services.
+- **Art. 7.7** — Indemnity for third-party claims and reimbursement of defence costs, for Professional Users.
+- **Art. 7.9** — Third-party components and limitations relating to damage arising from them.
+- **Art. 7.11** — Obligations concerning recordings and third-party rights, with a reference to the indemnity.
+- **Art. 7.14** — Extension of the limitations to officers, collaborators and volunteers.
+- **Art. 8** — Modification and suspension of functions, suspension or revocation of the licence and continuity of the licence service.
+- **Art. 10** — Italian law, exclusive jurisdiction of the courts of Pavia for Professional Users and assignment subject to authorisation.
+- **Art. 11** — Territorial requirements for issuing and using the licence, with a reference to the indemnity.
+- **Art. 7 of the Responsible Use Rules** — Individual measures, suspension and revocation.
+
+**Evidence of acceptance and approval.** The Association records general acceptance and specific approval separately. The record links to the licence the version, hash and language of the documents, the text presented, the declarations made, the verified contact details, the transaction identifier and the date and time of issuance and validation of the code. The record is protected against alteration, the code is not stored in plain text, and the user receives a receipt with a copy of the accepted texts. The IP address is not systematically recorded as evidence of acceptance. Optional consents, including consent to send technical reports if requested, are collected through a separate choice.
+
+**Short text for the screen**
+
+> DonorScribe is free of charge and is provided “as is”. Automatically generated results may contain errors. Check them against the original source and keep copies of important files. Use DonorScribe in compliance with the law. Your mandatory statutory rights remain unaffected.

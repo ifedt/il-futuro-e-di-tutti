@@ -1,0 +1,164 @@
+# DonorScribe — Responsible Use Rules (AUP) — v1.0
+
+Promoting organisation: Il Futuro è di Tutti APS-ETS
+
+Version: 1.0
+
+Effective date: 20/12/2026
+
+### Article 1 — Purpose
+
+DonorScribe is free software, resulting from months of voluntary work by Il Futuro è di Tutti APS-ETS.
+
+We wish to make a useful tool available to everyone, respecting individual freedom, the confidentiality of people's content, cybersecurity and the rights of others.
+
+These rules aim to encourage responsible use of the software and preserve its proper functioning.
+
+### Article 2 — Scope of application and relationship with the licence
+
+DonorScribe is intended exclusively for adults.
+
+These rules supplement the End User Licence Agreement (EULA) and apply to all users.
+
+The licence is free, identical for everyone and issued independently of any donations.
+
+The Responsible Use Rules and the licence agreement must be read together, respecting the rights recognised under applicable law.
+
+### Article 3 — Permitted uses
+
+You may use DonorScribe for personal, professional, training, educational, scientific, cultural and association-related purposes, and for any other lawful activity, in accordance with the licence conditions.
+
+You may process, organise and export your own content and any content you are legally entitled to use.
+
+DonorScribe does not impose restrictions based on the nature of your opinions, beliefs or activities, provided they are lawful.
+
+### Article 4 — Content rights and use of external services
+
+Use DonorScribe in compliance with copyright, personal data protection, confidentiality and the other rights of individuals.
+
+When using features that interact with external services, you must comply with the terms lawfully applicable to those services.
+
+The technical ability to capture or process content does not, in itself, constitute authorisation to use, reproduce or distribute it.
+
+Exceptions, limitations and uses permitted by law remain fully recognised, including those provided for study, research, teaching and accessibility.
+
+### Article 5 — Prohibited conduct
+
+You must not use DonorScribe to:
+- unlawfully access systems, accounts, information or restricted content;
+- unlawfully circumvent security measures or access restrictions;
+- intentionally overload IT services or compromise their operation;
+- damage the software, the licensing system or other IT systems;
+- fraudulently use licence keys;
+- violate the rights of individuals or engage in other unlawful activities.
+
+These provisions do not restrict lawful research, security testing, interoperability activities or the exercise of rights recognised by law and by the licences of the components used.
+
+### Article 6 — Local technical safeguards
+
+DonorScribe includes technical safeguards that automatically regulate the rate of requests sent to external services.
+
+Where necessary, the software may slow down or temporarily pause external content capture.
+
+These measures operate directly on your computer and are intended to prevent excessive requests and preserve the proper functioning of the services involved.
+
+They do not constitute sanctions and do not restrict local processing.
+
+### Article 7 — Individual measures and proportionality
+
+Where concrete evidence indicates a possible breach of these rules, Il Futuro è di Tutti APS-ETS may consider taking individual measures.
+
+Each measure must be proportionate to the nature, severity and any recurrence of the conduct, taking into account the circumstances and the user's explanations.
+
+Prolonged suspension of external content capture features and any revocation of the licence may only be imposed through a genuine, reasoned human decision.
+
+The person responsible for the assessment must be able to examine the available evidence, consider the circumstances of the case and independently decide whether to adopt, modify or rule out a measure.
+
+A technical anomaly does not, in itself, constitute proof of a breach.
+
+No individual sanctions are imposed for problems attributable to software defects.
+
+Revocation of the licence is an exceptional measure, to be considered when justified by the severity of the circumstances and when less restrictive measures prove insufficient.
+
+### Article 8 — Challenges and review
+
+If an individual measure is taken against you, you have the right to know the reasons for it, provide explanations and request a review.
+
+You may challenge the decision by writing to: donorscribe.licenza@ilfuturoeditutti.it
+
+Your request will be examined by a designated person, who will take into account the available evidence and the observations you have provided.
+
+If the measure is found to be unjustified or disproportionate, it will be modified or annulled.
+
+You will be informed of the outcome of the review.
+
+The ability to challenge a decision does not restrict any other legal remedies available to you.
+
+### Article 9 — Personal data protection
+
+Your content remains yours.
+
+DonorScribe processes audio, video and transcriptions directly on your computer. Il Futuro è di Tutti APS-ETS does not receive this content through the normal operation of the software.
+
+During licence verification, the following information is transmitted to the Association's server:
+- licence key;
+- technical fingerprint of the computer (hash);
+- operating system;
+- DonorScribe version;
+- signal indicating whether the computer's clock has been set back.
+
+With your consent, DonorScribe may automatically send error reports and daily technical statistics, exclusively to identify malfunctions and improve the reliability of the software.
+
+This information is transmitted separately from licence verification and does not include your content.
+
+You may withhold or withdraw your consent at any time, without any restriction on the software's features.
+
+Manual reports remain voluntary.
+
+For information about the purposes of processing, legal bases, retention periods and your rights, please consult the DonorScribe Privacy Notice.
+
+Acceptance of these rules does not constitute consent to optional processing of personal data.
+
+### Article 10 — Reports, technical issues and vulnerabilities
+
+User cooperation is important for improving DonorScribe.
+
+If you encounter a technical issue, you may report it by writing to: donorscribe.licenza@ilfuturoeditutti.it
+
+If you identify a potential vulnerability or security issue, you may report it using the dedicated email address: donorscribe.sicurezza@ilfuturoeditutti.it
+
+We invite you to describe the issue without transmitting passwords, licence keys, confidential content or unnecessary personal data.
+
+In the event of a vulnerability, we encourage you to cooperate with the Association to facilitate its verification and correction, avoiding unnecessary exposure of others to risks.
+
+Manual reports are always voluntary. Automatic error reports and technical statistics are sent only with your consent.
+
+### Article 11 — Independence from donations
+
+DonorScribe is a free gift from Il Futuro è di Tutti APS-ETS.
+
+Any donations are an expression of voluntary solidarity and support the Association's work and projects.
+
+Whether or not you donate does not affect the software's features, licence conditions, licence issuance times, access to support or assessment of reports.
+
+These rules apply equally to all users.
+
+### Article 12 — Versions, amendments and mandatory rights
+
+These rules are identified by a version number and an effective date.
+
+Previous versions are retained so that the conditions applicable over time can be identified.
+
+Any substantial amendments will be communicated before they take effect and submitted for renewed acceptance where necessary.
+
+Amendments cannot retroactively justify sanctions for previously permitted conduct.
+
+The introduction of any new personal data processing activities will require a specific compliance assessment, an update to the Privacy Notice and, where required by law, obtaining consent.
+
+No provision of these rules may be interpreted as a waiver or restriction of mandatory rights recognised under applicable law.
+
+Il Futuro è di Tutti APS-ETS
+
+www.ilfuturoeditutti.it
+
+Let us care for others, together.

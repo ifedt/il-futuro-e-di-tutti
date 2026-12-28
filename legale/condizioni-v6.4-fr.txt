@@ -1,0 +1,220 @@
+# DonorScribe — Conditions d’utilisation (v6.4)
+
+Version 6.4 · Date d’effet : 20/12/2026
+
+**Qui fournit le Programme.** Il Futuro è di Tutti APS-ETS (l’« Association »), numéro d’identification fiscale 93018390182, dont le siège est situé Via Natale Riccardi 73, 27040 Pinarolo Po (PV), inscrite au Registre national unique du tiers secteur (RUNTS) sous le n° 180659, section B (associations de promotion sociale).
+
+- Courrier électronique certifié (PEC) : futuroditutti@pec.it
+- Informations et vie privée : info@ilfuturoeditutti.it
+- Assistance et contestations : donorscribe.licenza@ilfuturoeditutti.it
+- Sécurité et vulnérabilités : donorscribe.sicurezza@ilfuturoeditutti.it
+
+## 1. Qu’est-ce que DonorScribe ?
+
+DonorScribe est un programme gratuit d’aide à la transcription et au traitement de contenus audio, vidéo et textuels. Les traitements disponibles dépendent des fonctionnalités de la version installée et des exigences techniques correspondantes.
+
+## 2. Licence et transfert
+
+Chaque licence permet une seule installation active à la fois. Vous pouvez la transférer gratuitement vers un autre de vos ordinateurs en désactivant l’installation précédente et en activant la nouvelle. Si nécessaire, vous pouvez demander l’assistance de l’Association.
+
+Une connexion à Internet est nécessaire pour activer le Programme et vérifier périodiquement sa licence. Si le Programme ne parvient pas à effectuer la vérification en ligne, il peut continuer à fonctionner pendant un délai de grâce de 14 jours. À l’expiration de ce délai, le Programme reste bloqué jusqu’à ce que la vérification en ligne aboutisse, sous réserve de l’art. 8 relatif à la cessation du service de gestion des licences.
+
+## 3. Ce qui n’est pas autorisé
+
+Sous réserve des droits reconnus par la loi, vous pouvez reproduire les composants propriétaires de DonorScribe dans la mesure nécessaire à l’installation et à l’utilisation autorisées. Leur distribution, leur commercialisation ou leur modification requièrent l’autorisation du titulaire des droits. Il est interdit de contourner les contrôles de la licence pour utiliser le Programme au-delà des limites prévues à l’art. 2. Les composants tiers sont soumis à leurs licences respectives, conformément aux art. 7.9 et 9.
+
+Utilisez le Programme pour acquérir, traiter ou partager uniquement des contenus pour lesquels vous êtes habilité à effectuer l’opération concernée. Respectez les droits des tiers, la vie privée et les conditions applicables du service dont proviennent les contenus. La seule disponibilité d’un lien en ligne n’autorise pas tous les usages du contenu. Il est interdit d’utiliser le Programme pour contourner illicitement des restrictions d’accès ou des mesures techniques de protection des contenus. L’art. 7.11 s’applique également aux enregistrements.
+
+## 4. Vos contenus
+
+Lors du traitement local, les fichiers audio et vidéo, les documents et les textes restent sur votre appareil. Le Programme ne les transmet pas automatiquement à l’Association. Les fonctionnalités qui utilisent un service externe ne peuvent lui transmettre les données nécessaires à l’opération que lorsque vous choisissez de les utiliser, après avoir reçu les informations pertinentes. La Notice d’information sur la vie privée s’applique aux traitements effectués par l’Association.
+
+Dans la version distribuée, les flux audio et vidéo acquis à partir de liens Internet sont utilisés comme éléments intermédiaires pour le traitement. Le Programme ne propose aucune fonctionnalité dédiée à l’exportation ou à la lecture séparée de ces flux. Le Programme est configuré pour supprimer ses propres fichiers intermédiaires à l’issue des opérations qui en nécessitent l’utilisation. La suppression ordinaire ne garantit pas que les fichiers soient irrécupérables. Conservez séparément les originaux et les résultats que vous souhaitez garder, comme le prévoit l’art. 7.2.
+
+## 5. Dons
+
+DonorScribe est gratuit. Les dons sont volontaires et soutiennent les objectifs statutaires de l’Association, notamment la maintenance, la mise à jour et le développement d’outils numériques gratuits. Un don ne constitue pas une contrepartie et ne conditionne ni la délivrance, ni l’activation, ni l’utilisation de la licence. Il ne débloque aucune fonctionnalité et ne confère aucun droit à la continuité du service.
+
+## 6. Communications
+
+Nous vous contactons lorsque cela est nécessaire pour gérer la licence, vous envoyer la clé, vous informer des mises à jour ou de questions de sécurité et répondre aux demandes d’assistance et aux contestations.
+
+Sur le site Internet et dans les espaces d’information de DonorScribe, vous pouvez trouver des informations sur les projets de l’Association et des invitations à soutenir ses initiatives.
+
+## 6-bis. Définitions et qualité de l’utilisateur
+
+Est un « Consommateur » la personne physique qui conclut le contrat à des fins étrangères à son activité commerciale, entrepreneuriale, artisanale ou professionnelle, conformément à la réglementation applicable. Aux fins des présentes Conditions, est un « Utilisateur professionnel » quiconque conclut le contrat dans le cadre de l’une de ces activités ou pour le compte d’une organisation.
+
+Dans le formulaire, vous déclarez si l’usage prévu est personnel, professionnel ou mixte. En cas d’usage mixte, la qualité de l’utilisateur est déterminée en fonction de la finalité effective du contrat et des règles applicables. Pour une même version, les fonctionnalités du Programme ne dépendent pas de la qualité déclarée.
+
+## 7. Résultats et responsabilité
+
+### 7.1 Nature et garanties
+
+DonorScribe est fourni gratuitement « en l’état », sans autres garanties contractuelles que celles expressément prévues par les présentes Conditions. L’Association ne promet ni des résultats exempts d’erreurs, ni la compatibilité avec toutes les configurations, ni la disponibilité ininterrompue de l’ensemble des fonctionnalités. Les art. 7.8 et 7.15 s’appliquent.
+
+### 7.2 Vérification des résultats et copies de sauvegarde
+
+Avant d’utiliser, de partager ou de publier les résultats, vérifiez-en l’exactitude, l’exhaustivité et l’adéquation au regard de la source originale et de l’usage prévu, conformément à l’art. 7.13. Conservez séparément les fichiers originaux et des copies de sauvegarde des données et des résultats que vous souhaitez garder, en prenant des précautions raisonnables et proportionnées à leur importance. L’art. 7.10 s’applique également aux usages à haut risque.
+
+### 7.3 Nature d’outil d’aide
+
+DonorScribe est un outil d’aide. Les transcriptions et les traductions générées automatiquement ne constituent ni un conseil, ni une certification, ni une attestation sous serment, ni une traduction assermentée, ni un procès-verbal officiel, ni une validation clinique ou juridique. L’art. 7.10 s’applique aux usages qui nécessitent une évaluation par une personne qualifiée.
+
+### 7.4 Utilisation du Programme, services externes et contribution au dommage
+
+Utilisez le Programme dans le respect des Conditions et des droits relatifs aux contenus, en observant les précautions prévues à l’art. 7.2.
+
+L’Association ne répond pas des dommages causés exclusivement par le comportement de l’utilisateur ou par des services de tiers que l’utilisateur choisit et utilise de manière autonome et auxquels l’Association ne recourt pas pour exécuter ses propres obligations.
+
+Conformément à l’art. 1227 du Code civil italien, si un comportement fautif de l’utilisateur a contribué à causer le dommage, l’indemnisation est réduite en fonction de la gravité de la faute et des conséquences qui en ont résulté. L’indemnisation est exclue pour les dommages que l’utilisateur aurait pu éviter en faisant preuve de la diligence ordinaire.
+
+### 7.5 Limitations de responsabilité
+
+À l’égard des seuls Utilisateurs professionnels et dans la mesure permise par la loi :
+
+**a)** La responsabilité de l’Association est exclue pour les dommages résultant d’une faute légère dans la fourniture ou le fonctionnement du Programme.
+
+**b)** Sont exclus le manque à gagner, la perte d’opportunités, les dommages résultant d’une interruption d’activité, les dommages indirects, la perte ou la corruption de données utilisées à des fins professionnelles et les préjudices économiques résultant de l’utilisation de résultats dont l’inexactitude ou le caractère incomplet tient exclusivement aux limites du traitement automatisé.
+
+**c)** Pour les autres dommages indemnisables pour lesquels la responsabilité peut être limitée, la responsabilité totale de l’Association est limitée à **1 000 euros pour l’ensemble de la relation de licence avec l’Utilisateur professionnel**, même en cas de pluralité d’événements ou de demandes d’indemnisation.
+
+### 7.6 Disponibilité, suspension et cessation du service
+
+Les fonctionnalités qui nécessitent une connexion, des services de tiers ou le service de gestion des licences dépendent également de leur disponibilité et de leur compatibilité.
+
+L’Association peut modifier ou suspendre, en tout ou partie, les fonctionnalités concernées ou le service de gestion des licences, ou y mettre fin, pour les motifs et selon les modalités prévus à l’art. 8. La cessation est également autorisée lorsque, pour des raisons techniques, organisationnelles ou économiques objectives, la poursuite du service ne peut raisonnablement être assurée. L’Association communique les interventions prévues moyennant un préavis raisonnable, conformément à l’art. 8, et limite les suspensions à la durée raisonnablement nécessaire.
+
+Une modification, une suspension ou une cessation décidée légalement ne donne pas en elle-même droit à des remboursements, à des indemnités ou à des dommages-intérêts. Les art. 7.8 et 7.15 s’appliquent. L’art. 8 et les Règles d’utilisation responsable s’appliquent aux mesures individuelles.
+
+### 7.7 Garantie d’indemnisation — Utilisateurs professionnels uniquement
+
+L’Utilisateur professionnel garantit l’Association contre les conséquences financières des réclamations de tiers dans la mesure où elles résultent directement d’une utilisation de sa part du Programme ou des résultats en violation des Conditions, des Règles d’utilisation responsable ou de la loi.
+
+Dans cette mesure, la garantie d’indemnisation couvre les sommes dues à des tiers en vertu d’une décision exécutoire ou d’une transaction raisonnable, ainsi que le remboursement des frais juridiques et techniques de défense, judiciaires ou extrajudiciaires, raisonnables et dûment justifiés. L’Association peut demander le remboursement des frais de défense au fur et à mesure qu’elle les engage.
+
+L’Association informe sans délai l’Utilisateur professionnel de la réclamation. L’Utilisateur coopère à la défense en mettant à disposition les informations et les documents pertinents dont il dispose. Avant de conclure une transaction dont elle demandera le remboursement, l’Association en communique les termes à l’Utilisateur et lui accorde un délai raisonnable pour présenter ses observations.
+
+### 7.8 Limites légales et validité des autres dispositions
+
+Les exclusions et les limitations prévues par les présentes Conditions et les Règles d’utilisation responsable s’appliquent dans la mesure permise par les dispositions impératives applicables à la relation. En cas de contradiction, le présent article prévaut sur les autres dispositions des deux documents.
+
+L’invalidité ou l’inefficacité d’une disposition laisse subsister les autres dispositions, y compris les exclusions et les limitations de responsabilité qui peuvent s’appliquer de manière autonome selon le droit applicable.
+
+### 7.9 Composants et modèles de tiers
+
+DonorScribe intègre des composants et des modèles développés par des tiers, dont Whisper d’OpenAI. La mention de leurs noms sert à identifier les composants utilisés. Leur intégration n’implique ni affiliation, ni parrainage, ni représentation. Les composants sont soumis à leurs licences respectives, comme indiqué à l’art. 9.
+
+L’utilisation de composants tiers n’emporte aucune garantie quant à l’exactitude ou à l’exhaustivité des résultats. L’Association ne répond pas des dommages résultant de ces composants dans la mesure où ils ne lui sont pas juridiquement imputables, conformément à l’art. 7.8.
+
+### 7.10 Usages à haut risque
+
+DonorScribe est un outil d’aide à la transcription. Il est interdit d’utiliser les résultats comme fondement exclusif ou déterminant de décisions cliniques, judiciaires, juridiques ou de sécurité, ou d’autres décisions susceptibles d’avoir une incidence significative sur la santé, la sécurité ou les droits des personnes.
+
+Dans ces contextes, les résultats peuvent être utilisés comme aide après vérification des passages pertinents par rapport à la source originale par une personne qualifiée pour le contexte d’utilisation. La décision appartient à la personne compétente pour la prendre.
+
+### 7.11 Enregistrements et droits des tiers
+
+Avant d’enregistrer, d’acquérir, de traiter ou de partager des contenus, vérifiez que vous êtes habilité à effectuer chacune de ces opérations dans le respect de la loi et des droits des tiers, notamment du droit au respect de la vie privée, du droit d’auteur et des obligations de secret applicables. Lorsque cela est requis, fournissez les informations nécessaires, identifiez une base juridique appropriée et obtenez les consentements ou les autorisations nécessaires.
+
+Il est interdit d’utiliser DonorScribe pour procéder à des interceptions illicites ou pour acquérir, traiter ou diffuser des contenus en violation de la loi ou des droits des tiers. Pour les Utilisateurs professionnels, l’art. 7.7 s’applique aux réclamations de tiers et aux frais de défense directement imputables à une violation du présent article, aux conditions prévues à l’art. 7.7.
+
+### 7.12 Divisibilité et absence d’exercice des droits
+
+L’art. 7.8 s’applique aux effets de l’invalidité ou de l’inefficacité d’une disposition.
+
+Le seul fait de ne pas exercer un droit ou d’en retarder l’exercice, y compris en cas de tolérance occasionnelle, ne constitue pas en lui-même une renonciation à ce droit.
+
+### 7.13 Avertissement relatif à la vérification des résultats
+
+Avant le premier traitement, DonorScribe affiche l’avertissement suivant dans l’interface. Le texte intégral reste facilement accessible pendant l’utilisation et figure dans les fichiers exportés lorsque leur format le permet.
+
+> Transcription automatique potentiellement inexacte ou incomplète : vérifiez toujours le contenu par rapport à la source originale avant toute utilisation.
+
+### 7.14 Administrateurs, collaborateurs et bénévoles
+
+Conformément à l’art. 1411 du Code civil italien, l’Association stipule au profit de ses administrateurs, collaborateurs et bénévoles le droit de se prévaloir des exclusions et des limitations de responsabilité valablement opposables à l’utilisateur. Ce bénéfice concerne les activités exercées pour le compte de l’Association dans le cadre du rôle ou de la mission qui leur est confié et s’applique dans les limites de l’art. 7.8.
+
+### 7.15 Conformité, mises à jour et cessation de l’utilisation
+
+L’Association informe l’utilisateur des mises à jour nécessaires, y compris des mises à jour de sécurité, et les met à sa disposition pendant la durée requise par la réglementation applicable. Les mises à jour supplémentaires et les nouvelles fonctionnalités sont facultatives.
+
+Dans les limites permises par la loi, l’Association ne répond pas du défaut qui résulte exclusivement de l’absence d’installation d’une mise à jour dans un délai raisonnable, lorsqu’elle a informé l’utilisateur de la disponibilité de la mise à jour et des conséquences de sa non-installation, et que l’absence d’installation ou l’installation incorrecte ne résulte pas de lacunes dans les instructions fournies.
+
+Vous pouvez cesser d’utiliser la licence à tout moment en désinstallant DonorScribe.
+
+### 7.16 Signalements et réclamations
+
+Pour signaler un problème ou présenter une réclamation, écrivez à **donorscribe.licenza@ilfuturoeditutti.it**. Pour faciliter la vérification, indiquez la version du Programme, la fonctionnalité concernée et, si elle est disponible, la référence de la licence. Envoyez uniquement les informations nécessaires pour décrire le problème.
+
+## 8. Modifications des fonctionnalités, suspension et révocation de la licence
+
+L’Association peut modifier, limiter ou suspendre les fonctionnalités concernées pour se conformer à des obligations légales ou à des décisions de l’autorité, faire face à des risques concrets pour la sécurité ou l’intégrité du Programme, s’adapter à des modifications techniques de services de tiers essentiels à une fonctionnalité ou protéger les droits de l’Association, des utilisateurs ou de tiers en présence d’une contestation circonstanciée. L’intervention est proportionnée au motif qui la justifie et préserve, dans la mesure où cela est raisonnablement possible, les autres fonctionnalités. L’Association communique les modifications importantes moyennant un préavis raisonnable et sur un support durable dans les cas prévus par la loi. Les modifications sont effectuées sans frais supplémentaires pour l’utilisateur.
+
+En présence d’éléments concrets indiquant un usage abusif de la licence, une altération des mécanismes de vérification ou une violation grave des Conditions ou des Règles d’utilisation responsable, l’Association peut prononcer une suspension temporaire et proportionnée. La révocation est réservée aux violations établies pour lesquelles une mesure moins restrictive serait insuffisante.
+
+Les mesures individuelles sont prises par une personne désignée, motivées et communiquées à l’utilisateur. Sauf nécessité d’intervenir immédiatement pour des raisons de sécurité ou pour se conformer à une obligation légale, l’Association avertit l’utilisateur et lui permet de présenter des observations avant la décision. L’utilisateur peut demander un réexamen en écrivant à **donorscribe.licenza@ilfuturoeditutti.it**, conformément aux art. 7 et 8 des Règles d’utilisation responsable. Lorsque le Programme doit appliquer la mesure sans connexion au serveur, l’Association peut également la communiquer au moyen d’un document signé vérifiable hors ligne.
+
+Les mesures relatives à la licence n’entraînent ni l’accès aux fichiers locaux de l’utilisateur, ni leur modification, ni leur suppression. En cas de cessation du service de gestion des licences, le Programme ne peut continuer à être utilisé que pour les versions et aux conditions éventuellement autorisées par un document de continuité signé par l’Association. L’art. 7.8 s’applique également à la cessation du service.
+
+## 9. Licences des composants tiers
+
+Les licences et les attributions des composants tiers distribués avec DonorScribe figurent dans le fichier `LICENZE_TERZE.txt` inclus dans le paquet.
+
+FFmpeg est distribué sous forme d'exécutable distinct, compilé par l'Association et soumis à la GNU LGPL v2.1 ou ultérieure. L'utilisateur peut le remplacer par un autre exécutable ffmpeg.exe compatible dans le même dossier. Le code source complet correspondant à l'exécutable distribué est téléchargeable gratuitement et également disponible gratuitement sur demande. Le lien direct vers le code source de la version concernée figure à côté du téléchargement du Programme et dans `LICENZE_TERZE.txt`.
+
+Les droits accordés par les licences des composants, notamment la GNU LGPL applicable à FFmpeg, peuvent être exercés selon ces licences et ne sont pas limités par les présentes Conditions.
+
+## 10. Droit applicable, compétence juridictionnelle, langues, cession et modifications des Conditions
+
+**Droit applicable et compétence juridictionnelle.** La relation est régie par le droit italien. Le consommateur conserve la protection que lui assurent les dispositions impératives de la loi qui s’appliquerait en l’absence de ce choix, conformément à l’art. 6 du règlement (CE) n° 593/2008, lorsqu’il est applicable. Il est convenu que les juridictions de Pavie sont exclusivement compétentes pour les litiges avec les Utilisateurs professionnels, dans la mesure où la dérogation est autorisée et valablement approuvée. Les règles de compétence prévues par la loi s’appliquent aux consommateurs.
+
+**Langues et documents.** Le texte italien constitue la version de référence, sans préjudice de l’interprétation la plus favorable au consommateur dans les cas prévus par la loi. En cas de contradiction, l’art. 7.8 s’applique. Sous réserve de cet article, les Conditions prévalent sur les Règles d’utilisation responsable. La Notice d’information sur la vie privée décrit de manière autonome les traitements de données à caractère personnel. Les consentements facultatifs sont recueillis séparément.
+
+**Cession et transfert.** La cession à des tiers de la licence ou du contrat requiert l’autorisation de l’Association. Le titulaire peut transférer gratuitement l’installation entre ses propres appareils, dans le respect des règles d’activation applicables.
+
+**Modifications des Conditions.** L’Association communique les nouvelles versions en indiquant les modifications importantes et leur date de prise d’effet. Les modifications substantielles s’appliquent après une nouvelle acceptation et, pour les clauses qui l’exigent, après une nouvelle approbation spécifique. Les modifications des fonctionnalités du Programme sont régies par l’art. 8.
+
+
+## 11. Disponibilité territoriale
+
+DonorScribe est gratuit. La licence est actuellement délivrée à toute personne qui réside habituellement dans l’un des 27 États membres de l’Union européenne, en Norvège, en Islande, au Liechtenstein, en Suisse ou au Royaume-Uni, ou qui demande la licence au nom d’une organisation établie dans l’un de ces pays. La liste actualisée est publiée sur le site Internet. Toute personne résidant ou établie ailleurs peut demander un examen individuel en écrivant à **donorscribe.licenza@ilfuturoeditutti.it**. L’examen et la délivrance de la licence sont indépendants de tout don.
+
+La licence est destinée à l’installation et à l’utilisation dans les pays autorisés ou dans le pays autorisé pour le cas individuel. L’utilisateur dûment autorisé peut continuer à l’utiliser lors de séjours temporaires ailleurs. Il est interdit de contourner les conditions territoriales par des déclarations inexactes, l’interposition de tiers ou l’altération des données de vérification. Les modifications de la liste sont communiquées avant leur application et s’appliquent aux nouvelles délivrances, sous réserve de ce qu’exige la loi ou une décision de l’autorité. Pour les Utilisateurs professionnels, l’art. 7.7 s’applique aux réclamations de tiers et aux frais y afférents directement imputables à une violation du présent article.
+
+Aux fins de la délivrance, le pays retenu est celui que déclare l’utilisateur. L’estimation du pays à partir de l’adresse IP constitue un élément de vérification lors de la première délivrance. Toute divergence peut être clarifiée avant la décision de délivrance. Le traitement de l’adresse IP, y compris son enregistrement dans les journaux techniques du prestataire d’hébergement, est décrit dans la Notice d’information sur la vie privée.
+
+## 12. Majorité, acceptation et approbation spécifique
+
+**Capacité et déclarations.** Vous déclarez avoir au moins 18 ans et avoir la capacité de conclure le contrat. Si vous agissez pour le compte d’une organisation, vous déclarez disposer des pouvoirs nécessaires pour la représenter. Dans le formulaire, vous indiquez si l’usage prévu est personnel, professionnel ou mixte. La qualification juridique de la relation dépend de la finalité effective du contrat et des règles applicables.
+
+La déclaration relative au pays est recueillie séparément selon la formule suivante :
+
+> Je déclare que le pays indiqué correspond à mon pays de résidence habituelle ou au pays dans lequel l'organisation que je représente est établie, et que j'ai pris connaissance des conditions de disponibilité territoriale.
+
+**Acceptation des Conditions.** Avant d’accepter, vous pouvez consulter et télécharger la version des Conditions et des Règles d’utilisation responsable qui vous est soumise. La première case à cocher, non précochée, comporte la formule suivante :
+
+> Je déclare avoir lu et accepter les conditions de licence et les Règles d'utilisation responsable de DonorScribe.
+
+**Approbation spécifique.** Lorsqu’elle est requise, l’approbation est recueillie séparément au moyen d’une deuxième case à cocher non précochée et confirmée par un code à usage unique envoyé aux coordonnées vérifiées. Le code est associé à cette opération précise et aux textes affichés. Avant la confirmation, le formulaire permet de consulter le texte de chaque clause et présente la formule suivante :
+
+> Conformément aux art. 1341 et 1342 du Code civil italien, j’approuve spécifiquement, dans la mesure où elles me sont applicables, les clauses indiquées ci-dessous par leur numéro et leur contenu.
+
+- **Art. 7.1** — Limitations des garanties.
+- **Art. 7.4** — Utilisation du Programme, services externes et contribution de l’utilisateur au dommage.
+- **Art. 7.5** — Exonération de responsabilité pour faute légère, exclusion de certains postes de préjudice et plafond global de 1 000 euros pour les Utilisateurs professionnels.
+- **Art. 7.6** — Suspension des services.
+- **Art. 7.7** — Garantie d’indemnisation au titre des réclamations de tiers et remboursement des frais de défense, pour les Utilisateurs professionnels.
+- **Art. 7.9** — Composants tiers et limitations relatives aux dommages qui en résultent.
+- **Art. 7.11** — Obligations relatives aux enregistrements et aux droits des tiers, avec renvoi à la garantie d’indemnisation.
+- **Art. 7.14** — Extension des limitations aux administrateurs, collaborateurs et bénévoles.
+- **Art. 8** — Modifications et suspension des fonctionnalités, suspension ou révocation de la licence et continuité du service de gestion des licences.
+- **Art. 10** — Droit italien, compétence exclusive des juridictions de Pavie pour les Utilisateurs professionnels et cession soumise à autorisation.
+- **Art. 11** — Conditions territoriales de délivrance et d’utilisation de la licence, avec renvoi à la garantie d’indemnisation.
+- **Art. 7 des Règles d’utilisation responsable** — Mesures individuelles, suspension et révocation.
+
+**Preuve des acceptations.** L’Association enregistre séparément l’acceptation générale et l’approbation spécifique. Le registre associe à la licence la version, l’empreinte numérique et la langue des documents, le texte présenté, les déclarations faites, les coordonnées vérifiées, l’identifiant de l’opération ainsi que la date et l’heure d’émission et de validation du code. Le registre est protégé contre les altérations, le code n’est pas conservé en clair et l’utilisateur reçoit un récépissé accompagné d’une copie des textes acceptés. L’adresse IP n’est pas systématiquement enregistrée comme preuve de l’acceptation. Les consentements facultatifs, y compris celui à l’envoi de rapports techniques s’il est sollicité, sont recueillis au moyen d’un choix distinct.
+
+**Texte court de l’écran**
+
+> DonorScribe est gratuit et fourni « en l’état ». Les résultats générés automatiquement peuvent comporter des erreurs. Vérifiez-les par rapport à la source originale et conservez des copies des fichiers importants. Utilisez DonorScribe dans le respect de la loi. Vos droits impératifs restent pleinement applicables.
