@@ -70,6 +70,42 @@ p,li,.n,.sm{max-width:70ch}
 </style>
 <div class="sito-fascia"><div class="w"><a class="marchio" href="/"><img src="/logo-il-futuro.jpg" alt="" width="32" height="32">Il Futuro è di Tutti APS-ETS</a><a href="/orientasostegni/">← OrientaSostegni</a><span class="stato">Versione sperimentale</span></div></div>
 <style>
+#colonna{display:flex;flex-direction:column}
+#form{display:contents}
+#veloce{order:1;border:2px solid var(--ink);border-radius:12px;padding:16px 18px 6px;margin-bottom:20px}
+#veloce h2{font-size:1.375rem;line-height:1.2;margin-bottom:6px}
+#veloce>p.sm{margin-bottom:16px}
+#veloce{counter-reset:v}
+#vel-q>.campo,#vel-doc{counter-increment:v;position:relative;padding-left:46px;margin-bottom:20px}
+#vel-q>.campo::before,#vel-doc::before{content:counter(v);position:absolute;left:0;top:-2px;width:34px;height:34px;border-radius:50%;background:var(--y);color:#111;font-weight:800;display:grid;place-items:center}
+#vel-doc .l{font-weight:600;display:block;margin-bottom:8px}
+#vel-doc-b{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+#vel-doc-b button{min-height:44px;padding:8px 14px;border:1.5px solid var(--soft);border-radius:10px;background:var(--bg);color:var(--ink);cursor:pointer;line-height:1.25;text-align:left}
+#vel-doc-b button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:var(--onblue)}
+#vel-q2>.campo{margin-top:6px}
+#vel-stato{font-weight:700;margin:0 0 12px}
+.sul-tel{display:inline}.sul-pc{display:none}
+#continua{order:2;margin-bottom:24px}
+#continua .b{min-height:52px;font-size:1.0625rem;max-width:100%}
+#continua p{margin-top:8px}
+#form>:not(#veloce){order:3}
+#strumento:not(.esteso) #form>:not(#veloce){display:none}
+@media(max-width:979px){
+#strumento header{padding-block:14px 10px}
+#strumento header h1{font-size:clamp(1.5rem,6.4vw,1.9rem)}
+#strumento header p{margin-top:6px}
+#strumento main{row-gap:0;padding-block:16px 110px}
+#veloce{padding:12px 16px 2px;margin-bottom:16px}
+#veloce h2{font-size:1.25rem}
+#veloce>p.sm{margin-bottom:12px}
+#colonna{display:contents}
+#piano{order:3;margin-bottom:28px}
+#strumento.esteso #piano{order:5;margin-top:28px;margin-bottom:0}
+#form>:not(#veloce){order:4}
+}
+@media(min-width:980px){.sul-tel{display:none}.sul-pc{display:inline}}
+</style>
+<style>
 header{background:var(--y);color:#111;padding-block:22px 16px}
 header h1{font-size:clamp(1.75rem,5vw,3.125rem);line-height:1.08;font-weight:800;max-width:19ch;letter-spacing:-.01em}
 header p{max-width:62ch;margin-top:10px}
@@ -149,7 +185,7 @@ header p{max-width:62ch;margin-top:10px}
 <div id="fascia" role="region" aria-label="Esempio inventato" hidden><div class="w"><b>Stai guardando un esempio inventato</b><button type="button" data-e="-1">Inizia da zero</button></div></div>
 <header><div class="w"><p class="basso"><a href="#piano">Vedi gli aiuti</a></p>
   <h1>Quali aiuti puoi chiedere per una persona con disabilità?</h1>
-  <p>Rispondi a qualche domanda sulla persona che ha bisogno di aiuto: vedi quali aiuti puoi chiedere e a chi. Circa 10 minuti; puoi fermarti quando vuoi. Non servono nome e cognome: le risposte restano in questa pagina e chiudendola spariscono.</p>
+  <p>Le risposte restano in questa pagina e chiudendola spariscono.</p>
   <details id="eg-box"><summary>Guarda come funziona con una storia inventata</summary><div class="eg" id="eg"></div></details>
 </div></header>
 
@@ -187,9 +223,11 @@ textarea{max-width:none;min-height:96px;resize:vertical}
 .cap{margin:12px 0 0;padding:0;list-style:none}.cap li{border-top:1px solid var(--line);padding:7px 0}
 </style>
 <div class="w"><main>
-<div>
+<div id="colonna">
   <fieldset class="tm" id="tm"><legend>Che cosa ti interessa di più?<span class="h">Scegli uno o più argomenti: avrai meno domande. Se non scegli nulla, guardiamo tutto. Scegliendo un tema compaiono anche le schede meno comuni di quel tema.</span></legend><div class="o" id="temi"></div></fieldset>
+  <section id="veloce" aria-labelledby="vel-t"><h2 id="vel-t">Scopri i primi aiuti con 3 domande</h2><p class="sm">Bastano 3 informazioni: la regione, l’età e l’eventuale riconoscimento di invalidità, legge 104 o accompagnamento. Non servono nome e cognome.</p><div id="vel-q"></div><div id="vel-doc"><span class="l" id="vel-doc-t">Quale riconoscimento ha la persona?<span class="h">Indica quello che ha: puoi sceglierne più di uno. Se non ne ha nessuno, scegli «Nessuno di questi».</span></span><div id="vel-doc-b" role="group" aria-labelledby="vel-doc-t"><button type="button" aria-pressed="false" data-doc="l104">Verbale della legge 104</button><button type="button" aria-pressed="false" data-doc="invtipo">Invalidità civile</button><button type="button" aria-pressed="false" data-doc="acc">Indennità di accompagnamento</button><button type="button" aria-pressed="false" data-doc="nessuno">Nessuno di questi</button></div><div id="vel-q2"></div></div><p id="vel-stato"></p></section>
   <div id="form"></div>
+  <div id="continua" hidden><button type="button" class="b" id="vai-oltre" aria-controls="form" aria-expanded="false">Continua per un risultato più preciso</button><p class="sm">Non dovrai rispondere di nuovo alle stesse domande.</p></div>
 </div>
 
 <style>
@@ -989,7 +1027,7 @@ const PER_MEMBRO = MEMBRI.flatMap(k => [
 {id: 'fam_eta_' + k, campo: 'fam_eta', membro: k, q: 'Quanti anni ha ' + NOMI[k] + '?', h: 'Serve solo per la pensione anticipata di chi assiste.' + (k === 'genitore' ? ' Se sono in due, scrivi l\'età di chi la chiederebbe.' : ''), tipo: 'num', max: 110, b: NOMI[k] + ', età', u: ' anni',
 se: a => primiTre(a).includes(k) && forseGrave(a) && !['zio', 'altro3'].includes(k) && uno(a['convive_' + k], 'si', 'stessa_famiglia', 'stesso_civico') && !(insieme(a['fam_lavora_' + k]).length && insieme(a['fam_lavora_' + k]).every(x => x === 'pensionato'))}]);
 const SEZ = [
-['La persona: per chi cerchi, quanti anni, dove vive', [
+['La persona e dove vive', [
 {id: 'compila', q: 'Per chi stai cercando aiuti?', h: 'Serve solo a scrivere le domande nel modo giusto. Nelle domande «la persona» è chi ha la disabilità.', b: 'per chi cerchi', senzaNonSo: 1, o: [['me', 'Per me: la disabilità è mia'], ['figlio', 'Per mio figlio o mia figlia'], ['anziano', 'Per un mio genitore o un familiare anziano'], ['familiare', 'Per un altro familiare'], ['operatore', 'Sono un operatore']]},
 {id: 'eta', q: 'Quanti anni ha la persona con disabilità?', h: 'Gli anni già compiuti da chi ha bisogno di aiuto. Se non ha ancora un anno, scrivi 0.', tipo: 'num', max: 110, b: 'età', u: ' anni'},
 {id: 'regione', q: 'In quale regione ha la residenza la persona con disabilità?', h: 'La residenza è il Comune scritto all\'anagrafe, di solito quello dove si vive.', tipo: 'sel', b: 'regione', o: Object.keys(GEO.r).map(x => [x, x])},
@@ -2120,14 +2158,17 @@ function allinea(padre, voluti, primo) {
   voluti.forEach((x, i) => { if (padre.children[primo + i] !== x) padre.insertBefore(x, padre.children[primo + i] || null); });
 }
 function form() {
-  const fuori = [];
+  veloceDocumenti();
+  const fuori = [], veloci = [];
   SEZ.forEach(([, qs], i) => {
     const x = qs.filter(mostrata).map(q => { let n = nodi.get(q.id); const chiave = JSON.stringify([testi(q), q.o && q.tipo !== 'sel' ? opzioniViste(q, S) : 0]);
       if (!n || n.chiave !== chiave && !n.contains(document.activeElement)) { n = document.createElement('div'); n.className = 'campo'; n.dataset.q = q.id; n.chiave = chiave; n.innerHTML = campo(q); glossa(n); nodi.set(q.id, n); } return n; });
-    allinea(sezioni[i], x, 1);
-    if (x.length) fuori.push(sezioni[i]);
+    const rapide = x.filter(n => rapideTutte().includes(n.dataset.q)); veloci.push(...rapide);
+    allinea(sezioni[i], x.filter(n => !rapide.includes(n)), 1);
+    if (x.length > rapide.length) fuori.push(sezioni[i]);
     if (i === 0) fuori.push($('#tm'));
   });
+  const dove = id => veloci.find(n => n.dataset.q === id); allinea($('#vel-q'), VELOCI.map(dove).filter(Boolean), 0); allinea($('#vel-q2'), docScelti.map(dove).filter(Boolean), 0); fuori.unshift($('#veloce'));
   allinea($('#form'), fuori, 0);
   // valori che dipendono da altre risposte
   for (const id of ['regione', 'provincia']) { const e = $('#f-' + id); if (!e) continue; const o = opzioni(CHIAVI[id]); if (e.dataset.o !== o) { e.dataset.o = o; if (e !== document.activeElement) e.innerHTML = o; } const v = S[id] ?? '?'; if (e.value !== v) e.value = v; }
@@ -2485,6 +2526,7 @@ function piano() {
   const chiesta = f => mostrata(CHIAVI[f]);
   const mancaBase = ['regione', 'eta'].filter(f => S[f] == null && chiesta(f));
   if (chiesta('l104') && !['l104', 'invtipo', 'acc'].some(f => S[f] !== undefined)) mancaBase.push('l104');
+  veloceAggiorna(mancaBase);
   const avv = `<div id="avv" class="avv"><h3>Da sapere prima di fidarti</h3><p>OrientaSostegni ti mostra quali aiuti previsti da leggi e bandi possono riguardare la persona. Ogni indicazione riporta l'atto da cui nasce, con le sue parole, e l'ufficio a cui rivolgerti. Così arrivi allo sportello sapendo che cosa chiedere.</p><p>È un servizio di orientamento automatico e gratuito dell'associazione Il Futuro è di Tutti APS-ETS. Le indicazioni nascono dai documenti letti alla data riportata e dalle risposte che dai tu. Norme, scadenze e fondi possono cambiare, e una lettura automatica può non cogliere ogni particolarità di un caso.</p><p>Per questo decide sempre l’ufficio: controlla le condizioni e risponde. Prima di presentare una domanda, o di rinunciarvi, ti invitiamo a verificare l'indicazione con l'ufficio riportato in ogni scheda, oppure con un patronato o un CAF. Queste sono informazioni. Non prendono il posto di un esperto e non promettono che la domanda venga accettata.</p><p>Se non hai la cittadinanza italiana, per alcuni aiuti contano anche il permesso di soggiorno o la residenza. Le tue risposte restano nel tuo dispositivo. Documenti letti il 23 dicembre 2026.</p><p><a class="cond-link" href="#condizioni" data-cond>Condizioni d'uso</a></p></div>`;
   const CHIEDI = 'chiedili ai servizi sociali del Comune.';
   // Comune letto sul suo sito: la frase di zona lo dice, con il recapito dei servizi sociali se c'è
@@ -2509,8 +2551,8 @@ function piano() {
   const torna = '<a class="torna" href="#form" data-torna>Torna alle domande</a>';
   if (mancaBase.length) {
     const dom = [...new Set([...mancaBase, ...r.utili.map(x => x[0]).filter(f => chiesta(f) && S[f] === undefined)])].slice(0, Math.max(3, mancaBase.length));
-    allinea($('#piano'), [blocco('torna', torna), blocco('primo', `<div class="primo"><h2>Rispondi a queste domande per vedere i primi aiuti</h2><p>Bastano la regione, l’età e un documento: verbale della legge 104, verbale di invalidità, oppure dire se riceve l’accompagnamento.</p>${dom.map(f => `<a href="#f-${f}" data-vai="${f}">${esc(testi(CHIAVI[f]).q)}</a>`).join('')}</div>`), blocco('avv', avv)], 0);
-    const t = 'Rispondi a ' + (mancaBase.length === 1 ? '1 domanda' : mancaBase.length + ' domande') + ' per il primo risultato';
+    allinea($('#piano'), [blocco('torna', torna), blocco('primo', `<div class="primo"><h2>Qui troverai i primi aiuti</h2><p>Rispondi a 3 domande per sapere quali aiuti puoi chiedere e a chi rivolgerti.</p></div>`), blocco('avv', avv)], 0);
+    const t = 'Ancora ' + (mancaBase.length === 1 ? '1 domanda' : mancaBase.length + ' domande') + ' per i primi aiuti';
     $('#bt').textContent = t; annuncia(t);
     appendice = () => '';
     scadenzaStampa(() => 'OrientaSostegni, ' + data(OGGI) + '\nOrientamento automatico: chiedi conferma agli enti indicati.\n\n' + t + '.');
@@ -2603,6 +2645,8 @@ document.addEventListener('toggle', e => { const d = e.target.dataset; if (!d ||
   else if (d.g) { if (d.auto === 'apri' && e.target.open) d.auto = '1'; else if (d.auto === 'chiudi' && !e.target.open) delete d.auto; else { delete d.auto; gruppi.set(d.g, e.target.open); } const g = sezioniPiano.get(d.g); if (g && g.el === e.target && e.target.open) riempi(g); } }, true);
 
 function vaiA(f) {
+  if (f === 'doc') { const b = $('#vel-doc-b button'); b.scrollIntoView({block: 'center'}); b.focus({preventScroll: true}); return; }
+  if (!rapideTutte().includes(f)) veloceApri(true);
   const x = document.getElementById('f-' + f) || document.querySelector(`[name="${f}"]:checked`) || document.querySelector(`[name="${f}"]`);
   if (x) { x.closest('.campo, fieldset').scrollIntoView({block: 'center'}); x.focus({preventScroll: true}); }
 }
@@ -2631,7 +2675,7 @@ addEventListener('afterprint', () => tuttoIlDettaglio = false);
 document.addEventListener('click', e => {
   const v = e.target.closest('[data-vai]'); if (v) { e.preventDefault(); vaiA(v.dataset.vai); return; }
   const al = e.target.closest('[data-aiuto]'); if (al) { e.preventDefault(); apriAiuto(al.dataset.aiuto); return; }
-  if (e.target.closest('[data-torna]')) { e.preventDefault(); if (ultimoCampo && document.querySelector(`[data-q="${ultimoCampo}"]`)) vaiA(ultimoCampo); else $('#form').scrollIntoView(); return; }
+  if (e.target.closest('[data-torna]')) { e.preventDefault(); if (ultimoCampo && document.querySelector(`[data-q="${ultimoCampo}"]`)) vaiA(ultimoCampo); else $('#veloce').scrollIntoView(); return; }
   const b = e.target.closest('[data-e]');
   if (b) {
     scelto = +b.dataset.e; esempio = scelto >= 0; S = esempio ? JSON.parse(JSON.stringify(ESEMPI[scelto][1])) : {};
@@ -2640,7 +2684,7 @@ document.addEventListener('click', e => {
     document.querySelectorAll('#temi input').forEach(x => x.checked = false);
     $('#eg-box').open = false; mostra(true);
     if (b.closest('#fascia')) scrollTo(0, 0);
-    if (scelto < 0) { $('#cerca').value = ''; if ($('#righe').innerHTML) registro(); }
+    if (scelto < 0) { veloceApri(false); $('#cerca').value = ''; if ($('#righe').innerHTML) registro(); }
     $('#eg-box>summary').focus({preventScroll: true});
   }
   if (e.target.id === 'copia') { subito(); preparaStampa(); copia(senzaSegni(testo) + testoCompat() + '\n\n' + rigaCondizioni(), e.target); }
@@ -2692,8 +2736,41 @@ document.addEventListener('focusin', e => requestAnimationFrame(() => {
   const b = (x.closest('.o label') || x).getBoundingClientRect(), su = bar.getBoundingClientRect().top - 8;
   if (b.bottom > su && b.top > 0) scrollBy({top: Math.min(b.bottom - su, b.top), behavior: 'auto'});
 }));
+// inizio veloce: tre domande in cima, le altre dopo «Continua»
+const VELOCI = ['regione', 'eta'], DOCS = ['l104', 'invtipo', 'acc'], DOPO_LE_TRE = ['regione', 'eta', 'provincia', 'comune', 'comuneNonTrovato', 'l104', 'acc', 'invtipo'];
+let veloceManca = [], veloceEsteso = false, docScelti = [], docNessuno = false;
+const rapideTutte = () => [...VELOCI, ...docScelti];
+function veloceDocumenti() {      // ripete nella pagina i documenti già scelti o risposti; «Nessuno» non si rimostra
+  for (const k of DOCS) if (S[k] !== undefined && !docScelti.includes(k) && !(docNessuno && S[k] === 'no')) docScelti.push(k);
+  document.querySelectorAll('#vel-doc-b button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.doc === 'nessuno' ? docNessuno : docScelti.includes(b.dataset.doc))));
+}
+function veloceApri(si) {
+  veloceEsteso = si; $('#strumento').classList.toggle('esteso', si); $('#vai-oltre').setAttribute('aria-expanded', String(si));
+  $('#continua').hidden = si || veloceManca.length > 0;
+}
+function veloceAggiorna(manca) {
+  veloceManca = VELOCI.filter(f => manca.includes(f)); if (manca.includes('l104')) veloceManca.push('doc');
+  if (!veloceEsteso && Object.keys(S).some(k => S[k] !== undefined && !DOPO_LE_TRE.includes(k))) veloceApri(true);      // per esempio una storia inventata
+  const n = veloceManca.length;
+  $('#vel-stato').innerHTML = n ? 'Ancora ' + (n === 1 ? '1 domanda' : n + ' domande') + '.' : 'Ecco i primi aiuti che puoi chiedere.';
+  $('#continua').hidden = n > 0 || veloceEsteso;
+  const a = $('#bl');
+  if (n) { a.textContent = 'Rispondi'; a.href = veloceManca[0] === 'doc' ? '#vel-doc' : '#f-' + veloceManca[0]; a.dataset.vai = veloceManca[0]; a.removeAttribute('data-torna'); }
+  else if (a.dataset.vai) { delete a.dataset.vai; nelPiano = null; barra(); }
+}
+$('#vel-doc-b').addEventListener('click', e => {
+  const b = e.target.closest('button[data-doc]'); if (!b) return; const k = b.dataset.doc;
+  if (k === 'nessuno') {
+    docNessuno = true; docScelti = [];
+    for (const f of DOCS) { const r = document.querySelector(`#form input[name=${f}][value=no]`); if (r && !r.checked) r.click(); }
+  } else { docNessuno = false; docScelti = docScelti.includes(k) ? docScelti.filter(x => x !== k) : [...docScelti, k]; }
+  mostra(true);
+  if (k !== 'nessuno' && docScelti.includes(k)) vaiA(k);
+});
+$('#vai-oltre').addEventListener('click', () => { veloceApri(true); const c = document.querySelector('#form > section.q:not(#veloce) .campo'); if (c) vaiA(c.dataset.q); });
 let nelPiano = false;
 function barra() {
+  if (veloceManca.length) return;
   const v = $('#piano').getBoundingClientRect().top < innerHeight * .6; if (v === nelPiano) return; nelPiano = v;
   const a = $('#bl'); a.textContent = v ? 'Torna alle domande' : 'Vedi gli aiuti'; a.href = v ? '#form' : '#piano'; a.toggleAttribute('data-torna', v);
 }
