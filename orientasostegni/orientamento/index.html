@@ -189,6 +189,9 @@ header p{max-width:62ch;margin-top:10px}
   <p id="restano">Le risposte restano solo in questa pagina aperta: se la ricarichi o la chiudi si cancellano. Per conservare i risultati usa «Stampa» o «Copia il testo».</p>
   <details id="eg-box"><summary>Guarda come funziona con una storia inventata</summary><div class="eg" id="eg"></div></details>
 </div></header>
+<aside id="avv-cert" class="utile" hidden><div class="w"><h3>Entro il 31 dicembre 2026: certificato per invalidità o 104</h3>
+<p>Hai un certificato medico fatto con le regole vecchie? In una provincia che non è ancora nella sperimentazione devi presentare la domanda all’INPS entro il 31 dicembre 2026, altrimenti il certificato non vale più. Partecipano già, in Lombardia: Bergamo, Brescia, Como, Mantova, Milano, Pavia, Sondrio. Chiedi a un patronato o all’INPS. <span class="zona">Fonte: messaggio INPS 4115 del 9/12/2026, pagine 2-3.</span></p></div></aside>
+<script>(function(){var c=document.getElementById('avv-cert');if(c&&new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Rome'}).format(new Date())<='2026-12-31')c.hidden=false})()</script>
 
 <style>
 main{display:grid;grid-template-columns:minmax(0,1fr);gap:36px;padding-block:32px 110px}
@@ -3227,7 +3230,7 @@ mostra(true);
 // Condizioni d'uso: si accettano a ogni caricamento; l'accettazione (data e ora) sta solo in questa variabile, niente viene salvato
 const VERSIONE_CONDIZIONI = '1.1';
 // lo inserisce costruisci.py (vedi versione.json)
-const ID_STRUMENTO = '2026-12-30-bec29e034f59';
+const ID_STRUMENTO = '2026-12-30-b8e269dde4f1';
 const quandoAccettate = () => { const x = accettata, due = n => String(n).padStart(2, '0'); return data([x.getFullYear(), due(x.getMonth() + 1), due(x.getDate())].join('-')) + ' alle ' + due(x.getHours()) + ':' + due(x.getMinutes()); };
 const rigaCondizioni = () => 'Indicazioni automatiche di primo orientamento, da verificare presso gli uffici indicati. Condizioni d\'uso versione ' + VERSIONE_CONDIZIONI + ', strumento versione ' + ID_STRUMENTO + ', accettate su questo dispositivo il ' + quandoAccettate() + '.';
 function schermataCondizioni(solaLettura) {
